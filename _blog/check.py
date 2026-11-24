@@ -23,7 +23,7 @@ TYKANIE = {
           r"přidej|kup|ulož|zkontroluj|napiš|podívej|vyzkoušej|stáhni|otevři|zapni|vypni|zjisti|nakupuj|plánuj|zamraz)\b",
 }
 # Funkcie, ktoré Shoppie NEMÁ – nesmú sa spomínať v súvislosti s aplikáciou
-NOT_FEATURES = r"(widget|poznámk|poznámek|note[s]? to|item notes|rozpočet|rozpočt|budget|zamknut|zamčen|lock screen|" \
+NOT_FEATURES = r"(rozpočet|rozpočt|budget|porovn[aá]v|compare prices|price comparison|" \
                r"apple watch|android|export|mac\b|webov[áa] verzi|web version|prihlás|přihláš|sign in|log in|účet|account)"
 APP_WORDS = r"(shoppie|aplikáci|aplikaci|the app\b|in the app)"
 

@@ -54,12 +54,13 @@
 <main id="main" class="page">
   <div class="wrap">
     <h1>Ochrana soukromí</h1>
-    <p class="meta">Účinné od 18. listopadu 2026 · Vývojář: Christián Marušák</p>
+    <!-- 1.2: před zveřejněním nastavte datum vydání verze 1.2 -->
+    <p class="meta">Účinné od DÁTUM_VYDANIA_1_2 · Vývojář: Christián Marušák</p>
     <p class="lead">Stručně: Shoppie o vás nic nesbírá. Vaše data jsou ve vašem iPhonu a ve vašem iCloudu, ne u nás.</p>
     <article class="card policy">
       <section>
         <h2>Stručně</h2>
-      <ul><li>Žádné účty, registrace ani přihlašování.</li><li>Žádná analytika, žádné sledování (tracking), žádné reklamy.</li><li>Žádné SDK ani služby třetích stran.</li><li>Žádný server – aplikace nám neposílá žádná data.</li><li>K vašim datům nemáme přístup.</li></ul>
+      <ul><li>Žádné účty, registrace ani přihlašování.</li><li>Žádná analytika, žádné sledování (tracking), žádné reklamy.</li><li>Žádné SDK ani služby třetích stran.</li><li>Žádný server – aplikace nám neposílá žádná data.</li><li>K vašim datům nemáme přístup.</li><li>Polohu používáme jen v režimu v obchodě. Neukládá se ani nikam neposílá.</li></ul>
       </section>
       <section>
         <h2>Jaká data sbíráme</h2>
@@ -67,23 +68,35 @@
       </section>
       <section>
         <h2>Kde jsou uložená vaše data</h2>
-      <p>Všechno, co v aplikaci máte – seznamy, historie nákupů, Spotřeba, pravidelné položky, záruky, fotky účtenek a nastavení – je uložené <strong>ve vašem zařízení</strong> a synchronizuje se přes váš <strong>soukromý iCloud</strong> (Apple CloudKit) mezi vašimi zařízeními.</p><p>K těmto datům nemáme přístup. Vztahují se na ně <a href="https://www.apple.com/legal/privacy/">zásady ochrany soukromí společnosti Apple</a>.</p>
+      <p>Všechno, co v aplikaci máte – seznamy, poznámky k položkám, historie nákupů, Spotřeba, pravidelné položky, prodejny s naučeným pořadím oddělení, vlastní ceny, záruky, fotky účtenek a nastavení – je uložené <strong>ve vašem zařízení</strong> a synchronizuje se přes váš <strong>soukromý iCloud</strong> (Apple CloudKit) mezi vašimi zařízeními.</p><p>K těmto datům nemáme přístup. Vztahují se na ně <a href="https://www.apple.com/legal/privacy/">zásady ochrany soukromí společnosti Apple</a>.</p>
       </section>
       <section>
         <h2>Sdílení domácnosti</h2>
-      <p>Pokud někoho pozvete do své domácnosti přes iCloud, člen domácnosti vidí a může upravovat <strong>seznamy, historii nákupů, Spotřebu a pravidelné položky</strong>.</p><p><strong>Záruky (včetně jejich fotek účtenek) a nastavení zůstávají soukromé.</strong> Výjimkou je nastavení automatického odstranění ve Spotřebě, které platí pro celou domácnost.</p><p>Vlastník může sdílení kdykoli ukončit nebo odebrat jednotlivého člena. Člen může domácnost kdykoli opustit.</p>
+      <p>Pokud někoho pozvete do své domácnosti přes iCloud, člen domácnosti vidí a může upravovat <strong>seznamy, historii nákupů, Spotřebu, pravidelné položky, prodejny s pořadím oddělení a vlastní ceny</strong>.</p><p><strong>Záruky (včetně jejich fotek účtenek) a nastavení zůstávají soukromé.</strong> Výjimkou je nastavení automatického odstranění ve Spotřebě, které platí pro celou domácnost. Přepínače režimu v obchodě a upozornění na nové položky platí pro každý iPhone zvlášť.</p><p>Vlastník může sdílení kdykoli ukončit nebo odebrat jednotlivého člena. Člen může domácnost kdykoli opustit.</p>
+      </section>
+      <section>
+        <h2>Poloha</h2>
+      <p>Polohu Shoppie používá <strong>jen pro režim v obchodě</strong> a jen tehdy, když je aplikace otevřená (oprávnění „Při používání“). Zeptá se na ni až při prvním nákupu, ne při spuštění aplikace.</p><p>Pomocí Apple Map zjistí, u kterých potravin se nacházíte (vyhledávání zpracovává Apple). <strong>Vaše poloha se neukládá a nikam se neposílá.</strong> Uloží se jen prodejna – její název, poloha a naučené pořadí oddělení – a přes iCloud se sdílí s domácností.</p><p>Režim v obchodě funguje i bez oprávnění k poloze, jen se nenaučí nové prodejny. Režim v obchodě vypnete v aplikaci (Nastavení → Seznam a nákup → Režim v obchodě), oprávnění k poloze v Nastavení iPhonu → Aplikace → Shoppie → Poloha.</p>
       </section>
       <section>
         <h2>Fotoaparát a fotky</h2>
-      <p>Fotoaparát a galerie se používají <strong>jen ke dvěma věcem</strong>: ke skenování účtenek a k přidání fotky účtenky k záruce.</p><p>Text z účtenky se čte <strong>přímo v iPhonu</strong> pomocí Apple Vision. Na iPhonech s Apple Intelligence ho navíc zpracuje model Apple přímo v zařízení. <strong>Nic se neposílá na internet.</strong></p><p>Fotka účtenky přidaná k záruce zůstává <strong>jen ve vašem zařízení a ve vašem soukromém iCloudu</strong> a nikam se neposílá.</p>
+      <p>Fotoaparát a fotky se používají <strong>jen ke třem věcem</strong>: ke skenování účtenek, k přidání fotky účtenky k záruce a k přečtení obrázku receptu, který do Shoppie sdílíte.</p><p>Text z účtenky se čte <strong>přímo v iPhonu</strong> pomocí Apple Vision. Na iPhonech s Apple Intelligence ho navíc zpracuje model Apple přímo v zařízení. <strong>Nic se neposílá na internet.</strong></p><p>Fotka účtenky přidaná k záruce zůstává <strong>jen ve vašem zařízení a ve vašem soukromém iCloudu</strong> a nikam se neposílá.</p>
+      </section>
+      <section>
+        <h2>Recepty</h2>
+      <p>Recept, který do Shoppie sdílíte – stránku, odkaz, text nebo obrázek –, se zpracuje <strong>přímo ve vašem iPhonu</strong>. Pokud sdílíte jen odkaz, Shoppie si stránku stáhne přímo ze stránky s receptem, stejně jako prohlížeč, a nám nic neposílá.</p><p>Obrázek receptu se čte v iPhonu pomocí Apple Vision. Na iPhonech s Apple Intelligence pomůže model Apple přímo v zařízení. <strong>Recepty se neukládají</strong> – na seznam se přidají jen suroviny, které potvrdíte.</p>
       </section>
       <section>
         <h2>Oznámení</h2>
-      <p>Připomínky data spotřeby a konce záruky jsou <strong>lokální</strong> – naplánuje si je přímo váš iPhone. Neposíláme žádné push zprávy. Oznámení můžete kdykoli vypnout v Nastavení iPhonu.</p>
+      <p>Připomínky data spotřeby a konce záruky jsou <strong>lokální</strong> – naplánuje si je přímo váš iPhone. I upozornění, že někdo z domácnosti přidal nové položky, vytvoří přímo váš iPhone po synchronizaci s iCloudem. Neposíláme žádné push zprávy.</p><p>Oznámení můžete kdykoli vypnout v Nastavení iPhonu. Upozornění na nové položky od ostatních vypnete i v aplikaci (Nastavení → Seznam a nákup → Nové položky od ostatních).</p>
+      </section>
+      <section>
+        <h2>Zamčená obrazovka a widget</h2>
+      <p>Během nákupu v režimu v obchodě se další položky seznamu zobrazují na zamčené obrazovce a v Dynamic Island. Pokud si přidáte widget, položky vidíte i na ploše. Zobrazuje je přímo váš iPhone a <strong>nikam se neposílají</strong>.</p><p>Mějte na paměti, že položky na zamčené obrazovce uvidí i ten, kdo má váš iPhone v ruce. Nákup na zamčené obrazovce vypnete v Nastavení iPhonu → Aplikace → Shoppie → Živé aktivity (Live Activities).</p>
       </section>
       <section>
         <h2>Jak smazat data</h2>
-      <ul><li><strong>V aplikaci:</strong> v nastavení smažete historii nákupů nebo Spotřebu; jednotlivé položky a záruky smažete přímo v aplikaci.</li><li><strong>V iCloudu:</strong> Nastavení iPhonu → [vaše jméno] → iCloud → Spravovat úložiště → Shoppie.</li><li><strong>Smazáním aplikace</strong> z iPhonu se odstraní data uložená v zařízení. Kopii v iCloudu odstraníte přes Spravovat úložiště (bod výše).</li></ul><p>Protože o vás nemáme žádná data, nemáme vám co poskytnout ani smazat – všechna svá data máte pod kontrolou vy.</p>
+      <ul><li><strong>V aplikaci:</strong> historii nákupů smažete v Nastavení → Historie, Spotřebu v Nastavení → Spotřeba. Jednotlivé položky a záruky smažete přímo v aplikaci, vlastní cenu v Odhadu nákupu.</li><li><strong>V iCloudu:</strong> Nastavení iPhonu → [vaše jméno] → iCloud → Spravovat úložiště → Shoppie.</li><li><strong>Smazáním aplikace</strong> z iPhonu se odstraní data uložená v zařízení. Kopii v iCloudu odstraníte přes Spravovat úložiště (bod výše).</li></ul><p>Protože o vás nemáme žádná data, nemáme vám co poskytnout ani smazat – všechna svá data máte pod kontrolou vy.</p>
       </section>
       <section>
         <h2>Děti</h2>
