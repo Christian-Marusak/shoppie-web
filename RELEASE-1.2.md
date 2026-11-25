@@ -5,7 +5,7 @@ Vetva `release-1.2` obsahuje pripravené zmeny. Zverejniť **až v deň, keď 1.
 ## Pred zverejnením doplniť
 
 - [ ] Dátum „Účinné od“ v `sk/cs/en/privacy.html` (zástupný text `DÁTUM_VYDANIA_1_2`).
-- [ ] „Pripravujeme“ v roadmape `sk/cs/en/index.html` (zástupný text `DOPLNIŤ_NOVINKY`), podklady pošle chat s aplikáciou.
+- [ ] (Voliteľné) „Pripravujeme“ v roadmape má zatiaľ 6 tajných rozmazaných položiek; ak budú skutočné novinky, nahradiť nimi časť z nich.
 - [ ] Vymazanie uložených predajní: ak ho aplikácia bude mať, doplniť cestu do súkromia (Ako vymazať údaje) a podpory.
 - [ ] Nové snímky obrazovky pre 1.2 (galéria na úvode), keď budú hotové.
 - [ ] Mac v „Na akých zariadeniach“ len ak je Shoppie na Macu potvrdene dostupný.
@@ -14,7 +14,7 @@ Vetva `release-1.2` obsahuje pripravené zmeny. Zverejniť **až v deň, keď 1.
 ## Kontrola pred pushom
 
 ```bash
-grep -rn "DÁTUM_VYDANIA_1_2\|DOPLNIŤ_NOVINKY" --include=*.html .   # nesmie nič nájsť
+grep -rn "DÁTUM_VYDANIA_1_2" --include=*.html .   # nesmie nič nájsť
 python3 _blog/build.py
 ```
 
