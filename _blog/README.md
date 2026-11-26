@@ -96,8 +96,8 @@ https://shoppieapp.eu/sk/blog/. Pravidlá tu sú záväzné.
   čo treba zjesť; potraviny po dátume môže automaticky odstrániť (vypnuté v predvolenom stave).
 - Pravidelné položky: v zvolený deň sa pridajú do zoznamu samy.
 - Záruky aj s fotkou bločku a pripomienkou pred koncom.
-- Spoločná domácnosť cez iCloud: členovia vidia zoznamy, históriu, Spotrebu, pravidelné položky, predajne
-  a vlastné ceny, zmeny hneď. Keď niekto pridá položky, ostatní dostanú jedno spoločné upozornenie.
+- Spoločná domácnosť cez iCloud: členovia vidia zoznamy, históriu, Spotrebu, pravidelné položky, predajne,
+  vlastné ceny a vernostné karty, zmeny hneď. Keď niekto pridá položky, ostatní dostanú jedno spoločné upozornenie.
 - Režim v obchode (od verzie 1.2): v potravinách sa zoznam zoradí podľa oddelení predajne, riadky sa zväčšia,
   obrazovka nezhasne; poradie sa naučí pri každej predajni zvlášť. Poloha len pri otvorenej aplikácii, neukladá sa.
 - Nákup na zamknutej obrazovke a v Dynamic Island počas režimu v obchode (ďalšie položky, odškrtnutie bez odomknutia).
@@ -106,6 +106,10 @@ https://shoppieapp.eu/sk/blog/. Pravidlá tu sú záväzné.
 - Recept do zoznamu: Zdieľať → Shoppie (stránka, odkaz, text, obrázok), suroviny skontrolujete a pridáte; recepty sa neukladajú.
 - Odhad nákupu: orientačná cena pod zoznamom (zabudované ceny asi 540 produktov v € a Kč + ceny z bločkov,
   vlastná cena). Mena podľa krajiny iPhonu.
+- Vernostné karty (od 1.2): karty obchodov v Shoppie (Nastavenia → Vernostné karty); pridáte naskenovaním, z fotky
+  či snímky obrazovky alebo prepísaním čísla; viac kariet naraz zo snímok obrazovky (napr. z Klarna/Stocard, tie export
+  nemajú). V režime v obchode sa pri známom obchode ponúkne „Ukázať kartu …“. 49 obchodov SK/CZ/AT/HU/PL, karty má celá
+  domácnosť. Shoppie NIE JE prepojené s vernostnými programami (nezbiera body, nie je partnerom obchodov).
 - Štatistiky výdavkov: História → ikona grafu (nákupy, položky, minuté peniaze za mesiac, 3 mesiace, rok; z bločkov).
 - Slovenčina, čeština, angličtina; tmavý režim; VoiceOver a veľké písmo; režim na šírku; iPhone Duo.
 - Súkromie: nič nezbiera, žiadne účty ani server, všetko je v iPhone a v súkromnom iCloude.
