@@ -41,7 +41,7 @@ MONTHS = {
 T = {
     "sk": dict(
         locale="sk_SK", skip="Preskočiť na obsah", menu="Hlavné menu", lang_label="Jazyk",
-        home="Úvod", roadmap="Čo chystáme", blog="Blog", support="Podpora", privacy="Súkromie",
+        home="Úvod", roadmap="Čo chystáme", guides="Návody", blog="Blog", support="Podpora", privacy="Súkromie",
         blog_title="Blog – Shoppie",
         blog_desc="Tipy na nákupy, šetrenie a menej vyhadzovania jedla od tvorcov aplikácie Shoppie.",
         blog_lead="Tipy na nákupy, šetrenie a menej vyhadzovania jedla. Pravidelne nové články.",
@@ -57,7 +57,7 @@ T = {
     ),
     "cs": dict(
         locale="cs_CZ", skip="Přeskočit na obsah", menu="Hlavní menu", lang_label="Jazyk",
-        home="Úvod", roadmap="Co chystáme", blog="Blog", support="Podpora", privacy="Soukromí",
+        home="Úvod", roadmap="Co chystáme", guides="Návody", blog="Blog", support="Podpora", privacy="Soukromí",
         blog_title="Blog – Shoppie",
         blog_desc="Tipy na nákupy, šetření a méně vyhazování jídla od tvůrců aplikace Shoppie.",
         blog_lead="Tipy na nákupy, šetření a méně vyhazování jídla. Pravidelně nové články.",
@@ -73,7 +73,7 @@ T = {
     ),
     "en": dict(
         locale="en_GB", skip="Skip to content", menu="Main menu", lang_label="Language",
-        home="Home", roadmap="What’s coming", blog="Blog", support="Support", privacy="Privacy",
+        home="Home", roadmap="What’s coming", guides="Guides", blog="Blog", support="Support", privacy="Privacy",
         blog_title="Blog – Shoppie",
         blog_desc="Tips on grocery shopping, saving money and wasting less food from the makers of Shoppie.",
         blog_lead="Tips on grocery shopping, saving money and wasting less food. New articles regularly.",
@@ -168,9 +168,10 @@ def add_heading_ids(body):
 def header(lang, current, alt_links, up):
     t = T[lang]
     items = [
-        (f"{up}index.html", t["home"], current == "home"),
-        (f"{up}index.html#roadmap", t["roadmap"], False),
-        (f"{up}blog/index.html", t["blog"], current == "blog"),
+        (f"{up}", t["home"], current == "home"),
+        (f"{up}#roadmap", t["roadmap"], False),
+        (f"{up}navody/", t["guides"], current == "guides"),
+        (f"{up}blog/", t["blog"], current == "blog"),
         (f"{up}support.html", t["support"], False),
         (f"{up}privacy.html", t["privacy"], False),
     ]
@@ -187,7 +188,7 @@ def header(lang, current, alt_links, up):
     return f"""<a class="skip" href="#main">{t['skip']}</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="{up}index.html"><img src="{a}assets/logo.svg" data-xmas="{a}assets/img/xmas/icon-christmas.png" alt="" width="32" height="32"><span>Shoppie</span></a>
+    <a class="brand" href="{up}"><img src="{a}assets/logo.svg" data-xmas="{a}assets/img/xmas/icon-christmas.png" alt="" width="32" height="32"><span>Shoppie</span></a>
     <nav class="main-nav" aria-label="{t['menu']}">{nav}</nav>
     <div class="header-end">
       <nav aria-label="{t['lang_label']}">
@@ -209,7 +210,8 @@ def footer(lang, up):
     return f"""<footer class="site-footer">
   <div class="wrap">
     <nav aria-label="Shoppie">
-      <a href="{up}blog/index.html">{t['blog']}</a> ·
+      <a href="{up}navody/">{t['guides']}</a> ·
+      <a href="{up}blog/">{t['blog']}</a> ·
       <a href="{up}support.html">{t['support']}</a> ·
       <a href="{up}privacy.html">{t['privacy']}</a> ·
       <a href="mailto:{EMAIL}">{EMAIL}</a>
@@ -219,7 +221,7 @@ def footer(lang, up):
 </footer>"""
 
 
-def head(lang, title, desc, canonical, alternates, og_type, extra="", up="../"):
+def head(lang, title, desc, canonical, alternates, og_type, extra="", up="../", og=None):
     t = T[lang]
     a = "../" + up
     alts = "\n".join(f'  <link rel="alternate" hreflang="{l}" href="{u}">' for l, u in alternates.items())
@@ -240,10 +242,10 @@ def head(lang, title, desc, canonical, alternates, og_type, extra="", up="../"):
   <meta property="og:title" content="{e(title)}">
   <meta property="og:description" content="{e(desc)}">
   <meta property="og:url" content="{canonical}">
-  <meta property="og:image" content="{SITE}/assets/og-{lang}.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="{e(t['og_alt'])}">
+  <meta property="og:image" content="{og['url'] if og else f'{SITE}/assets/og-{lang}.png'}">
+  <meta property="og:image:width" content="{og['w'] if og else 1200}">
+  <meta property="og:image:height" content="{og['h'] if og else 630}">
+  <meta property="og:image:alt" content="{e(og['alt'] if og else t['og_alt'])}">
   <meta name="twitter:card" content="summary_large_image">
   <meta property="og:locale" content="{t['locale']}">
   <meta name="apple-itunes-app" content="app-id=6832107172">
@@ -295,7 +297,7 @@ def build_article(p, lang):
         "author": {"@type": "Person", "name": AUTHOR},
         "publisher": {"@type": "Organization", "name": "Shoppie",
                       "logo": {"@type": "ImageObject", "url": f"{SITE}/assets/icon-512.png"}},
-        "image": f"{SITE}/assets/og-{lang}.png",
+        "image": f"{SITE}/{p['image'].get('share') or p['image']['file']}" if p.get("image") else f"{SITE}/assets/og-{lang}.png",
         "mainEntityOfPage": canonical,
         "keywords": ", ".join(L.get("keywords", [])),
         "wordCount": total_words,
@@ -330,15 +332,22 @@ def build_article(p, lang):
             f'\n        <details><summary>{e(q["q"])}</summary><div class="answer"><p>{q["a"]}</p></div></details>'
             for q in faq)
         faq_html = f'\n      <section class="post-faq" aria-labelledby="faq-h">\n        <h2 id="faq-h">{t["faq"]}</h2>\n        <div class="card faq">{items}\n        </div>\n      </section>'
+    img = p.get("image")
+    og = hero = None
+    if img:
+        alt = L.get("image_alt", "")
+        og = {"url": f"{SITE}/{img.get('share') or img['file']}", "w": img["width"], "h": img["height"], "alt": alt}
+        hero = (f'\n      <figure class="post-hero"><img src="../../{img["file"]}" alt="{e(alt)}" '
+                f'width="{img["width"]}" height="{img["height"]}" fetchpriority="high"></figure>')
     upd = (f' · {t["updated"]} <time datetime="{updated}">{fmt_date(updated, lang)}</time>' if updated else "")
-    return head(lang, f'{L["title"]} – Shoppie', L["description"], canonical, alternates, "article", extra) + \
+    return head(lang, f'{L["title"]} – Shoppie', L["description"], canonical, alternates, "article", extra, og=og) + \
         header(lang, "blog", alt_rel, "../") + f"""
 <main id="main" class="page post">
   <div class="wrap">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">{t['home']}</a> › <a href="index.html">{t['blog']}</a></nav>
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../">{t['home']}</a> › <a href="./">{t['blog']}</a></nav>
     <article>
       <h1>{e(L['title'])}</h1>
-      <p class="meta">{t['published']} <time datetime="{p['date']}">{fmt_date(p['date'], lang)}</time>{upd} · {minutes} {t['read']}</p>
+      <p class="meta">{t['published']} <time datetime="{p['date']}">{fmt_date(p['date'], lang)}</time>{upd} · {minutes} {t['read']}</p>{hero or ""}
       <aside class="post-summary" aria-label="{t['summary']}"><h2>{t['summary']}</h2><p>{L['summary']}</p></aside>{toc_html}
       <div class="post-body">
 {body}
@@ -349,19 +358,28 @@ def build_article(p, lang):
         {badge(lang, '../../')}
       </aside>
     </article>
-    <p class="post-back"><a href="index.html">← {t['back']}</a></p>
+    <p class="post-back"><a href="./">← {t['back']}</a></p>
   </div>
 </main>
 """ + footer(lang, "../") + "\n</body>\n</html>\n"
+
+
+def thumb(p):
+    img = p.get("image")
+    if not img:
+        return ""
+    src = img.get("thumb") or img["file"]
+    w, h = (640, round(640 * img["height"] / img["width"])) if img.get("thumb") else (img["width"], img["height"])
+    return f'\n          <img class="post-thumb" src="../../{src}" alt="" width="{w}" height="{h}" loading="lazy">'
 
 
 def build_index(posts, lang):
     t = T[lang]
     canonical = f"{SITE}/{lang}/blog/"
     alternates = {l: f"{SITE}/{l}/blog/" for l in LANGS}
-    alt_rel = {l: f"../../{l}/blog/index.html" for l in LANGS}
+    alt_rel = {l: f"../../{l}/blog/" for l in LANGS}
     cards = "".join(
-        f"""<li class="card post-card">
+        f"""<li class="card post-card">{thumb(p)}
           <p class="meta"><time datetime="{p['date']}">{fmt_date(p['date'], lang)}</time></p>
           <h2><a href="{p['langs'][lang]['slug']}.html">{e(p['langs'][lang]['title'])}</a></h2>
           <p>{e(p['langs'][lang]['description'])}</p>
@@ -416,12 +434,13 @@ def build_feed(posts, lang):
 """
 
 
-def build_sitemap(posts):
+def build_sitemap(posts, extra_groups=(), extra_lastmod=None):
     groups = [{l: f"{SITE}/{l}/" for l in LANGS}]
     for page in ("support", "privacy"):
         groups.append({l: f"{SITE}/{l}/{page}.html" for l in LANGS})
     groups.append({l: f"{SITE}/{l}/blog/" for l in LANGS})
-    lastmod = {}
+    groups += list(extra_groups)
+    lastmod = dict(extra_lastmod or {})
     for p in posts:
         g = {l: post_url(p, l) for l in LANGS}
         groups.append(g)
@@ -459,7 +478,9 @@ def main():
                 f.unlink()
         (d / "index.html").write_text(build_index(pub, lang), encoding="utf-8")
         (d / "feed.xml").write_text(build_feed(pub, lang), encoding="utf-8")
-    (ROOT / "sitemap.xml").write_text(build_sitemap(pub), encoding="utf-8")
+    import guides
+    g_groups, g_lastmod = guides.build_all()
+    (ROOT / "sitemap.xml").write_text(build_sitemap(pub, g_groups, g_lastmod), encoding="utf-8")
     drafts = [p["id"] for p in posts if p.get("draft")]
     print(f"Hotovo: {len(pub)} zverejnených článkov" + (f", koncepty: {', '.join(drafts)}" if drafts else ""))
 
