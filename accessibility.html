@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prístupnosť · Přístupnost · Accessibility – Shoppie</title>
+  <meta name="description" content="Shoppie – nákupný zoznam pre iPhone, ktorý sa učí. Nákupní seznam pro iPhone. The iPhone shopping list that learns.">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Shoppie">
+  <meta property="og:title" content="Shoppie – Nákupný zoznam, ktorý sa učí">
+  <meta property="og:description" content="Nákupný zoznam pre iPhone, ktorý sa učí z vašich nákupov.">
+  <meta property="og:image" content="https://shoppieapp.eu/assets/og-sk.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Shoppie – nákupný zoznam pre iPhone, ukážky aplikácie">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="apple-itunes-app" content="app-id=6832107172">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/accessibility.html">
+  <link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/accessibility.html">
+  <link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/accessibility.html">
+  <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/accessibility.html">
+  <link rel="stylesheet" href="assets/style.css">
+  <script>
+    // Jediný JavaScript na webe: presmeruje podľa jazyka prehliadača (predvolene slovenčina).
+    (function () {
+      var supported = ["sk", "cs", "en"], target = "sk";
+      var langs = navigator.languages || [navigator.language || ""];
+      for (var i = 0; i < langs.length; i++) {
+        var code = String(langs[i]).toLowerCase().slice(0, 2);
+        if (supported.indexOf(code) !== -1) { target = code; break; }
+      }
+      location.replace(target + "/accessibility.html");
+    })();
+  </script>
+</head>
+<body>
+  <main class="chooser">
+    <div>
+      <img src="assets/logo.svg" alt="Logo aplikácie Shoppie" width="96" height="96">
+      <h1>Shoppie – Prístupnosť · Accessibility</h1>
+      <p>Vyberte jazyk · Choose your language</p>
+      <ul>
+        <li><a href="sk/accessibility.html" hreflang="sk" lang="sk">Slovenčina</a></li>
+        <li><a href="cs/accessibility.html" hreflang="cs" lang="cs">Čeština</a></li>
+        <li><a href="en/accessibility.html" hreflang="en" lang="en">English</a></li>
+      </ul>
+    </div>
+  </main>
+</body>
+</html>

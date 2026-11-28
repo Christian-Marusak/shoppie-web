@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prístupnosť – Shoppie</title>
+  <meta name="description" content="Ako Shoppie funguje s funkciami prístupnosti iPhonu: väčšie písmo, tmavý režim, VoiceOver, obmedzenie pohybu a jednoduché ovládanie.">
+  <meta name="author" content="Christián Marušák">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F2F2F7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://shoppieapp.eu/sk/accessibility.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Shoppie">
+  <meta property="og:title" content="Prístupnosť – Shoppie">
+  <meta property="og:description" content="Ako Shoppie funguje s funkciami prístupnosti iPhonu: väčšie písmo, tmavý režim, VoiceOver, obmedzenie pohybu a jednoduché ovládanie.">
+  <meta property="og:url" content="https://shoppieapp.eu/sk/accessibility.html">
+  <meta property="og:image" content="https://shoppieapp.eu/assets/og-sk.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Shoppie – nákupný zoznam pre iPhone, ukážky aplikácie">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:locale" content="sk_SK">
+  <meta name="apple-itunes-app" content="app-id=6832107172">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/accessibility.html">
+  <link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/accessibility.html">
+  <link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/accessibility.html">
+  <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/accessibility.html">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script src="../assets/xmas.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Preskočiť na obsah</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="../assets/logo.svg" data-xmas="../assets/img/xmas/icon-christmas.png" alt="" width="32" height="32"><span>Shoppie</span></a>
+    <nav class="main-nav" aria-label="Hlavné menu"><a href="./">Úvod</a><a href="funkcie/">Funkcie</a><a href="./#roadmap">Čo chystáme</a><a href="navody/">Návody</a><a href="blog/">Blog</a><a href="support.html">Podpora</a><a href="privacy.html">Súkromie</a></nav>
+    <div class="header-end">
+      <nav aria-label="Jazyk">
+        <ul class="lang">
+          <li><a href="../sk/accessibility.html" hreflang="sk" lang="sk" title="Slovenčina" aria-current="true"><span aria-hidden="true">SK</span><span class="sr-only">Slovenčina</span></a></li><li><a href="../cs/accessibility.html" hreflang="cs" lang="cs" title="Čeština"><span aria-hidden="true">CS</span><span class="sr-only">Čeština</span></a></li><li><a href="../en/accessibility.html" hreflang="en" lang="en" title="English"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a></li>
+        </ul>
+      </nav>
+      <details class="menu-toggle">
+        <summary aria-label="Menu"><span class="burger" aria-hidden="true"></span></summary>
+        <nav class="menu-panel" aria-label="Hlavné menu" onclick="this.parentNode.open = false"><a href="./">Úvod</a><a href="funkcie/">Funkcie</a><a href="./#roadmap">Čo chystáme</a><a href="navody/">Návody</a><a href="blog/">Blog</a><a href="support.html">Podpora</a><a href="privacy.html">Súkromie</a></nav>
+      </details>
+    </div>
+  </div>
+</header>
+<main id="main" class="page">
+  <div class="wrap">
+    <h1>Prístupnosť</h1>
+    <p class="lead">Chceme, aby Shoppie mohol pohodlne používať každý. Appka stavia na štandardných prvkoch iOS, a preto funguje s funkciami prístupnosti, ktoré poznáte z iPhonu.</p>
+    <article class="card policy">
+      <section aria-labelledby="a1">
+        <h2 id="a1">Väčšie písmo</h2>
+        <p>Shoppie sa riadi veľkosťou textu, ktorú si nastavíte v iPhone, vrátane najväčších veľkostí v časti Prístupnosť. Pri veľkom písme sa riadky prestavia pod seba, aby sa nič neorezalo. Kde je miesta málo, napríklad v bublinkách rýchleho pridávania, podržte prst a text sa ukáže zväčšený.</p>
+      </section>
+      <section aria-labelledby="a2">
+        <h2 id="a2">Tmavý režim</h2>
+        <p>Shoppie sa prispôsobí svetlému aj tmavému vzhľadu iPhonu.</p>
+      </section>
+      <section aria-labelledby="a3">
+        <h2 id="a3">Nielen farbou</h2>
+        <p>Dôležité informácie nikdy nenesie len farba. V Spotrebe vidíte pri každej potravine počet dní a dátum, dlaždice majú nápisy („Blíži sa“, „Po dátume“) a odškrtnutá položka má fajku a je prečiarknutá.</p>
+      </section>
+      <section aria-labelledby="a4">
+        <h2 id="a4">Obmedzenie pohybu</h2>
+        <p>Keď v iPhone zapnete Obmedziť pohyb, animované ukážky v úvode a v novinkách sa nehýbu a vianočný sneh sa nezobrazí.</p>
+      </section>
+      <section aria-labelledby="a5">
+        <h2 id="a5">VoiceOver</h2>
+        <p>Tlačidlá a ovládacie prvky majú popisy pre VoiceOver. Obľúbené položky pridáte aj bez ťahania: na tlačidle + potiahnite jedným prstom hore alebo dole a vyberte položku.</p>
+      </section>
+      <section aria-labelledby="a6">
+        <h2 id="a6">Jednoduché ovládanie</h2>
+        <ul><li>Všetko, čo sa robí podržaním a ťahaním, sa dá spraviť aj ťuknutím. Napríklad na + stačí ťuknúť a napísať, čo potrebujete.</li><li>Shoppie funguje na výšku aj na šírku.</li></ul>
+      </section>
+      <section aria-labelledby="a7">
+        <h2 id="a7">Na čom pracujeme</h2>
+        <p>Prístupnosť stále zlepšujeme. Teraz upravujeme kontrast niektorých farieb v tmavom režime a VoiceOver a Ovládanie hlasom ďalej testujeme na skutočnom iPhone.</p>
+      </section>
+    </article>
+    <section class="card contact" aria-labelledby="contact-h">
+      <h2 id="contact-h">Niečo vám nefunguje?</h2>
+      <p>Napíšte nám, aj keď ide o maličkosť. Každú správu čítame a prístupnosť opravujeme prednostne.</p>
+      <a class="btn" href="mailto:christianm@outlook.sk?subject=Shoppie">Napísať e-mail</a>
+      <p><a href="support.html">Podpora a kontakt →</a></p>
+    </section>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <nav aria-label="Shoppie">
+      <a href="funkcie/">Funkcie</a> ·
+      <a href="navody/">Návody</a> ·
+      <a href="blog/">Blog</a> ·
+      <a href="support.html">Podpora</a> ·
+      <a href="privacy.html">Súkromie</a> ·
+      <a href="accessibility.html">Prístupnosť</a> ·
+      <a href="mailto:christianm@outlook.sk">christianm@outlook.sk</a>
+    </nav>
+    <p>© 2026 Christián Marušák</p>
+  </div>
+</footer>
+</body>
+</html>
