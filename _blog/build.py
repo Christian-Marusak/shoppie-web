@@ -41,7 +41,7 @@ MONTHS = {
 T = {
     "sk": dict(
         locale="sk_SK", skip="Preskočiť na obsah", menu="Hlavné menu", lang_label="Jazyk",
-        home="Úvod", features="Funkcie", roadmap="Čo chystáme", guides="Návody", blog="Blog", support="Podpora", privacy="Súkromie", logo_alt="Logo aplikácie Shoppie", a11y="Prístupnosť",
+        home="Úvod", features="Funkcie", roadmap="Čo chystáme", guides="Návody", blog="Blog", support="Podpora", privacy="Súkromie", logo_alt="Logo aplikácie Shoppie", a11y="Prístupnosť", about="O Shoppie",
         blog_title="Blog – Shoppie",
         blog_desc="Tipy na nákupy, šetrenie a menej vyhadzovania jedla od tvorcov aplikácie Shoppie.",
         blog_lead="Tipy na nákupy, šetrenie a menej vyhadzovania jedla. Pravidelne nové články.",
@@ -57,7 +57,7 @@ T = {
     ),
     "cs": dict(
         locale="cs_CZ", skip="Přeskočit na obsah", menu="Hlavní menu", lang_label="Jazyk",
-        home="Úvod", features="Funkce", roadmap="Co chystáme", guides="Návody", blog="Blog", support="Podpora", privacy="Soukromí", logo_alt="Logo aplikace Shoppie", a11y="Přístupnost",
+        home="Úvod", features="Funkce", roadmap="Co chystáme", guides="Návody", blog="Blog", support="Podpora", privacy="Soukromí", logo_alt="Logo aplikace Shoppie", a11y="Přístupnost", about="O Shoppie",
         blog_title="Blog – Shoppie",
         blog_desc="Tipy na nákupy, šetření a méně vyhazování jídla od tvůrců aplikace Shoppie.",
         blog_lead="Tipy na nákupy, šetření a méně vyhazování jídla. Pravidelně nové články.",
@@ -73,7 +73,7 @@ T = {
     ),
     "en": dict(
         locale="en_GB", skip="Skip to content", menu="Main menu", lang_label="Language",
-        home="Home", features="Features", roadmap="What’s coming", guides="Guides", blog="Blog", support="Support", privacy="Privacy", logo_alt="Shoppie app logo", a11y="Accessibility",
+        home="Home", features="Features", roadmap="What’s coming", guides="Guides", blog="Blog", support="Support", privacy="Privacy", logo_alt="Shoppie app logo", a11y="Accessibility", about="About",
         blog_title="Blog – Shoppie",
         blog_desc="Tips on grocery shopping, saving money and wasting less food from the makers of Shoppie.",
         blog_lead="Tips on grocery shopping, saving money and wasting less food. New articles regularly.",
@@ -217,6 +217,7 @@ def footer(lang, up):
       <a href="{up}support.html">{t['support']}</a> ·
       <a href="{up}privacy.html">{t['privacy']}</a> ·
       <a href="{up}accessibility.html">{t['a11y']}</a> ·
+      <a href="{up}about.html">{t['about']}</a> ·
       <a href="mailto:{EMAIL}">{EMAIL}</a>
     </nav>
     <p>© {date.today().year} {AUTHOR}</p>
@@ -443,7 +444,7 @@ def build_feed(posts, lang):
 
 def build_sitemap(posts, extra_groups=(), extra_lastmod=None):
     groups = [{l: f"{SITE}/{l}/" for l in LANGS}]
-    for page in ("support", "privacy", "accessibility"):
+    for page in ("support", "privacy", "accessibility", "about"):
         groups.append({l: f"{SITE}/{l}/{page}.html" for l in LANGS})
     groups.append({l: f"{SITE}/{l}/blog/" for l in LANGS})
     groups += list(extra_groups)

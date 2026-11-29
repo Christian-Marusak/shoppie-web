@@ -34,10 +34,41 @@
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "Shoppie",
-  "url": "https://shoppieapp.eu/",
-  "inLanguage": "en"
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://shoppieapp.eu/#organization",
+      "name": "Shoppie",
+      "alternateName": [
+        "Shoppie – shopping list",
+        "shoppieapp.eu"
+      ],
+      "url": "https://shoppieapp.eu/",
+      "logo": "https://shoppieapp.eu/assets/icon-512.png",
+      "description": "Shoppie is a Slovak shopping list app for iPhone, released on the App Store on 20 November 2026. Not related to the former Shoppie.sk electronics shop.",
+      "founder": {
+        "@type": "Person",
+        "name": "Christián Marušák"
+      },
+      "sameAs": [
+        "https://apps.apple.com/sk/app/id6832107172"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://shoppieapp.eu/#website",
+      "name": "Shoppie",
+      "alternateName": [
+        "Shoppie – shopping list",
+        "shoppieapp.eu"
+      ],
+      "url": "https://shoppieapp.eu/",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://shoppieapp.eu/#organization"
+      }
+    }
+  ]
 }
   </script>
   <script type="application/ld+json">
@@ -66,6 +97,10 @@
   "author": {
     "@type": "Person",
     "name": "Christián Marušák"
+  },
+  "datePublished": "2026-11-20",
+  "publisher": {
+    "@id": "https://shoppieapp.eu/#organization"
   }
 }
   </script>
@@ -234,6 +269,7 @@
       <a href="support.html">Support</a> ·
       <a href="privacy.html">Privacy</a> ·
       <a href="accessibility.html">Accessibility</a> ·
+      <a href="about.html">About</a> ·
       <a href="mailto:christianm@outlook.sk">christianm@outlook.sk</a>
     </nav>
     <p>© 2026 Christián Marušák</p>
