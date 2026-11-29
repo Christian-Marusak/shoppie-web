@@ -54,12 +54,13 @@
 <main id="main" class="page">
   <div class="wrap">
     <h1>Privacy Policy</h1>
-    <p class="meta">Effective 18 November 2026 · Developer: Christián Marušák</p>
+    <!-- 1.2: set the release date of version 1.2 before publishing -->
+    <p class="meta">Effective DÁTUM_VYDANIA_1_2 · Developer: Christián Marušák</p>
     <p class="lead">In short: Shoppie collects nothing about you. Your data lives on your iPhone and in your iCloud, not with us.</p>
     <article class="card policy">
       <section>
         <h2>Summary</h2>
-      <ul><li>No accounts, no sign-up, no login.</li><li>No analytics, no tracking, no ads.</li><li>No third-party SDKs or services.</li><li>No server – the app sends us no data at all.</li><li>We have no access to your data.</li></ul>
+      <ul><li>No accounts, no sign-up, no login.</li><li>No analytics, no tracking, no ads.</li><li>No third-party SDKs or services.</li><li>No server – the app sends us no data at all.</li><li>We have no access to your data.</li><li>Location is used only in Store mode. It is never saved or sent anywhere.</li></ul>
       </section>
       <section>
         <h2>What data we collect</h2>
@@ -67,23 +68,39 @@
       </section>
       <section>
         <h2>Where your data is stored</h2>
-      <p>Everything in the app – lists, shopping history, Pantry, recurring items, warranties, receipt photos and settings – is stored <strong>on your device</strong> and synced between your devices through your <strong>private iCloud</strong> (Apple CloudKit).</p><p>We have no access to this data. It is covered by <a href="https://www.apple.com/legal/privacy/">Apple’s Privacy Policy</a>.</p>
+      <p>Everything in the app – lists, item notes, shopping history, Pantry, recurring items, stores with their learned aisle order, your own prices, loyalty cards, warranties, receipt photos and settings – is stored <strong>on your device</strong> and synced between your devices through your <strong>private iCloud</strong> (Apple CloudKit).</p><p>We have no access to this data. It is covered by <a href="https://www.apple.com/legal/privacy/">Apple’s Privacy Policy</a>.</p>
       </section>
       <section>
         <h2>Household sharing</h2>
-      <p>If you invite someone to your household via iCloud, household members can see and edit <strong>lists, shopping history, Pantry and recurring items</strong>.</p><p><strong>Warranties (including their receipt photos) and settings stay private.</strong> The one exception is the Pantry auto-remove setting, which applies to the whole household.</p><p>The owner can stop sharing or remove an individual member at any time. A member can leave the household at any time.</p>
+      <p>If you invite someone to your household via iCloud, household members can see and edit <strong>lists, shopping history, Pantry, recurring items, stores with their aisle order, your own prices and loyalty cards</strong>.</p><p><strong>Warranties (including their receipt photos) and settings stay private.</strong> The one exception is the Pantry auto-remove setting, which applies to the whole household. The Store mode, Card in the shop and new-item alert switches apply to each iPhone separately.</p><p>The owner can stop sharing or remove an individual member at any time. A member can leave the household at any time.</p>
+      </section>
+      <section>
+        <h2>Location</h2>
+      <p>Shoppie uses your location <strong>only for Store mode</strong>, and only while the app is open (“While Using the App”). The first time you open the app – after a new install and after updating to version 1.2 – Shoppie first briefly explains why it needs your location, and only then does your iPhone ask. If you choose “Not Now”, your iPhone asks the first time you shop.</p><p>Using Apple Maps, it finds out which grocery shop you are in, within the distance you set in the app (50 to 300 m; the search is handled by Apple). <strong>Your location is never saved or sent anywhere.</strong> Only the store is saved – its name, location and learned aisle order – and it is shared with your household through iCloud.</p><p>Store mode also works without location access; it just can’t learn new stores. You can turn Store mode off in the app (Settings → List &amp; Shopping → Store mode, where you can also set Starts and Distance from the shop) and location access in iPhone Settings → Apps → Shoppie → Location.</p>
       </section>
       <section>
         <h2>Camera and photos</h2>
-      <p>The camera and your photo library are used <strong>for two things only</strong>: scanning receipts and adding a receipt photo to a warranty.</p><p>The text is read <strong>right on your iPhone</strong> using Apple Vision. On iPhones with Apple Intelligence, it is additionally processed by Apple’s on-device model. <strong>Nothing is sent to the internet.</strong></p><p>A receipt photo added to a warranty stays <strong>only on your device and in your private iCloud</strong> and is never sent anywhere.</p>
+      <p>The camera and your photos are used <strong>for four things only</strong>: scanning receipts, adding a receipt photo to a warranty, reading a recipe image you share to Shoppie, and scanning a loyalty card or reading it from a photo or screenshot.</p><p>Receipts, recipes and loyalty cards are read <strong>right on your iPhone</strong> using Apple Vision (a card scanned with the camera uses Apple VisionKit). On iPhones with Apple Intelligence, a receipt is additionally processed by Apple’s on-device model. <strong>Nothing is sent to the internet.</strong></p><p>A receipt photo added to a warranty stays <strong>only on your device and in your private iCloud</strong> and is never sent anywhere.</p>
+      </section>
+      <section>
+        <h2>Recipes</h2>
+      <p>A recipe you share to Shoppie – a page, link, text or image – is processed <strong>right on your iPhone</strong>. If you share only a link, Shoppie downloads the page directly from the recipe website, just like a browser, and sends nothing to us.</p><p>A recipe image is read on your iPhone using Apple Vision. On iPhones with Apple Intelligence, Apple’s on-device model helps. <strong>Recipes are not saved</strong> – only the ingredients you confirm are added to your list.</p>
+      </section>
+      <section>
+        <h2>Loyalty cards</h2>
+      <p>For a loyalty card, Shoppie stores the card number, the code type (barcode or QR code), the shop and, if you add it, the cardholder’s name. This data is <strong>on your iPhone and in your private iCloud</strong>, just like your lists, and is shared with your household.</p><p>A card scanned with the camera is read <strong>right on your iPhone</strong> (Apple VisionKit), and so is a card from a photo or screenshot (Apple Vision). <strong>Nothing is sent to us or to the shops.</strong> Shop logos are built into the app; nothing is downloaded.</p><p>Shoppie is not connected to the shops’ loyalty programmes – it only shows the card so you can scan it at the till. Shop names and logos belong to their owners.</p>
       </section>
       <section>
         <h2>Notifications</h2>
-      <p>Best-before and warranty-expiry reminders are <strong>local</strong> – they are scheduled on your iPhone itself. We don’t send any push notifications. You can turn notifications off at any time in iPhone Settings.</p>
+      <p>Best-before and warranty-expiry reminders are <strong>local</strong> – they are scheduled on your iPhone itself. The alert that someone in your household added new items is also created by your iPhone after it syncs with iCloud. We don’t send any push notifications.</p><p>You can turn notifications off at any time in iPhone Settings. You can also turn off alerts about new items from others in the app (Settings → List &amp; Shopping → New items from others).</p>
+      </section>
+      <section>
+        <h2>Lock Screen and widget</h2>
+      <p>While you shop in Store mode, the next items on your list are shown on the Lock Screen and in the Dynamic Island. If you add the widget, you also see items on your Home Screen. They are displayed by your iPhone itself and <strong>never sent anywhere</strong>.</p><p>Keep in mind that anyone holding your iPhone can see the items on the Lock Screen. You can turn off shopping from the Lock Screen in the app (Settings → List &amp; Shopping → On the Lock Screen) or in iPhone Settings → Apps → Shoppie → Live Activities.</p>
       </section>
       <section>
         <h2>Deleting your data</h2>
-      <ul><li><strong>In the app:</strong> delete your shopping history or Pantry in the app’s settings; delete individual items and warranties directly in the app.</li><li><strong>In iCloud:</strong> iPhone Settings → [your name] → iCloud → Manage Storage → Shoppie.</li><li><strong>Deleting the app</strong> from your iPhone removes the data stored on the device. To remove the copy in iCloud, use Manage Storage (see above).</li></ul><p>Since we hold no data about you, there is nothing for us to provide or delete – you are in full control of your data.</p>
+      <ul><li><strong>In the app:</strong> clear your shopping history in Settings → History → Clear Shopping History and your Pantry in Settings → Pantry → Clear Pantry. Delete individual items and warranties directly in the app, your own prices in Shopping Estimate, and a loyalty card in Settings → Loyalty Cards (swipe the card left → Delete).</li><li><strong>In iCloud:</strong> iPhone Settings → [your name] → iCloud → Manage Storage → Shoppie.</li><li><strong>Deleting the app</strong> from your iPhone removes the data stored on the device. To remove the copy in iCloud, use Manage Storage (see above).</li></ul><p>Since we hold no data about you, there is nothing for us to provide or delete – you are in full control of your data.</p>
       </section>
       <section>
         <h2>Children</h2>
