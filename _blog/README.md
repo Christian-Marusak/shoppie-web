@@ -101,11 +101,13 @@ https://shoppieapp.eu/sk/blog/. Pravidlá tu sú záväzné.
 
 - Nákupný zoznam pre iPhone s iOS 26, zadarmo, bez reklám, bez registrácie.
 - Rýchle pridávanie: asi 540 bežných produktov, sám ich zaradí do kategórie, pridáte aj množstvo.
-- Koliesko obľúbených (podržanie +), obsah si nastavíte sami.
+- Koliesko obľúbených (podržanie +), obsah si nastavíte sami. Dva vzhľady: „Viac položiek“ (7) a „Celé názvy“ (5).
+- Vymazanie viacerých položiek naraz: ••• → Vybrať → Vymazať vybrané (aj v Spotrebe).
 - Návrhy: učí sa z vašich nákupov a navrhne, čo asi dochádza.
 - Viac zoznamov (napr. samostatný zoznam „Vianoce“).
 - Dokončenie nákupu → História (obchod, počet položiek), potiahnutím doprava položku znova pridáte.
-- Sken bločku: rozpozná produkty aj ceny vrátane zliav, priamo v iPhone, aj offline.
+- Sken bločku: rozpozná produkty aj ceny vrátane zliav, priamo v iPhone, aj offline. Pri neistom riadku ponúkne
+  „Možno niečo iné?“; opravu si pre daný obchod zapamätá (len v tomto iPhone).
 - Spotreba: kúpené potraviny sa objavia samy s odhadovaným dátumom spotreby (dá sa upraviť); ráno pripomenie,
   čo treba zjesť; potraviny po dátume môže automaticky odstrániť (vypnuté v predvolenom stave).
 - Pravidelné položky: v zvolený deň sa pridajú do zoznamu samy.
@@ -113,19 +115,22 @@ https://shoppieapp.eu/sk/blog/. Pravidlá tu sú záväzné.
 - Spoločná domácnosť cez iCloud: členovia vidia zoznamy, históriu, Spotrebu, pravidelné položky, predajne,
   vlastné ceny a vernostné karty, zmeny hneď. Keď niekto pridá položky, ostatní dostanú jedno spoločné upozornenie.
 - Režim v obchode (od verzie 1.2): v potravinách sa zoznam zoradí podľa oddelení predajne, riadky sa zväčšia,
-  obrazovka nezhasne; poradie sa naučí pri každej predajni zvlášť. Poloha len pri otvorenej aplikácii, neukladá sa.
+  obrazovka nezhasne; poradie sa naučí pri každej predajni zvlášť. Predvolene sa spúšťa tlačidlom nad zoznamom
+  („Spustiť režim v obchode“), dá sa nastaviť aj automaticky. Poloha len pri otvorenej aplikácii, neukladá sa.
 - Nákup na zamknutej obrazovke a v Dynamic Island počas režimu v obchode (ďalšie položky, odškrtnutie bez odomknutia).
 - Widget na plochu (malý a veľký), položky sa dajú odškrtnúť priamo z plochy.
 - Poznámky k položkám (značka, príchuť).
 - Recept do zoznamu: Zdieľať → Shoppie (stránka, odkaz, text, obrázok), suroviny skontrolujete a pridáte; recepty sa neukladajú.
-- Odhad nákupu: orientačná cena pod zoznamom (zabudované ceny asi 540 produktov v € a Kč + ceny z bločkov,
-  vlastná cena). Mena podľa krajiny iPhonu.
+- Odhad nákupu: orientačná cena pod zoznamom (zabudované ceny asi 540 produktov pre SK, CZ v Kč, DE a AT
+  s vlastnými € cenami + ceny z bločkov, vlastná cena). Mena podľa krajiny iPhonu.
 - Vernostné karty (od 1.2): karty obchodov v Shoppie (Nastavenia → Vernostné karty); pridáte naskenovaním, z fotky
   či snímky obrazovky alebo prepísaním čísla; viac kariet naraz zo snímok obrazovky (napr. z Klarna/Stocard, tie export
-  nemajú). V režime v obchode sa pri známom obchode ponúkne „Ukázať kartu …“. 49 obchodov SK/CZ/AT/HU/PL, karty má celá
+  nemajú). V režime v obchode sa pri známom obchode ponúkne „Ukázať kartu …“. 52 obchodov SK/CZ/AT/DE/HU/PL, všetky s logom,
+  aj Payback; karty má celá
   domácnosť. Shoppie NIE JE prepojené s vernostnými programami (nezbiera body, nie je partnerom obchodov).
-- Štatistiky výdavkov: História → ikona grafu (nákupy, položky, minuté peniaze za mesiac, 3 mesiace, rok; z bločkov).
-- Slovenčina, čeština, angličtina; tmavý režim; VoiceOver a veľké písmo; režim na šírku; iPhone Duo.
+- Štatistiky výdavkov: História → ikona grafu (nákupy, položky, minuté peniaze za mesiac, 3 mesiace, rok; z bločkov,
+  nákupy bez bločku odhadne s „asi“; Nastavenia → História → Útrata v štatistikách).
+- Slovenčina, čeština, angličtina, nemčina (od 1.2); tmavý režim; VoiceOver a veľké písmo; režim na šírku; iPhone Duo.
 - Súkromie: nič nezbiera, žiadne účty ani server, všetko je v iPhone a v súkromnom iCloude.
 
 **Nikdy netvrď**, že Shoppie má: mesačný rozpočet, presné ceny konkrétnych obchodov či porovnávanie cien,
