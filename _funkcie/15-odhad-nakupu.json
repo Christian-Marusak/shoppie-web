@@ -1,0 +1,149 @@
+{
+  "id": "odhad-nakupu",
+  "order": 15,
+  "icon": "euro",
+  "updated": "2026-11-29",
+  "guides": [
+    "sken-blocku"
+  ],
+  "related": [
+    "sken-blocku",
+    "statistiky",
+    "spolocna-domacnost"
+  ],
+  "shots": [],
+  "langs": {
+    "sk": {
+      "slug": "odhad-ceny-nakupu",
+      "name": "Odhad nákupu",
+      "title": "Odhad ceny nákupu: koľko asi zaplatíte, ešte pred obchodom",
+      "description": "Odhad ceny nákupu v Shoppie: pod zoznamom vidíte, koľko asi zaplatíte. Z bežných cien, cien z bločkov a vlastných cien. Vždy orientačne.",
+      "keywords": [
+        "odhad ceny nákupu",
+        "koľko bude stáť nákup",
+        "cena nákupného zoznamu",
+        "odhad nákupu v eurách",
+        "nákupný zoznam s cenami"
+      ],
+      "summary": "Odhad ceny nákupu vám Shoppie ukáže priamo pod zoznamom, napríklad „asi 45 €“. Vychádza z bežných cien asi 540 produktov, z cien z vašich naskenovaných bločkov a z vlastných cien, ktoré si nastavíte. Odhad je vždy orientačný.",
+      "body": "<p>Ešte pred odchodom do obchodu je dobré tušiť, koľko nákup asi bude stáť. Shoppie to spočíta sám, z položiek na vašom zozname. Odhad nákupu je v Shoppie od verzie 1.2.</p><h2>Kde odhad nájdete</h2><ul><li><strong>Pod zoznamom</strong> je celková suma, napríklad „asi 45 €“.</li><li>V ponuke <strong>••• → Odhad nákupu</strong> je rozpis po položkách a vidíte, pri koľkých položkách Shoppie cenu pozná.</li></ul><h2>Odkiaľ sú ceny</h2><p>Pri každej položke v Odhade nákupu vidíte, odkiaľ cena pochádza:</p><ul><li><strong>Vlastná cena</strong> – cena, ktorú ste nastavili sami.</li><li><strong>Z bločku</strong> – cena z vašich <a href=\"sken-blocku.html\">naskenovaných bločkov</a>. Dopĺňa sa sama.</li><li><strong>Orientačná cena</strong> – zabudovaná bežná cena.</li><li><strong>Zatiaľ bez ceny</strong> – Shoppie cenu ešte nepozná.</li></ul><p>Zabudované bežné ceny má Shoppie asi pre 540 produktov, a to pre Slovensko, Česko (v Kč), Nemecko a Rakúsko. Nemecko a Rakúsko majú vlastné ceny v €. Krajinu aj menu Shoppie zistí z nastavení iPhonu. V ostatných krajinách, napríklad v Poľsku či Maďarsku, počíta s cenami z vašich bločkov a s vlastnými cenami. Čím viac bločkov naskenujete, tým lepšie odhad sedí.</p><h2>Ako nastaviť vlastnú cenu</h2><ol><li>Ťuknite na <strong>•••</strong> a vyberte <strong>Odhad nákupu</strong>.</li><li>Ťuknite na položku.</li><li>Zadajte cenu a ťuknite na <strong>Uložiť</strong>.</li></ol><p>Vlastnú cenu odstránite v tom istom okne cez <strong>Zrušiť moju cenu</strong>. Vlastné ceny sa zdieľajú s domácnosťou, takže odhad je rovnaký pre všetkých.</p><h2>Vždy len orientačne</h2><p>Odhad je orientačný. Ceny sa líšia podľa obchodu, akcií aj balenia, preto sa suma pri pokladni môže od odhadu líšiť. Ak ceny nesedia s vaším obchodom, nastavte si vlastné, alebo naskenujte bloček. Ten istý odhad Shoppie použije aj v <a href=\"statistiky-vydavkov-na-nakupy.html\">štatistikách</a> pri nákupoch bez bločku.</p><h2>Súkromie</h2><p>Odhad sa počíta priamo vo vašom iPhone. Vlastné ceny sú uložené v iPhone a vo vašom iCloude a vidí ich len vaša domácnosť. Nám sa nič neposiela.</p>",
+      "faq": [
+        {
+          "q": "Ako presný je odhad nákupu?",
+          "a": "Odhad je orientačný. Vychádza z bežných cien, cien z vašich bločkov a vlastných cien. Čím viac bločkov naskenujete, tým lepšie sedí."
+        },
+        {
+          "q": "Ako zmením cenu položky?",
+          "a": "Ťuknite na ••• → Odhad nákupu, potom na položku, zadajte cenu a ťuknite na Uložiť. Odstránite ju cez Zrušiť moju cenu."
+        },
+        {
+          "q": "Pre ktoré krajiny má Shoppie bežné ceny?",
+          "a": "Pre Slovensko, Česko (v Kč), Nemecko a Rakúsko, asi pre 540 produktov. Krajinu Shoppie zistí z nastavení iPhonu."
+        },
+        {
+          "q": "Vidí moje vlastné ceny aj rodina?",
+          "a": "Áno. Vlastné ceny sa zdieľajú s domácnosťou, takže odhad je rovnaký pre všetkých členov."
+        }
+      ]
+    },
+    "cs": {
+      "slug": "odhad-ceny-nakupu",
+      "name": "Odhad nákupu",
+      "title": "Odhad ceny nákupu: kolik asi zaplatíte, ještě před obchodem",
+      "description": "Odhad ceny nákupu v Shoppie: pod seznamem vidíte, kolik asi zaplatíte. Z běžných cen, cen z účtenek a vlastních cen. Vždy orientačně.",
+      "keywords": [
+        "odhad ceny nákupu",
+        "kolik bude stát nákup",
+        "cena nákupního seznamu",
+        "odhad nákupu v korunách",
+        "nákupní seznam s cenami"
+      ],
+      "summary": "Odhad ceny nákupu vám Shoppie ukáže přímo pod seznamem, například „asi 950 Kč“. Vychází z běžných cen asi 540 produktů, z cen z vašich naskenovaných účtenek a z vlastních cen, které si nastavíte. Odhad je vždy orientační.",
+      "body": "<p>Ještě před odchodem do obchodu je dobré tušit, kolik nákup asi bude stát. Shoppie to spočítá sám, z položek na vašem seznamu. Odhad nákupu je v Shoppie od verze 1.2.</p><h2>Kde odhad najdete</h2><ul><li><strong>Pod seznamem</strong> je celková částka, například „asi 950 Kč“.</li><li>V nabídce <strong>••• → Odhad nákupu</strong> je rozpis po položkách a vidíte, u kolika položek Shoppie cenu zná.</li></ul><h2>Odkud jsou ceny</h2><p>U každé položky v Odhadu nákupu vidíte, odkud cena pochází:</p><ul><li><strong>Vlastní cena</strong> – cena, kterou jste nastavili sami.</li><li><strong>Z účtenky</strong> – cena z vašich <a href=\"sken-uctenky.html\">naskenovaných účtenek</a>. Doplňuje se sama.</li><li><strong>Orientační cena</strong> – zabudovaná běžná cena.</li><li><strong>Zatím bez ceny</strong> – Shoppie cenu ještě nezná.</li></ul><p>Zabudované běžné ceny má Shoppie asi pro 540 produktů, a to pro Česko (v Kč), Slovensko, Německo a Rakousko. Německo a Rakousko mají vlastní ceny v €. Zemi i měnu Shoppie zjistí z nastavení iPhonu. V ostatních zemích, například v Polsku či Maďarsku, počítá s cenami z vašich účtenek a s vlastními cenami. Čím víc účtenek naskenujete, tím lépe odhad sedí.</p><h2>Jak nastavit vlastní cenu</h2><ol><li>Klepněte na <strong>•••</strong> a vyberte <strong>Odhad nákupu</strong>.</li><li>Klepněte na položku.</li><li>Zadejte cenu a klepněte na <strong>Uložit</strong>.</li></ol><p>Vlastní cenu odstraníte ve stejném okně přes <strong>Zrušit moji cenu</strong>. Vlastní ceny se sdílí s domácností, takže odhad je stejný pro všechny.</p><h2>Vždy jen orientačně</h2><p>Odhad je orientační. Ceny se liší podle obchodu, akcí i balení, proto se částka u pokladny může od odhadu lišit. Pokud ceny nesedí s vaším obchodem, nastavte si vlastní, nebo naskenujte účtenku. Stejný odhad Shoppie použije i ve <a href=\"statistiky-vydaju-za-nakupy.html\">statistikách</a> u nákupů bez účtenky.</p><h2>Soukromí</h2><p>Odhad se počítá přímo ve vašem iPhonu. Vlastní ceny jsou uložené v iPhonu a ve vašem iCloudu a vidí je jen vaše domácnost. Nám se nic neposílá.</p>",
+      "faq": [
+        {
+          "q": "Jak přesný je odhad nákupu?",
+          "a": "Odhad je orientační. Vychází z běžných cen, cen z vašich účtenek a vlastních cen. Čím víc účtenek naskenujete, tím lépe sedí."
+        },
+        {
+          "q": "Jak změním cenu položky?",
+          "a": "Klepněte na ••• → Odhad nákupu, pak na položku, zadejte cenu a klepněte na Uložit. Odstraníte ji přes Zrušit moji cenu."
+        },
+        {
+          "q": "Pro které země má Shoppie běžné ceny?",
+          "a": "Pro Česko (v Kč), Slovensko, Německo a Rakousko, asi pro 540 produktů. Zemi Shoppie zjistí z nastavení iPhonu."
+        },
+        {
+          "q": "Vidí moje vlastní ceny i rodina?",
+          "a": "Ano. Vlastní ceny se sdílí s domácností, takže odhad je stejný pro všechny členy."
+        }
+      ]
+    },
+    "en": {
+      "slug": "grocery-cost-estimate",
+      "name": "Shopping estimate",
+      "title": "Grocery cost estimate: what your shopping will roughly cost",
+      "description": "A grocery cost estimate right under your list in Shoppie: from typical prices, your receipt prices and your own prices. Always approximate.",
+      "keywords": [
+        "grocery cost estimate",
+        "how much will my shopping cost",
+        "shopping list with prices",
+        "grocery list cost calculator",
+        "shopping estimate app"
+      ],
+      "summary": "Shoppie shows a grocery cost estimate right under your list, for example “about €45”. It is based on typical prices for about 540 products, prices from your scanned receipts and your own prices. The estimate is always approximate.",
+      "body": "<p>Before you head to the shop, it helps to know roughly what the trip will cost. Shoppie works it out for you from the items on your list. The shopping estimate is in Shoppie from version 1.2.</p><h2>Where to find the estimate</h2><ul><li><strong>Under your list</strong> you see the total, for example “about €45”.</li><li>In the <strong>••• → Shopping Estimate</strong> menu you get a breakdown by item and see for how many items Shoppie knows a price.</li></ul><h2>Where the prices come from</h2><p>In Shopping Estimate, each item shows where its price comes from:</p><ul><li><strong>Your price</strong> – a price you set yourself.</li><li><strong>From a receipt</strong> – a price from your <a href=\"receipt-scanner.html\">scanned receipts</a>. It fills in by itself.</li><li><strong>Typical price</strong> – a built-in typical price.</li><li><strong>No price yet</strong> – Shoppie doesn't know a price yet.</li></ul><p>Shoppie has built-in typical prices for about 540 products for Slovakia, the Czech Republic (in Kč), Germany and Austria. Germany and Austria have their own € prices. Shoppie takes the country and currency from your iPhone's settings. In other countries, such as Poland or Hungary, it uses prices from your receipts and your own prices. The more receipts you scan, the better the estimate fits.</p><h2>How to set your own price</h2><ol><li>Tap <strong>•••</strong> and choose <strong>Shopping Estimate</strong>.</li><li>Tap an item.</li><li>Enter the price and tap <strong>Save</strong>.</li></ol><p>To remove your price, use <strong>Remove My Price</strong> in the same window. Your own prices are shared with your household, so everyone sees the same estimate.</p><h2>Always approximate</h2><p>The estimate is approximate. Prices vary by shop, offers and pack size, so the total at the till can differ. If the prices don't match your shop, set your own or scan a receipt. Shoppie uses the same estimate in <a href=\"grocery-spending-statistics.html\">statistics</a> for trips without a receipt.</p><h2>Privacy</h2><p>The estimate is calculated on your iPhone. Your own prices are stored on your iPhone and in your iCloud and only your household sees them. Nothing is sent to us.</p>",
+      "faq": [
+        {
+          "q": "How accurate is the shopping estimate?",
+          "a": "It is approximate. It is based on typical prices, prices from your receipts and your own prices. The more receipts you scan, the better it fits."
+        },
+        {
+          "q": "How do I change an item's price?",
+          "a": "Tap ••• → Shopping Estimate, tap the item, enter the price and tap Save. To remove it, use Remove My Price."
+        },
+        {
+          "q": "Which countries does Shoppie have typical prices for?",
+          "a": "Slovakia, the Czech Republic (in Kč), Germany and Austria, for about 540 products. Shoppie takes the country from your iPhone's settings."
+        },
+        {
+          "q": "Can my family see my own prices?",
+          "a": "Yes. Your own prices are shared with your household, so every member sees the same estimate."
+        }
+      ]
+    },
+    "de": {
+      "slug": "einkaufskosten-schaetzen",
+      "name": "Einkaufsschätzung",
+      "title": "Einkaufskosten schätzen: was der Einkauf ungefähr kostet",
+      "description": "Einkaufskosten schätzen mit Shoppie: Unter der Liste sehen Sie, was der Einkauf ungefähr kostet. Aus Richtpreisen, Kassenbons und eigenen Preisen.",
+      "keywords": [
+        "Einkaufskosten schätzen",
+        "was kostet mein Einkauf",
+        "Einkaufsliste mit Preisen",
+        "Einkaufsschätzung",
+        "Kosten der Einkaufsliste"
+      ],
+      "summary": "Mit Shoppie können Sie Einkaufskosten schätzen, ohne zu rechnen: Direkt unter der Liste steht zum Beispiel „ca. 45 €“. Die Schätzung beruht auf Richtpreisen für etwa 540 Produkte, auf Preisen von Ihren gescannten Kassenbons und auf eigenen Preisen. Sie ist immer nur ein Richtwert.",
+      "body": "<p>Schon vor dem Weg ins Geschäft ist es gut zu wissen, was der Einkauf ungefähr kostet. Shoppie rechnet es aus den Artikeln auf Ihrer Liste selbst aus. Die Einkaufsschätzung gibt es in Shoppie ab Version 1.2.</p><h2>Wo Sie die Schätzung finden</h2><ul><li><strong>Unter der Liste</strong> steht die Gesamtsumme, zum Beispiel „ca. 45 €“.</li><li>Im Menü <strong>••• → Einkaufsschätzung</strong> sehen Sie die Aufstellung nach Artikeln und für wie viele Artikel Shoppie einen Preis kennt.</li></ul><h2>Woher die Preise kommen</h2><p>Bei jedem Artikel in der Einkaufsschätzung sehen Sie, woher der Preis stammt:</p><ul><li><strong>Ihr eigener Preis</strong> – ein Preis, den Sie selbst festgelegt haben.</li><li><strong>Vom Kassenbon</strong> – ein Preis von Ihren <a href=\"kassenbon-scanner.html\">gescannten Kassenbons</a>. Er wird von selbst ergänzt.</li><li><strong>Richtpreis</strong> – ein eingebauter üblicher Preis.</li><li><strong>Noch kein Preis</strong> – Shoppie kennt noch keinen Preis.</li></ul><p>Eingebaute Richtpreise hat Shoppie für etwa 540 Produkte, und zwar für die Slowakei, Tschechien (in Kč), Deutschland und Österreich. Deutschland und Österreich haben eigene Preise in €. Land und Währung übernimmt Shoppie aus den Einstellungen des iPhones. In anderen Ländern, etwa in Polen oder Ungarn, rechnet Shoppie mit Preisen von Ihren Kassenbons und mit eigenen Preisen. Je mehr Kassenbons Sie scannen, desto besser passt die Schätzung.</p><h2>So legen Sie einen eigenen Preis fest</h2><ol><li>Tippen Sie auf <strong>•••</strong> und wählen Sie <strong>Einkaufsschätzung</strong>.</li><li>Tippen Sie auf einen Artikel.</li><li>Geben Sie den Preis ein und tippen Sie auf <strong>Speichern</strong>.</li></ol><p>Ihren Preis entfernen Sie im selben Fenster mit <strong>Meinen Preis entfernen</strong>. Eigene Preise werden mit Ihrem Haushalt geteilt, damit alle dieselbe Schätzung sehen.</p><h2>Immer nur ein Richtwert</h2><p>Die Schätzung ist ein Richtwert. Preise unterscheiden sich je nach Geschäft, Angebot und Packungsgröße, deshalb kann die Summe an der Kasse abweichen. Passen die Preise nicht zu Ihrem Geschäft, legen Sie eigene fest oder scannen Sie einen Kassenbon. Dieselbe Schätzung nutzt Shoppie auch in der <a href=\"ausgaben-statistik-einkauf.html\">Statistik</a> für Einkäufe ohne Kassenbon.</p><h2>Datenschutz</h2><p>Die Schätzung wird direkt auf Ihrem iPhone berechnet. Eigene Preise liegen auf Ihrem iPhone und in Ihrer iCloud, und nur Ihr Haushalt sieht sie. An uns wird nichts gesendet.</p>",
+      "faq": [
+        {
+          "q": "Wie genau ist die Einkaufsschätzung?",
+          "a": "Sie ist ein Richtwert. Sie beruht auf Richtpreisen, Preisen von Ihren Kassenbons und eigenen Preisen. Je mehr Kassenbons Sie scannen, desto besser passt sie."
+        },
+        {
+          "q": "Wie ändere ich den Preis eines Artikels?",
+          "a": "Tippen Sie auf ••• → Einkaufsschätzung, dann auf den Artikel, geben Sie den Preis ein und tippen Sie auf Speichern. Entfernen können Sie ihn mit „Meinen Preis entfernen“."
+        },
+        {
+          "q": "Für welche Länder hat Shoppie Richtpreise?",
+          "a": "Für die Slowakei, Tschechien (in Kč), Deutschland und Österreich, für etwa 540 Produkte. Deutschland und Österreich haben eigene Preise in €."
+        },
+        {
+          "q": "Sieht meine Familie meine eigenen Preise?",
+          "a": "Ja. Eigene Preise werden mit dem Haushalt geteilt, damit alle Mitglieder dieselbe Schätzung sehen."
+        }
+      ]
+    }
+  }
+}

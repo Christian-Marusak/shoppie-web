@@ -126,6 +126,47 @@
           "a": "No. Members see lists, shopping history, Pantry and regular items. Warranties, including receipt photos, and settings stay private."
         }
       ]
+    },
+    "de": {
+      "slug": "einkaufsliste-ohne-anmeldung",
+      "name": "Datenschutz",
+      "title": "Einkaufsliste ohne Anmeldung, ohne Werbung, ohne Tracking",
+      "description": "Shoppie ist eine Einkaufsliste ohne Anmeldung, Werbung und Tracking. Kein Server, keine erfassten Daten – alles bleibt auf Ihrem iPhone und in iCloud.",
+      "keywords": [
+        "Einkaufsliste ohne Anmeldung",
+        "Einkaufsliste ohne Registrierung",
+        "Einkaufsliste App ohne Werbung",
+        "App ohne Datensammlung",
+        "Einkaufsliste iCloud"
+      ],
+      "summary": "Shoppie ist eine Einkaufsliste ohne Anmeldung, ohne Werbung und ohne Tracking. Es hat keinen Server und erfasst nichts über Sie. Ihre Listen, der Verlauf und Ihre Garantien liegen nur auf Ihrem iPhone und in Ihrer privaten iCloud, und Sie können sie jederzeit löschen.",
+      "shots_alt": [
+        "Die Einstellungen in Shoppie mit Einkaufsverlauf löschen",
+        "Die Rückfrage vor dem Löschen des Einkaufsverlaufs mit dem Hinweis, dass es nicht rückgängig gemacht werden kann"
+      ],
+      "body": "<p>Eine Einkaufsliste verrät mehr über Ihren Haushalt, als man denkt: was Sie essen, wo Sie einkaufen, sogar wann Sie feiern. Darum haben wir Shoppie so gebaut, dass es nichts über Sie erfasst. App öffnen und die Liste schreiben – ohne Anmeldung, ohne E-Mail-Adresse, ohne Passwort.</p><h2>Was Shoppie nicht tut</h2><ul><li><strong>Keine Anmeldung</strong>, nichts zu registrieren.</li><li><strong>Keine Analyse, kein Tracking, keine Werbung.</strong></li><li><strong>Keine SDKs oder Dienste von Dritten.</strong></li><li><strong>Kein Server</strong> – die App schickt uns überhaupt keine Daten, und wir haben keinen Zugriff auf Ihre.</li></ul><p>Darum trägt Shoppie im App Store die Angabe <em>Keine Daten erfasst</em>.</p><h2>Wo Ihre Daten liegen</h2><p>Ihre Listen samt Notizen, der Einkaufsverlauf, der Vorrat, regelmäßige Artikel, Geschäfte mit der gelernten Reihenfolge der Gänge, eigene Preise, Kundenkarten, Garantien, Fotos von Kassenbons und Einstellungen sind auf Ihrem iPhone gespeichert. Zwischen Ihren Geräten werden sie über Ihre private iCloud (Apple CloudKit) synchronisiert, für die die Datenschutzrichtlinie von Apple gilt. Korrekturen von Produkten auf Kassenbons merkt sich Shoppie nur auf diesem iPhone – nicht in iCloud und nicht im Haushalt.</p><h2>Geteilter Haushalt und Privatsphäre</h2><p>Laden Sie jemanden über iCloud in Ihren <a href=\"geteilte-einkaufsliste.html\">Haushalt</a> ein, kann er Listen, Einkaufsverlauf, Vorrat, regelmäßige Artikel, Geschäfte, eigene Preise und Kundenkarten sehen und bearbeiten. Garantien samt Fotos der Kassenbons und Ihre Einstellungen bleiben privat. Der Eigentümer kann das Teilen jederzeit beenden oder ein Mitglied entfernen, und ein Mitglied kann den Haushalt jederzeit verlassen.</p><h2>Kamera, Standort und Mitteilungen</h2><p>Kamera und Fotos nutzt Shoppie nur für vier Dinge: Kassenbons scannen, ein Foto des Kassenbons zu einer Garantie hinzufügen, ein geteiltes Rezeptbild lesen und eine Kundenkarte scannen oder aus einem Foto oder Bildschirmfoto lesen. Gelesen wird direkt auf Ihrem iPhone mit Apple Vision, nichts geht ins Internet.</p><p>Den Standort nutzt Shoppie nur für den <a href=\"einkaufsmodus.html\">Einkaufsmodus</a> und nur bei geöffneter App („Beim Verwenden der App“). Ihr Standort wird weder gespeichert noch irgendwohin gesendet, gespeichert wird nur das Geschäft. Erinnerungen an Ablaufdaten und Garantien plant Ihr iPhone selbst – wir schicken keine Push-Mitteilungen.</p><h2>Warum wir Shoppie so gebaut haben</h2><p>Daten, die wir nicht haben, können weder verloren gehen noch missbraucht werden. Wir müssen nicht wissen, wer Sie sind, damit Ihre Einkaufsliste funktioniert. Shoppie ist kostenlos und ohne Werbung, wir haben also keinen Grund, Sie zu verfolgen. Das Synchronisieren zwischen Ihren Geräten und mit dem Haushalt übernimmt iCloud, das Ihr iPhone ohnehin hat.</p><h2>So löschen Sie Ihre Daten</h2><ol><li>Den Einkaufsverlauf löschen Sie unter <strong>Einstellungen → Verlauf → Einkaufsverlauf löschen</strong>, den Vorrat unter <strong>Einstellungen → Vorrat → Vorrat leeren</strong>.</li><li>Bestätigen Sie mit <strong>Löschen</strong>. Das kann nicht rückgängig gemacht werden.</li><li>Listen, regelmäßige Artikel und Garantien löschen Sie direkt in der App, eigene Preise in der <strong>Einkaufsschätzung</strong> und eine Kundenkarte unter <strong>Einstellungen → Kundenkarten</strong> (Karte nach links wischen → <strong>Löschen</strong>).</li><li>Die Kopie in iCloud entfernen Sie unter <strong>iPhone-Einstellungen → [Ihr Name] → iCloud → Speicher verwalten → Shoppie</strong>.</li></ol><p>Eine Anleitung Schritt für Schritt mit Bildschirmfotos finden Sie unter <a href=\"../navody/shoppie-daten-loeschen-icloud.html\">Shoppie-Daten in der App und in iCloud löschen</a>. Die vollständige Erklärung steht in unserer <a href=\"../privacy.html\">Datenschutzerklärung</a>.</p>",
+      "faq": [
+        {
+          "q": "Muss ich mich für Shoppie anmelden?",
+          "a": "Nein. Es gibt keine Anmeldung und nichts zu registrieren. Laden Sie Shoppie aus dem App Store und beginnen Sie sofort mit Ihrer Liste."
+        },
+        {
+          "q": "Haben Sie Daten über mich?",
+          "a": "Nein. Shoppie erfasst keine Daten und hat keinen Server. Alles bleibt auf Ihrem iPhone und in Ihrer privaten iCloud."
+        },
+        {
+          "q": "Gibt es Werbung in Shoppie?",
+          "a": "Nein. Shoppie ist kostenlos, ohne Werbung, ohne Analyse und ohne Tracking."
+        },
+        {
+          "q": "Speichert Shoppie meinen Standort?",
+          "a": "Nein. Der Standort wird nur bei geöffneter App für den Einkaufsmodus genutzt und weder gespeichert noch gesendet. Gespeichert wird nur das Geschäft."
+        },
+        {
+          "q": "Sehen Mitglieder des Haushalts meine Garantien?",
+          "a": "Nein. Mitglieder sehen Listen, Einkaufsverlauf, Vorrat, regelmäßige Artikel, Geschäfte, eigene Preise und Kundenkarten. Garantien samt Fotos der Kassenbons und Einstellungen bleiben privat."
+        }
+      ]
     }
   }
 }

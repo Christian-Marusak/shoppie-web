@@ -126,6 +126,43 @@
           "a": "Yes, in Settings → Features → Regular Items."
         }
       ]
+    },
+    "de": {
+      "slug": "regelmaessige-einkaeufe",
+      "name": "Regelmäßige Artikel",
+      "title": "Regelmäßige Einkäufe: Artikel kommen selbst auf die Liste",
+      "description": "Kaffee alle 2 Wochen, Windeln jeden Monat: Richten Sie regelmäßige Einkäufe in Shoppie einmal ein, und die Artikel stehen am gewählten Tag auf der Liste.",
+      "keywords": [
+        "regelmäßige Einkäufe",
+        "wiederkehrende Einkaufsliste",
+        "wiederkehrende Artikel Einkaufsliste",
+        "Einkaufsliste automatisch",
+        "Erinnerung Nachkaufen"
+      ],
+      "summary": "Regelmäßige Einkäufe richten Sie in Shoppie einmal ein: Wählen Sie, wie oft Sie einen Artikel kaufen, zum Beispiel alle 2 Wochen. An diesem Tag steht er von selbst auf Ihrer Einkaufsliste, für Sie und Ihren ganzen Haushalt. Pausieren können Sie jederzeit.",
+      "shots_alt": [
+        "Das Menü im Tab Liste mit dem Eintrag Regelmäßige Artikel",
+        "Einstellungen eines regelmäßigen Artikels mit eingeschaltetem Wiederholen, dem Abstand und der Zeile Nächstes Mal"
+      ],
+      "body": "<p>Manche Dinge kaufen Sie immer wieder: Kaffee, Waschmittel, Hundefutter, Wasserfilter. Einmal vergessen, und schon ist nichts mehr da. Mit regelmäßigen Artikeln in Shoppie müssen Sie sich nicht merken, wann Sie etwas zuletzt gekauft haben – am gewählten Tag kommt es von selbst auf Ihre Einkaufsliste.</p><h2>Was regelmäßige Artikel können</h2><ul><li><strong>Kommen von selbst auf die Liste</strong>, an dem Tag, den Sie festlegen.</li><li><strong>Wiederholen sich nach Ihrem Plan</strong> in Tagen, Wochen oder Monaten – zum Beispiel <em>alle 2 Wochen</em>.</li><li><strong>Nächstes Mal</strong> zeigt, wann der Artikel wieder hinzugefügt wird.</li><li><strong>Lassen sich pausieren</strong> – mit einem Wisch nach rechts, etwa während des Urlaubs.</li><li><strong>Werden mit dem Haushalt geteilt</strong> und erscheinen so auf der Liste aller.</li></ul><h2>So funktioniert es</h2><ol><li>Tippen Sie im Tab <strong>Liste</strong> oben rechts auf <strong>⋯</strong> und wählen Sie <strong>Regelmäßige Artikel</strong>. Oder halten Sie einen Artikel auf der Liste gedrückt und wählen Sie <strong>Regelmäßig hinzufügen</strong>.</li><li>Tippen Sie auf <strong>+</strong> (<strong>Regelmäßigen Artikel hinzufügen</strong>) und geben Sie den Artikel ein.</li><li>Schalten Sie <strong>Wiederholen</strong> ein und legen Sie fest, wie oft (<strong>Tage</strong> / <strong>Wochen</strong> / <strong>Monate</strong>).</li><li>Prüfen Sie das Datum bei <strong>Nächstes Mal</strong>. Fertig – den Rest erledigt Shoppie.</li></ol><p>Eine Anleitung Schritt für Schritt mit Bildschirmfotos finden Sie unter <a href=\"../navody/regelmaessige-artikel.html\">Regelmäßige Artikel einrichten</a>.</p><h2>Regelmäßige Artikel oder Vorschläge?</h2><p>Shoppie hilft Ihnen auf zwei Arten beim Erinnern. <strong>Vorschläge</strong> lernen aus Ihren abgeschlossenen Einkäufen und erkennen, was Ihnen wahrscheinlich bald ausgeht. <strong>Regelmäßige Artikel</strong> sind ein fester Plan: Sie wissen genau, wann ein Artikel auf der Liste erscheint. Für Dinge mit festem Rhythmus, etwa Medikamente fürs Haustier oder Kaffeekapseln, ist ein regelmäßiger Artikel die sicherere Wahl. Mehr zu den Vorschlägen unter <a href=\"einkaufsvorschlaege-schnellauswahl-rad.html\">Vorschläge und Schnellauswahl-Rad</a>.</p><h2>Regelmäßige Einkäufe für den ganzen Haushalt</h2><p>Teilen Sie einen <a href=\"geteilte-einkaufsliste.html\">Haushalt über iCloud</a>, können alle Mitglieder die regelmäßigen Artikel sehen und bearbeiten. Kommt ein Artikel an seinem Tag auf die Liste, erscheint er bei allen, und wer gerade einkaufen geht, nimmt ihn mit. Änderungen sind sofort sichtbar.</p><h2>Pausieren und ausschalten</h2><p>Brauchen Sie einen Artikel eine Weile nicht, wischen Sie ihn in den regelmäßigen Artikeln nach rechts, um ihn zu pausieren. Nutzen Sie die Funktion gar nicht, schalten Sie sie unter <strong>Einstellungen → Liste &amp; Einkauf → Regelmäßige Artikel</strong> aus. Dabei wird nichts gelöscht.</p><h2>Tipps</h2><ul><li>Beginnen Sie mit drei oder vier Dingen, die Ihnen am häufigsten ausgehen.</li><li>Wählen Sie den Abstand danach, wie schnell Sie etwas wirklich verbrauchen – reicht der Kaffee 3 Wochen, stellen Sie 3 Wochen ein.</li><li>Pausieren Sie Ihre regelmäßigen Artikel vor dem Urlaub, damit sich die Liste nicht umsonst füllt.</li><li>Am schnellsten legen Sie einen direkt auf der Liste an: Artikel gedrückt halten und <strong>Regelmäßig hinzufügen</strong> wählen.</li></ul>",
+      "faq": [
+        {
+          "q": "Wie richte ich einen regelmäßigen Artikel ein?",
+          "a": "Tippen Sie im Tab Liste auf ⋯ → Regelmäßige Artikel → +, geben Sie den Artikel ein, schalten Sie Wiederholen ein und wählen Sie einen Abstand in Tagen, Wochen oder Monaten."
+        },
+        {
+          "q": "Werden regelmäßige Artikel auch für meine Familie hinzugefügt?",
+          "a": "Ja. Regelmäßige Artikel werden mit Ihrem Haushalt geteilt und erscheinen auf der Liste aller."
+        },
+        {
+          "q": "Kann ich einen regelmäßigen Artikel pausieren?",
+          "a": "Ja. Wischen Sie ihn in den regelmäßigen Artikeln nach rechts. Solange er pausiert ist, kommt er nicht auf die Einkaufsliste."
+        },
+        {
+          "q": "Kann ich die Funktion ausschalten?",
+          "a": "Ja, unter Einstellungen → Liste & Einkauf → Regelmäßige Artikel. Dabei wird nichts gelöscht."
+        }
+      ]
     }
   }
 }

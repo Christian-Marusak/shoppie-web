@@ -21,6 +21,7 @@ TYKANIE = {
           r"skontroluj|napíš|pozri|vyskúšaj|stiahni|otvor|zapni|vypni|zisti|nakupuj|plánuj|zamraz)\b",
     "cs": r"\b(tvůj|tvoje|tvého|tvému|tvých|tebe|tebou|máš|můžeš|chceš|potřebuješ|víš|budeš|udělej|zkus|nezapomeň|"
           r"přidej|kup|ulož|zkontroluj|napiš|podívej|vyzkoušej|stáhni|otevři|zapni|vypni|zjisti|nakupuj|plánuj|zamraz)\b",
+    "de": r"\b(du|dich|dir|dein|deine|deinen|deinem|deiner|deines)\b",  # na webe vykáme („Sie“)
 }
 # Funkcie, ktoré Shoppie NEMÁ – nesmú sa spomínať v súvislosti s aplikáciou
 NOT_FEATURES = r"(rozpočet|rozpočt|budget|porovn[aá]v|compare prices|price comparison|" \

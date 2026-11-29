@@ -108,6 +108,44 @@
           "a": "Shoppie learns from finished trips what you buy and how often, and uses that to suggest what you’re running out of."
         }
       ]
+    },
+    "de": {
+      "slug": "einkauf-abschliessen-verlauf",
+      "title": "Einkauf abschließen und im Einkaufsverlauf wiederfinden",
+      "description": "So schließen Sie einen Einkauf in Shoppie ab, finden Ihren Einkaufsverlauf mit Geschäft und Anzahl der Artikel und setzen Artikel erneut auf die Liste.",
+      "keywords": [
+        "Einkaufsverlauf",
+        "Einkauf abschließen",
+        "was habe ich zuletzt gekauft"
+      ],
+      "summary": "Liegt alles im Einkaufswagen, tippen Sie auf Abschließen. Der Einkauf wird mit Geschäft und Anzahl der Artikel im Einkaufsverlauf gespeichert. Wischen Sie einen Artikel nach rechts, um ihn wieder auf die Liste zu setzen.",
+      "steps": [
+        {
+          "title": "Auf Abschließen tippen",
+          "text": "<p>Sobald mindestens ein Artikel abgehakt ist, erscheint neben der Taste + die Taste <strong>Abschließen</strong>. Tippen Sie darauf und bestätigen Sie mit <strong>Einkauf abschließen</strong>. Abgehakte Artikel werden im Verlauf gespeichert und von der Liste entfernt.</p>",
+          "img": "06-1"
+        },
+        {
+          "title": "Verlauf öffnen",
+          "text": "<p>Der Tab <strong>Verlauf</strong> zeigt alle Ihre Einkäufe mit Datum, Geschäft und Anzahl der Artikel. Über das Diagramm-Symbol oben rechts öffnen Sie die <strong>Statistik</strong>.</p>",
+          "img": "06-2"
+        },
+        {
+          "title": "Artikel erneut hinzufügen",
+          "text": "<p>Öffnen Sie einen Einkauf und <strong>wischen Sie einen Artikel nach rechts</strong> → <strong>Zur Liste hinzufügen</strong>. Den ganzen Einkauf holen Sie mit <strong>Alle zur Liste hinzufügen</strong> zurück.</p>",
+          "img": "06-3"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Warum sollte ich jeden Einkauf abschließen?",
+          "a": "Aus abgeschlossenen Einkäufen lernt Shoppie, was Sie wie oft kaufen, und schlägt Ihnen vor, was bald ausgeht."
+        },
+        {
+          "q": "Was zeigt die Statistik?",
+          "a": "Einkäufe, Artikel, ausgegebenes Geld, ein Diagramm und Geschäfte für einen Monat, 3 Monate oder ein Jahr. Einkäufe ohne Kassenbon werden geschätzt, beim Betrag steht dann „ca.“. Was zählt, wählen Sie in Einstellungen → Verlauf → <strong>Ausgaben in der Statistik</strong>: Kassenbons und Schätzung, Nur Kassenbons oder Nur Schätzung. Mehr dazu: <a href=\"../funkcie/ausgaben-statistik-einkauf.html\">Ausgaben-Statistik</a>."
+        }
+      ]
     }
   },
   "updated": "2026-11-26"

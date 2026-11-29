@@ -21,7 +21,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 POSTS = ROOT / "_blog" / "posts"
 SITE = "https://shoppieapp.eu"
-LANGS = ("sk", "cs", "en")
+LANGS = ("sk", "cs", "en", "de")  # jazyky webu (úvod, funkcie, návody, podpora, súkromie, prístupnosť)
+BLOG_LANGS = ("sk", "cs", "en")  # blog je len v týchto jazykoch
+OG_LANG = {"de": "en"}  # jazyky bez vlastného assets/og-<jazyk>.png
 AUTHOR = "Christián Marušák"
 EMAIL = "christianm@outlook.sk"
 
@@ -29,6 +31,7 @@ STORE = {
     "sk": "https://apps.apple.com/sk/app/id6832107172?l=sk",
     "cs": "https://apps.apple.com/cz/app/id6832107172?l=cs",
     "en": "https://apps.apple.com/sk/app/id6832107172",
+    "de": "https://apps.apple.com/de/app/id6832107172?l=de",
 }
 MONTHS = {
     "sk": ["januára", "februára", "marca", "apríla", "mája", "júna", "júla", "augusta",
@@ -37,6 +40,8 @@ MONTHS = {
            "září", "října", "listopadu", "prosince"],
     "en": ["January", "February", "March", "April", "May", "June", "July", "August",
            "September", "October", "November", "December"],
+    "de": ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August",
+           "September", "Oktober", "November", "Dezember"],
 }
 T = {
     "sk": dict(
@@ -53,7 +58,7 @@ T = {
         cta_p="Nákupný zoznam pre iPhone, ktorý sa učí. Zadarmo, bez reklám a bez registrácie.",
         badge_alt="Stiahnuť v App Store", rss="RSS kanál blogu Shoppie",
         og_alt="Shoppie – nákupný zoznam pre iPhone, ukážky aplikácie",
-        names={"sk": "Slovenčina", "cs": "Čeština", "en": "English"},
+        names={"sk": "Slovenčina", "cs": "Čeština", "en": "English", "de": "Deutsch"},
     ),
     "cs": dict(
         locale="cs_CZ", skip="Přeskočit na obsah", menu="Hlavní menu", lang_label="Jazyk",
@@ -69,7 +74,7 @@ T = {
         cta_p="Nákupní seznam pro iPhone, který se učí. Zdarma, bez reklam a bez registrace.",
         badge_alt="Stáhnout v App Store", rss="RSS kanál blogu Shoppie",
         og_alt="Shoppie – nákupní seznam pro iPhone, ukázky aplikace",
-        names={"sk": "Slovenčina", "cs": "Čeština", "en": "English"},
+        names={"sk": "Slovenčina", "cs": "Čeština", "en": "English", "de": "Deutsch"},
     ),
     "en": dict(
         locale="en_GB", skip="Skip to content", menu="Main menu", lang_label="Language",
@@ -85,7 +90,20 @@ T = {
         cta_p="The iPhone shopping list that learns. Free, no ads and no sign-up.",
         badge_alt="Download on the App Store", rss="Shoppie blog RSS feed",
         og_alt="Shoppie – shopping list for iPhone, app screenshots",
-        names={"sk": "Slovenčina", "cs": "Čeština", "en": "English"},
+        names={"sk": "Slovenčina", "cs": "Čeština", "en": "English", "de": "Deutsch"},
+    ),
+    "de": dict(
+        locale="de_DE", skip="Zum Inhalt springen", menu="Hauptmenü", lang_label="Sprache",
+        home="Startseite", features="Funktionen", roadmap="Was kommt", guides="Anleitungen", blog="Blog", support="Hilfe", privacy="Datenschutz", logo_alt="Logo der App Shoppie", a11y="Barrierefreiheit",
+        blog_title="", blog_desc="", blog_lead="", empty="",
+        read="Min. Lesezeit", published="Veröffentlicht", updated="Aktualisiert",
+        summary="Kurz gesagt", toc="Inhalt", faq="Häufige Fragen", back="Zurück",
+        read_more="Weiterlesen",
+        cta_h="Shoppie ausprobieren", blog_eyebrow="",
+        cta_p="Die Einkaufsliste für das iPhone, die mitlernt. Kostenlos, ohne Werbung und ohne Anmeldung.",
+        badge_alt="Laden im App Store", rss="",
+        og_alt="Shoppie – Einkaufsliste für das iPhone, Bildschirmfotos der App",
+        names={"sk": "Slovenčina", "cs": "Čeština", "en": "English", "de": "Deutsch"},
     ),
 }
 
@@ -121,7 +139,7 @@ def load_posts():
         for k in ("id", "date", "langs"):
             if k not in p:
                 sys.exit(f"{f.name}: chýba pole '{k}'")
-        for l in LANGS:
+        for l in BLOG_LANGS:
             L = p["langs"].get(l)
             if not L:
                 sys.exit(f"{f.name}: chýba jazyk '{l}'")
@@ -172,7 +190,7 @@ def header(lang, current, alt_links, up):
         (f"{up}funkcie/", t["features"], current == "features"),
         (f"{up}#roadmap", t["roadmap"], False),
         (f"{up}navody/", t["guides"], current == "guides"),
-        (f"{up}blog/", t["blog"], current == "blog"),
+        *([(f"{up}blog/", t["blog"], current == "blog")] if lang in BLOG_LANGS else []),
         (f"{up}support.html", t["support"], False),
         (f"{up}privacy.html", t["privacy"], False),
     ]
@@ -180,7 +198,7 @@ def header(lang, current, alt_links, up):
         f'<a href="{h}"{CUR_PAGE if cur else ""}>{e(lbl)}</a>' for h, lbl, cur in items
     )
     langs = "".join(
-        f'<li><a href="{alt_links[l]}" hreflang="{l}" lang="{l}" title="{t["names"][l]}"'
+        f'<li><a href="{alt_links.get(l, f"../{up}{l}/")}" hreflang="{l}" lang="{l}" title="{t["names"][l]}"'
         f'{CUR_TRUE if l == lang else ""}><span aria-hidden="true">{l.upper()}</span>'
         f'<span class="sr-only">{t["names"][l]}</span></a></li>'
         for l in LANGS
@@ -208,13 +226,13 @@ def header(lang, current, alt_links, up):
 
 def footer(lang, up):
     t = T[lang]
+    blog = f'      <a href="{up}blog/">{t["blog"]}</a> ·\n' if lang in BLOG_LANGS else ""
     return f"""<footer class="site-footer">
   <div class="wrap">
     <nav aria-label="Shoppie">
       <a href="{up}funkcie/">{t['features']}</a> ·
       <a href="{up}navody/">{t['guides']}</a> ·
-      <a href="{up}blog/">{t['blog']}</a> ·
-      <a href="{up}support.html">{t['support']}</a> ·
+{blog}      <a href="{up}support.html">{t['support']}</a> ·
       <a href="{up}privacy.html">{t['privacy']}</a> ·
       <a href="{up}accessibility.html">{t['a11y']}</a> ·
       <a href="mailto:{EMAIL}">{EMAIL}</a>
@@ -230,6 +248,8 @@ def head(lang, title, desc, canonical, alternates, og_type, extra="", up="../", 
         title = title[: -len(" – Shoppie")]
     a = "../" + up
     alts = "\n".join(f'  <link rel="alternate" hreflang="{l}" href="{u}">' for l, u in alternates.items())
+    rss = (f'  <link rel="alternate" type="application/rss+xml" title="{e(t["rss"])}" '
+           f'href="{SITE}/{lang}/blog/feed.xml">\n') if lang in BLOG_LANGS else ""
     return f"""<!doctype html>
 <html lang="{lang}">
 <head>
@@ -247,7 +267,7 @@ def head(lang, title, desc, canonical, alternates, og_type, extra="", up="../", 
   <meta property="og:title" content="{e(title)}">
   <meta property="og:description" content="{e(desc)}">
   <meta property="og:url" content="{canonical}">
-  <meta property="og:image" content="{og['url'] if og else f'{SITE}/assets/og-{lang}.png'}">
+  <meta property="og:image" content="{og['url'] if og else f'{SITE}/assets/og-{OG_LANG.get(lang, lang)}.png'}">
   <meta property="og:image:width" content="{og['w'] if og else 1200}">
   <meta property="og:image:height" content="{og['h'] if og else 630}">
   <meta property="og:image:alt" content="{e(og['alt'] if og else t['og_alt'])}">
@@ -259,8 +279,7 @@ def head(lang, title, desc, canonical, alternates, og_type, extra="", up="../", 
   <link rel="apple-touch-icon" href="{a}apple-touch-icon.png">
 {alts}
   <link rel="alternate" hreflang="x-default" href="{alternates['sk']}">
-  <link rel="alternate" type="application/rss+xml" title="{e(t['rss'])}" href="{SITE}/{lang}/blog/feed.xml">
-  <link rel="stylesheet" href="{a}assets/style.css">
+{rss}  <link rel="stylesheet" href="{a}assets/style.css">
   <script src="{a}assets/xmas.js"></script>
 {extra}</head>
 <body>
@@ -289,7 +308,7 @@ def build_article(p, lang):
     total_words = words(L["summary"]) + words(body) + sum(words(q["q"]) + words(q["a"]) for q in faq)
     minutes = max(1, round(total_words / 200))
     canonical = post_url(p, lang)
-    alternates = {l: post_url(p, l) for l in LANGS}
+    alternates = {l: post_url(p, l) for l in BLOG_LANGS}
     updated = p.get("updated")
     ld = [{
         "@context": "https://schema.org",
@@ -326,7 +345,7 @@ def build_article(p, lang):
     extra = "".join(jsonld(x) for x in ld)
     if p.get("draft"):
         extra += '  <meta name="robots" content="noindex">\n'
-    alt_rel = {l: f"../../{l}/blog/{p['langs'][l]['slug']}.html" for l in LANGS}
+    alt_rel = {l: f"../../{l}/blog/{p['langs'][l]['slug']}.html" for l in BLOG_LANGS}
     toc_html = ""
     if len(toc) >= 3:
         lis = "".join(f'<li><a href="#{hid}">{e(txt)}</a></li>' for hid, txt in toc)
@@ -382,8 +401,8 @@ def thumb(p, lang):
 def build_index(posts, lang):
     t = T[lang]
     canonical = f"{SITE}/{lang}/blog/"
-    alternates = {l: f"{SITE}/{l}/blog/" for l in LANGS}
-    alt_rel = {l: f"../../{l}/blog/" for l in LANGS}
+    alternates = {l: f"{SITE}/{l}/blog/" for l in BLOG_LANGS}
+    alt_rel = {l: f"../../{l}/blog/" for l in BLOG_LANGS}
     cards = "".join(
         f"""<li class="card post-card">{thumb(p, lang)}
           <p class="meta"><time datetime="{p['date']}">{fmt_date(p['date'], lang)}</time></p>
@@ -445,11 +464,11 @@ def build_sitemap(posts, extra_groups=(), extra_lastmod=None):
     groups = [{l: f"{SITE}/{l}/" for l in LANGS}]
     for page in ("support", "privacy", "accessibility"):
         groups.append({l: f"{SITE}/{l}/{page}.html" for l in LANGS})
-    groups.append({l: f"{SITE}/{l}/blog/" for l in LANGS})
+    groups.append({l: f"{SITE}/{l}/blog/" for l in BLOG_LANGS})
     groups += list(extra_groups)
     lastmod = dict(extra_lastmod or {})
     for p in posts:
-        g = {l: post_url(p, l) for l in LANGS}
+        g = {l: post_url(p, l) for l in BLOG_LANGS}
         groups.append(g)
         for u in g.values():
             lastmod[u] = p.get("updated") or p["date"]
@@ -469,7 +488,7 @@ def build_sitemap(posts, extra_groups=(), extra_lastmod=None):
 def main():
     posts = load_posts()
     pub = visible(posts)
-    for lang in LANGS:
+    for lang in BLOG_LANGS:
         d = ROOT / lang / "blog"
         d.mkdir(parents=True, exist_ok=True)
         keep = {"index.html", "feed.xml"}

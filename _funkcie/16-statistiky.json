@@ -1,0 +1,150 @@
+{
+  "id": "statistiky",
+  "order": 16,
+  "icon": "chart",
+  "updated": "2026-11-29",
+  "guides": [
+    "historia-nakupov",
+    "sken-blocku"
+  ],
+  "related": [
+    "zoznamy-historia",
+    "sken-blocku",
+    "odhad-nakupu"
+  ],
+  "shots": [],
+  "langs": {
+    "sk": {
+      "slug": "statistiky-vydavkov-na-nakupy",
+      "name": "Štatistiky",
+      "title": "Štatistiky výdavkov na nákupy: koľko minete za potraviny",
+      "description": "Štatistiky výdavkov v Shoppie ukážu nákupy, položky, minuté peniaze a obchody za mesiac, 3 mesiace alebo rok. Z bločkov aj s odhadom.",
+      "keywords": [
+        "štatistiky výdavkov",
+        "výdavky na nákupy",
+        "koľko minieme za potraviny",
+        "prehľad nákupov",
+        "výdavky na potraviny aplikácia"
+      ],
+      "summary": "Štatistiky výdavkov v Shoppie nájdete v karte História pod ikonou grafu. Uvidíte počet nákupov a položiek, minuté peniaze, graf a obchody za mesiac, 3 mesiace alebo rok. Sumy berie z naskenovaných bločkov a nákupy bez bločku odhadne – pri sume je potom „asi“.",
+      "body": "<p>Koľko vlastne mesačne minete za nákupy a v ktorom obchode nakupujete najčastejšie? Štatistiky v Shoppie to ukážu bez tabuliek a prepisovania. Sú v Shoppie od verzie 1.2.</p><h2>Ako otvoriť štatistiky</h2><ol><li>Otvorte kartu <strong>História</strong>.</li><li>Ťuknite vpravo hore na ikonu grafu.</li><li>Vyberte obdobie: <strong>Mesiac</strong>, <strong>3 mesiace</strong> alebo <strong>Rok</strong>.</li></ol><p>Štatistiky vznikajú z dokončených nákupov. Kým žiadny nemáte, Shoppie ukáže: Dokončené nákupy sa tu zobrazia v grafoch.</p><h2>Čo v štatistikách uvidíte</h2><ul><li><strong>Nákupy</strong> – koľkokrát ste nakupovali.</li><li><strong>Položky</strong> – koľko vecí ste kúpili.</li><li><strong>Minuté</strong> – koľko ste za nákupy minuli.</li><li><strong>Graf</strong> výdavkov za zvolené obdobie.</li><li><strong>Obchody</strong>, v ktorých nakupujete.</li></ul><h2>Bločky a odhad</h2><p>Presné sumy poznáte z <a href=\"sken-blocku.html\">naskenovaných bločkov</a>. Nákupy bez bločku Shoppie odhadne z vašich vlastných cien, cien z bločkov a bežných cien, rovnako ako pri <a href=\"odhad-ceny-nakupu.html\">odhade nákupu</a>. V grafe sú to svetlejšie stĺpce a pri sume je „asi“. Pre presnú sumu stačí bloček naskenovať.</p><h2>Čo sa má počítať</h2><p>V <strong>Nastavenia → História → Útrata v štatistikách</strong> vyberiete:</p><ul><li><strong>Bločky a odhad</strong> – suma z bločku, kde ho máte, inak odhad.</li><li><strong>Iba bločky</strong> – len to, čo je na naskenovaných bločkoch.</li><li><strong>Iba odhad</strong> – každý nákup ocenený ako v odhade nákupu.</li></ul><h2>Súkromie</h2><p>Štatistiky sa počítajú priamo vo vašom iPhone z vašej histórie nákupov. Nič sa nikam neposiela, Shoppie nemá žiadny server a o vašich výdavkoch nič nezbiera. Históriu môžete kedykoľvek vymazať v Nastavenia → História.</p>",
+      "faq": [
+        {
+          "q": "Kde nájdem štatistiky výdavkov?",
+          "a": "V karte História ťuknite vpravo hore na ikonu grafu. Obdobie prepnete na mesiac, 3 mesiace alebo rok."
+        },
+        {
+          "q": "Prečo je pri sume „asi“?",
+          "a": "Nákup nemá naskenovaný bloček, takže Shoppie sumu odhadol z vlastných cien, cien z bločkov a bežných cien. Pre presnú sumu naskenujte bloček."
+        },
+        {
+          "q": "Môžem počítať len bločky?",
+          "a": "Áno. V Nastavenia → História → Útrata v štatistikách zvoľte Iba bločky."
+        },
+        {
+          "q": "Prečo sú štatistiky prázdne?",
+          "a": "Štatistiky vznikajú z dokončených nákupov. Po prvom nákupe, ktorý dokončíte, sa začnú zobrazovať."
+        }
+      ]
+    },
+    "cs": {
+      "slug": "statistiky-vydaju-za-nakupy",
+      "name": "Statistiky",
+      "title": "Statistiky výdajů za nákupy: kolik utratíte za potraviny",
+      "description": "Statistiky výdajů v Shoppie ukážou nákupy, položky, utracené peníze a obchody za měsíc, 3 měsíce nebo rok. Z účtenek i s odhadem.",
+      "keywords": [
+        "statistiky výdajů",
+        "výdaje za nákupy",
+        "kolik utratíme za potraviny",
+        "přehled nákupů",
+        "výdaje za potraviny aplikace"
+      ],
+      "summary": "Statistiky výdajů v Shoppie najdete v kartě Historie pod ikonou grafu. Uvidíte počet nákupů a položek, utracené peníze, graf a obchody za měsíc, 3 měsíce nebo rok. Částky bere z naskenovaných účtenek a nákupy bez účtenky odhadne – u částky je pak „asi“.",
+      "body": "<p>Kolik vlastně měsíčně utratíte za nákupy a ve kterém obchodě nakupujete nejčastěji? Statistiky v Shoppie to ukážou bez tabulek a přepisování. Jsou v Shoppie od verze 1.2.</p><h2>Jak otevřít statistiky</h2><ol><li>Otevřete kartu <strong>Historie</strong>.</li><li>Klepněte vpravo nahoře na ikonu grafu.</li><li>Vyberte období: <strong>Měsíc</strong>, <strong>3 měsíce</strong> nebo <strong>Rok</strong>.</li></ol><p>Statistiky vznikají z dokončených nákupů. Dokud žádný nemáte, Shoppie ukáže: Dokončené nákupy se tu zobrazí v grafech.</p><h2>Co ve statistikách uvidíte</h2><ul><li><strong>Nákupy</strong> – kolikrát jste nakupovali.</li><li><strong>Položky</strong> – kolik věcí jste koupili.</li><li><strong>Utraceno</strong> – kolik jste za nákupy utratili.</li><li><strong>Graf</strong> výdajů za zvolené období.</li><li><strong>Obchody</strong>, ve kterých nakupujete.</li></ul><h2>Účtenky a odhad</h2><p>Přesné částky znáte z <a href=\"sken-uctenky.html\">naskenovaných účtenek</a>. Nákupy bez účtenky Shoppie odhadne z vašich vlastních cen, cen z účtenek a běžných cen, stejně jako u <a href=\"odhad-ceny-nakupu.html\">odhadu nákupu</a>. V grafu jsou to světlejší sloupce a u částky je „asi“. Pro přesnou částku stačí účtenku naskenovat.</p><h2>Co se má počítat</h2><p>V <strong>Nastavení → Historie → Útrata ve statistikách</strong> vyberete:</p><ul><li><strong>Účtenky a odhad</strong> – částka z účtenky, kde ji máte, jinak odhad.</li><li><strong>Jen účtenky</strong> – jen to, co je na naskenovaných účtenkách.</li><li><strong>Jen odhad</strong> – každý nákup oceněný jako v odhadu nákupu.</li></ul><h2>Soukromí</h2><p>Statistiky se počítají přímo ve vašem iPhonu z vaší historie nákupů. Nic se nikam neposílá, Shoppie nemá žádný server a o vašich výdajích nic nesbírá. Historii můžete kdykoli smazat v Nastavení → Historie.</p>",
+      "faq": [
+        {
+          "q": "Kde najdu statistiky výdajů?",
+          "a": "V kartě Historie klepněte vpravo nahoře na ikonu grafu. Období přepnete na měsíc, 3 měsíce nebo rok."
+        },
+        {
+          "q": "Proč je u částky „asi“?",
+          "a": "Nákup nemá naskenovanou účtenku, takže Shoppie částku odhadl z vlastních cen, cen z účtenek a běžných cen. Pro přesnou částku naskenujte účtenku."
+        },
+        {
+          "q": "Můžu počítat jen účtenky?",
+          "a": "Ano. V Nastavení → Historie → Útrata ve statistikách zvolte Jen účtenky."
+        },
+        {
+          "q": "Proč jsou statistiky prázdné?",
+          "a": "Statistiky vznikají z dokončených nákupů. Po prvním nákupu, který dokončíte, se začnou zobrazovat."
+        }
+      ]
+    },
+    "en": {
+      "slug": "grocery-spending-statistics",
+      "name": "Statistics",
+      "title": "Grocery spending statistics: what you spend on shopping",
+      "description": "Grocery spending statistics in Shoppie show trips, items, money spent and shops for a month, 3 months or a year. From receipts or estimated.",
+      "keywords": [
+        "grocery spending statistics",
+        "grocery spending tracker",
+        "how much do we spend on groceries",
+        "shopping overview",
+        "food spending app"
+      ],
+      "summary": "Shoppie's grocery spending statistics are in the History tab, behind the chart icon. You see trips, items, money spent, a chart and shops for a month, 3 months or a year. Amounts come from scanned receipts, and trips without a receipt are estimated – the amount then says “about”.",
+      "body": "<p>How much do you actually spend on shopping each month, and which shop do you use most? Statistics in Shoppie show you without spreadsheets or typing. They are in Shoppie from version 1.2.</p><h2>How to open statistics</h2><ol><li>Open the <strong>History</strong> tab.</li><li>Tap the chart icon at the top right.</li><li>Choose a period: <strong>Month</strong>, <strong>3 Months</strong> or <strong>Year</strong>.</li></ol><p>Statistics are built from finished trips. Until you have one, Shoppie shows: Finished shopping trips show up here as charts.</p><h2>What you see</h2><ul><li><strong>Trips</strong> – how often you went shopping.</li><li><strong>Items</strong> – how many things you bought.</li><li><strong>Spent</strong> – how much you spent.</li><li>A <strong>chart</strong> of spending for the chosen period.</li><li>The <strong>Shops</strong> you buy from.</li></ul><h2>Receipts and estimates</h2><p>Exact amounts come from your <a href=\"receipt-scanner.html\">scanned receipts</a>. For trips without a receipt, Shoppie estimates the amount from your own prices, receipt prices and typical prices, just like the <a href=\"grocery-cost-estimate.html\">shopping estimate</a>. In the chart these are the lighter bars, and the amount says “about”. For the exact amount, simply scan the receipt.</p><h2>Choose what counts</h2><p>In <strong>Settings → History → Spending in Statistics</strong> you choose:</p><ul><li><strong>Receipts and estimate</strong> – the receipt where there is one, otherwise the estimate.</li><li><strong>Receipts only</strong> – only what scanned receipts say.</li><li><strong>Estimate only</strong> – every trip priced like the shopping estimate.</li></ul><h2>Privacy</h2><p>Statistics are calculated on your iPhone from your shopping history. Nothing is sent anywhere, Shoppie has no server and collects nothing about your spending. You can delete your history at any time in Settings → History.</p>",
+      "faq": [
+        {
+          "q": "Where do I find my spending statistics?",
+          "a": "In the History tab, tap the chart icon at the top right. Switch the period between a month, 3 months or a year."
+        },
+        {
+          "q": "Why does the amount say “about”?",
+          "a": "That trip has no scanned receipt, so Shoppie estimated it from your own prices, receipt prices and typical prices. Scan the receipt for the exact amount."
+        },
+        {
+          "q": "Can I count receipts only?",
+          "a": "Yes. In Settings → History → Spending in Statistics, choose Receipts only."
+        },
+        {
+          "q": "Why are my statistics empty?",
+          "a": "Statistics are built from finished trips. They start to show after the first trip you finish."
+        }
+      ]
+    },
+    "de": {
+      "slug": "ausgaben-statistik-einkauf",
+      "name": "Statistik",
+      "title": "Statistik: Ihre Ausgaben für Lebensmittel im Überblick",
+      "description": "Die Statistik in Shoppie zeigt Ihre Ausgaben für Lebensmittel: Einkäufe, Artikel, Ausgaben und Geschäfte für Monat, 3 Monate oder Jahr.",
+      "keywords": [
+        "Ausgaben für Lebensmittel",
+        "Einkaufsausgaben Statistik",
+        "wie viel geben wir für Lebensmittel aus",
+        "Überblick über Einkäufe",
+        "Lebensmittelausgaben App"
+      ],
+      "summary": "Die Statistik in Shoppie zeigt Ihre Ausgaben für Lebensmittel im Tab Verlauf hinter dem Diagramm-Symbol. Sie sehen Einkäufe, Artikel, ausgegebenes Geld, ein Diagramm und Geschäfte für einen Monat, 3 Monate oder ein Jahr. Die Beträge kommen von gescannten Kassenbons, Einkäufe ohne Kassenbon werden geschätzt – dann steht „ca.“ beim Betrag.",
+      "body": "<p>Wie viel geben Sie im Monat eigentlich für Einkäufe aus, und in welchem Geschäft kaufen Sie am häufigsten ein? Die Statistik in Shoppie zeigt es, ganz ohne Tabellen und Abtippen. Es gibt sie in Shoppie ab Version 1.2.</p><h2>So öffnen Sie die Statistik</h2><ol><li>Öffnen Sie den Tab <strong>Verlauf</strong>.</li><li>Tippen Sie oben rechts auf das Diagramm-Symbol.</li><li>Wählen Sie den Zeitraum: <strong>Monat</strong>, <strong>3 Monate</strong> oder <strong>Jahr</strong>.</li></ol><p>Die Statistik entsteht aus abgeschlossenen Einkäufen. Solange es noch keinen gibt, zeigt Shoppie: Abgeschlossene Einkäufe erscheinen hier als Diagramme.</p><h2>Was Sie sehen</h2><ul><li><strong>Einkäufe</strong> – wie oft Sie einkaufen waren.</li><li><strong>Artikel</strong> – wie viele Dinge Sie gekauft haben.</li><li><strong>Ausgegeben</strong> – wie viel Sie ausgegeben haben.</li><li>Ein <strong>Diagramm</strong> der Ausgaben für den gewählten Zeitraum.</li><li>Die <strong>Geschäfte</strong>, in denen Sie einkaufen.</li></ul><h2>Kassenbons und Schätzung</h2><p>Genaue Beträge kommen von Ihren <a href=\"kassenbon-scanner.html\">gescannten Kassenbons</a>. Für Einkäufe ohne Kassenbon schätzt Shoppie den Betrag aus Ihren eigenen Preisen, Preisen von Kassenbons und Richtpreisen, genau wie bei der <a href=\"einkaufskosten-schaetzen.html\">Einkaufsschätzung</a>. Im Diagramm sind das die helleren Balken, und beim Betrag steht „ca.“. Für den genauen Betrag scannen Sie einfach den Kassenbon.</p><h2>Was gezählt wird</h2><p>Unter <strong>Einstellungen → Verlauf → Ausgaben in der Statistik</strong> wählen Sie:</p><ul><li><strong>Kassenbons und Schätzung</strong> – der Kassenbon, wo es einen gibt, sonst die Schätzung.</li><li><strong>Nur Kassenbons</strong> – nur das, was auf den gescannten Kassenbons steht.</li><li><strong>Nur Schätzung</strong> – jeder Einkauf wird wie bei der Einkaufsschätzung berechnet.</li></ul><h2>Datenschutz</h2><p>Die Statistik wird direkt auf Ihrem iPhone aus Ihrem Einkaufsverlauf berechnet. Es wird nichts gesendet, Shoppie hat keinen Server und sammelt nichts über Ihre Ausgaben. Den Verlauf können Sie jederzeit unter Einstellungen → Verlauf löschen.</p>",
+      "faq": [
+        {
+          "q": "Wo finde ich die Statistik meiner Ausgaben?",
+          "a": "Tippen Sie im Tab Verlauf oben rechts auf das Diagramm-Symbol. Den Zeitraum stellen Sie auf Monat, 3 Monate oder Jahr."
+        },
+        {
+          "q": "Warum steht „ca.“ beim Betrag?",
+          "a": "Zu diesem Einkauf gibt es keinen gescannten Kassenbon, deshalb hat Shoppie den Betrag aus eigenen Preisen, Preisen von Kassenbons und Richtpreisen geschätzt. Scannen Sie den Kassenbon für den genauen Betrag."
+        },
+        {
+          "q": "Kann ich nur Kassenbons zählen lassen?",
+          "a": "Ja. Wählen Sie unter Einstellungen → Verlauf → Ausgaben in der Statistik die Option Nur Kassenbons."
+        },
+        {
+          "q": "Warum ist meine Statistik leer?",
+          "a": "Die Statistik entsteht aus abgeschlossenen Einkäufen. Nach dem ersten Einkauf, den Sie abschließen, füllt sie sich."
+        }
+      ]
+    }
+  }
+}

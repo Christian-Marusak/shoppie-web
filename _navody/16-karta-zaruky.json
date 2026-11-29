@@ -89,6 +89,34 @@
           "a": "No. Hiding the tab deletes nothing. Your warranties and reminders stay."
         }
       ]
+    },
+    "de": {
+      "slug": "tab-garantien-ein-ausblenden",
+      "title": "Tab Garantien ausblenden oder wieder einblenden",
+      "description": "So können Sie in Shoppie den Tab Garantien ausblenden, wenn Sie ihn nicht nutzen, oder wieder einblenden. Beim Ausblenden wird nichts gelöscht.",
+      "keywords": [
+        "Tab Garantien ausblenden",
+        "Garantien einblenden Shoppie",
+        "Shoppie Einstellungen"
+      ],
+      "summary": "Den Tab Garantien ausblenden oder einblenden können Sie in Einstellungen → Garantien. Standardmäßig ist er ausgeblendet. Beim Ausblenden wird nichts gelöscht – schalten Sie ihn wieder ein, sind Ihre Garantien noch da.",
+      "steps": [
+        {
+          "title": "Garantien in den Einstellungen öffnen",
+          "text": "<p>Tippen Sie im Tab <strong>Einstellungen</strong> auf <strong>Garantien</strong>.</p>"
+        },
+        {
+          "title": "Garantien umschalten",
+          "text": "<p>Mit dem Schalter <strong>Garantien</strong> blenden Sie den Tab ein oder aus. Ist er eingeschaltet, erscheint unten der Tab Garantien.</p>",
+          "img": "16-1"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Werden meine Garantien gelöscht, wenn ich den Tab ausblende?",
+          "a": "Nein. Beim Ausblenden wird nichts gelöscht, Ihre Garantien bleiben gespeichert. Erinnerungen an das Ende einer Garantie bekommen Sie, solange der Tab eingeblendet ist."
+        }
+      ]
     }
   },
   "updated": "2026-11-26"

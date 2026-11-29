@@ -1,4 +1,4 @@
-"""Návody Shoppie – generuje {sk,cs,en}/navody/ zo súborov _navody/*.json.
+"""Návody Shoppie – generuje {sk,cs,en,de}/navody/ zo súborov _navody/*.json.
 
 Volá ho _blog/build.py (python3 _blog/build.py). Formát návodu:
 {
@@ -46,6 +46,14 @@ G = {
                shot="Screenshot", more="More questions are answered on the", support="Support page",
                groups={"list": "Shopping list", "family": "Family and household", "receipts": "Receipts",
                        "pantry": "Pantry and reminders", "warranties": "Warranties", "other": "Other"}),
+    "de": dict(nav="Anleitungen", title="Anleitungen – Shoppie", h1="Anleitungen", eyebrow="Schritt für Schritt",
+               desc="Kurze Anleitungen Schritt für Schritt: So nutzen Sie die Einkaufsliste Shoppie auf dem iPhone – Teilen mit der Familie, Kassenbon-Scan, Vorrat, Garantien und mehr.",
+               lead="Kurze Anleitungen Schritt für Schritt, damit Sie das Beste aus Shoppie herausholen.",
+               step="Schritt", steps="Schritte", steps_few="Schritte", updated="Aktualisiert", summary="Kurz gesagt",
+               faq="Häufige Fragen", related="Ähnliche Anleitungen", back="Alle Anleitungen",
+               shot="Bildschirmfoto", more="Weitere Fragen beantworten wir auf der Seite", support="Hilfe",
+               groups={"list": "Einkaufsliste", "family": "Familie und Haushalt", "receipts": "Kassenbons",
+                       "pantry": "Vorrat und Erinnerungen", "warranties": "Garantien", "other": "Sonstiges"}),
 }
 GROUP_ORDER = ("list", "family", "receipts", "pantry", "warranties", "other")
 ALLOWED = {"p", "ul", "ol", "li", "strong", "em", "a", "br", "kbd"}

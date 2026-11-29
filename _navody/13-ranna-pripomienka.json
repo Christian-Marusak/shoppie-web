@@ -118,6 +118,43 @@
           "a": "No. Reminders are scheduled by your iPhone itself; we don’t send any push notifications."
         }
       ]
+    },
+    "de": {
+      "slug": "erinnerung-ablaufdatum",
+      "title": "Morgendliche Erinnerung vor dem Ablaufdatum einrichten",
+      "description": "So richten Sie in Shoppie die morgendliche Erinnerung vor dem Ablaufdatum Ihrer Lebensmittel ein – und was tun, wenn keine Erinnerungen ankommen.",
+      "keywords": [
+        "Erinnerung vor dem Ablaufdatum",
+        "Mitteilung Ablaufdatum Lebensmittel",
+        "Erinnerung Lebensmittel verbrauchen"
+      ],
+      "summary": "Shoppie schickt Ihnen morgens eine Erinnerung vor dem Ablaufdatum mit den Lebensmitteln, die Sie bald verbrauchen sollten. In Einstellungen → Vorrat → Erinnerungen vor Ablauf wählen Sie, wann (am Ablauftag oder 1 bis 7 Tage vorher) und um welche Uhrzeit.",
+      "steps": [
+        {
+          "title": "Erinnerungen vor Ablauf einschalten",
+          "text": "<p>Tippen Sie im Tab <strong>Einstellungen</strong> auf <strong>Vorrat</strong> und schalten Sie unter <strong>Mitteilungen</strong> die <strong>Erinnerungen vor Ablauf</strong> ein. Sind Mitteilungen blockiert, tippen Sie auf <strong>Mitteilungen in den iPhone-Einstellungen erlauben</strong>.</p>",
+          "img": "13-1"
+        },
+        {
+          "title": "Zeitpunkt und Uhrzeit wählen",
+          "text": "<p>Bei <strong>Erinnern</strong> wählen Sie <strong>Am Ablauftag</strong> oder 1, 2, 3 oder 7 Tage vorher (Standard: 1 Tag). Bei <strong>Uhrzeit</strong> wählen Sie eine Stunde zwischen 6:00 und 21:00 Uhr (Standard: 9:00 Uhr).</p>"
+        },
+        {
+          "title": "Eine Mitteilung am Morgen",
+          "text": "<p>Zur gewählten Uhrzeit erhalten Sie die Mitteilung <strong>Bald verbrauchen</strong> mit den Lebensmitteln, die Sie zuerst essen sollten.</p>",
+          "img": "13-2"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Warum bekomme ich keine Erinnerungen?",
+          "a": "Prüfen Sie, ob Mitteilungen für Shoppie erlaubt sind (Einstellungen → Apps → Shoppie → Mitteilungen), ob das Lebensmittel ein Ablaufdatum hat und ob ein Fokus die Mitteilungen ausblendet."
+        },
+        {
+          "q": "Schickt Shoppie Mitteilungen von einem Server?",
+          "a": "Nein. Die Erinnerungen plant Ihr iPhone selbst, wir senden keine Push-Mitteilungen."
+        }
+      ]
     }
   },
   "updated": "2026-11-26"

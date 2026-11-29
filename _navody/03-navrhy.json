@@ -114,6 +114,42 @@
           "a": "No. Suggestions are calculated on your iPhone and nothing is sent anywhere."
         }
       ]
+    },
+    "de": {
+      "slug": "vorschlaege-was-fehlt",
+      "title": "Einkaufsvorschläge: Wie Shoppie erkennt, was Ihnen ausgeht",
+      "description": "So funktionieren Einkaufsvorschläge in Shoppie: Die App lernt aus Ihren Einkäufen und schlägt vor, was Sie wahrscheinlich bald kaufen müssen.",
+      "keywords": [
+        "Einkaufsvorschläge",
+        "App erinnert, was man kaufen muss",
+        "was fehlt im Haushalt"
+      ],
+      "summary": "Shoppie lernt aus Ihren abgeschlossenen Einkäufen und macht daraus Einkaufsvorschläge: Wenn Sie etwas üblicherweise bald wieder kaufen, erscheint es oben in Ihrer Liste. Sie können die Vorschläge einzeln oder alle auf einmal hinzufügen.",
+      "steps": [
+        {
+          "title": "Wie gewohnt einkaufen",
+          "text": "<p>Die Vorschläge entstehen aus Ihren <strong>abgeschlossenen Einkäufen</strong>. Nach ein paar Einkäufen weiß Shoppie, was Sie kaufen und wie oft.</p>"
+        },
+        {
+          "title": "Vorschläge ansehen",
+          "text": "<p>Oben in Ihrer Liste sehen Sie einen Abschnitt mit Vorschlägen: Dinge, die Ihnen wahrscheinlich bald ausgehen.</p>",
+          "img": "03-1"
+        },
+        {
+          "title": "Zur Liste hinzufügen",
+          "text": "<p>Tippen Sie auf <strong>+</strong> neben einem Artikel oder auf <strong>Alle hinzufügen</strong>, um alle Vorschläge auf einmal zu übernehmen.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Warum schlägt Shoppie nichts vor?",
+          "a": "Für Vorschläge braucht Shoppie ein paar abgeschlossene Einkäufe. Kaufen Sie wie gewohnt ein und schließen Sie jeden Einkauf ab – dann erscheinen die Vorschläge von selbst. So geht’s: <a href=\"einkauf-abschliessen-verlauf.html\">Einkauf abschließen</a>."
+        },
+        {
+          "q": "Schickt Shoppie meine Einkäufe an einen Server?",
+          "a": "Nein. Die Vorschläge werden auf Ihrem iPhone berechnet, nichts wird irgendwohin gesendet."
+        }
+      ]
     }
   },
   "updated": "2026-11-26"

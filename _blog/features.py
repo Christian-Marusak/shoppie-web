@@ -1,4 +1,4 @@
-"""Funkcie Shoppie – generuje {sk,cs,en}/funkcie/ zo súborov _funkcie/*.json.
+"""Funkcie Shoppie – generuje {sk,cs,en,de}/funkcie/ zo súborov _funkcie/*.json.
 
 Volá ho _blog/build.py (python3 _blog/build.py). Formát stránky funkcie:
 {
@@ -45,6 +45,13 @@ F = {
                summary="In short", faq="Frequently asked questions", guides="Step-by-step guides",
                related="Related features", back="All features", more="Learn more", updated="Updated",
                shot="Screenshot"),
+    "de": dict(eyebrow="Die Einkaufsliste für das iPhone", h1="Funktionen", title="Funktionen von Shoppie – Einkaufsliste für das iPhone",
+               desc="Was Shoppie alles kann: schnelle Einkaufsliste, gemeinsamer Haushalt über iCloud, Kassenbon-Scan, "
+                    "Vorrat mit Ablaufdaten, Garantien und mehr. Kostenlos und ohne Anmeldung.",
+               lead="Alles, was Shoppie kann, übersichtlich an einem Ort. Zu jeder Funktion finden Sie auch Anleitungen Schritt für Schritt.",
+               summary="Kurz gesagt", faq="Häufige Fragen", guides="Anleitungen Schritt für Schritt",
+               related="Ähnliche Funktionen", back="Alle Funktionen", more="Mehr erfahren", updated="Aktualisiert",
+               shot="Bildschirmfoto"),
 }
 
 

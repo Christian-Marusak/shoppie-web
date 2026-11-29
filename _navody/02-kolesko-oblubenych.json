@@ -105,6 +105,43 @@
           "a": "The wheel learns from your shopping, so it appears once there’s at least one finished trip in History."
         }
       ]
+    },
+    "de": {
+      "slug": "schnellauswahl-rad-favoriten",
+      "title": "Artikel schnell hinzufügen mit dem Schnellauswahl-Rad",
+      "description": "Mit dem Schnellauswahl-Rad von Shoppie können Sie häufige Artikel schnell hinzufügen – mit einem Fingertipp. So nutzen Sie das Rad und stellen es ein.",
+      "keywords": [
+        "Artikel schnell hinzufügen",
+        "Schnellauswahl-Rad",
+        "Lieblingsartikel Einkaufsliste"
+      ],
+      "summary": "Halten Sie die grüne Taste + gedrückt, ziehen Sie den Finger auf eine Blase und lassen Sie los – so können Sie Artikel schnell hinzufügen. Das Rad erscheint nach Ihrem ersten abgeschlossenen Einkauf, weil es aus Ihrem Verlauf lernt. Was es anbietet und wie es aussieht, wählen Sie in Einstellungen → Liste &amp; Einkauf → Schnellauswahl-Rad.",
+      "steps": [
+        {
+          "title": "+ gedrückt halten",
+          "text": "<p>Tippen Sie nicht nur, sondern <strong>halten</strong> Sie die grüne Taste <strong>+</strong> gedrückt. Rundherum erscheint ein Rad mit Blasen.</p>",
+          "img": "02-1"
+        },
+        {
+          "title": "Ziehen und loslassen",
+          "text": "<p>Ziehen Sie den Finger, ohne ihn anzuheben, auf eine Blase, zum Beispiel Brötchen, und lassen Sie los. Der Artikel ist sofort auf der Liste.</p>"
+        },
+        {
+          "title": "Rad einstellen",
+          "text": "<p>In <strong>Einstellungen → Liste &amp; Einkauf → Schnellauswahl-Rad</strong> wählen Sie <strong>Vorgeschlagen</strong>, <strong>Zuletzt gekauft</strong> oder <strong>Am häufigsten</strong>. Bei <strong>Aussehen des Rads</strong> wählen Sie <strong>Mehr Artikel</strong> (7 Artikel mit kurzen Namen) oder <strong>Ganze Namen</strong> (5 Artikel).</p>",
+          "img": "02-2"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Warum sehe ich das Rad nicht?",
+          "a": "Das Rad lernt aus Ihren Einkäufen. Es erscheint, sobald im Verlauf mindestens ein abgeschlossener Einkauf steht."
+        },
+        {
+          "q": "Was ist der Unterschied zwischen „Mehr Artikel“ und „Ganze Namen“?",
+          "a": "Mit <strong>Mehr Artikel</strong> zeigt das Rad 7 Artikel mit kurzen Namen, mit <strong>Ganze Namen</strong> 5 Artikel mit vollständigem Namen. Mehr dazu: <a href=\"../funkcie/einkaufsvorschlaege-schnellauswahl-rad.html\">Einkaufsvorschläge und Schnellauswahl-Rad</a>."
+        }
+      ]
     }
   },
   "updated": "2026-11-26"

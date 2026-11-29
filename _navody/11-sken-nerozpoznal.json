@@ -125,6 +125,50 @@
           "a": "Allow camera access in iPhone Settings → Shoppie → Camera."
         }
       ]
+    },
+    "de": {
+      "slug": "kassenbon-scan-funktioniert-nicht",
+      "title": "Kassenbon-Scan funktioniert nicht? Das hilft",
+      "description": "Der Kassenbon-Scan funktioniert nicht richtig? Tipps für ein besseres Foto und so korrigieren Sie Artikel in Shoppie vor dem Speichern.",
+      "keywords": [
+        "Kassenbon-Scan funktioniert nicht",
+        "App liest Kassenbon nicht",
+        "besseres Foto vom Kassenbon"
+      ],
+      "summary": "Kassenbon-Scan funktioniert nicht wie erwartet? Im Ergebnis können Sie einen Artikel umbenennen, ein anderes Produkt wählen, ihn auslassen, die Kategorie ändern oder ihn löschen. Am häufigsten hilft aber ein besseres Foto: der ganze Kassenbon im Bild, gutes Licht und ein scharfes Bild.",
+      "steps": [
+        {
+          "title": "Namen korrigieren",
+          "text": "<p>Tippen Sie auf den Namen eines Artikels und ändern Sie ihn, zum Beispiel eine Abkürzung vom Kassenbon in <em>Brot</em>. Steht darunter <strong>Vielleicht etwas anderes?</strong>, tippen Sie darauf und wählen Sie unter <strong>Andere Produkte</strong> das richtige oder den Namen wie auf dem Kassenbon. Shoppie merkt sich das für dieses Geschäft.</p>",
+          "img": "11-1"
+        },
+        {
+          "title": "Auslassen oder Kategorie ändern",
+          "text": "<p>Der grüne Kreis neben einem Artikel (In den Einkauf übernehmen) lässt ihn aus. Tippen Sie auf das Emoji, um die Kategorie zu ändern, oder wischen Sie nach links, um den Artikel zu löschen.</p>"
+        },
+        {
+          "title": "Wenn nichts gefunden wird",
+          "text": "<p>Sehen Sie <strong>Keine Produkte gefunden</strong>, tippen Sie auf <strong>Erneut versuchen</strong> – mit dem ganzen Kassenbon bei gutem Licht. Fehlende Artikel fügen Sie von Hand zur Liste hinzu.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Kann ich im Ergebnis Preis oder Menge ändern?",
+          "a": "In der aktuellen Version nicht – Sie können Name und Kategorie ändern, einen Artikel auslassen oder löschen."
+        },
+        {
+          "q": "Warum kann Shoppie einen verblassten Kassenbon nicht lesen?",
+          "a": "Thermopapier verblasst mit der Zeit. Scannen Sie Kassenbons bald nach dem Einkauf."
+        },
+        {
+          "q": "Wird meine Korrektur mit der Familie geteilt?",
+          "a": "Nein. Korrekturen von Produkten auf Kassenbons werden nur auf diesem iPhone gespeichert, nicht in iCloud, und nicht mit dem Haushalt geteilt."
+        },
+        {
+          "q": "Der Scan startet nicht – was tun?",
+          "a": "Erlauben Sie den Zugriff auf die Kamera in Einstellungen → Apps → Shoppie → Kamera."
+        }
+      ]
     }
   },
   "updated": "2026-11-26"

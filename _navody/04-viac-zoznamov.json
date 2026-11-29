@@ -117,6 +117,43 @@
           "a": "Yes, except the last one – at least one list has to stay."
         }
       ]
+    },
+    "de": {
+      "slug": "mehrere-einkaufslisten",
+      "title": "Mehrere Einkaufslisten anlegen und wechseln",
+      "description": "So legen Sie in Shoppie mehrere Einkaufslisten an – für Lebensmittel, Drogerie oder das Ferienhaus – und wechseln zwischen ihnen.",
+      "keywords": [
+        "mehrere Einkaufslisten",
+        "getrennte Einkaufslisten",
+        "Einkaufsliste Drogerie"
+      ],
+      "summary": "Tippen Sie oben auf den Namen der Liste. Dort wechseln Sie zwischen Ihren Listen und legen neue an – so führen Sie mehrere Einkaufslisten, zum Beispiel für die Drogerie oder ein Wochenende weg.",
+      "steps": [
+        {
+          "title": "Auf den Listennamen tippen",
+          "text": "<p>Tippen Sie oben im Tab Liste auf den <strong>Namen der Liste</strong> (zum Beispiel <em>Lebensmittel ˅</em>). Ein Menü mit Ihren Listen öffnet sich.</p>",
+          "img": "04-1"
+        },
+        {
+          "title": "Neue Liste anlegen",
+          "text": "<p>Tippen Sie auf <strong>Neue Liste</strong>, geben Sie einen <strong>Namen</strong> ein (zum Beispiel <em>Drogerie</em>), wählen Sie ein <strong>Symbol</strong> und bestätigen Sie mit dem grünen ✓.</p>",
+          "img": "04-2"
+        },
+        {
+          "title": "Listen wechseln und verwalten",
+          "text": "<p>Tippen Sie erneut auf den Namen, um zu einer anderen Liste zu wechseln. Unter <strong>Listen verwalten</strong> können Sie Listen umbenennen, neu ordnen oder löschen.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Sieht meine Familie meine Listen?",
+          "a": "Ja, wenn Sie einen Haushalt teilen. Die Mitglieder des Haushalts sehen alle Listen und Änderungen sofort. So geht’s: <a href=\"einkaufsliste-mit-familie-teilen-iphone.html\">Einkaufsliste mit der Familie teilen</a>."
+        },
+        {
+          "q": "Kann ich alle Listen löschen?",
+          "a": "Ja, bis auf die letzte – eine Liste muss bleiben."
+        }
+      ]
     }
   },
   "updated": "2026-11-26"

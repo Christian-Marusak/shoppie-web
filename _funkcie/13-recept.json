@@ -1,0 +1,147 @@
+{
+  "id": "recept",
+  "order": 13,
+  "icon": "recipe",
+  "updated": "2026-11-29",
+  "guides": [],
+  "related": [
+    "nakupny-zoznam",
+    "odhad-nakupu",
+    "sukromie"
+  ],
+  "shots": [],
+  "langs": {
+    "sk": {
+      "slug": "recept-do-nakupneho-zoznamu",
+      "name": "Recept do zoznamu",
+      "title": "Recept do nákupného zoznamu: suroviny bez prepisovania",
+      "description": "Recept do nákupného zoznamu pridáte v Shoppie cez Zdieľať. Shoppie prečíta suroviny, vy ich skontrolujete a pridáte. Priamo v iPhone.",
+      "keywords": [
+        "recept do nákupného zoznamu",
+        "suroviny z receptu do zoznamu",
+        "nákupný zoznam z receptu",
+        "recept zo Safari do zoznamu",
+        "pridať recept do Shoppie"
+      ],
+      "summary": "Recept do nákupného zoznamu pridáte v Shoppie bez prepisovania. Na stránke s receptom ťuknite na Zdieľať → Shoppie. Shoppie prečíta suroviny a ukáže vám ich na kontrolu. Tie, ktoré máte doma, odškrtnete, ostatné pridáte na zoznam. Recept sa spracuje priamo v iPhone a neukladá sa.",
+      "body": "<p>Našli ste dobrý recept a teraz by ste mali suroviny po jednej prepisovať do zoznamu. So Shoppie to netreba. Recept do zoznamu je v Shoppie od verzie 1.2.</p><h2>Ako to funguje</h2><ol><li>Otvorte recept, napríklad v Safari alebo v inej aplikácii.</li><li>Ťuknite na <strong>Zdieľať</strong> a vyberte <strong>Shoppie</strong>.</li><li>Shoppie prečíta suroviny a ukáže ich na kontrolu. Ťuknutím surovinu upravíte. Tie, ktoré máte doma, odškrtnite – nezaškrtnuté sa nepridajú.</li><li>Ťuknite na <strong>Pridať</strong>. Suroviny sú na zozname.</li></ol><h2>Čo môžete zdieľať</h2><ul><li><strong>Stránku s receptom</strong> priamo z prehliadača.</li><li><strong>Odkaz</strong> na recept, napríklad zo správy.</li><li><strong>Text</strong> receptu, ktorý si označíte a zdieľate.</li><li><strong>Obrázok</strong> receptu, napríklad fotku z kuchárky alebo snímku obrazovky.</li></ul><p>Ak Shoppie suroviny nenájde, ukáže <strong>Nenašiel som prísady</strong>. Vtedy skúste zdieľať stránku s receptom alebo jeho text.</p><h2>Pred pridaním všetko skontrolujete</h2><p>Na zoznam sa nič nepridá bez vás. Každú surovinu môžete pred pridaním opraviť alebo vynechať. Tak na zozname nebude soľ ani olej, ktoré máte doma, a pridá sa len to, čo naozaj treba kúpiť. Pridané suroviny potom fungujú ako každá iná položka – pri <a href=\"odhad-ceny-nakupu.html\">odhade nákupu</a> aj v obchode.</p><h2>Súkromie: recept sa číta v iPhone</h2><p>Recept zdieľaný do Shoppie sa prečíta priamo v iPhone. Keď zdieľate len odkaz, Shoppie si stránku otvorí priamo zo stránky s receptom, rovnako ako prehliadač, a nám nič neposiela. Obrázok receptu sa číta v iPhone pomocou Apple Vision. Na iPhonoch s Apple Intelligence pomôže model Apple priamo v zariadení. Recepty sa neukladajú. Viac v <a href=\"../privacy.html\">zásadách ochrany súkromia</a>.</p>",
+      "faq": [
+        {
+          "q": "Ako pridám recept do nákupného zoznamu?",
+          "a": "Na stránke s receptom ťuknite na Zdieľať → Shoppie. Skontrolujte suroviny, odškrtnite tie, ktoré máte doma, a ťuknite na Pridať."
+        },
+        {
+          "q": "Funguje to aj s fotkou receptu?",
+          "a": "Áno. Shoppie vie prečítať stránku, odkaz, text aj obrázok receptu, napríklad fotku z kuchárky."
+        },
+        {
+          "q": "Ukladá Shoppie moje recepty?",
+          "a": "Nie. Recept sa spracuje priamo v iPhone a neukladá sa. Na zozname ostanú len suroviny, ktoré pridáte."
+        },
+        {
+          "q": "Čo ak Shoppie suroviny nenájde?",
+          "a": "Ukáže Nenašiel som prísady. Skúste zdieľať priamo stránku s receptom alebo označený text receptu."
+        }
+      ]
+    },
+    "cs": {
+      "slug": "recept-do-nakupniho-seznamu",
+      "name": "Recept do seznamu",
+      "title": "Recept do nákupního seznamu: suroviny bez přepisování",
+      "description": "Recept do nákupního seznamu přidáte v Shoppie přes Sdílet. Shoppie přečte suroviny, vy je zkontrolujete a přidáte. Přímo v iPhonu.",
+      "keywords": [
+        "recept do nákupního seznamu",
+        "suroviny z receptu do seznamu",
+        "nákupní seznam z receptu",
+        "recept ze Safari do seznamu",
+        "přidat recept do Shoppie"
+      ],
+      "summary": "Recept do nákupního seznamu přidáte v Shoppie bez přepisování. Na stránce s receptem klepněte na Sdílet → Shoppie. Shoppie přečte suroviny a ukáže vám je ke kontrole. Ty, které máte doma, odškrtnete, ostatní přidáte na seznam. Recept se zpracuje přímo v iPhonu a neukládá se.",
+      "body": "<p>Našli jste dobrý recept a teď byste měli suroviny po jedné přepisovat do seznamu. Se Shoppie to není potřeba. Recept do seznamu je v Shoppie od verze 1.2.</p><h2>Jak to funguje</h2><ol><li>Otevřete recept, například v Safari nebo v jiné aplikaci.</li><li>Klepněte na <strong>Sdílet</strong> a vyberte <strong>Shoppie</strong>.</li><li>Shoppie přečte suroviny a ukáže je ke kontrole. Klepnutím surovinu upravíte. Ty, které máte doma, odškrtněte – nezaškrtnuté se nepřidají.</li><li>Klepněte na <strong>Přidat</strong>. Suroviny jsou na seznamu.</li></ol><h2>Co můžete sdílet</h2><ul><li><strong>Stránku s receptem</strong> přímo z prohlížeče.</li><li><strong>Odkaz</strong> na recept, například ze zprávy.</li><li><strong>Text</strong> receptu, který si označíte a nasdílíte.</li><li><strong>Obrázek</strong> receptu, například fotku z kuchařky nebo snímek obrazovky.</li></ul><p>Pokud Shoppie suroviny nenajde, ukáže <strong>Nenašel jsem suroviny</strong>. Pak zkuste sdílet stránku s receptem nebo jeho text.</p><h2>Před přidáním vše zkontrolujete</h2><p>Na seznam se nic nepřidá bez vás. Každou surovinu můžete před přidáním opravit nebo vynechat. Na seznamu tak nebude sůl ani olej, které máte doma, a přidá se jen to, co opravdu potřebujete koupit. Přidané suroviny pak fungují jako každá jiná položka – v <a href=\"odhad-ceny-nakupu.html\">odhadu nákupu</a> i v obchodě.</p><h2>Soukromí: recept se čte v iPhonu</h2><p>Recept sdílený do Shoppie se přečte přímo v iPhonu. Když sdílíte jen odkaz, Shoppie si stránku otevře přímo ze stránky s receptem, stejně jako prohlížeč, a nám nic neposílá. Obrázek receptu se čte v iPhonu pomocí Apple Vision. Na iPhonech s Apple Intelligence pomůže model Apple přímo v zařízení. Recepty se neukládají. Víc v <a href=\"../privacy.html\">zásadách ochrany soukromí</a>.</p>",
+      "faq": [
+        {
+          "q": "Jak přidám recept do nákupního seznamu?",
+          "a": "Na stránce s receptem klepněte na Sdílet → Shoppie. Zkontrolujte suroviny, odškrtněte ty, které máte doma, a klepněte na Přidat."
+        },
+        {
+          "q": "Funguje to i s fotkou receptu?",
+          "a": "Ano. Shoppie umí přečíst stránku, odkaz, text i obrázek receptu, například fotku z kuchařky."
+        },
+        {
+          "q": "Ukládá Shoppie moje recepty?",
+          "a": "Ne. Recept se zpracuje přímo v iPhonu a neukládá se. Na seznamu zůstanou jen suroviny, které přidáte."
+        },
+        {
+          "q": "Co když Shoppie suroviny nenajde?",
+          "a": "Ukáže Nenašel jsem suroviny. Zkuste sdílet přímo stránku s receptem nebo označený text receptu."
+        }
+      ]
+    },
+    "en": {
+      "slug": "recipe-to-shopping-list",
+      "name": "Recipe to list",
+      "title": "Recipe to shopping list: add ingredients without typing",
+      "description": "Add a recipe to your shopping list with Share in Shoppie. It reads the ingredients, you check them and add them. All on your iPhone.",
+      "keywords": [
+        "recipe to shopping list",
+        "add recipe ingredients to shopping list",
+        "shopping list from recipe",
+        "recipe from Safari to list",
+        "share recipe to Shoppie"
+      ],
+      "summary": "Turning a recipe into a shopping list takes one share in Shoppie. On a recipe page, tap Share → Shoppie. Shoppie reads the ingredients and shows them for review. Untick what you already have and add the rest to your list. The recipe is processed on your iPhone and is not saved.",
+      "body": "<p>You've found a good recipe, and now you'd have to type the ingredients into your list one by one. With Shoppie you don't. Recipe to list is in Shoppie from version 1.2.</p><h2>How it works</h2><ol><li>Open a recipe, for example in Safari or another app.</li><li>Tap <strong>Share</strong> and choose <strong>Shoppie</strong>.</li><li>Shoppie reads the ingredients and shows them for review. Tap one to change it. Untick what you already have – unticked ones are left out.</li><li>Tap <strong>Add</strong>. The ingredients are on your list.</li></ol><h2>What you can share</h2><ul><li><strong>A recipe page</strong> straight from your browser.</li><li><strong>A link</strong> to a recipe, for example from a message.</li><li><strong>Text</strong> of a recipe that you select and share.</li><li><strong>An image</strong> of a recipe, such as a photo from a cookbook or a screenshot.</li></ul><p>If Shoppie can't find the ingredients, it shows <strong>No ingredients found</strong>. Then try sharing the recipe's web page or its text.</p><h2>You check everything first</h2><p>Nothing is added to your list without you. You can correct or leave out each ingredient before adding. So the salt and oil you already have stay off your list, and only what you really need to buy is added. Added ingredients then work like any other item – in the <a href=\"grocery-cost-estimate.html\">shopping estimate</a> and in the shop.</p><h2>Privacy: the recipe is read on your iPhone</h2><p>A recipe shared into Shoppie is read on your iPhone. When you share only a link, Shoppie opens the page straight from the recipe site, just like a browser, and sends nothing to us. An image of a recipe is read on your iPhone with Apple Vision. On iPhones with Apple Intelligence, Apple's on-device model helps. Recipes are not saved. More in the <a href=\"../privacy.html\">privacy policy</a>.</p>",
+      "faq": [
+        {
+          "q": "How do I add a recipe to my shopping list?",
+          "a": "On the recipe page, tap Share → Shoppie. Check the ingredients, untick what you already have and tap Add."
+        },
+        {
+          "q": "Does it work with a photo of a recipe?",
+          "a": "Yes. Shoppie can read a page, a link, text or an image of a recipe, such as a photo from a cookbook."
+        },
+        {
+          "q": "Does Shoppie save my recipes?",
+          "a": "No. The recipe is processed on your iPhone and is not saved. Only the ingredients you add stay on your list."
+        },
+        {
+          "q": "What if Shoppie doesn't find the ingredients?",
+          "a": "It shows No ingredients found. Try sharing the recipe page itself or the selected text of the recipe."
+        }
+      ]
+    },
+    "de": {
+      "slug": "rezept-zur-einkaufsliste",
+      "name": "Rezept zur Liste",
+      "title": "Rezept zur Einkaufsliste: Zutaten ohne Abtippen",
+      "description": "Ein Rezept zur Einkaufsliste hinzufügen: In Shoppie über Teilen. Shoppie liest die Zutaten, Sie prüfen und übernehmen sie. Auf dem iPhone.",
+      "keywords": [
+        "Rezept zur Einkaufsliste",
+        "Zutaten aus Rezept in Einkaufsliste",
+        "Einkaufsliste aus Rezept",
+        "Rezept aus Safari in die Einkaufsliste",
+        "Rezept mit Shoppie teilen"
+      ],
+      "summary": "Ein Rezept zur Einkaufsliste hinzufügen geht in Shoppie ohne Abtippen. Tippen Sie auf der Rezeptseite auf Teilen → Shoppie. Shoppie liest die Zutaten und zeigt sie Ihnen zur Kontrolle. Bei allem, was Sie schon zu Hause haben, entfernen Sie den Haken, den Rest übernehmen Sie in die Liste. Das Rezept wird auf dem iPhone verarbeitet und nicht gespeichert.",
+      "body": "<p>Sie haben ein gutes Rezept gefunden und müssten die Zutaten jetzt einzeln in die Liste tippen. Mit Shoppie ist das nicht nötig. Die Funktion gibt es in Shoppie ab Version 1.2.</p><h2>So funktioniert es</h2><ol><li>Öffnen Sie ein Rezept, zum Beispiel in Safari oder einer anderen App.</li><li>Tippen Sie auf <strong>Teilen</strong> und wählen Sie <strong>Shoppie</strong>.</li><li>Shoppie liest die Zutaten und zeigt sie zur Kontrolle. Tippen Sie auf eine Zutat, um sie zu ändern. Bei Zutaten, die Sie schon haben, entfernen Sie den Haken – Zutaten ohne Haken werden ausgelassen.</li><li>Tippen Sie auf <strong>Hinzufügen</strong>. Die Zutaten stehen auf der Liste.</li></ol><h2>Was Sie teilen können</h2><ul><li><strong>Eine Rezeptseite</strong> direkt aus dem Browser.</li><li><strong>Einen Link</strong> zu einem Rezept, zum Beispiel aus einer Nachricht.</li><li><strong>Den Text</strong> eines Rezepts, den Sie markieren und teilen.</li><li><strong>Ein Bild</strong> eines Rezepts, etwa ein Foto aus dem Kochbuch oder ein Bildschirmfoto.</li></ul><p>Findet Shoppie keine Zutaten, erscheint <strong>Keine Zutaten gefunden</strong>. Versuchen Sie dann, die Webseite des Rezepts oder seinen Text zu teilen.</p><h2>Vorher prüfen Sie alles</h2><p>Ohne Sie kommt nichts auf die Liste. Jede Zutat können Sie vor dem Hinzufügen ändern oder weglassen. So landen Salz und Öl, die Sie schon haben, nicht auf der Liste, sondern nur das, was Sie wirklich kaufen müssen. Die übernommenen Zutaten sind danach ganz normale Artikel – auch für die <a href=\"einkaufskosten-schaetzen.html\">Einkaufsschätzung</a> und im Geschäft.</p><h2>Datenschutz: Das Rezept wird auf dem iPhone gelesen</h2><p>Ein mit Shoppie geteiltes Rezept wird direkt auf dem iPhone gelesen. Teilen Sie nur einen Link, öffnet Shoppie die Seite direkt von der Rezeptseite, genau wie ein Browser, und sendet uns nichts. Ein Bild des Rezepts wird auf dem iPhone mit Apple Vision gelesen. Auf iPhones mit Apple Intelligence hilft das Apple-Modell direkt auf dem Gerät. Rezepte werden nicht gespeichert. Mehr in der <a href=\"../privacy.html\">Datenschutzerklärung</a>.</p>",
+      "faq": [
+        {
+          "q": "Wie füge ich ein Rezept zur Einkaufsliste hinzu?",
+          "a": "Tippen Sie auf der Rezeptseite auf Teilen → Shoppie. Prüfen Sie die Zutaten, entfernen Sie den Haken bei allem, was Sie schon haben, und tippen Sie auf Hinzufügen."
+        },
+        {
+          "q": "Funktioniert das auch mit einem Foto des Rezepts?",
+          "a": "Ja. Shoppie liest eine Rezeptseite, einen Link, Text oder ein Bild des Rezepts, etwa ein Foto aus dem Kochbuch."
+        },
+        {
+          "q": "Speichert Shoppie meine Rezepte?",
+          "a": "Nein. Das Rezept wird auf dem iPhone verarbeitet und nicht gespeichert. Auf der Liste bleiben nur die Zutaten, die Sie übernehmen."
+        },
+        {
+          "q": "Was tun, wenn Shoppie keine Zutaten findet?",
+          "a": "Dann erscheint „Keine Zutaten gefunden“. Teilen Sie am besten direkt die Rezeptseite oder den markierten Text des Rezepts."
+        }
+      ]
+    }
+  }
+}

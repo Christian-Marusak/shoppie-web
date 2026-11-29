@@ -121,6 +121,44 @@
           "a": "No. Warranties and their photos are private and never shared with your household. The photo stays only on your iPhone and in your private iCloud."
         }
       ]
+    },
+    "de": {
+      "slug": "garantie-und-kassenbon-speichern",
+      "title": "Garantie-App: Garantie mit Foto vom Kassenbon speichern",
+      "description": "Shoppie als Garantie-App: So speichern Sie Garantie und Foto vom Kassenbon an einem Ort – mit Erinnerung, bevor die Garantie endet.",
+      "keywords": [
+        "Garantie-App",
+        "Kassenbon für Garantie aufbewahren",
+        "Erinnerung Garantieende"
+      ],
+      "summary": "So nutzen Sie Shoppie als Garantie-App: Schalten Sie zuerst den Tab Garantien ein (Einstellungen → Garantien). Tippen Sie dann auf +, tragen Sie Produkt, Geschäft, Kaufdatum und Garantiedauer ein und fügen Sie ein Foto vom Kassenbon hinzu. Shoppie erinnert Sie einen Monat vor Ende der Garantie. Garantien sind privat und werden nie geteilt.",
+      "steps": [
+        {
+          "title": "Tab Garantien einschalten",
+          "text": "<p>Der Tab ist standardmäßig ausgeblendet. Schalten Sie in <strong>Einstellungen → Garantien</strong> den Schalter <strong>Garantien</strong> ein – unten erscheint der Tab <strong>Garantien</strong>.</p>",
+          "img": "15-1"
+        },
+        {
+          "title": "Garantie hinzufügen",
+          "text": "<p>Tippen Sie im Tab Garantien auf <strong>+</strong>. Tragen Sie unter <strong>Neue Garantie</strong> das Produkt, das <strong>Geschäft</strong>, das Datum bei <strong>Gekauft</strong> und die Dauer bei <strong>Garantie</strong> ein (in der EU gilt für Waren eine Gewährleistung von mindestens 24 Monaten). Unter <strong>Notiz</strong> notieren Sie zum Beispiel eine Seriennummer.</p>",
+          "img": "15-2"
+        },
+        {
+          "title": "Kassenbon anhängen und speichern",
+          "text": "<p>Wählen Sie unter <strong>Kassenbon</strong> die Option <strong>Foto aufnehmen</strong> oder <strong>Aus Fotos auswählen</strong> und speichern Sie mit dem grünen ✓. Tippen Sie später auf das Foto, um es im Vollbild zu sehen.</p>",
+          "img": "15-3"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Wann bekomme ich eine Erinnerung?",
+          "a": "Etwa einen Monat (30 Tage) vor Ende der Garantie, zur selben Uhrzeit wie die Erinnerungen vor Ablauf (Einstellungen → Vorrat → Uhrzeit, Standard 9:00 Uhr). Dafür müssen Mitteilungen für Shoppie erlaubt sein."
+        },
+        {
+          "q": "Sieht meine Familie meine Garantien?",
+          "a": "Nein. Garantien und ihre Fotos sind privat und werden nie mit Ihrem Haushalt geteilt. Das Foto bleibt nur auf Ihrem iPhone und in Ihrer privaten iCloud. Mehr dazu: <a href=\"../funkcie/garantien-verwalten.html\">Garantien verwalten</a>."
+        }
+      ]
     }
   },
   "updated": "2026-11-26"

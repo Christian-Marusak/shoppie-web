@@ -1,0 +1,163 @@
+{
+  "id": "zamknuta-obrazovka-widget",
+  "order": 14,
+  "icon": "lock",
+  "updated": "2026-11-29",
+  "guides": [],
+  "related": [
+    "rezim-v-obchode",
+    "nakupny-zoznam",
+    "spolocna-domacnost"
+  ],
+  "shots": [],
+  "langs": {
+    "sk": {
+      "slug": "nakupny-zoznam-na-zamknutej-obrazovke-widget",
+      "name": "Zamknutá obrazovka a widget",
+      "title": "Nákupný zoznam na zamknutej obrazovke a widget na plochu",
+      "description": "Nákupný zoznam na zamknutej obrazovke a v Dynamic Island počas nákupu, plus widget na plochu. Položky odškrtnete bez odomknutia iPhonu.",
+      "keywords": [
+        "nákupný zoznam na zamknutej obrazovke",
+        "widget nákupný zoznam",
+        "nákupný zoznam v Dynamic Island",
+        "nákupný zoznam na ploche iPhonu",
+        "odškrtnúť bez odomknutia"
+      ],
+      "summary": "Nákupný zoznam na zamknutej obrazovke máte v Shoppie počas režimu v obchode. Ďalšie 3 položky vidíte na zamknutej obrazovke aj v Dynamic Island a odškrtnete ich bez odomknutia. Na plochu si navyše pridáte widget Nákupný zoznam, malý alebo veľký, a položky odškrtávate priamo z neho.",
+      "body": "<p>Odomykať iPhone pri každej položke zdržuje, najmä keď máte plné ruky. Shoppie preto ukáže zoznam aj tam, kam sa pozriete najskôr: na zamknutú obrazovku, do Dynamic Island a na plochu. Obe funkcie sú v Shoppie od verzie 1.2.</p><h2>Nákup na zamknutej obrazovke a v Dynamic Island</h2><p>Keď beží <a href=\"rezim-v-obchode.html\">režim v obchode</a>, Shoppie ukáže na zamknutej obrazovke a v Dynamic Island <strong>ďalšie 3 položky</strong>, ktoré treba kúpiť, a koľko ich ešte ostáva. Ťuknutím položku odškrtnete bez odomknutia iPhonu.</p><ol><li>V obchode spustite režim v obchode tlačidlom <strong>Spustiť režim v obchode</strong> nad zoznamom.</li><li>Zamknite iPhone. Ďalšie položky sú na zamknutej obrazovke.</li><li>Kúpenú položku odškrtnite priamo tam. Na jej miesto príde ďalšia.</li></ol><p>Položky zmiznú po dokončení nákupu, po ukončení režimu v obchode (×) alebo po 3 hodinách bez aktivity.</p><h2>Ako to zapnúť alebo vypnúť</h2><ul><li>V Shoppie: <strong>Nastavenia → Zoznam a nákup → Na zamknutej obrazovke</strong>.</li><li>Vypnutím režimu v obchode – zamknutá obrazovka funguje len počas neho.</li><li>V Nastaveniach iPhonu: <strong>Apky → Shoppie → Živé aktivity</strong>.</li></ul><h2>Widget na plochu</h2><p>Widget <strong>Nákupný zoznam</strong> ukáže, čo ešte treba kúpiť, aj bez otvorenia aplikácie. Je malý alebo veľký. Ťuknutím na krúžok položku odškrtnete priamo z plochy.</p><ol><li>Na ploche iPhonu podržte prst na prázdnom mieste.</li><li>Ťuknite na <strong>Upraviť → Pridať widget</strong>.</li><li>Vyberte <strong>Shoppie</strong>, zvoľte veľkosť a widget pridajte.</li></ol><h2>Spolu s domácnosťou</h2><p>Zoznam sa cez iCloud synchronizuje s celou domácnosťou. Keď v obchode odškrtnete položku, ostatní to uvidia vo svojom Shoppie, a keď niekto doma niečo pridá, objaví sa to aj vo vašom zozname. Viac o zdieľaní nájdete na stránke <a href=\"zdielany-nakupny-zoznam.html\">Zdieľaný nákupný zoznam</a>.</p><h2>Súkromie</h2><p>Počas nákupu sú položky zoznamu viditeľné na zamknutej obrazovke a na ploche, ak si pridáte widget. Myslite na to, keď iPhone necháte ležať na stole. Údaje sa nikam neposielajú – zobrazuje ich priamo váš iPhone.</p>",
+      "faq": [
+        {
+          "q": "Kedy sa zoznam ukáže na zamknutej obrazovke?",
+          "a": "Len počas režimu v obchode. Uvidíte ďalšie 3 položky a odškrtnete ich bez odomknutia."
+        },
+        {
+          "q": "Ako vypnem nákup na zamknutej obrazovke?",
+          "a": "V Nastavenia → Zoznam a nákup → Na zamknutej obrazovke, vypnutím režimu v obchode alebo v Nastaveniach iPhonu → Apky → Shoppie → Živé aktivity."
+        },
+        {
+          "q": "Kedy položky zo zamknutej obrazovky zmiznú?",
+          "a": "Po dokončení nákupu, po ukončení režimu v obchode (×) alebo po 3 hodinách bez aktivity."
+        },
+        {
+          "q": "Ako pridám widget Shoppie na plochu?",
+          "a": "Podržte prst na prázdnom mieste plochy, ťuknite na Upraviť → Pridať widget a vyberte Shoppie. Widget je malý alebo veľký."
+        },
+        {
+          "q": "Dajú sa položky odškrtnúť priamo vo widgete?",
+          "a": "Áno. Ťuknite na krúžok pri položke a odškrtnete ju bez otvárania aplikácie."
+        }
+      ]
+    },
+    "cs": {
+      "slug": "nakupni-seznam-na-zamcene-obrazovce-widget",
+      "name": "Zamčená obrazovka a widget",
+      "title": "Nákupní seznam na zamčené obrazovce a widget na plochu",
+      "description": "Nákupní seznam na zamčené obrazovce a v Dynamic Island během nákupu, k tomu widget na plochu. Položky odškrtnete bez odemknutí iPhonu.",
+      "keywords": [
+        "nákupní seznam na zamčené obrazovce",
+        "widget nákupní seznam",
+        "nákupní seznam v Dynamic Island",
+        "nákupní seznam na ploše iPhonu",
+        "odškrtnout bez odemknutí"
+      ],
+      "summary": "Nákupní seznam na zamčené obrazovce máte v Shoppie během režimu v obchodě. Další 3 položky vidíte na zamčené obrazovce i v Dynamic Island a odškrtnete je bez odemknutí. Na plochu si navíc přidáte widget Nákupní seznam, malý nebo velký, a položky odškrtáváte přímo z něj.",
+      "body": "<p>Odemykat iPhone u každé položky zdržuje, hlavně když máte plné ruce. Shoppie proto ukáže seznam i tam, kam se podíváte nejdřív: na zamčenou obrazovku, do Dynamic Island a na plochu. Obě funkce jsou v Shoppie od verze 1.2.</p><h2>Nákup na zamčené obrazovce a v Dynamic Island</h2><p>Když běží <a href=\"rezim-v-obchode.html\">režim v obchodě</a>, Shoppie ukáže na zamčené obrazovce a v Dynamic Island <strong>další 3 položky</strong>, které je potřeba koupit, a kolik jich ještě zbývá. Klepnutím položku odškrtnete bez odemknutí iPhonu.</p><ol><li>V obchodě spusťte režim v obchodě tlačítkem <strong>Spustit režim v obchodě</strong> nad seznamem.</li><li>Zamkněte iPhone. Další položky jsou na zamčené obrazovce.</li><li>Koupenou položku odškrtněte přímo tam. Na její místo přijde další.</li></ol><p>Položky zmizí po dokončení nákupu, po ukončení režimu v obchodě (×) nebo po 3 hodinách bez aktivity.</p><h2>Jak to zapnout nebo vypnout</h2><ul><li>V Shoppie: <strong>Nastavení → Seznam a nákup → Na zamčené obrazovce</strong>.</li><li>Vypnutím režimu v obchodě – zamčená obrazovka funguje jen během něj.</li><li>V Nastavení iPhonu: <strong>Aplikace → Shoppie → Živé aktivity</strong>.</li></ul><h2>Widget na plochu</h2><p>Widget <strong>Nákupní seznam</strong> ukáže, co ještě koupit, i bez otevření aplikace. Je malý nebo velký. Klepnutím na kroužek položku odškrtnete přímo z plochy.</p><ol><li>Na ploše iPhonu podržte prst na prázdném místě.</li><li>Klepněte na <strong>Upravit → Přidat widget</strong>.</li><li>Vyberte <strong>Shoppie</strong>, zvolte velikost a widget přidejte.</li></ol><h2>Spolu s domácností</h2><p>Seznam se přes iCloud synchronizuje s celou domácností. Když v obchodě odškrtnete položku, ostatní to uvidí ve svém Shoppie, a když někdo doma něco přidá, objeví se to i ve vašem seznamu. Víc o sdílení najdete na stránce <a href=\"sdileny-nakupni-seznam.html\">Sdílený nákupní seznam</a>.</p><h2>Soukromí</h2><p>Během nákupu jsou položky seznamu viditelné na zamčené obrazovce a na ploše, pokud si přidáte widget. Myslete na to, když iPhone necháte ležet na stole. Data se nikam neposílají – zobrazuje je přímo váš iPhone.</p>",
+      "faq": [
+        {
+          "q": "Kdy se seznam ukáže na zamčené obrazovce?",
+          "a": "Jen během režimu v obchodě. Uvidíte další 3 položky a odškrtnete je bez odemknutí."
+        },
+        {
+          "q": "Jak vypnu nákup na zamčené obrazovce?",
+          "a": "V Nastavení → Seznam a nákup → Na zamčené obrazovce, vypnutím režimu v obchodě nebo v Nastavení iPhonu → Aplikace → Shoppie → Živé aktivity."
+        },
+        {
+          "q": "Kdy položky ze zamčené obrazovky zmizí?",
+          "a": "Po dokončení nákupu, po ukončení režimu v obchodě (×) nebo po 3 hodinách bez aktivity."
+        },
+        {
+          "q": "Jak přidám widget Shoppie na plochu?",
+          "a": "Podržte prst na prázdném místě plochy, klepněte na Upravit → Přidat widget a vyberte Shoppie. Widget je malý nebo velký."
+        },
+        {
+          "q": "Dají se položky odškrtnout přímo ve widgetu?",
+          "a": "Ano. Klepněte na kroužek u položky a odškrtnete ji bez otevírání aplikace."
+        }
+      ]
+    },
+    "en": {
+      "slug": "shopping-list-lock-screen-widget",
+      "name": "Lock Screen and widget",
+      "title": "Shopping list on the Lock Screen and as a widget",
+      "description": "Your shopping list on the Lock Screen and in the Dynamic Island while you shop, plus a Home Screen widget. Tick items off without unlocking.",
+      "keywords": [
+        "shopping list on the lock screen",
+        "shopping list widget",
+        "shopping list Dynamic Island",
+        "shopping list on iPhone Home Screen",
+        "tick off without unlocking"
+      ],
+      "summary": "Shoppie puts your shopping list on the Lock Screen during Store mode. You see the next 3 items on the Lock Screen and in the Dynamic Island and tick them off without unlocking. You can also add the Shopping List widget to your Home Screen, small or large, and tick items off right from it.",
+      "body": "<p>Unlocking your iPhone for every item slows you down, especially with your hands full. So Shoppie shows your list where you look first: on the Lock Screen, in the Dynamic Island and on the Home Screen. Both features are in Shoppie from version 1.2.</p><h2>Shopping from the Lock Screen and the Dynamic Island</h2><p>While <a href=\"store-mode.html\">Store mode</a> is on, Shoppie shows the <strong>next 3 items</strong> to buy on the Lock Screen and in the Dynamic Island, along with how many are left. Tap an item to tick it off without unlocking your iPhone.</p><ol><li>In the shop, start Store mode with the <strong>Start Store Mode</strong> button above your list.</li><li>Lock your iPhone. The next items are on the Lock Screen.</li><li>Tick off what you've bought right there. The next item takes its place.</li></ol><p>The items disappear when you finish shopping, end Store mode (×) or after 3 hours without activity.</p><h2>How to turn it on or off</h2><ul><li>In Shoppie: <strong>Settings → List &amp; Shopping → On the Lock Screen</strong>.</li><li>By turning off Store mode – the Lock Screen only works during it.</li><li>In iPhone Settings: <strong>Apps → Shoppie → Live Activities</strong>.</li></ul><h2>Home Screen widget</h2><p>The <strong>Shopping List</strong> widget shows what's left to buy without opening the app. It comes in small and large. Tap a circle to tick an item off right from the Home Screen.</p><ol><li>Touch and hold an empty spot on your iPhone's Home Screen.</li><li>Tap <strong>Edit → Add Widget</strong>.</li><li>Choose <strong>Shoppie</strong>, pick a size and add the widget.</li></ol><h2>Together with your household</h2><p>Your list syncs with your whole household via iCloud. When you tick off an item in the shop, the others see it in their Shoppie, and when someone at home adds something, it appears on your list too. More about sharing on the <a href=\"shared-shopping-list.html\">Shared shopping list</a> page.</p><h2>Privacy</h2><p>While you shop, your list items are visible on the Lock Screen, and on the Home Screen if you add the widget. Keep that in mind when you leave your iPhone on a table. Nothing is sent anywhere – your iPhone shows the items itself.</p>",
+      "faq": [
+        {
+          "q": "When does my list show on the Lock Screen?",
+          "a": "Only during Store mode. You see the next 3 items and can tick them off without unlocking."
+        },
+        {
+          "q": "How do I turn off shopping from the Lock Screen?",
+          "a": "Use Settings → List & Shopping → On the Lock Screen, turn off Store mode, or go to iPhone Settings → Apps → Shoppie → Live Activities."
+        },
+        {
+          "q": "When do the items leave the Lock Screen?",
+          "a": "When you finish shopping, end Store mode (×) or after 3 hours without activity."
+        },
+        {
+          "q": "How do I add the Shoppie widget?",
+          "a": "Touch and hold an empty spot on the Home Screen, tap Edit → Add Widget and choose Shoppie. The widget comes in small and large."
+        },
+        {
+          "q": "Can I tick items off in the widget?",
+          "a": "Yes. Tap the circle next to an item to tick it off without opening the app."
+        }
+      ]
+    },
+    "de": {
+      "slug": "einkaufsliste-sperrbildschirm-widget",
+      "name": "Sperrbildschirm und Widget",
+      "title": "Einkaufsliste auf dem Sperrbildschirm und als Widget",
+      "description": "Die Einkaufsliste auf dem Sperrbildschirm und in der Dynamic Island beim Einkaufen, dazu ein Widget. Artikel abhaken, ohne zu entsperren.",
+      "keywords": [
+        "Einkaufsliste auf dem Sperrbildschirm",
+        "Einkaufsliste Widget",
+        "Einkaufsliste Dynamic Island",
+        "Einkaufsliste auf dem Home-Bildschirm",
+        "abhaken ohne entsperren"
+      ],
+      "summary": "Die Einkaufsliste auf dem Sperrbildschirm zeigt Shoppie während des Einkaufsmodus. Die nächsten 3 Artikel sehen Sie auf dem Sperrbildschirm und in der Dynamic Island und haken sie ab, ohne das iPhone zu entsperren. Außerdem können Sie das Widget „Einkaufsliste“ zum Home-Bildschirm hinzufügen, klein oder groß, und Artikel direkt dort abhaken.",
+      "body": "<p>Das iPhone für jeden Artikel zu entsperren, hält auf, besonders mit vollen Händen. Shoppie zeigt die Liste deshalb dort, wo Sie zuerst hinschauen: auf dem Sperrbildschirm, in der Dynamic Island und auf dem Home-Bildschirm. Beide Funktionen gibt es in Shoppie ab Version 1.2.</p><h2>Einkaufen vom Sperrbildschirm und in der Dynamic Island</h2><p>Solange der <a href=\"einkaufsmodus.html\">Einkaufsmodus</a> läuft, zeigt Shoppie auf dem Sperrbildschirm und in der Dynamic Island die <strong>nächsten 3 Artikel</strong> und wie viele noch fehlen. Mit einem Tippen haken Sie einen Artikel ab, ohne das iPhone zu entsperren.</p><ol><li>Starten Sie im Geschäft den Einkaufsmodus mit der Taste <strong>Einkaufsmodus starten</strong> über der Liste.</li><li>Sperren Sie das iPhone. Die nächsten Artikel stehen auf dem Sperrbildschirm.</li><li>Haken Sie Gekauftes direkt dort ab. Der nächste Artikel rückt nach.</li></ol><p>Die Artikel verschwinden, wenn Sie den Einkauf abschließen, den Einkaufsmodus beenden (×) oder nach 3 Stunden ohne Aktivität.</p><h2>So schalten Sie es ein oder aus</h2><ul><li>In Shoppie: <strong>Einstellungen → Liste &amp; Einkauf → Auf dem Sperrbildschirm</strong>.</li><li>Indem Sie den Einkaufsmodus ausschalten – der Sperrbildschirm funktioniert nur währenddessen.</li><li>In den iPhone-Einstellungen: <strong>Apps → Shoppie → Live-Aktivitäten</strong>.</li></ul><h2>Widget für den Home-Bildschirm</h2><p>Das Widget <strong>Einkaufsliste</strong> zeigt, was noch fehlt, ohne dass Sie die App öffnen. Es gibt es klein und groß. Mit einem Tippen auf den Kreis haken Sie einen Artikel direkt auf dem Home-Bildschirm ab.</p><ol><li>Legen Sie auf dem Home-Bildschirm den Finger auf eine freie Stelle und halten Sie ihn.</li><li>Tippen Sie auf <strong>Bearbeiten → Widget hinzufügen</strong>.</li><li>Wählen Sie <strong>Shoppie</strong>, dann die Größe, und fügen Sie das Widget hinzu.</li></ol><h2>Gemeinsam mit dem Haushalt</h2><p>Die Liste wird über iCloud mit Ihrem ganzen Haushalt synchronisiert. Haken Sie im Geschäft einen Artikel ab, sehen die anderen das in ihrem Shoppie, und fügt jemand zu Hause etwas hinzu, erscheint es auch auf Ihrer Liste. Mehr zum Teilen finden Sie unter <a href=\"geteilte-einkaufsliste.html\">Geteilte Einkaufsliste</a>.</p><h2>Datenschutz</h2><p>Beim Einkaufen sind die Artikel Ihrer Liste auf dem Sperrbildschirm zu sehen und auf dem Home-Bildschirm, wenn Sie das Widget hinzufügen. Denken Sie daran, wenn Ihr iPhone offen auf dem Tisch liegt. Es wird nichts gesendet – Ihr iPhone zeigt die Artikel selbst an.</p>",
+      "faq": [
+        {
+          "q": "Wann erscheint die Liste auf dem Sperrbildschirm?",
+          "a": "Nur während des Einkaufsmodus. Sie sehen die nächsten 3 Artikel und haken sie ab, ohne zu entsperren."
+        },
+        {
+          "q": "Wie schalte ich das Einkaufen vom Sperrbildschirm aus?",
+          "a": "Unter Einstellungen → Liste & Einkauf → Auf dem Sperrbildschirm, indem Sie den Einkaufsmodus ausschalten, oder in den iPhone-Einstellungen → Apps → Shoppie → Live-Aktivitäten."
+        },
+        {
+          "q": "Wann verschwinden die Artikel vom Sperrbildschirm?",
+          "a": "Wenn Sie den Einkauf abschließen, den Einkaufsmodus beenden (×) oder nach 3 Stunden ohne Aktivität."
+        },
+        {
+          "q": "Wie füge ich das Shoppie-Widget hinzu?",
+          "a": "Halten Sie den Finger auf eine freie Stelle des Home-Bildschirms, tippen Sie auf Bearbeiten → Widget hinzufügen und wählen Sie Shoppie. Das Widget gibt es klein und groß."
+        },
+        {
+          "q": "Kann ich Artikel direkt im Widget abhaken?",
+          "a": "Ja. Tippen Sie auf den Kreis neben einem Artikel, dann ist er abgehakt, ohne dass Sie die App öffnen."
+        }
+      ]
+    }
+  }
+}

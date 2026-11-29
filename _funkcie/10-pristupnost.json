@@ -127,6 +127,47 @@
           "a": "Yes. In iPhone Settings → Apps → Shoppie → Preferred Language, choose English, Slovak or Czech."
         }
       ]
+    },
+    "de": {
+      "slug": "barrierefreie-einkaufsliste",
+      "name": "Barrierefreiheit und Sprachen",
+      "title": "Barrierefreie Einkaufsliste: VoiceOver und große Schrift",
+      "description": "Eine barrierefreie Einkaufsliste fürs iPhone: Shoppie unterstützt VoiceOver, große Schrift, Dunkelmodus, Querformat und iPhone Duo – auch auf Deutsch.",
+      "keywords": [
+        "barrierefreie Einkaufsliste",
+        "Einkaufsliste VoiceOver",
+        "Einkaufsliste große Schrift",
+        "Einkaufsliste Dunkelmodus",
+        "Einkaufsliste App auf Deutsch"
+      ],
+      "summary": "Shoppie ist eine barrierefreie Einkaufsliste fürs iPhone: Es unterstützt VoiceOver, große Schrift und den Dunkelmodus und funktioniert im Querformat und auf dem iPhone Duo. Alles richtet sich nach Ihren iPhone-Einstellungen, in der App müssen Sie nichts einschalten. Shoppie gibt es auf Deutsch, Englisch, Slowakisch und Tschechisch.",
+      "shots_alt": [
+        "Die Einkaufsliste in Shoppie mit großer Schrift: Milch, Brot und Eier mit Mengen",
+        "Shoppie im Dunkelmodus mit der Liste Lebensmittel, Vorschlägen und der Taste Abschließen"
+      ],
+      "body": "<p>Eine Einkaufsliste nutzt die ganze Familie, von den Kindern bis zu den Großeltern. Darum haben wir Shoppie so gebaut, dass es sich mit großer Schrift, mit einem Bildschirmleser und spätabends im Dunkeln angenehm bedienen lässt. In den Einstellungen der App müssen Sie nichts suchen: Shoppie passt sich einfach an Ihr iPhone an.</p><h2>Was Shoppie unterstützt</h2><ul><li><strong>VoiceOver</strong> – Artikel, Tasten und Vorschläge sind beschriftet, Ihre Liste kann also vorgelesen werden.</li><li><strong>Große Schrift</strong> – Shoppie folgt der Textgröße Ihres iPhone.</li><li><strong>Dunkelmodus</strong> – schont die Augen, wenn Sie die Liste abends schreiben.</li><li><strong>Querformat</strong> – die Liste bleibt auch quer gehalten übersichtlich.</li><li><strong>iPhone Duo</strong> – aufgeklappt nutzt Shoppie das ganze große Innendisplay.</li></ul><h2>So funktioniert es</h2><ol><li>Größere Schrift stellen Sie unter <strong>iPhone-Einstellungen → Anzeige &amp; Helligkeit → Textgröße</strong> ein.</li><li>Den Dunkelmodus schalten Sie unter <strong>iPhone-Einstellungen → Anzeige &amp; Helligkeit</strong> mit <strong>Dunkel</strong> ein.</li><li>Den Bildschirmleser schalten Sie unter <strong>iPhone-Einstellungen → Bedienungshilfen → VoiceOver</strong> ein.</li><li>Öffnen Sie Shoppie – die Änderungen gelten von selbst.</li></ol><p>Eine Anleitung Schritt für Schritt mit Bildschirmfotos finden Sie unter <a href=\"../navody/barrierefreiheit-voiceover-grosse-schrift.html\">Shoppie für alle: VoiceOver, große Schrift und Dunkelmodus</a>. Mehr zur Barrierefreiheit lesen Sie auf der Seite <a href=\"../accessibility.html\">Barrierefreiheit</a>.</p><h2>Große Schrift ohne Gedränge</h2><p>Bei sehr großer Schrift wird die Taste <strong>Abschließen</strong> zu einem ✓-Symbol, damit mehr Platz für Ihre Artikel bleibt. Sie macht genau dasselbe, und wenn Sie sie gedrückt halten, erscheint die Beschriftung. Namen, Kategorien und Mengen bleiben gut lesbar.</p><h2>Deutsch, Englisch, Slowakisch und Tschechisch</h2><p>Seit Version 1.2 gibt es Shoppie auch auf Deutsch, für Deutschland und Österreich, neben Englisch, Slowakisch und Tschechisch. Shoppie folgt der Sprache Ihres iPhone. Für eine andere Sprache nur in Shoppie tippen Sie in der App auf <strong>Einstellungen → Sprache</strong> – das öffnet Shoppie in den iPhone-Einstellungen. Dort wählen Sie bei <strong>Sprache</strong> <strong>Deutsch</strong>, <strong>English</strong>, <strong>Slovenčina</strong> oder <strong>Čeština</strong>. Fehlt die Zeile Sprache, fügen Sie unter <strong>Allgemein → Sprache &amp; Region</strong> eine weitere Sprache hinzu. Siehe <a href=\"../navody/sprache-der-app-aendern.html\">Sprache der App ändern</a>.</p><h2>Tipps für mehr Komfort im Alltag</h2><ul><li>Die Textgröße in den iPhone-Einstellungen gilt für alle Apps, Sie stellen sie also nur einmal ein.</li><li>Ihr iPhone kann abends automatisch in den Dunkelmodus wechseln – Shoppie wechselt mit.</li><li>Auf dem aufgeklappten iPhone Duo verteilt sich Ihre Liste auf das ganze Innendisplay.</li></ul><h2>Bequem für den ganzen Haushalt</h2><p>Weil sich alles nach den Einstellungen des jeweiligen iPhone richtet, kann jedes Mitglied eines <a href=\"geteilte-einkaufsliste.html\">gemeinsamen Haushalts</a> Shoppie nach seinen Wünschen einstellen. Die Oma hat große Schrift, die Kinder den Dunkelmodus, ein Elternteil Shoppie auf Slowakisch – und alle sehen trotzdem dieselbe Liste.</p>",
+      "faq": [
+        {
+          "q": "Funktioniert Shoppie mit VoiceOver?",
+          "a": "Ja. Artikel, Tasten und Vorschläge sind beschriftet, so können Sie Ihre Liste mit VoiceOver schreiben und abhaken."
+        },
+        {
+          "q": "Funktioniert Shoppie im Querformat?",
+          "a": "Ja, Shoppie funktioniert im Querformat und unterstützt das iPhone Duo, wo es das ganze Innendisplay nutzt."
+        },
+        {
+          "q": "Wo schalte ich den Dunkelmodus in Shoppie ein?",
+          "a": "Gar nicht – Shoppie folgt der Einstellung Ihres iPhone unter Einstellungen → Anzeige & Helligkeit → Dunkel."
+        },
+        {
+          "q": "Gibt es Shoppie auf Deutsch?",
+          "a": "Ja, seit Version 1.2. Shoppie gibt es auf Deutsch, Englisch, Slowakisch und Tschechisch und folgt der Sprache Ihres iPhone."
+        },
+        {
+          "q": "Kann Shoppie eine andere Sprache haben als mein iPhone?",
+          "a": "Ja. Tippen Sie in Shoppie auf Einstellungen → Sprache, oder öffnen Sie iPhone-Einstellungen → Apps → Shoppie → Sprache, und wählen Sie Deutsch, Englisch, Slowakisch oder Tschechisch."
+        }
+      ]
     }
   }
 }

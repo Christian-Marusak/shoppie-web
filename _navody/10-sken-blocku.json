@@ -121,6 +121,48 @@
           "a": "Receipts use abbreviations. On iPhones without Apple Intelligence some may stay as printed, so check them before saving."
         }
       ]
+    },
+    "de": {
+      "slug": "kassenbon-scannen-iphone",
+      "title": "Kassenbon scannen mit dem iPhone – so geht’s",
+      "description": "Kassenbon scannen mit Shoppie: Produkte, Preise und Rabatte werden direkt auf Ihrem iPhone erkannt, auch ohne Internet.",
+      "keywords": [
+        "Kassenbon scannen",
+        "Kassenbon scannen iPhone",
+        "Kassenbon Scanner App"
+      ],
+      "summary": "Kassenbon scannen geht so: Tippen Sie auf das Scan-Symbol und fotografieren Sie den Bon oder wählen Sie ihn aus Ihren Fotos. Shoppie erkennt Produkte und Preise samt Rabatten. Der Text wird auf Ihrem iPhone gelesen, es funktioniert also offline und nichts wird irgendwohin gesendet.",
+      "steps": [
+        {
+          "title": "Auf Kassenbon scannen tippen",
+          "text": "<p>Tippen Sie im Tab Liste oben rechts auf das Symbol <strong>Kassenbon scannen</strong> (neben ⋯).</p>",
+          "img": "10-1"
+        },
+        {
+          "title": "Kassenbon fotografieren",
+          "text": "<p>Wählen Sie <strong>Foto aufnehmen</strong> oder <strong>Aus Fotos auswählen</strong>. Legen Sie den Kassenbon glatt hin und fotografieren Sie ihn vollständig.</p>",
+          "img": "10-2"
+        },
+        {
+          "title": "Prüfen und speichern",
+          "text": "<p>Shoppie zeigt Geschäft, Datum, Summe und die Artikel mit Preisen. Ist sich Shoppie bei einer Zeile nicht sicher, steht darunter <strong>Vielleicht etwas anderes?</strong> – tippen Sie darauf und wählen Sie das richtige Produkt. Prüfen Sie die Namen und tippen Sie auf das grüne <strong>✓</strong> (Speichern). Der Einkauf kommt in den Verlauf, die Lebensmittel in den Vorrat. Schalten Sie <strong>Gekaufte Artikel von der Liste entfernen</strong> ein, um Ihre Liste gleichzeitig zu leeren.</p>",
+          "img": "10-3"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Funktioniert das Scannen offline?",
+          "a": "Ja. Der Kassenbon wird auf Ihrem iPhone gelesen, nichts wird hochgeladen. Auf iPhones mit Apple Intelligence hilft zusätzlich das Modell von Apple auf dem Gerät bei den Produktnamen."
+        },
+        {
+          "q": "Warum sind manche Namen abgekürzt?",
+          "a": "Kassenbons verwenden Abkürzungen. Auf iPhones ohne Apple Intelligence bleiben manche so, wie sie gedruckt sind. Prüfen Sie die Namen daher vor dem Speichern."
+        },
+        {
+          "q": "Was bedeutet „Vielleicht etwas anderes?“?",
+          "a": "Shoppie ist sich bei einer Zeile nicht sicher, etwa bei einer Abkürzung. Es setzt das wahrscheinlichste Produkt ein und bietet 2 bis 3 andere Möglichkeiten sowie den Namen wie auf dem Kassenbon an. Ihre Korrektur merkt sich Shoppie für dieses Geschäft, gespeichert nur auf diesem iPhone. Mehr dazu: <a href=\"../funkcie/kassenbon-scanner.html\">Kassenbon-Scanner</a>."
+        }
+      ]
     }
   },
   "updated": "2026-11-26"

@@ -128,6 +128,47 @@
           "a": "On your iPhone and in your private iCloud. Shoppie has no server and collects nothing about you."
         }
       ]
+    },
+    "de": {
+      "slug": "einkaufsliste-app-fuer-iphone",
+      "name": "Einkaufsliste",
+      "title": "Einkaufsliste App für iPhone: schnell, kostenlos, werbefrei",
+      "description": "Shoppie ist eine kostenlose Einkaufsliste App für iPhone. Sie kennt rund 540 Produkte und sortiert sie selbst in Kategorien. Ohne Werbung und Anmeldung.",
+      "keywords": [
+        "Einkaufsliste App",
+        "Einkaufsliste App kostenlos",
+        "Einkaufsliste iPhone",
+        "Einkaufsliste ohne Werbung",
+        "Einkaufsliste nach Kategorien"
+      ],
+      "summary": "Shoppie ist eine Einkaufsliste App für iPhone, die sofort bereit ist. Tippen Sie auf +, schreiben Sie, was Sie brauchen, und Shoppie ordnet gängige Produkte selbst der richtigen Kategorie zu. Kostenlos, ohne Werbung und ohne Anmeldung.",
+      "shots_alt": [
+        "Der Tab Liste in Shoppie mit der Liste Lebensmittel, die Artikel nach Kategorien geordnet",
+        "Das Fenster Artikel hinzufügen mit dem Feld Name, den Mengentasten und der Einheit"
+      ],
+      "body": "<p>Eine Einkaufsliste sollte schneller sein als ein Zettel am Kühlschrank. Darum haben wir Shoppie so gebaut, dass Sie sofort loslegen können: nichts einzurichten, keine Anmeldung, keine Werbung. Beim Öffnen landen Sie auf dem Tab <strong>Liste</strong> mit der Liste <strong>Lebensmittel</strong>.</p><h2>Was die Einkaufsliste in Shoppie kann</h2><ul><li><strong>Schnell hinzufügen</strong> – Namen eintippen, und der Artikel steht auf der Liste.</li><li><strong>Automatische Kategorien</strong> – Shoppie kennt rund 540 alltägliche Produkte und sortiert sie für Sie, zum Beispiel unter <em>Obst &amp; Gemüse</em> oder <em>Milch &amp; Eier</em>.</li><li><strong>Menge und Einheit</strong> – Stk., Pck., kg, g, l oder ml.</li><li><strong>Notizen zu Artikeln</strong> – etwa die Marke oder die Sorte.</li><li><strong>Mehrere Listen</strong> – zum Beispiel eine eigene Liste für die Drogerie oder für Weihnachten.</li><li><strong>Schnellauswahl-Rad</strong> – halten Sie + gedrückt und fügen Sie häufige Artikel mit einer Bewegung hinzu.</li><li><strong>Mehrere Artikel auf einmal löschen</strong> – über <strong>•••</strong> → <strong>Auswählen</strong>.</li></ul><h2>So funktioniert es</h2><ol><li>Tippen Sie unten auf die grüne Taste <strong>+</strong>. Es öffnet sich <strong>Artikel hinzufügen</strong>.</li><li>Schreiben Sie bei <strong>Name</strong>, was Sie brauchen, zum Beispiel <em>Zitronen</em>.</li><li>Stellen Sie die Menge mit − und + ein und wählen Sie eine Einheit.</li><li>Tippen Sie auf das grüne <strong>✓</strong>. Die Kategorie ergänzt Shoppie selbst.</li><li>Im Geschäft tippen Sie auf den Kreis neben einem Artikel, und er wandert nach <strong>Im Korb</strong>.</li></ol><p>Eine Anleitung Schritt für Schritt mit Bildschirmfotos finden Sie unter <a href=\"../navody/einkaufsliste-erstellen-iphone.html\">Einkaufsliste auf dem iPhone erstellen</a>.</p><h2>Eine Liste für jeden Anlass</h2><p>Nicht alles kaufen Sie im selben Geschäft. Tippen Sie oben auf den Namen der Liste, wählen Sie <strong>Neue Liste</strong> und geben Sie ihr einen Namen und ein Symbol. Mit einem weiteren Tipp auf den Namen wechseln Sie die Liste, unter <strong>Listen verwalten</strong> benennen Sie Listen um, ordnen sie neu oder löschen sie. Mehr dazu in der Anleitung <a href=\"../navody/mehrere-einkaufslisten.html\">Mehrere Einkaufslisten anlegen</a>.</p><h2>Eine Liste, die von Ihnen lernt</h2><p>Wenn Sie einen Einkauf abschließen, landet er im <strong>Verlauf</strong>. Aus abgeschlossenen Einkäufen lernt Shoppie, was Sie wie oft kaufen. Oben auf der Liste schlägt es dann vor, was Ihnen wahrscheinlich bald ausgeht, und das Schnellauswahl-Rad bietet Ihre häufigsten Artikel an. Mehr unter <a href=\"einkaufsvorschlaege-schnellauswahl-rad.html\">Vorschläge und Schnellauswahl-Rad</a>. Soll die Familie die Liste auch sehen, teilen Sie sie über iCloud in einem <a href=\"geteilte-einkaufsliste.html\">gemeinsamen Haushalt</a>.</p><h2>Im Geschäft hilft der Einkaufsmodus</h2><p>Seit Version 1.2 erkennt Shoppie, wenn Sie in einem Lebensmittelgeschäft sind. Über der Liste erscheint dann die Taste <strong>Einkaufsmodus starten</strong>: Die Liste folgt den Gängen dieses Geschäfts, die Zeilen werden größer und der Bildschirm bleibt an. Wie das genau funktioniert, lesen Sie unter <a href=\"einkaufsmodus.html\">Einkaufsmodus</a>.</p><h2>Kostenlos, werbefrei und ohne Anmeldung</h2><p>Shoppie läuft auf dem iPhone ab iOS 26 und gibt es auf Deutsch, Englisch, Slowakisch und Tschechisch. Es gibt keine Werbung, Sie brauchen keine Anmeldung, und über Sie wird nichts erfasst. Ihre Listen liegen auf Ihrem iPhone und in Ihrer privaten iCloud, nicht auf unserem Server – wir haben gar keinen.</p>",
+      "faq": [
+        {
+          "q": "Ist Shoppie wirklich kostenlos?",
+          "a": "Ja. Shoppie ist kostenlos, ohne Werbung und ohne Anmeldung. Es läuft auf dem iPhone ab iOS 26."
+        },
+        {
+          "q": "Muss ich die Kategorien selbst anlegen?",
+          "a": "Nein. Shoppie kennt rund 540 alltägliche Produkte und ordnet ihnen die Kategorie selbst zu. Ihre Liste bleibt ohne Einrichtung übersichtlich."
+        },
+        {
+          "q": "Kann ich mehrere Einkaufslisten haben?",
+          "a": "Ja. Tippen Sie oben auf den Namen der Liste und wählen Sie Neue Liste. Mindestens eine Liste muss immer bleiben."
+        },
+        {
+          "q": "Wie lösche ich mehrere Artikel auf einmal?",
+          "a": "Tippen Sie auf der Liste auf ••• → Auswählen, markieren Sie die Artikel oder tippen Sie auf Alle auswählen, und tippen Sie unten auf Auswahl löschen. Shoppie fragt vorher noch einmal nach."
+        },
+        {
+          "q": "Wo werden meine Listen gespeichert?",
+          "a": "Auf Ihrem iPhone und in Ihrer privaten iCloud. Shoppie hat keinen Server und erfasst nichts über Sie."
+        }
+      ]
     }
   }
 }

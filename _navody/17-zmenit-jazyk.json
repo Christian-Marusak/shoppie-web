@@ -104,6 +104,39 @@
           "a": "Your iPhone shows it when more than one language is added in Settings → General → Language & Region."
         }
       ]
+    },
+    "de": {
+      "slug": "sprache-der-app-aendern",
+      "title": "App-Sprache ändern auf dem iPhone: Shoppie auf Deutsch",
+      "description": "So können Sie die App-Sprache ändern: Shoppie auf Deutsch, Englisch, Slowakisch oder Tschechisch, unabhängig von der Sprache Ihres iPhone.",
+      "keywords": [
+        "App-Sprache ändern",
+        "Shoppie auf Deutsch",
+        "Sprache einer App iPhone"
+      ],
+      "summary": "Shoppie gibt es auf Deutsch, Englisch, Slowakisch und Tschechisch, und es folgt der Sprache Ihres iPhone. So können Sie die App-Sprache ändern, nur für Shoppie: Tippen Sie in Shoppie auf Einstellungen → Sprache oder öffnen Sie in den iPhone-Einstellungen Apps → Shoppie → Sprache.",
+      "steps": [
+        {
+          "title": "Sprache in Shoppie öffnen",
+          "text": "<p>Tippen Sie in Shoppie im Tab <strong>Einstellungen</strong> auf <strong>Sprache</strong>. Daneben sehen Sie die aktuelle Sprache der App, zum Beispiel <em>Deutsch</em>. Ein Tipp öffnet die Seite von Shoppie in den iPhone-Einstellungen. Sie kommen auch direkt dorthin: <strong>Einstellungen → Apps → Shoppie</strong>.</p>",
+          "img": "17-1"
+        },
+        {
+          "title": "Sprache wählen",
+          "text": "<p>Tippen Sie dort auf <strong>Sprache</strong> und wählen Sie <strong>Deutsch</strong>, <strong>English</strong>, <strong>Slovenčina</strong> oder <strong>Čeština</strong>. Shoppie wechselt die Sprache, wenn Sie die App das nächste Mal öffnen.</p>",
+          "img": "17-2"
+        }
+      ],
+      "faq": [
+        {
+          "q": "In welchen Sprachen gibt es Shoppie?",
+          "a": "Auf Deutsch, Englisch, Slowakisch und Tschechisch."
+        },
+        {
+          "q": "Warum sehe ich in den iPhone-Einstellungen keine Zeile „Sprache“?",
+          "a": "Ihr iPhone zeigt sie erst, wenn in Einstellungen → Allgemein → Sprache &amp; Region mehr als eine Sprache hinzugefügt ist."
+        }
+      ]
     }
   },
   "updated": "2026-11-26"

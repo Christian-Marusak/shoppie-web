@@ -99,6 +99,37 @@
           "a": "Warranties and settings were never shared, so they stay with you."
         }
       ]
+    },
+    "de": {
+      "slug": "mitglied-entfernen-haushalt-verlassen",
+      "title": "Mitglied entfernen oder den Haushalt verlassen",
+      "description": "So beenden Sie das Teilen einer Einkaufsliste in Shoppie: Der Eigentümer kann ein Mitglied entfernen, ein Mitglied kann den Haushalt verlassen.",
+      "keywords": [
+        "Mitglied entfernen",
+        "Haushalt verlassen",
+        "Einkaufsliste nicht mehr teilen"
+      ],
+      "summary": "Sie möchten die Einkaufsliste nicht mehr teilen? Ganz oben in den Einstellungen sehen Sie die Mitglieder des Haushalts. Der Eigentümer kann ein Mitglied entfernen oder das Teilen beenden, ein Mitglied kann den Haushalt verlassen.",
+      "steps": [
+        {
+          "title": "Mitglieder des Haushalts öffnen",
+          "text": "<p>Ganz oben im Tab <strong>Einstellungen</strong> finden Sie <strong>Mitglieder des Haushalts</strong> mit allen Personen, die Ihre Listen teilen.</p>"
+        },
+        {
+          "title": "Eigentümer: Mitglied entfernen oder Teilen beenden",
+          "text": "<p>Tippen Sie neben einem Namen auf <strong>⋯</strong> und wählen Sie <strong>Aus dem Haushalt entfernen</strong> – die Listen bleiben bei Ihnen und verschwinden vom anderen iPhone. Oder tippen Sie auf <strong>Teilen beenden</strong> – alle anderen verlieren den Zugriff, Ihre Listen bleiben bei Ihnen.</p>"
+        },
+        {
+          "title": "Mitglied: Haushalt verlassen",
+          "text": "<p>Tippen Sie auf <strong>Haushalt verlassen</strong>. Die Listen bleiben beim Eigentümer des Haushalts, und Sie beginnen mit einer leeren Liste.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Was passiert mit meinen Garantien, wenn ich den Haushalt verlasse?",
+          "a": "Garantien und Einstellungen wurden nie geteilt, sie bleiben also bei Ihnen."
+        }
+      ]
     }
   },
   "updated": "2026-11-26"

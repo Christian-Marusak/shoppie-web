@@ -128,6 +128,43 @@
           "a": "In History, open the trip and swipe the item to the right → Add to List. To bring back the whole trip, tap Add All to List."
         }
       ]
+    },
+    "de": {
+      "slug": "mehrere-einkaufslisten-verlauf",
+      "name": "Listen und Verlauf",
+      "title": "Mehrere Einkaufslisten und Einkaufsverlauf auf dem iPhone",
+      "description": "Mehrere Einkaufslisten auf dem iPhone – Lebensmittel, Drogerie, Weihnachten. Shoppie speichert jeden Einkauf im Verlauf, mit Geschäft und Anzahl der Artikel.",
+      "keywords": [
+        "mehrere Einkaufslisten",
+        "Einkaufsverlauf App",
+        "Einkaufsliste Weihnachten",
+        "was habe ich zuletzt gekauft",
+        "getrennte Einkaufslisten"
+      ],
+      "summary": "In Shoppie können Sie mehrere Einkaufslisten führen – etwa Lebensmittel, Drogerie und eine eigene Liste „Weihnachten“ – und mit einem Tipp auf den Namen wechseln. Ein abgeschlossener Einkauf landet mit Geschäft und Anzahl der Artikel im Verlauf, und ein Wisch nach rechts setzt einen Artikel wieder auf die Liste.",
+      "shots_alt": [
+        "Das Menü der Listen in Shoppie mit Lebensmittel und Drogerie sowie Neue Liste und Listen verwalten",
+        "Der Tab Verlauf mit früheren Einkäufen nach Datum, mit Geschäft, Anzahl der Artikel und Summe"
+      ],
+      "body": "<p>Eine Liste für alles ist schnell voll. Darum können Sie in Shoppie mehrere Einkaufslisten anlegen – für Lebensmittel, Drogerie, das Wochenende in den Bergen oder eine eigene Liste „Weihnachten“ – und mit einem Tipp zwischen ihnen wechseln. Schließen Sie einen Einkauf ab, wird er im Verlauf gespeichert, und Sie wissen immer, was Sie zuletzt gekauft haben.</p><h2>Eigene Listen für verschiedene Einkäufe</h2><ul><li><strong>Getrennte Listen</strong> für Lebensmittel, Drogerie, das Ferienhaus oder Weihnachten.</li><li><strong>Eigener Name und eigenes Symbol</strong> für jede Liste, damit Sie sie auf einen Blick unterscheiden.</li><li><strong>Wechsel per Tipp auf den Namen</strong> oben im Tab Liste.</li><li>Unter <strong>Listen verwalten</strong> benennen Sie Listen um, ordnen sie neu oder löschen sie.</li></ul><h2>So funktioniert es</h2><ol><li>Tippen Sie oben im Tab <strong>Liste</strong> auf den <strong>Namen der Liste</strong> (zum Beispiel <em>Lebensmittel ˅</em>).</li><li>Tippen Sie auf <strong>Neue Liste</strong>, geben Sie einen <strong>Namen</strong> ein und wählen Sie ein <strong>Symbol</strong>.</li><li>Bestätigen Sie mit dem grünen ✓ und fügen Sie Artikel hinzu.</li><li>Haken Sie im Geschäft ab und tippen Sie dann auf <strong>Abschließen</strong> → <strong>Einkauf abschließen</strong>.</li></ol><p>Anleitungen Schritt für Schritt mit Bildschirmfotos finden Sie unter <a href=\"../navody/mehrere-einkaufslisten.html\">Mehrere Einkaufslisten anlegen</a> und <a href=\"../navody/einkauf-abschliessen-verlauf.html\">Einkauf abschließen und im Verlauf finden</a>.</p><h2>Einkaufsverlauf: was Sie zuletzt gekauft haben</h2><p>Schließen Sie einen Einkauf ab, werden die abgehakten Artikel im Verlauf gespeichert und von der Liste entfernt. Der Tab <strong>Verlauf</strong> zeigt jeden Einkauf mit Datum, Geschäft und Anzahl der Artikel. Öffnen Sie einen Einkauf und <strong>wischen Sie einen Artikel nach rechts</strong> → <strong>Zur Liste hinzufügen</strong>. Den ganzen Einkauf holen Sie mit <strong>Alle zur Liste hinzufügen</strong> zurück – praktisch, wenn der Wocheneinkauf meist gleich aussieht.</p><h2>Statistik: was Sie im Monat ausgeben</h2><p>Über das Diagramm-Symbol im Tab Verlauf öffnen Sie die <strong>Statistik</strong>: Einkäufe, Artikel, ausgegebenes Geld und Geschäfte für einen Monat, 3 Monate oder ein Jahr. Einkäufe ohne Kassenbon schätzt Shoppie, dann steht „ca.“ beim Betrag. Was gezählt wird, wählen Sie unter <strong>Einstellungen → Verlauf → Ausgaben in der Statistik</strong>. Mehr unter <a href=\"ausgaben-statistik-einkauf.html\">Ausgaben-Statistik</a>.</p><h2>Warum sich das Abschließen lohnt</h2><p>Ein abgeschlossener Einkauf ist mehr als ein Eintrag. Shoppie lernt daraus, was Sie wie oft kaufen, und schlägt vor, was Ihnen wahrscheinlich bald ausgeht. Scannen Sie den <a href=\"kassenbon-scanner.html\">Kassenbon</a>, wird der Einkauf mit Preisen gespeichert, und Lebensmittel erscheinen im Vorrat mit einem geschätzten Ablaufdatum.</p><h2>Listen und Verlauf für den ganzen Haushalt</h2><p>Teilen Sie einen <a href=\"geteilte-einkaufsliste.html\">Haushalt über iCloud</a>, sehen die Mitglieder alle Listen und den Einkaufsverlauf, und Änderungen erscheinen sofort. Eine Person ergänzt die Liste „Weihnachten“, während die andere Lebensmittel einkauft – und beide sehen, was schon gekauft ist.</p><h2>Tipps</h2><ul><li>Beginnen Sie die Liste „Weihnachten“ früh und ergänzen Sie sie nach und nach.</li><li>Schließen Sie den Einkauf gleich nach dem Bezahlen ab, dann stimmt Ihr Verlauf.</li><li>Mindestens eine Liste muss bleiben – die letzte lässt sich nicht löschen.</li></ul>",
+      "faq": [
+        {
+          "q": "Wie viele Einkaufslisten kann ich haben?",
+          "a": "So viele Sie brauchen – zum Beispiel Lebensmittel, Drogerie, das Ferienhaus und eine eigene Liste für Weihnachten. Mindestens eine Liste muss bleiben."
+        },
+        {
+          "q": "Sieht meine Familie meine Listen?",
+          "a": "Ja, wenn Sie einen Haushalt über iCloud teilen. Die Mitglieder sehen alle Listen und den Einkaufsverlauf, Änderungen erscheinen sofort."
+        },
+        {
+          "q": "Was zeigt der Verlauf?",
+          "a": "Jeden abgeschlossenen Einkauf mit Datum, Geschäft und Anzahl der Artikel. Öffnen Sie einen Einkauf, um die einzelnen Artikel zu sehen. Über das Diagramm-Symbol kommen Sie zur Statistik."
+        },
+        {
+          "q": "Wie setze ich etwas, das ich schon gekauft habe, wieder auf die Liste?",
+          "a": "Öffnen Sie im Verlauf den Einkauf und wischen Sie den Artikel nach rechts → Zur Liste hinzufügen. Den ganzen Einkauf holen Sie mit Alle zur Liste hinzufügen zurück."
+        }
+      ]
     }
   }
 }
