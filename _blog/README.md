@@ -125,7 +125,7 @@ https://shoppieapp.eu/sk/blog/. Pravidlá tu sú záväzné.
   s vlastnými € cenami + ceny z bločkov, vlastná cena). Mena podľa krajiny iPhonu.
 - Vernostné karty (od 1.2): karty obchodov v Shoppie (Nastavenia → Vernostné karty); pridáte naskenovaním, z fotky
   či snímky obrazovky alebo prepísaním čísla; viac kariet naraz zo snímok obrazovky (napr. z Klarna/Stocard, tie export
-  nemajú). V režime v obchode sa pri známom obchode ponúkne „Ukázať kartu …“. 52 obchodov SK/CZ/AT/DE/HU/PL, všetky s logom,
+  nemajú). V režime v obchode sa pri známom obchode ponúkne „Ukázať kartu …“. 51 obchodov SK/CZ/AT/DE/HU/PL, všetky s logom,
   aj Payback; karty má celá
   domácnosť. Shoppie NIE JE prepojené s vernostnými programami (nezbiera body, nie je partnerom obchodov).
 - Štatistiky výdavkov: História → ikona grafu (nákupy, položky, minuté peniaze za mesiac, 3 mesiace, rok; z bločkov,

@@ -6,7 +6,7 @@ Vetva `release-1.2` obsahuje pripravené zmeny. Zverejniť **až v deň, keď 1.
 
 - Brief z chatu aplikácie: `/Users/christian/Desktop/ClaudeiOS app/Shoppie/AppStore/web-zmeny-1.2.md` (pôvodná správa z 26. 11. aj „Doplnenie z 28. 11. 2026“).
 - `main` zlúčený do vetvy 29. 11. (nový dizajn, ikony, stránky funkcií, stránka prístupnosti, odkaz Prístupnosť v päte). Dlaždice 1.2 na úvode majú ikony nového dizajnu a odkazy na stránky funkcií.
-- Opravené fakty: 52 obchodov s vernostnými kartami (SK/CZ/AT/DE/HU/PL, všetky s logom, aj Payback); ceny odhadu pre SK, CZ (Kč), DE a AT; dva vzhľady kolieska (Viac položiek / Celé názvy); štatistiky s odhadom („asi“, Nastavenia → História → Útrata v štatistikách); režim v obchode predvolene tlačidlom.
+- Opravené fakty: 51 obchodov s vernostnými kartami (SK/CZ/AT/DE/HU/PL, všetky s logom, aj Payback); ceny odhadu pre SK, CZ (Kč), DE a AT; dva vzhľady kolieska (Viac položiek / Celé názvy); štatistiky s odhadom („asi“, Nastavenia → História → Útrata v štatistikách); režim v obchode predvolene tlačidlom.
 - Súkromie: opravy produktov z bločkov len v tomto iPhone.
 - Podpora: 4 nové otázky (vymazanie viacerých položiek, „Možno niečo iné?“, tlačidlo režimu v obchode, zmena jazyka aplikácie).
 - Prístupnosť: dve vety pre 1.2 (VoiceOver a čísla kariet, ťuknutie kamkoľvek na riadok v režime v obchode).
