@@ -41,7 +41,7 @@ MONTHS = {
 T = {
     "sk": dict(
         locale="sk_SK", skip="Preskočiť na obsah", menu="Hlavné menu", lang_label="Jazyk",
-        home="Úvod", features="Funkcie", roadmap="Čo chystáme", guides="Návody", blog="Blog", support="Podpora", privacy="Súkromie", a11y="Prístupnosť",
+        home="Úvod", features="Funkcie", roadmap="Čo chystáme", guides="Návody", blog="Blog", support="Podpora", privacy="Súkromie", logo_alt="Logo aplikácie Shoppie", a11y="Prístupnosť",
         blog_title="Blog – Shoppie",
         blog_desc="Tipy na nákupy, šetrenie a menej vyhadzovania jedla od tvorcov aplikácie Shoppie.",
         blog_lead="Tipy na nákupy, šetrenie a menej vyhadzovania jedla. Pravidelne nové články.",
@@ -57,7 +57,7 @@ T = {
     ),
     "cs": dict(
         locale="cs_CZ", skip="Přeskočit na obsah", menu="Hlavní menu", lang_label="Jazyk",
-        home="Úvod", features="Funkce", roadmap="Co chystáme", guides="Návody", blog="Blog", support="Podpora", privacy="Soukromí", a11y="Přístupnost",
+        home="Úvod", features="Funkce", roadmap="Co chystáme", guides="Návody", blog="Blog", support="Podpora", privacy="Soukromí", logo_alt="Logo aplikace Shoppie", a11y="Přístupnost",
         blog_title="Blog – Shoppie",
         blog_desc="Tipy na nákupy, šetření a méně vyhazování jídla od tvůrců aplikace Shoppie.",
         blog_lead="Tipy na nákupy, šetření a méně vyhazování jídla. Pravidelně nové články.",
@@ -73,7 +73,7 @@ T = {
     ),
     "en": dict(
         locale="en_GB", skip="Skip to content", menu="Main menu", lang_label="Language",
-        home="Home", features="Features", roadmap="What’s coming", guides="Guides", blog="Blog", support="Support", privacy="Privacy", a11y="Accessibility",
+        home="Home", features="Features", roadmap="What’s coming", guides="Guides", blog="Blog", support="Support", privacy="Privacy", logo_alt="Shoppie app logo", a11y="Accessibility",
         blog_title="Blog – Shoppie",
         blog_desc="Tips on grocery shopping, saving money and wasting less food from the makers of Shoppie.",
         blog_lead="Tips on grocery shopping, saving money and wasting less food. New articles regularly.",
@@ -189,7 +189,7 @@ def header(lang, current, alt_links, up):
     return f"""<a class="skip" href="#main">{t['skip']}</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="{up}"><img src="{a}assets/logo.svg" data-xmas="{a}assets/img/xmas/icon-christmas.png" alt="" width="32" height="32"><span>Shoppie</span></a>
+    <a class="brand" href="{up}"><img src="{a}assets/logo.svg" data-xmas="{a}assets/img/xmas/icon-christmas.png" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
     <nav class="main-nav" aria-label="{t['menu']}">{nav}</nav>
     <div class="header-end">
       <nav aria-label="{t['lang_label']}">
@@ -226,6 +226,8 @@ def footer(lang, up):
 
 def head(lang, title, desc, canonical, alternates, og_type, extra="", up="../", og=None):
     t = T[lang]
+    if len(title) > 70 and title.endswith(" – Shoppie"):  # Bing/Google skracajú titulky nad 70 znakov
+        title = title[: -len(" – Shoppie")]
     a = "../" + up
     alts = "\n".join(f'  <link rel="alternate" hreflang="{l}" href="{u}">' for l, u in alternates.items())
     return f"""<!doctype html>
@@ -356,7 +358,7 @@ def build_article(p, lang):
 {body}
       </div>{faq_html}
       <aside class="post-cta">
-        <img src="../../assets/logo.svg" data-xmas="../../assets/img/xmas/icon-christmas.png" alt="" width="64" height="64">
+        <img src="../../assets/logo.svg" data-xmas="../../assets/img/xmas/icon-christmas.png" alt="{T[lang]['logo_alt']}" width="64" height="64">
         <div><h2>{t['cta_h']}</h2><p>{t['cta_p']}</p></div>
         {badge(lang, '../../')}
       </aside>

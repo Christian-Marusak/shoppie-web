@@ -64,8 +64,8 @@ def validate(f, p):
             continue
         if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", L["slug"]):
             errs.append(f"[{l}] zlý slug")
-        if len(L["title"]) > 65:
-            errs.append(f"[{l}] nadpis má {len(L['title'])} znakov (max. 65)")
+        if len(L["title"]) > 60:  # + " – Shoppie" = max. 70 znakov v <title> (Bing)
+            errs.append(f"[{l}] nadpis má {len(L['title'])} znakov (max. 60)")
         if not 110 <= len(L["description"]) <= 160:
             errs.append(f"[{l}] popis má {len(L['description'])} znakov (110–160)")
         bad = {t.lower() for t in re.findall(r"</?([a-zA-Z0-9]+)", L["body"])} - ALLOWED
@@ -175,7 +175,7 @@ def build_page(p, lang, by_id, guides_by_id):
       <aside class="post-summary" aria-label="{t['summary']}"><h2>{t['summary']}</h2><p>{L['summary']}</p></aside>{shots}
       <div class="post-body">{body}</div>{faq_html}{guides_html}{rel_html}
       <aside class="post-cta">
-        <img src="../../assets/logo.svg" data-xmas="../../assets/img/xmas/icon-christmas.png" alt="" width="64" height="64">
+        <img src="../../assets/logo.svg" data-xmas="../../assets/img/xmas/icon-christmas.png" alt="{b.T[lang]['logo_alt']}" width="64" height="64">
         <div><h2>{b.T[lang]['cta_h']}</h2><p>{b.T[lang]['cta_p']}</p></div>
         {b.badge(lang, '../../')}
       </aside>

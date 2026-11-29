@@ -20,7 +20,7 @@
     "sk": {
       "slug": "pristupny-nakupny-zoznam",
       "name": "Prístupnosť a jazyky",
-      "title": "Prístupný nákupný zoznam: VoiceOver, veľké písmo, tmavý režim",
+      "title": "Prístupný nákupný zoznam: VoiceOver a veľké písmo",
       "description": "Prístupný nákupný zoznam pre iPhone: Shoppie podporuje VoiceOver, veľké písmo, tmavý režim, režim na šírku aj iPhone Duo. Po slovensky, česky aj anglicky.",
       "keywords": [
         "prístupný nákupný zoznam",
@@ -57,7 +57,7 @@
     "cs": {
       "slug": "pristupny-nakupni-seznam",
       "name": "Přístupnost a jazyky",
-      "title": "Přístupný nákupní seznam: VoiceOver, velké písmo, tmavý režim",
+      "title": "Přístupný nákupní seznam: VoiceOver a velké písmo",
       "description": "Přístupný nákupní seznam pro iPhone: Shoppie podporuje VoiceOver, velké písmo, tmavý režim, režim na šířku i iPhone Duo. Česky, slovensky i anglicky.",
       "keywords": [
         "přístupný nákupní seznam",
@@ -94,7 +94,7 @@
     "en": {
       "slug": "accessible-shopping-list-app",
       "name": "Accessibility and languages",
-      "title": "Accessible shopping list for iPhone: VoiceOver and larger text",
+      "title": "Accessible shopping list: VoiceOver and larger text",
       "description": "An accessible shopping list for iPhone: Shoppie supports VoiceOver, larger text, Dark Mode, landscape and iPhone Duo – in English, Slovak and Czech.",
       "keywords": [
         "accessible shopping list",
