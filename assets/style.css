@@ -857,5 +857,5 @@ h3, h4 { font-weight: 600; letter-spacing: -0.012em; }
   font: inherit; font-weight: 600; padding: 10px 18px; border-radius: 999px; cursor: pointer;
   border: 1px solid var(--green); background: transparent; color: var(--green-strong);
 }
-.consent .consent-yes { background: var(--green); color: #fff; }
+/* Obe tlačidlá rovnaké – odmietnuť musí byť rovnako výrazné ako prijať. */
 .consent button:focus-visible { outline: 3px solid var(--mint); outline-offset: 2px; }

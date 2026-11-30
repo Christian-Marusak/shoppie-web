@@ -8,17 +8,25 @@
 
   var lang = (document.documentElement.lang || 'sk').slice(0, 2);
   var T = {
-    sk: { text: 'Používame cookies Google Analytics, aby sme videli, ktoré stránky vám pomáhajú. Spustia sa len s vaším súhlasom.',
-          yes: 'Prijať', no: 'Odmietnuť', more: 'Viac', link: 'Cookies' },
-    cs: { text: 'Používáme cookies Google Analytics, abychom viděli, které stránky vám pomáhají. Spustí se jen s vaším souhlasem.',
-          yes: 'Přijmout', no: 'Odmítnout', more: 'Více', link: 'Cookies' },
-    en: { text: 'We use Google Analytics cookies to see which pages help you. They only run with your consent.',
-          yes: 'Accept', no: 'Decline', more: 'More', link: 'Cookies' }
+    sk: { text: 'Smieme použiť analytické cookies Google Analytics? Pomôžu nám zistiť, ktoré stránky sú užitočné. Bez súhlasu sa nenačítajú a súhlas môžete kedykoľvek zmeniť odkazom „Cookies“ v pätičke.',
+          yes: 'Prijať', no: 'Odmietnuť', more: 'Viac o cookies', link: 'Cookies' },
+    cs: { text: 'Smíme použít analytické cookies Google Analytics? Pomohou nám zjistit, které stránky jsou užitečné. Bez souhlasu se nenačtou a souhlas můžete kdykoli změnit odkazem „Cookies“ v patičce.',
+          yes: 'Přijmout', no: 'Odmítnout', more: 'Více o cookies', link: 'Cookies' },
+    en: { text: 'May we use Google Analytics cookies? They help us see which pages are useful. Nothing loads without your consent, and you can change it any time with the “Cookies” link in the footer.',
+          yes: 'Accept', no: 'Reject', more: 'More about cookies', link: 'Cookies' }
   }[lang] || null;
   if (!T) return;
 
-  function get() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
-  function set(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
+  // Voľba platí 12 mesiacov (odporúčanie Úradu pre reguláciu elektronických komunikácií, 2025), potom sa lišta ukáže znova.
+  var VALID_MS = 365 * 24 * 3600 * 1000;
+  function get() {
+    try {
+      var v = JSON.parse(localStorage.getItem(KEY) || 'null');
+      if (!v || !v.choice || Date.now() - v.at > VALID_MS) return null;
+      return v.choice;
+    } catch (e) { return null; }
+  }
+  function set(v) { try { localStorage.setItem(KEY, JSON.stringify({ choice: v, at: Date.now() })); } catch (e) {} }
 
   var loaded = false;
   function loadGA() {
@@ -27,7 +35,7 @@
     window.dataLayer = window.dataLayer || [];
     window.gtag = function () { dataLayer.push(arguments); };
     gtag('js', new Date());
-    gtag('config', GA_ID, { anonymize_ip: true });
+    gtag('config', GA_ID, { allow_google_signals: false, allow_ad_personalization_signals: false });
     var s = document.createElement('script');
     s.async = true;
     s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
