@@ -8,11 +8,11 @@
 
   var lang = (document.documentElement.lang || 'sk').slice(0, 2);
   var T = {
-    sk: { text: 'Smieme použiť analytické cookies Google Analytics? Pomôžu nám zistiť, ktoré stránky sú užitočné. Bez súhlasu sa nenačítajú a súhlas môžete kedykoľvek zmeniť odkazom „Cookies“ v pätičke.',
+    sk: { text: 'Cookies nám pomáhajú zistiť, ktoré články a návody vás zaujímajú, aby sme mohli web robiť lepším. Používame na to Google Analytics. Voľbu môžete kedykoľvek zmeniť odkazom „Cookies“ v pätičke.',
           yes: 'Prijať', no: 'Odmietnuť', more: 'Viac o cookies', link: 'Cookies' },
-    cs: { text: 'Smíme použít analytické cookies Google Analytics? Pomohou nám zjistit, které stránky jsou užitečné. Bez souhlasu se nenačtou a souhlas můžete kdykoli změnit odkazem „Cookies“ v patičce.',
+    cs: { text: 'Cookies nám pomáhají zjistit, které články a návody vás zajímají, abychom mohli web dělat lepším. Používáme k tomu Google Analytics. Volbu můžete kdykoli změnit odkazem „Cookies“ v patičce.',
           yes: 'Přijmout', no: 'Odmítnout', more: 'Více o cookies', link: 'Cookies' },
-    en: { text: 'May we use Google Analytics cookies? They help us see which pages are useful. Nothing loads without your consent, and you can change it any time with the “Cookies” link in the footer.',
+    en: { text: 'Cookies help us see which articles and guides you find useful, so we can make the website better. We use Google Analytics for this. You can change your choice any time with the “Cookies” link in the footer.',
           yes: 'Accept', no: 'Reject', more: 'More about cookies', link: 'Cookies' }
   }[lang] || null;
   if (!T) return;
