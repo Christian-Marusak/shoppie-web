@@ -472,7 +472,7 @@ def build_sitemap(posts, extra_groups=(), extra_lastmod=None):
     out = []
     for g in groups:
         alts = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{l}" href="{u}"/>' for l, u in g.items())
-        xd = f"{SITE}/" if g["sk"] == f"{SITE}/sk/" else g["sk"]
+        xd = f"{SITE}/en/" if g["sk"] == f"{SITE}/sk/" else g["sk"]  # úvod: x-default = /en/ (zhodne s index.html)
         alts += f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{xd}"/>'
         for u in g.values():
             lm = f"\n    <lastmod>{lastmod[u]}</lastmod>" if u in lastmod else ""

@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Shoppie – Nákupný zoznam, ktorý sa učí</title>
   <meta name="description" content="Shoppie – nákupný zoznam pre iPhone, ktorý sa učí. Nákupní seznam pro iPhone. The iPhone shopping list that learns.">
-  <link rel="canonical" href="https://shoppieapp.eu/">
+  <link rel="canonical" href="https://shoppieapp.eu/en/">
   <meta name="color-scheme" content="light dark">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Shoppie">
@@ -24,10 +24,11 @@
   <link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/">
   <link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/">
   <link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/">
-  <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/">
+  <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/en/">
   <link rel="stylesheet" href="assets/style.css">
   <script>
-    // Jediný JavaScript na webe: presmeruje podľa jazyka prehliadača (predvolene slovenčina).
+    // Presmeruje podľa jazyka prehliadača (predvolene slovenčina). Google sa ako anglický návštevník dostane na /en/,
+    // preto kanonická adresa aj x-default ukazujú na /en/ – inak by Google považoval /en/ za duplikát tejto stránky.
     (function () {
       var supported = ["sk", "cs", "en"], target = "sk";
       var langs = navigator.languages || [navigator.language || ""];
