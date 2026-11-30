@@ -75,13 +75,15 @@ Napíš a priprav jeden nový článok na blog v slovenčine, češtine a angli�
 
 - Počkaj, kým bude článok naživo (opakuj `curl -s -o /dev/null -w "%{http_code}" <URL>` každých 15 s, najviac 5 minút)
   a over, že všetky tri jazykové verzie vracajú 200.
+- Potom ohlás nový článok vyhľadávačom: `python3 _blog/indexnow.py <SK URL> <CS URL> <EN URL>` (Bing, Seznam).
+  Ak zlyhá, nevadí, len to spomeň v správe.
 - Ukonči stručnou správou: nadpis a odkazy na SK, CS a EN verziu.
 
 ## Nikdy
 
 - Neupravuj nič mimo `_blog/posts/`, `assets/blog/`, `sk/blog/`, `cs/blog/`, `en/blog/` a `sitemap.xml`
   (`assets/blog/` mení len `image.py`, posledné štyri len `build.py`).
-- Nemeň `_blog/README.md`, `_blog/build.py`, `_blog/check.py`, `_blog/image.py`, `_blog/social.py` ani iné stránky webu.
+- Nemeň `_blog/README.md`, `_blog/build.py`, `_blog/check.py`, `_blog/image.py`, `_blog/social.py`, `_blog/indexnow.py` ani iné stránky webu.
 - Na sociálne siete nič nepriprav, neposielaj ani nezverejňuj.
 - API kľúč nikdy nevypisuj ani neukladaj do repozitára.
 - Nezverejňuj článok, ktorý neprešiel kontrolou alebo nie je hodnotný, bez súhlasu používateľa.
