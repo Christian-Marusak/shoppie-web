@@ -859,3 +859,10 @@ h3, h4 { font-weight: 600; letter-spacing: -0.012em; }
 }
 /* Obe tlačidlá rovnaké – odmietnuť musí byť rovnako výrazné ako prijať. */
 .consent button:focus-visible { outline: 3px solid var(--mint); outline-offset: 2px; }
+
+/* Široké tabuľky (napr. porovnanie aplikácií) sa na mobile posúvajú do strany namiesto pretečenia. */
+@media (max-width: 700px) {
+  .post-body table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; font-size: 14px; }
+  .post-body th, .post-body td { white-space: nowrap; }
+}
+.post-body th { font-weight: 700; background: var(--tint); }

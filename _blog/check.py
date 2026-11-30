@@ -56,6 +56,8 @@ def check(path):
             alt = p["langs"].get(l, {}).get("image_alt", "")
             if not alt or len(alt) > 200:
                 errors.append(f"[{l}] image_alt chýba alebo je dlhší ako 200 znakov")
+    # "type": "comparison" = porovnanie aplikácií: dlhší text, tabuľka, iné appky sa môžu spomínať s ich funkciami.
+    comparison = p.get("type") == "comparison"
     if p["id"] in others:
         errors.append(f"id '{p['id']}' už existuje")
     for l in LANGS:
@@ -83,8 +85,9 @@ def check(path):
             errors.append(f"[{l}] FAQ má {len(L['faq'])} otázok (3–5)")
         full = " ".join([L["summary"], L["body"]] + [q["q"] + " " + q["a"] for q in L["faq"]])
         words = len(text(full).split())
-        if not 550 <= words <= 1000:
-            errors.append(f"[{l}] dĺžka {words} slov (cieľ 600–900)")
+        lo, hi = (800, 2200) if comparison else (550, 1000)
+        if not lo <= words <= hi:
+            errors.append(f"[{l}] dĺžka {words} slov (cieľ {'900–2000' if comparison else '600–900'})")
         tags = {t.lower() for t in re.findall(r"</?([a-zA-Z0-9]+)", L["body"])}
         bad = tags - ALLOWED_TAGS
         if bad:
@@ -101,7 +104,9 @@ def check(path):
             if hits:
                 errors.append(f"[{l}] možné tykanie: {', '.join(hits)}")
         for sent in re.split(r"(?<=[.!?])\s+", text(full)):
-            if re.search(APP_WORDS, sent, re.I) and re.search(NOT_FEATURES, sent, re.I):
+            # V porovnaní aplikácií sa iné appky (Android, účet…) spomínajú bežne – kontrolujú sa len vety o Shoppie.
+            app_words = r"shoppie" if comparison else APP_WORDS
+            if re.search(app_words, sent, re.I) and re.search(NOT_FEATURES, sent, re.I):
                 errors.append(f"[{l}] veta spomína funkciu, ktorú Shoppie nemá: „{sent[:120]}“")
         for href in re.findall(r'href="([^"]+)"', L["body"]):
             if href.startswith(("http://", "https://", "mailto:", "#")):
