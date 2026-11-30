@@ -866,3 +866,51 @@ h3, h4 { font-weight: 600; letter-spacing: -0.012em; }
   .post-body th, .post-body td { white-space: nowrap; }
 }
 .post-body th { font-weight: 700; background: var(--tint); }
+
+/* Bezplatné nástroje (_blog/tools.py, assets/tools/*.js) */
+.tool-page h1 { margin-bottom: 8px; }
+.tool { margin: 22px 0 10px; }
+.tool-label { display: block; font-weight: 600; margin: 0 0 8px; }
+.tool textarea, .tool input[type="number"], .tool input[type="search"], .tool select {
+  width: 100%; font: inherit; color: var(--text); background: var(--bg);
+  border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px;
+}
+.tool textarea { min-height: 200px; resize: vertical; line-height: 1.5; }
+.tool textarea:focus, .tool input:focus, .tool select:focus { outline: 3px solid var(--mint); outline-offset: 1px; }
+.tool-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0 4px; }
+.tool .btn, .tool .btn-secondary {
+  font: inherit; font-weight: 600; padding: 11px 20px; border-radius: 14px; cursor: pointer;
+  border: 1.5px solid var(--link); background: var(--link); color: #fff;
+}
+@media (prefers-color-scheme: dark) { .tool .btn { color: #000; } }
+.tool .btn-secondary { background: transparent; color: var(--link); }
+.tool .btn:focus-visible, .tool .btn-secondary:focus-visible { outline: 3px solid var(--mint); outline-offset: 2px; }
+.tool-out h2 { font-size: 22px; margin: 22px 0 6px; }
+.tool-out h3 { font-size: 17px; margin: 18px 0 6px; color: var(--green-strong); }
+.tl-count { font-weight: 400; color: var(--text-2); font-size: 16px; }
+.tl-list { list-style: none; padding: 0; margin: 0; }
+.tl-list li { padding: 6px 0; border-bottom: 1px solid var(--line); }
+.tl-list label { display: flex; gap: 8px; align-items: baseline; cursor: pointer; }
+.tl-list input { width: 18px; height: 18px; accent-color: var(--green); }
+.tl-list input:checked + label { text-decoration: line-through; color: var(--text-2); }
+.tl-qty { margin-left: auto; color: var(--text-2); white-space: nowrap; }
+.tool-private { color: var(--text-2); font-size: 15px; }
+.tool-how { margin-top: 28px; }
+.tool-others ul { padding-left: 1.2em; }
+.tool-result { font-size: 18px; }
+.tool-big { font-size: clamp(34px, 6vw, 48px); font-weight: 800; letter-spacing: -0.02em; color: var(--green-strong); margin: 4px 0; }
+.tool-grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.tool-grid label { display: block; font-weight: 600; margin-bottom: 6px; }
+.tool fieldset { border: 0; padding: 0; margin: 16px 0 0; }
+.tool legend { font-weight: 600; margin-bottom: 8px; }
+.tool .choice { display: flex; flex-wrap: wrap; gap: 8px; }
+.tool .choice label { border: 1px solid var(--line); border-radius: 999px; padding: 7px 14px; cursor: pointer; font-weight: 500; }
+.tool .choice input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.tool .choice input:checked + span { font-weight: 700; color: var(--green-strong); }
+.tool .choice label:has(input:checked) { border-color: var(--green); background: var(--tint); }
+.tool .choice label:has(input:focus-visible) { outline: 3px solid var(--mint); outline-offset: 2px; }
+@media print {
+  .site-header, .site-footer, .crumbs, .lead, .tool-private, .tool-how, .post-faq, .post-cta, .tool-others, .post-back,
+  .tool textarea, .tool-label, .tool-actions, .consent, .tool-page h1, .tool-page .meta { display: none !important; }
+  .card.tool { box-shadow: none; border: 0; padding: 0; }
+}

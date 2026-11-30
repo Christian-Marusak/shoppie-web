@@ -1,0 +1,89 @@
+{
+  "id": "zoznam-z-receptov",
+  "order": 3,
+  "script": "recipe-list",
+  "updated": "2026-11-30",
+  "langs": {
+    "sk": {
+      "slug": "nakupny-zoznam-z-receptov",
+      "name": "Nákupný zoznam z receptov",
+      "title": "Nákupný zoznam z receptov – generátor zadarmo",
+      "description": "Vložte ingrediencie z jedného alebo viacerých receptov a dostanete nákupný zoznam so sčítanými množstvami, zoradený podľa oddelení v obchode.",
+      "h1": "Nákupný zoznam z receptov",
+      "lead": "Varíte na celý týždeň? Vložte ingrediencie zo všetkých receptov naraz. Nástroj spojí rovnaké potraviny, sčíta množstvá a zoradí zoznam podľa oddelení, aby ste v obchode nechodili sem a tam.",
+      "how": "<p>Každý riadok sa rozdelí na množstvo, jednotku a potravinu. Gramy, kilogramy a dekagramy sa prepočítajú na rovnakú jednotku, rovnako mililitre, decilitre a litre. Rovnaké potraviny sa spoja, aj keď sú napísané v inom tvare (napríklad „cibuľa“ a „2 cibule“).</p><p>Potraviny triedime podľa katalógu viac ako 500 bežných produktov, ktorý používa aj aplikácia Shoppie. Čo v katalógu nie je, nájdete na konci v časti Ostatné. Vodu nástroj vynechá.</p><p>Hotový zoznam si môžete skopírovať do poznámok či správy alebo vytlačiť.</p>",
+      "faq": [
+        {
+          "q": "Ako vytvoriť nákupný zoznam z receptov?",
+          "a": "Skopírujte ingrediencie zo všetkých receptov, ktoré chcete variť, vložte ich sem (každú na nový riadok) a kliknite na Vytvoriť nákupný zoznam. Rovnaké potraviny sa sčítajú a zoznam sa zoradí podľa oddelení."
+        },
+        {
+          "q": "Ukladáte niekde moje recepty?",
+          "a": "Nie. Všetko sa spracuje priamo vo vašom prehliadači a nič sa neodosiela ani neukladá."
+        },
+        {
+          "q": "Ktoré jednotky nástroj pozná?",
+          "a": "Gramy, dekagramy, kilogramy, mililitre, decilitre, litre, kusy, lyžice a lyžičky, hrnčeky, balenia, konzervy, strúčiky a štipky."
+        },
+        {
+          "q": "Dá sa zoznam preniesť do aplikácie Shoppie?",
+          "a": "Zoznam si skopírujete jedným tlačidlom. V Shoppie potom potraviny rýchlo pridáte cez návrhy a koliesko obľúbených."
+        }
+      ]
+    },
+    "cs": {
+      "slug": "nakupni-seznam-z-receptu",
+      "name": "Nákupní seznam z receptů",
+      "title": "Nákupní seznam z receptů – generátor zdarma",
+      "description": "Vložte ingredience z jednoho nebo více receptů a dostanete nákupní seznam se sečtenými množstvími, seřazený podle oddělení v obchodě.",
+      "h1": "Nákupní seznam z receptů",
+      "lead": "Vaříte na celý týden? Vložte ingredience ze všech receptů najednou. Nástroj spojí stejné potraviny, sečte množství a seřadí seznam podle oddělení, abyste v obchodě nechodili sem a tam.",
+      "how": "<p>Každý řádek se rozdělí na množství, jednotku a potravinu. Gramy, kilogramy a dekagramy se přepočítají na stejnou jednotku, stejně tak mililitry, decilitry a litry. Stejné potraviny se spojí, i když jsou napsané v jiném tvaru (například „cibule“ a „2 cibule“).</p><p>Potraviny třídíme podle katalogu více než 500 běžných produktů, který používá i aplikace Shoppie. Co v katalogu není, najdete na konci v části Ostatní. Vodu nástroj vynechá.</p><p>Hotový seznam si můžete zkopírovat do poznámek či zprávy nebo vytisknout.</p>",
+      "faq": [
+        {
+          "q": "Jak vytvořit nákupní seznam z receptů?",
+          "a": "Zkopírujte ingredience ze všech receptů, které chcete vařit, vložte je sem (každou na nový řádek) a klikněte na Vytvořit nákupní seznam. Stejné potraviny se sečtou a seznam se seřadí podle oddělení."
+        },
+        {
+          "q": "Ukládáte někde moje recepty?",
+          "a": "Ne. Vše se zpracuje přímo ve vašem prohlížeči a nic se neodesílá ani neukládá."
+        },
+        {
+          "q": "Které jednotky nástroj zná?",
+          "a": "Gramy, dekagramy, kilogramy, mililitry, decilitry, litry, kusy, lžíce a lžičky, hrnky, balení, konzervy, stroužky a špetky."
+        },
+        {
+          "q": "Dá se seznam přenést do aplikace Shoppie?",
+          "a": "Seznam si zkopírujete jedním tlačítkem. V Shoppie pak potraviny rychle přidáte přes návrhy a kolečko oblíbených."
+        }
+      ]
+    },
+    "en": {
+      "slug": "shopping-list-from-recipes",
+      "name": "Shopping list from recipes",
+      "title": "Shopping list from recipes – free generator",
+      "description": "Paste ingredients from one or more recipes and get a shopping list with quantities added up and sorted by supermarket aisle.",
+      "h1": "Shopping list from recipes",
+      "lead": "Cooking for the whole week? Paste the ingredients from all your recipes at once. The tool merges the same foods, adds up the amounts and sorts the list by aisle, so you don't zigzag through the shop.",
+      "how": "<p>Each line is split into amount, unit and food. Grams and kilograms are converted to one unit, and so are millilitres and litres. The same foods are merged even when written differently (for example “onion” and “2 onions”).</p><p>Foods are sorted using a catalogue of more than 500 common products, the same one the Shoppie app uses. Anything not in the catalogue goes to Other at the end. Water is left out.</p><p>Copy the finished list into your notes or a message, or print it.</p>",
+      "faq": [
+        {
+          "q": "How do I make a shopping list from recipes?",
+          "a": "Copy the ingredients from every recipe you plan to cook, paste them here one per line and click Make my shopping list. The same foods are added up and the list is sorted by aisle."
+        },
+        {
+          "q": "Do you store my recipes?",
+          "a": "No. Everything is processed in your browser and nothing is sent or saved."
+        },
+        {
+          "q": "Which units does it understand?",
+          "a": "Grams, kilograms, millilitres, decilitres, litres, pieces, tablespoons and teaspoons, cups, packs, cans, cloves and pinches."
+        },
+        {
+          "q": "Can I move the list into the Shoppie app?",
+          "a": "Copy the list with one button. In Shoppie you then add foods quickly with suggestions and the favourites wheel."
+        }
+      ]
+    }
+  }
+}

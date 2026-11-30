@@ -388,6 +388,99 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/pristupny-nakupny-zoznam.html"/>
   </url>
   <url>
+    <loc>https://shoppieapp.eu/sk/nastroje/</loc>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/nastroje/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/nastroje/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/nastroje/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/nastroje/"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/cs/nastroje/</loc>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/nastroje/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/nastroje/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/nastroje/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/nastroje/"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/en/nastroje/</loc>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/nastroje/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/nastroje/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/nastroje/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/nastroje/"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/sk/nastroje/kalkulacka-plytvania-jedlom.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/nastroje/kalkulacka-plytvania-jedlom.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/nastroje/kalkulacka-plytvani-jidlem.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/nastroje/food-waste-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/nastroje/kalkulacka-plytvania-jedlom.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/cs/nastroje/kalkulacka-plytvani-jidlem.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/nastroje/kalkulacka-plytvania-jedlom.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/nastroje/kalkulacka-plytvani-jidlem.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/nastroje/food-waste-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/nastroje/kalkulacka-plytvania-jedlom.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/en/nastroje/food-waste-calculator.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/nastroje/kalkulacka-plytvania-jedlom.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/nastroje/kalkulacka-plytvani-jidlem.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/nastroje/food-waste-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/nastroje/kalkulacka-plytvania-jedlom.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/sk/nastroje/trvanlivost-potravin.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/nastroje/trvanlivost-potravin.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/nastroje/trvanlivost-potravin.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/nastroje/how-long-does-food-last.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/nastroje/trvanlivost-potravin.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/cs/nastroje/trvanlivost-potravin.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/nastroje/trvanlivost-potravin.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/nastroje/trvanlivost-potravin.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/nastroje/how-long-does-food-last.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/nastroje/trvanlivost-potravin.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/en/nastroje/how-long-does-food-last.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/nastroje/trvanlivost-potravin.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/nastroje/trvanlivost-potravin.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/nastroje/how-long-does-food-last.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/nastroje/trvanlivost-potravin.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/sk/nastroje/nakupny-zoznam-z-receptov.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/nastroje/nakupny-zoznam-z-receptov.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/nastroje/nakupni-seznam-z-receptu.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/nastroje/shopping-list-from-recipes.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/nastroje/nakupny-zoznam-z-receptov.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/cs/nastroje/nakupni-seznam-z-receptu.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/nastroje/nakupny-zoznam-z-receptov.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/nastroje/nakupni-seznam-z-receptu.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/nastroje/shopping-list-from-recipes.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/nastroje/nakupny-zoznam-z-receptov.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/en/nastroje/shopping-list-from-recipes.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/nastroje/nakupny-zoznam-z-receptov.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/nastroje/nakupni-seznam-z-receptu.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/nastroje/shopping-list-from-recipes.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/nastroje/nakupny-zoznam-z-receptov.html"/>
+  </url>
+  <url>
     <loc>https://shoppieapp.eu/sk/navody/</loc>
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/"/>
