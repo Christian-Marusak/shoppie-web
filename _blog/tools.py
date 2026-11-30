@@ -145,6 +145,13 @@ def build_hub(tools, lang):
     cards = "".join(f"""
       <li><a class="card howto-card" href="{t['langs'][lang]['slug']}.html"><h2>{e(t['langs'][lang]['name'])}</h2><p>{e(t['langs'][lang]['description'])}</p><span class="post-more" aria-hidden="true">{n['open']} →</span></a></li>"""
                     for t in tools)
+    kd = b.ROOT / "_kosik" / "data.json"
+    if kd.exists():
+        kt = {"sk": ("Index košíka Shoppie", "Koľko stojí týždenný nákup 25 základných potravín na Slovensku a v Česku. Mesačne z oficiálnych cien.", "Pozrieť index"),
+              "cs": ("Index košíku Shoppie", "Kolik stojí týdenní nákup 25 základních potravin v Česku a na Slovensku. Měsíčně z oficiálních cen.", "Zobrazit index"),
+              "en": ("Shoppie Basket Index", "What a weekly shop of 25 basic foods costs in Slovakia and Czechia. Monthly, from official prices.", "View the index")}[lang]
+        cards += f"""
+      <li><a class="card howto-card" href="../index-kosika/"><h2>{kt[0]}</h2><p>{kt[1]}</p><span class="post-more" aria-hidden="true">{kt[2]} →</span></a></li>"""
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": n["title"], "description": n["desc"],
            "inLanguage": lang, "url": canonical,
            "mainEntity": {"@type": "ItemList", "itemListElement": [

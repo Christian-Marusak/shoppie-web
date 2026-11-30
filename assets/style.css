@@ -914,3 +914,21 @@ h3, h4 { font-weight: 600; letter-spacing: -0.012em; }
   .tool textarea, .tool-label, .tool-actions, .consent, .tool-page h1, .tool-page .meta { display: none !important; }
   .card.tool { box-shadow: none; border: 0; padding: 0; }
 }
+
+/* Index košíka (_blog/kosik.py) */
+.kosik-stats { margin: 22px 0; }
+.kosik-stat p { margin: 4px 0; }
+.kosik-chart { margin: 26px 0; }
+.kosik-chart figcaption { font-weight: 700; margin-bottom: 8px; }
+.kosik-chart svg { width: 100%; height: auto; display: block; }
+.kg-grid { stroke: var(--line); stroke-width: 1; }
+.kg-ax { fill: var(--text-2); font-size: 12px; }
+.kg-sk, .kg-cz { fill: none; stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+.kg-sk { stroke: var(--green); }
+.kg-cz { stroke: #C77D2E; stroke-dasharray: 6 4; }
+.kg-sk-dot { fill: var(--green); }
+.kg-cz-dot { fill: #C77D2E; }
+.kosik-legend { color: var(--text-2); font-size: 15px; }
+.kg-key { display: inline-block; width: 22px; height: 3px; vertical-align: middle; margin: 0 6px 0 12px; }
+.kg-key-sk { background: var(--green); }
+.kg-key-cz { background: #C77D2E; }
