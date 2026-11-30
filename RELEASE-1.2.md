@@ -12,6 +12,7 @@ Vetva `release-1.2` obsahuje pripravené zmeny. Zverejniť **až v deň, keď 1.
 - Prístupnosť: dve vety pre 1.2 (VoiceOver a čísla kariet, ťuknutie kamkoľvek na riadok v režime v obchode).
 - Nové stránky funkcií: režim v obchode, vernostné karty, recept do zoznamu, zamknutá obrazovka a widget, odhad nákupu, štatistiky. Upravené: sken bločku, návrhy a koliesko.
 - Nemčina `/de/`: úvod, funkcie, návody, Datenschutz, Hilfe/FAQ, Barrierefreiheit (vykanie „Sie“). DE v prepínači jazykov, v presmerovaní podľa prehliadača (`index.html`, `accessibility.html`), na stránke 404, v hreflang a v `sitemap.xml`. Nemecký web nemá blog (odkaz Blog sa v DE nezobrazuje).
+- Doplnenie z 30. 11. 2026: bohatšie štatistiky (predpoklad útraty, pravidelné položky ↻, porovnanie s predchádzajúcim obdobím, kategórie v peniazoch, Spotreba – spotrebované/vyhodené, detail produktu) na stránke funkcie Štatistiky v SK/CS/EN/DE, predpoklad v dlaždici na úvode, nová otázka „Ako Shoppie odhaduje budúcu útratu?“ a oprava pauzy tlačidla režimu v obchode (po Dokončiť nákup 30 minút len pri tom istom obchode).
 - Odkaz do App Store pre DE: `https://apps.apple.com/de/app/id6832107172?l=de` (29. 11. overené: stránka existuje, nie 404).
 
 ## Pred zverejnením doplniť
@@ -22,14 +23,14 @@ Vetva `release-1.2` obsahuje pripravené zmeny. Zverejniť **až v deň, keď 1.
 - [ ] Nemecký obrázok na zdieľanie `assets/og-de.png` (zatiaľ sa používa `og-en.png`, pozri `OG_LANG` v `_blog/build.py`).
 - [ ] Oficiálny nemecký odznak „Laden im App Store“ z Apple Marketing Tools uložiť ako `assets/badges/app-store-de.svg` (teraz je to kópia anglického odznaku).
 - [ ] Pred zverejnením znova overiť, že `https://apps.apple.com/de/app/id6832107172?l=de` funguje (inak použiť `/at/`).
-- [ ] Nové návody pre 1.2 (snímky dodá chat aplikácie): režim v obchode, pridanie vernostnej karty a import zo snímok obrazovky, recept zo Safari, nákup na zamknutej obrazovke, widget, odhad nákupu a vlastná cena, štatistiky, vymazanie viacerých položiek, oprava položky na bločku, zmena jazyka aplikácie. Potom ich doplniť do `"guides"` nových stránok funkcií a k nim snímky (`"shots"`).
+- [ ] Nové návody pre 1.2 (snímky dodá chat aplikácie): režim v obchode, pridanie vernostnej karty a import zo snímok obrazovky, recept zo Safari, nákup na zamknutej obrazovke, widget, odhad nákupu a vlastná cena, štatistiky (aj predpoklad útraty, detail produktu a časť Spotreba), vymazanie viacerých položiek, oprava položky na bločku, zmena jazyka aplikácie. Potom ich doplniť do `"guides"` nových stránok funkcií a k nim snímky (`"shots"`).
 - [ ] Návody 1–19 v SK/CS/EN sú ešte z verzie 1.1: prepísať na nové cesty v nastaveniach a vymeniť snímky. Nemecké návody už opisujú 1.2, ale zatiaľ nemajú snímky (`assets/navody/<krok>-de.webp`).
 - [ ] (Voliteľné) „Pripravujeme“ v roadmape má 6 tajných rozmazaných položiek; ak budú skutočné novinky, nahradiť nimi časť z nich.
 - [ ] Vymazanie uložených predajní aplikácia v 1.2 nemá – na webe ho neuvádzať.
 - [ ] Mac v „Na akých zariadeniach“ len ak je Shoppie na Macu potvrdene dostupný.
 - [ ] Potvrdiť, že štítok „Data Not Collected“ v App Store Connect ostáva.
 - [ ] Pred zverejnením overiť v chate aplikácie, či sa niečo v 1.2 nezmenilo (počet obchodov s kartami, ceny, prístupnosť – napr. kontrast).
-- [ ] Znova zlúčiť `main` do `release-1.2` (od 29. 11. môžu pribudnúť články blogu a iné zmeny).
+- [ ] Znova zlúčiť `main` do `release-1.2` a zachovať všetko nové z `main` (od 29. 11.: nástroje, trvanlivosť, Index košíka, cookie lišta a GA4, päta „Sledujte nás“, x-default `/en/`, nové články blogu). Nemčinu potom doplniť aj do nových častí z `main` (cookie lišta, päta, nástroje), ak sú na stránkach, ktoré má DE.
 - [ ] Interné odkazy len na čisté adresy (`…/`, nie `…/index.html`).
 
 ## Kontrola pred pushom
