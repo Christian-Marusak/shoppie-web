@@ -263,6 +263,7 @@ def head(lang, title, desc, canonical, alternates, og_type, extra="", up="../", 
   <link rel="alternate" type="application/rss+xml" title="{e(t['rss'])}" href="{SITE}/{lang}/blog/feed.xml">
   <link rel="stylesheet" href="{a}assets/style.css">
   <script src="{a}assets/xmas.js"></script>
+  <script src="{a}assets/consent.js"></script>
 {extra}</head>
 <body>
 """

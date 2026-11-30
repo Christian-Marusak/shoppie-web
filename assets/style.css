@@ -838,3 +838,24 @@ h3, h4 { font-weight: 600; letter-spacing: -0.012em; }
 .main-nav a { font-weight: 500; }
 .main-nav a[aria-current="page"], .btn, .contact .btn { font-weight: 600; }
 .hero-chips li { font-weight: 500; }
+
+/* Cookie lišta (assets/consent.js) */
+.consent {
+  position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 1000;
+  max-width: 720px; margin: 0 auto; padding: 16px 18px;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px;
+  background: var(--card); color: var(--text);
+  border: 1px solid color-mix(in srgb, var(--text) 12%, transparent);
+  border-radius: 18px; box-shadow: 0 10px 30px rgba(18, 38, 26, .18);
+  font-size: 15px; line-height: 1.45;
+}
+.consent[hidden] { display: none; }
+.consent p { margin: 0; flex: 1 1 320px; color: var(--text-2); }
+.consent a { color: var(--green-strong); }
+.consent-buttons { display: flex; gap: 8px; flex: 0 0 auto; }
+.consent button {
+  font: inherit; font-weight: 600; padding: 10px 18px; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--green); background: transparent; color: var(--green-strong);
+}
+.consent .consent-yes { background: var(--green); color: #fff; }
+.consent button:focus-visible { outline: 3px solid var(--mint); outline-offset: 2px; }
