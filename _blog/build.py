@@ -41,7 +41,7 @@ MONTHS = {
 T = {
     "sk": dict(
         locale="sk_SK", skip="Preskočiť na obsah", menu="Hlavné menu", lang_label="Jazyk",
-        home="Úvod", features="Funkcie", roadmap="Čo chystáme", guides="Návody", blog="Blog", support="Podpora", privacy="Súkromie", logo_alt="Logo aplikácie Shoppie", a11y="Prístupnosť", about="O Shoppie", tools="Nástroje",
+        home="Úvod", features="Funkcie", roadmap="Čo chystáme", guides="Návody", blog="Blog", support="Podpora", privacy="Súkromie", logo_alt="Logo aplikácie Shoppie", a11y="Prístupnosť", about="O Shoppie", tools="Nástroje", follow="Sledujte nás",
         blog_title="Blog – Shoppie",
         blog_desc="Tipy na nákupy, šetrenie a menej vyhadzovania jedla od tvorcov aplikácie Shoppie.",
         blog_lead="Tipy na nákupy, šetrenie a menej vyhadzovania jedla. Pravidelne nové články.",
@@ -57,7 +57,7 @@ T = {
     ),
     "cs": dict(
         locale="cs_CZ", skip="Přeskočit na obsah", menu="Hlavní menu", lang_label="Jazyk",
-        home="Úvod", features="Funkce", roadmap="Co chystáme", guides="Návody", blog="Blog", support="Podpora", privacy="Soukromí", logo_alt="Logo aplikace Shoppie", a11y="Přístupnost", about="O Shoppie", tools="Nástroje",
+        home="Úvod", features="Funkce", roadmap="Co chystáme", guides="Návody", blog="Blog", support="Podpora", privacy="Soukromí", logo_alt="Logo aplikace Shoppie", a11y="Přístupnost", about="O Shoppie", tools="Nástroje", follow="Sledujte nás",
         blog_title="Blog – Shoppie",
         blog_desc="Tipy na nákupy, šetření a méně vyhazování jídla od tvůrců aplikace Shoppie.",
         blog_lead="Tipy na nákupy, šetření a méně vyhazování jídla. Pravidelně nové články.",
@@ -73,7 +73,7 @@ T = {
     ),
     "en": dict(
         locale="en_GB", skip="Skip to content", menu="Main menu", lang_label="Language",
-        home="Home", features="Features", roadmap="What’s coming", guides="Guides", blog="Blog", support="Support", privacy="Privacy", logo_alt="Shoppie app logo", a11y="Accessibility", about="About", tools="Tools",
+        home="Home", features="Features", roadmap="What’s coming", guides="Guides", blog="Blog", support="Support", privacy="Privacy", logo_alt="Shoppie app logo", a11y="Accessibility", about="About", tools="Tools", follow="Follow us",
         blog_title="Blog – Shoppie",
         blog_desc="Tips on grocery shopping, saving money and wasting less food from the makers of Shoppie.",
         blog_lead="Tips on grocery shopping, saving money and wasting less food. New articles regularly.",
@@ -221,6 +221,7 @@ def footer(lang, up):
       <a href="{up}about.html">{t['about']}</a> ·
       <a href="mailto:{EMAIL}">{EMAIL}</a>
     </nav>
+    <p class="footer-social">{t['follow']}: <a href="https://www.facebook.com/profile.php?id=61597168731425" rel="me noopener">Facebook</a> · <a href="https://www.instagram.com/theshoppieapp/" rel="me noopener">Instagram</a> · <a href="https://www.pinterest.com/shoppieapp/" rel="me noopener">Pinterest</a></p>
     <p>© {date.today().year} {AUTHOR}</p>
   </div>
 </footer>"""

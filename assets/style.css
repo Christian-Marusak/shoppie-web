@@ -932,3 +932,7 @@ h3, h4 { font-weight: 600; letter-spacing: -0.012em; }
 .kg-key { display: inline-block; width: 22px; height: 3px; vertical-align: middle; margin: 0 6px 0 12px; }
 .kg-key-sk { background: var(--green); }
 .kg-key-cz { background: #C77D2E; }
+
+/* Odkazy na sociálne siete v pätičke */
+.site-footer .footer-social { margin-top: 10px; }
+.site-footer .footer-social a { margin: 0 4px; }
