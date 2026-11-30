@@ -153,7 +153,7 @@ def build_guide(g, lang, by_id):
       <aside class="post-cta">
         <img src="../../assets/logo.svg" data-xmas="../../assets/img/xmas/icon-christmas.png" alt="{b.T[lang]['logo_alt']}" width="64" height="64">
         <div><h2>{b.T[lang]['cta_h']}</h2><p>{b.T[lang]['cta_p']}</p></div>
-        {b.badge(lang, '../../')}
+        {b.badge(lang, '../../', 'navod-' + g['id'] + '-' + lang)}
       </aside>
     </article>
     <p class="post-back"><a href="./">← {t['back']}</a></p>

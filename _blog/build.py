@@ -273,8 +273,18 @@ def jsonld(obj):
     return f'  <script type="application/ld+json">\n{s}\n  </script>\n'
 
 
-def badge(lang, a):
-    return (f'<a class="store-badge" href="{STORE[lang]}"><img src="{a}assets/badges/app-store-{lang}.svg" '
+PROVIDER_ID = "129726386"  # App Store Connect → Analytics → Acquisition → Campaigns
+
+
+def store_link(lang, campaign):
+    """App Store link with a campaign tag, so App Store Connect shows downloads per page.
+    The campaign (ct) is at most 40 characters."""
+    sep = "&" if "?" in STORE[lang] else "?"
+    return f"{STORE[lang]}{sep}pt={PROVIDER_ID}&ct={campaign[:40]}&mt=8"
+
+
+def badge(lang, a, campaign="web"):
+    return (f'<a class="store-badge" href="{e(store_link(lang, campaign))}"><img src="{a}assets/badges/app-store-{lang}.svg" '
             f'alt="{T[lang]["badge_alt"]}" width="162" height="54"></a>')
 
 
@@ -364,7 +374,7 @@ def build_article(p, lang):
       <aside class="post-cta">
         <img src="../../assets/logo.svg" data-xmas="../../assets/img/xmas/icon-christmas.png" alt="{T[lang]['logo_alt']}" width="64" height="64">
         <div><h2>{t['cta_h']}</h2><p>{t['cta_p']}</p></div>
-        {badge(lang, '../../')}
+        {badge(lang, '../../', 'blog-' + p['id'] + '-' + lang)}
       </aside>
     </article>
     <p class="post-back"><a href="./">← {t['back']}</a></p>
