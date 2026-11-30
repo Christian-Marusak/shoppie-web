@@ -1,0 +1,83 @@
+{
+  "id": "varena-ryza",
+  "order": 2,
+  "updated": "2026-11-30",
+  "sources": [
+    {
+      "name": "USDA FSIS FoodKeeper (CC0)",
+      "url": "https://catalog.data.gov/dataset/fsis-foodkeeper-data"
+    },
+    {
+      "name": "USDA FSIS: Leftovers and Food Safety",
+      "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety"
+    }
+  ],
+  "langs": {
+    "sk": {
+      "slug": "ako-dlho-vydrzi-varena-ryza",
+      "name": "Varená ryža",
+      "title": "Ako dlho vydrží varená ryža v chladničke a mrazničke",
+      "description": "Varená ryža vydrží v chladničke 4–6 dní a v mrazničke 6 mesiacov. Prečo ju treba rýchlo schladiť, ako ju ohriať a ako dlho vydrží surová ryža.",
+      "summary": "Varená ryža vydrží v chladničke 4–6 dní a v mrazničke asi 6 mesiacov. Po uvarení ju čo najskôr schlaďte a do 2 hodín dajte do chladničky. Surová biela ryža vydrží v špajzi 2 roky, otvorená 1 rok.",
+      "body": "<table><tr><th>Potravina</th><th>Chladnička</th><th>Mraznička</th><th>Izbová teplota</th></tr><tr><td>Varená ryža</td><td>4–6 dní</td><td>6 mesiacov</td><td>max. 2 hodiny</td></tr><tr><td>Surová biela ryža</td><td>—</td><td>—</td><td>2 roky (otvorená 1 rok)</td></tr><tr><td>Surová hnedá ryža</td><td>6 mesiacov po otvorení</td><td>—</td><td>1 rok</td></tr></table><h2>Prečo ryžu rýchlo schladiť</h2><p>V ryži môžu prežiť spóry baktérie Bacillus cereus, ktoré varenie nezničí. Keď uvarená ryža dlho stojí v teple, baktérie sa množia a tvoria toxín, ktorý ohrev neodstráni. Preto ryžu nenechávajte na sporáku do večera. Rozložte ju do plytkej nádoby, nechajte krátko vychladnúť a do 2 hodín ju dajte do chladničky.</p><h2>Ako ryžu ohriať</h2><p>Ohrievajte len toľko, koľko zjete, a ohrejte ju dôkladne, aby bola horúca aj v strede. Pridajte lyžicu vody a prikryte ju, nevysuší sa. Tú istú ryžu ohrievajte najviac raz.</p><h2>Ako ryžu zamraziť</h2><p>Vychladnutú ryžu dajte do vrecka na mrazenie po porciách, vytlačte vzduch a vrecko vyrovnajte na plocho. Takto zmrazí aj rozmrazí rýchlo. Rozmrazujte ju v chladničke alebo ju ohrejte priamo z mrazničky. Vydrží asi 6 mesiacov.</p><h2>Ako spoznať pokazenú ryžu</h2><p>Pokazená ryža je slizká, má kyslý alebo nepríjemný zápach, prípadne pleseň. Toxín z Bacillus cereus však nemusí byť cítiť, preto sa pri ryži riaďte hlavne časom a tým, ako rýchlo ste ju schladili.</p>",
+      "faq": [
+        {
+          "q": "Ako dlho vydrží varená ryža v chladničke?",
+          "a": "4–6 dní, ak ste ju po uvarení rýchlo schladili a dali do chladničky do 2 hodín."
+        },
+        {
+          "q": "Môžem nechať uvarenú ryžu cez noc na sporáku?",
+          "a": "Nie. Pri izbovej teplote sa v nej môžu množiť baktérie, ktorých toxín ohrev nezničí. Ryžu dajte do chladničky do 2 hodín."
+        },
+        {
+          "q": "Dá sa varená ryža zamraziť?",
+          "a": "Áno, po porciách vo vrecku na mrazenie. V mrazničke vydrží asi 6 mesiacov."
+        }
+      ]
+    },
+    "cs": {
+      "slug": "jak-dlouho-vydrzi-varena-ryze",
+      "name": "Vařená rýže",
+      "title": "Jak dlouho vydrží vařená rýže v lednici a mrazáku",
+      "description": "Vařená rýže vydrží v lednici 4–6 dní a v mrazáku 6 měsíců. Proč ji rychle zchladit, jak ji ohřát a jak dlouho vydrží syrová rýže.",
+      "summary": "Vařená rýže vydrží v lednici 4–6 dní a v mrazáku asi 6 měsíců. Po uvaření ji co nejdříve zchlaďte a do 2 hodin dejte do lednice. Syrová bílá rýže vydrží ve spíži 2 roky, otevřená 1 rok.",
+      "body": "<table><tr><th>Potravina</th><th>Lednice</th><th>Mrazák</th><th>Pokojová teplota</th></tr><tr><td>Vařená rýže</td><td>4–6 dní</td><td>6 měsíců</td><td>max. 2 hodiny</td></tr><tr><td>Syrová bílá rýže</td><td>—</td><td>—</td><td>2 roky (otevřená 1 rok)</td></tr><tr><td>Syrová hnědá rýže</td><td>6 měsíců po otevření</td><td>—</td><td>1 rok</td></tr></table><h2>Proč rýži rychle zchladit</h2><p>V rýži mohou přežít spory bakterie Bacillus cereus, které vaření nezničí. Když uvařená rýže dlouho stojí v teple, bakterie se množí a tvoří toxin, který ohřev neodstraní. Proto rýži nenechávejte na sporáku do večera. Rozprostřete ji do mělké nádoby, nechte krátce vychladnout a do 2 hodin ji dejte do lednice.</p><h2>Jak rýži ohřát</h2><p>Ohřívejte jen tolik, kolik sníte, a ohřejte ji důkladně, aby byla horká i uprostřed. Přidejte lžíci vody a přikryjte ji, nevysuší se. Tutéž rýži ohřívejte nejvýš jednou.</p><h2>Jak rýži zamrazit</h2><p>Vychladlou rýži dejte po porcích do sáčku na mražení, vytlačte vzduch a sáček rozložte naplocho. Tak rychle zmrzne i rozmrzne. Rozmrazujte ji v lednici nebo ji ohřejte přímo z mrazáku. Vydrží asi 6 měsíců.</p><h2>Jak poznat zkaženou rýži</h2><p>Zkažená rýže je slizká, má kyselý nebo nepříjemný zápach, případně plíseň. Toxin z Bacillus cereus však nemusí být cítit, proto se u rýže řiďte hlavně časem a tím, jak rychle jste ji zchladili.</p>",
+      "faq": [
+        {
+          "q": "Jak dlouho vydrží vařená rýže v lednici?",
+          "a": "4–6 dní, pokud jste ji po uvaření rychle zchladili a dali do lednice do 2 hodin."
+        },
+        {
+          "q": "Mohu nechat uvařenou rýži přes noc na sporáku?",
+          "a": "Ne. Při pokojové teplotě se v ní mohou množit bakterie, jejichž toxin ohřev nezničí. Rýži dejte do lednice do 2 hodin."
+        },
+        {
+          "q": "Dá se vařená rýže zamrazit?",
+          "a": "Ano, po porcích v sáčku na mražení. V mrazáku vydrží asi 6 měsíců."
+        }
+      ]
+    },
+    "en": {
+      "slug": "how-long-does-cooked-rice-last",
+      "name": "Cooked rice",
+      "title": "How long does cooked rice last in the fridge and freezer",
+      "description": "Cooked rice lasts 4–6 days in the fridge and 6 months in the freezer. Why it must be cooled quickly, how to reheat it and how long raw rice keeps.",
+      "summary": "Cooked rice lasts 4–6 days in the fridge and about 6 months in the freezer. Cool it as soon as possible after cooking and put it in the fridge within 2 hours. Uncooked white rice keeps for 2 years in the cupboard, or 1 year once opened.",
+      "body": "<table><tr><th>Food</th><th>Fridge</th><th>Freezer</th><th>Room temperature</th></tr><tr><td>Cooked rice</td><td>4–6 days</td><td>6 months</td><td>2 hours max.</td></tr><tr><td>Uncooked white rice</td><td>—</td><td>—</td><td>2 years (1 year once opened)</td></tr><tr><td>Uncooked brown rice</td><td>6 months after opening</td><td>—</td><td>1 year</td></tr></table><h2>Why rice must be cooled quickly</h2><p>Rice can contain spores of the bacterium Bacillus cereus, which survive cooking. When cooked rice sits somewhere warm for a long time, the bacteria multiply and produce a toxin that reheating does not remove. So do not leave rice on the hob until the evening. Spread it out in a shallow container, let it cool briefly and put it in the fridge within 2 hours.</p><h2>How to reheat rice</h2><p>Reheat only as much as you will eat, and heat it thoroughly so that it is piping hot in the middle. Add a spoonful of water and cover it so it does not dry out. Reheat the same rice no more than once.</p><h2>How to freeze rice</h2><p>Put cooled rice into freezer bags in portions, squeeze out the air and flatten the bag. This way it freezes and thaws quickly. Thaw it in the fridge or reheat it straight from the freezer. It keeps for about 6 months.</p><h2>How to tell if rice has gone bad</h2><p>Spoiled rice is slimy, smells sour or unpleasant, or shows mould. However, the Bacillus cereus toxin may have no smell, so with rice go mainly by time and by how quickly you cooled it.</p>",
+      "faq": [
+        {
+          "q": "How long does cooked rice last in the fridge?",
+          "a": "4–6 days, provided you cooled it quickly after cooking and put it in the fridge within 2 hours."
+        },
+        {
+          "q": "Can I leave cooked rice on the hob overnight?",
+          "a": "No. At room temperature bacteria can multiply in it, and reheating does not destroy their toxin. Put rice in the fridge within 2 hours."
+        },
+        {
+          "q": "Can you freeze cooked rice?",
+          "a": "Yes, in portions in freezer bags. It keeps for about 6 months in the freezer."
+        }
+      ]
+    }
+  }
+}

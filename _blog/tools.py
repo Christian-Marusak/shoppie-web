@@ -23,7 +23,7 @@ N = {
                lead="Praktické pomocníky na nákupy a potraviny. Fungujú priamo v prehliadači, bez registrácie, "
                     "a nič z toho, čo zadáte, neodchádza z vášho zariadenia.",
                eyebrow="Zadarmo, bez registrácie", open="Otvoriť nástroj", all="Všetky nástroje",
-               faq="Časté otázky", how="Ako to funguje", others="Ďalšie nástroje", updated="Aktualizované",
+               faq="Časté otázky", how="Ako to funguje", detail="Podrobne o jednotlivých potravinách", others="Ďalšie nástroje", updated="Aktualizované",
                noscript="Tento nástroj potrebuje zapnutý JavaScript.",
                private="Všetko sa počíta vo vašom prehliadači. Nič z toho, čo zadáte, neposielame ani neukladáme.",
                cta_h="Nákupy v poriadku aj v iPhone", cta_p="Shoppie je nákupný zoznam, ktorý sa učí z vašich nákupov "
@@ -34,7 +34,7 @@ N = {
                lead="Praktičtí pomocníci na nákupy a potraviny. Fungují přímo v prohlížeči, bez registrace, "
                     "a nic z toho, co zadáte, neodchází z vašeho zařízení.",
                eyebrow="Zdarma, bez registrace", open="Otevřít nástroj", all="Všechny nástroje",
-               faq="Časté otázky", how="Jak to funguje", others="Další nástroje", updated="Aktualizováno",
+               faq="Časté otázky", how="Jak to funguje", detail="Podrobně o jednotlivých potravinách", others="Další nástroje", updated="Aktualizováno",
                noscript="Tento nástroj potřebuje zapnutý JavaScript.",
                private="Vše se počítá ve vašem prohlížeči. Nic z toho, co zadáte, neposíláme ani neukládáme.",
                cta_h="Nákupy v pořádku i v iPhonu", cta_p="Shoppie je nákupní seznam, který se učí z vašich nákupů "
@@ -45,7 +45,7 @@ N = {
                lead="Practical helpers for shopping and food. They run right in your browser, with no sign-up, "
                     "and nothing you enter leaves your device.",
                eyebrow="Free, no sign-up", open="Open tool", all="All tools",
-               faq="Frequently asked questions", how="How it works", others="More tools", updated="Updated",
+               faq="Frequently asked questions", how="How it works", detail="More detail on each food", others="More tools", updated="Updated",
                noscript="This tool needs JavaScript turned on.",
                private="Everything is calculated in your browser. We never send or store what you enter.",
                cta_h="Keep your shopping in order on iPhone", cta_p="Shoppie is a shopping list that learns from your "
@@ -96,6 +96,13 @@ def build_page(t, lang, tools):
         ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": q["q"], "acceptedAnswer": {"@type": "Answer", "text": b.re.sub(r"<[^>]+>", "", q["a"])}}
             for q in L["faq"]]})
+    foods_html = ""
+    if t.get("children") == "foods":
+        import foods
+        items = foods.load()
+        if items:
+            lis = "".join(f'<li><a href="../trvanlivost/{f["langs"][lang]["slug"]}.html">{e(f["langs"][lang]["name"])}</a></li>' for f in items)
+            foods_html = f'\n    <section class="tool-others"><h2>{n["detail"]}</h2><ul>{lis}</ul></section>'
     others = [o for o in tools if o["id"] != t["id"]]
     other_html = ""
     if others:
@@ -118,7 +125,7 @@ def build_page(t, lang, tools):
     <section class="post-body tool-how" aria-labelledby="how-h">
       <h2 id="how-h">{n['how']}</h2>
 {L['how']}
-    </section>{faq_html(L.get('faq'), lang)}
+    </section>{foods_html}{faq_html(L.get('faq'), lang)}
     <aside class="post-cta">
       <img src="../../assets/logo.svg" data-xmas="../../assets/img/xmas/icon-christmas.png" alt="{b.T[lang]['logo_alt']}" width="64" height="64">
       <div><h2>{n['cta_h']}</h2><p>{n['cta_p']}</p></div>

@@ -1,0 +1,79 @@
+{
+  "id": "parky-klobasy",
+  "order": 10,
+  "updated": "2026-11-30",
+  "sources": [
+    {
+      "name": "USDA FSIS FoodKeeper (CC0)",
+      "url": "https://catalog.data.gov/dataset/fsis-foodkeeper-data"
+    }
+  ],
+  "langs": {
+    "sk": {
+      "slug": "ako-dlho-vydrzia-parky-a-klobasy",
+      "name": "Párky, klobásy a saláma",
+      "title": "Ako dlho vydržia párky a klobásy v chladničke a mrazničke",
+      "description": "Otvorené párky vydržia v chladničke 1 týždeň, údené klobásy 1 týždeň, trvanlivá saláma 2–3 týždne. V mrazničke 1–2 mesiace. Prehľad aj tipy.",
+      "summary": "Otvorené párky aj údené klobásy vydržia v chladničke asi 1 týždeň, neotvorené párky 2 týždne. Surové klobásy len 1–2 dni. Nakrájaná trvanlivá saláma vydrží 2–3 týždne. V mrazničke vydržia všetky 1–2 mesiace.",
+      "body": "<table><tr><th>Potravina</th><th>Chladnička</th><th>Mraznička</th><th>Izbová teplota</th></tr><tr><td>Párky (neotvorené)</td><td>2 týždne</td><td>1–2 mesiace</td><td>—</td></tr><tr><td>Párky (otvorené)</td><td>1 týždeň</td><td>1–2 mesiace</td><td>—</td></tr><tr><td>Údená klobása (tepelne opracovaná)</td><td>1 týždeň</td><td>1–2 mesiace</td><td>—</td></tr><tr><td>Surová klobása</td><td>1–2 dni</td><td>1–2 mesiace</td><td>—</td></tr><tr><td>Trvanlivá saláma (nakrájaná)</td><td>2–3 týždne</td><td>1–2 mesiace</td><td>—</td></tr></table><h2>Ako skladovať párky a klobásy</h2><p>Otvorené párky preložte do uzavretej nádoby alebo balenie dobre uzavrite. Údené klobásy zabaľte do papiera alebo fólie, aby nevyschli a nezapáchali celú chladničku. Trvanlivú salámu v celku môžete mať aj v chladnej špajzi, nakrájanú však dajte do chladničky.</p><h2>Ako ich zamraziť</h2><p>Párky a klobásy zamrazte po porciách vo vrecku bez vzduchu, párky môžete zamraziť aj v neotvorenom balení. Vydržia 1–2 mesiace. Po dlhšom čase stráca mäso chuť a môže zvetrať. Rozmrazujte ich v chladničke alebo ich vložte zmrazené priamo do horúcej vody či do jedla.</p><h2>Ako spoznať pokazené párky alebo klobásu</h2><p>Pokazené párky sú slizké, majú kyslý zápach a mliečnu tekutinu v balení. Pri údenej klobáse si všímajte pleseň a lepkavý povrch. Biely povlak na trvanlivej saláme môže byť ušľachtilá pleseň, ktorá k nej patrí, ak to uvádza obal.</p><h2>Párky na ohník a grilovanie</h2><p>Na výlet berte párky v chladiacej taške a pri izbovej teplote ich nenechávajte dlhšie ako 2 hodiny, v horúcom lete najviac hodinu.</p>",
+      "faq": [
+        {
+          "q": "Ako dlho vydržia otvorené párky v chladničke?",
+          "a": "Asi 1 týždeň v uzavretom balení alebo nádobe. Neotvorené párky 2 týždne alebo podľa dátumu na obale."
+        },
+        {
+          "q": "Ako dlho vydržia párky v mrazničke?",
+          "a": "1–2 mesiace. Zamraziť ich môžete aj v neotvorenom balení."
+        },
+        {
+          "q": "Ako dlho vydrží klobása v chladničke?",
+          "a": "Údená, tepelne opracovaná klobása asi 1 týždeň, surová klobása len 1–2 dni."
+        }
+      ]
+    },
+    "cs": {
+      "slug": "jak-dlouho-vydrzi-parky-a-klobasy",
+      "name": "Párky, klobásy a salám",
+      "title": "Jak dlouho vydrží párky a klobásy v lednici a mrazáku",
+      "description": "Otevřené párky vydrží v lednici 1 týden, uzené klobásy 1 týden, trvanlivý salám 2–3 týdny. V mrazáku 1–2 měsíce. Přehled i tipy.",
+      "summary": "Otevřené párky i uzené klobásy vydrží v lednici asi 1 týden, neotevřené párky 2 týdny. Syrové klobásy jen 1–2 dny. Nakrájený trvanlivý salám vydrží 2–3 týdny. V mrazáku vydrží všechny 1–2 měsíce.",
+      "body": "<table><tr><th>Potravina</th><th>Lednice</th><th>Mrazák</th><th>Pokojová teplota</th></tr><tr><td>Párky (neotevřené)</td><td>2 týdny</td><td>1–2 měsíce</td><td>—</td></tr><tr><td>Párky (otevřené)</td><td>1 týden</td><td>1–2 měsíce</td><td>—</td></tr><tr><td>Uzená klobása (tepelně opracovaná)</td><td>1 týden</td><td>1–2 měsíce</td><td>—</td></tr><tr><td>Syrová klobása</td><td>1–2 dny</td><td>1–2 měsíce</td><td>—</td></tr><tr><td>Trvanlivý salám (nakrájený)</td><td>2–3 týdny</td><td>1–2 měsíce</td><td>—</td></tr></table><h2>Jak skladovat párky a klobásy</h2><p>Otevřené párky přendejte do uzavřené nádoby nebo balení dobře uzavřete. Uzené klobásy zabalte do papíru nebo fólie, aby nevyschly a nenačichla jimi celá lednice. Trvanlivý salám v celku můžete mít i v chladné spíži, nakrájený však dejte do lednice.</p><h2>Jak je zamrazit</h2><p>Párky a klobásy zamrazte po porcích v sáčku bez vzduchu, párky můžete zamrazit i v neotevřeném balení. Vydrží 1–2 měsíce. Po delší době maso ztrácí chuť a může žluknout. Rozmrazujte je v lednici nebo je vložte zmrazené přímo do horké vody či do jídla.</p><h2>Jak poznat zkažené párky nebo klobásu</h2><p>Zkažené párky jsou slizké, mají kyselý zápach a mléčnou tekutinu v balení. U uzené klobásy si všímejte plísně a lepkavého povrchu. Bílý povlak na trvanlivém salámu může být ušlechtilá plíseň, která k němu patří, pokud to uvádí obal.</p><h2>Párky na táborák a grilování</h2><p>Na výlet berte párky v chladicí tašce a při pokojové teplotě je nenechávejte déle než 2 hodiny, v horkém létě nejvýš hodinu.</p>",
+      "faq": [
+        {
+          "q": "Jak dlouho vydrží otevřené párky v lednici?",
+          "a": "Asi 1 týden v uzavřeném balení nebo nádobě. Neotevřené párky 2 týdny nebo podle data na obalu."
+        },
+        {
+          "q": "Jak dlouho vydrží párky v mrazáku?",
+          "a": "1–2 měsíce. Zamrazit je můžete i v neotevřeném balení."
+        },
+        {
+          "q": "Jak dlouho vydrží klobása v lednici?",
+          "a": "Uzená, tepelně opracovaná klobása asi 1 týden, syrová klobása jen 1–2 dny."
+        }
+      ]
+    },
+    "en": {
+      "slug": "how-long-do-sausages-last",
+      "name": "Frankfurters, sausages and salami",
+      "title": "How long do sausages and frankfurters last in the fridge",
+      "description": "Opened frankfurters and smoked sausages last 1 week in the fridge, dry salami 2–3 weeks. In the freezer 1–2 months. An overview and tips.",
+      "summary": "Opened frankfurters and smoked sausages last about 1 week in the fridge, unopened frankfurters 2 weeks. Raw sausages only 1–2 days. Sliced dry salami lasts 2–3 weeks. In the freezer, all of them keep for 1–2 months.",
+      "body": "<table><tr><th>Food</th><th>Fridge</th><th>Freezer</th><th>Room temperature</th></tr><tr><td>Frankfurters (unopened)</td><td>2 weeks</td><td>1–2 months</td><td>—</td></tr><tr><td>Frankfurters (opened)</td><td>1 week</td><td>1–2 months</td><td>—</td></tr><tr><td>Smoked sausage (cooked)</td><td>1 week</td><td>1–2 months</td><td>—</td></tr><tr><td>Raw sausage</td><td>1–2 days</td><td>1–2 months</td><td>—</td></tr><tr><td>Dry salami (sliced)</td><td>2–3 weeks</td><td>1–2 months</td><td>—</td></tr></table><h2>How to store frankfurters and sausages</h2><p>Move opened frankfurters into a sealed container or close the pack tightly. Wrap smoked sausages in paper or film so they do not dry out or make the whole fridge smell. A whole dry salami can be kept in a cool pantry, but once sliced, put it in the fridge.</p><h2>How to freeze them</h2><p>Freeze frankfurters and sausages in portions in bags with the air squeezed out; frankfurters can also be frozen in their unopened pack. They keep for 1–2 months. After longer, the meat loses flavour and can go rancid. Thaw them in the fridge or put them frozen straight into hot water or a dish.</p><h2>How to tell if frankfurters or sausage have gone off</h2><p>Spoiled frankfurters are slimy, smell sour and have milky liquid in the pack. With smoked sausage, look out for mould and a sticky surface. A white coating on dry salami may be a noble mould that belongs there, if the pack says so.</p><h2>Sausages for the campfire and barbecue</h2><p>On a trip, carry frankfurters in a cool bag and do not leave them at room temperature for more than 2 hours, or more than an hour in hot summer weather.</p>",
+      "faq": [
+        {
+          "q": "How long do opened frankfurters last in the fridge?",
+          "a": "About 1 week in a sealed pack or container. Unopened frankfurters 2 weeks, or according to the date on the pack."
+        },
+        {
+          "q": "How long do frankfurters last in the freezer?",
+          "a": "1–2 months. You can also freeze them in their unopened pack."
+        },
+        {
+          "q": "How long does sausage last in the fridge?",
+          "a": "Smoked, cooked sausage about 1 week, raw sausage only 1–2 days."
+        }
+      ]
+    }
+  }
+}

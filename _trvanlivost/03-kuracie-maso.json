@@ -1,0 +1,83 @@
+{
+  "id": "kuracie-maso",
+  "order": 3,
+  "updated": "2026-11-30",
+  "sources": [
+    {
+      "name": "USDA FSIS FoodKeeper (CC0)",
+      "url": "https://catalog.data.gov/dataset/fsis-foodkeeper-data"
+    },
+    {
+      "name": "USDA FSIS: The Big Thaw – Safe Defrosting Methods",
+      "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/big-thaw-safe-defrosting-methods"
+    }
+  ],
+  "langs": {
+    "sk": {
+      "slug": "ako-dlho-vydrzi-kuracie-maso",
+      "name": "Kuracie mäso",
+      "title": "Ako dlho vydrží kuracie mäso v chladničke a mrazničke",
+      "description": "Surové kuracie mäso vydrží v chladničke 1–2 dni, v mrazničke 9–12 mesiacov. Uvarené kura 3–4 dni. Ako ho skladovať a bezpečne rozmraziť.",
+      "summary": "Surové kuracie mäso vydrží v chladničke len 1–2 dni. V mrazničke vydrží celé kura 12 mesiacov, kúsky 9 mesiacov a mleté 3–4 mesiace. Uvarené alebo upečené kura zjedzte do 3–4 dní, zamrazené vydrží 4–6 mesiacov.",
+      "body": "<table><tr><th>Potravina</th><th>Chladnička</th><th>Mraznička</th><th>Izbová teplota</th></tr><tr><td>Celé kura (surové)</td><td>1–2 dni</td><td>12 mesiacov</td><td>—</td></tr><tr><td>Prsia, stehná, krídla (surové)</td><td>1–2 dni</td><td>9 mesiacov</td><td>—</td></tr><tr><td>Mleté kuracie mäso</td><td>1–2 dni</td><td>3–4 mesiace</td><td>—</td></tr><tr><td>Uvarené alebo upečené kura</td><td>3–4 dni</td><td>4–6 mesiacov</td><td>max. 2 hodiny</td></tr><tr><td>Kuracia šunka (otvorená)</td><td>3–5 dní</td><td>1–2 mesiace</td><td>—</td></tr></table><h2>Ako skladovať surové kuracie mäso</h2><p>Kura dajte do chladničky hneď po nákupe, na najnižšiu policu v miske alebo uzavretej nádobe. Šťava z mäsa tak nekvapne na iné potraviny. Ak ho nestihnete pripraviť do 2 dní, zamrazte ho v deň nákupu, nie až v posledný deň.</p><h2>Ako bezpečne rozmraziť kura</h2><p>Najbezpečnejšie je rozmrazovať kura v chladničke, menšie kúsky cez noc, celé kura aj 1–2 dni. Rýchlejšie to ide v uzavretom vrecku v studenej vode, ktorú meníte každých 30 minút. Kura nerozmrazujte na linke pri izbovej teplote. Mäso rozmrazené v chladničke pripravte do 1–2 dní.</p><h2>Ako spoznať pokazené kuracie mäso</h2><p>Pokazené kura má kyslý alebo nepríjemný zápach, lepkavý či slizký povrch a sivastú farbu. Ak si nie ste istí, mäso vyhoďte. Surové kura neumývajte pod tečúcou vodou, baktérie sa tak rozstriekajú po kuchyni, tepelná úprava ich zničí spoľahlivo.</p><h2>Zvyšky z pečeného kurčaťa</h2><p>Mäso z kostí oberte ešte teplé, dajte ho do nádoby a do 2 hodín do chladničky. Hodí sa do šalátu, polievky alebo na sendviče počas nasledujúcich 3–4 dní.</p>",
+      "faq": [
+        {
+          "q": "Ako dlho vydrží surové kura v chladničke?",
+          "a": "1–2 dni. Ak ho do vtedy nepripravíte, zamrazte ho."
+        },
+        {
+          "q": "Ako dlho vydrží kura v mrazničke?",
+          "a": "Celé kura 12 mesiacov, prsia, stehná a krídla 9 mesiacov, mleté kuracie mäso 3–4 mesiace."
+        },
+        {
+          "q": "Môžem rozmrazené kura znova zamraziť?",
+          "a": "Ak ste ho rozmrazili v chladničke, áno, hoci môže stratiť kvalitu. Kura rozmrazené vo vode alebo v mikrovlnke najprv uvarte alebo upečte."
+        }
+      ]
+    },
+    "cs": {
+      "slug": "jak-dlouho-vydrzi-kureci-maso",
+      "name": "Kuřecí maso",
+      "title": "Jak dlouho vydrží kuřecí maso v lednici a mrazáku",
+      "description": "Syrové kuřecí maso vydrží v lednici 1–2 dny, v mrazáku 9–12 měsíců. Uvařené kuře 3–4 dny. Jak ho skladovat a bezpečně rozmrazit.",
+      "summary": "Syrové kuřecí maso vydrží v lednici jen 1–2 dny. V mrazáku vydrží celé kuře 12 měsíců, kousky 9 měsíců a mleté 3–4 měsíce. Uvařené nebo upečené kuře snězte do 3–4 dnů, zamrazené vydrží 4–6 měsíců.",
+      "body": "<table><tr><th>Potravina</th><th>Lednice</th><th>Mrazák</th><th>Pokojová teplota</th></tr><tr><td>Celé kuře (syrové)</td><td>1–2 dny</td><td>12 měsíců</td><td>—</td></tr><tr><td>Prsa, stehna, křídla (syrová)</td><td>1–2 dny</td><td>9 měsíců</td><td>—</td></tr><tr><td>Mleté kuřecí maso</td><td>1–2 dny</td><td>3–4 měsíce</td><td>—</td></tr><tr><td>Uvařené nebo upečené kuře</td><td>3–4 dny</td><td>4–6 měsíců</td><td>max. 2 hodiny</td></tr><tr><td>Kuřecí šunka (otevřená)</td><td>3–5 dní</td><td>1–2 měsíce</td><td>—</td></tr></table><h2>Jak skladovat syrové kuřecí maso</h2><p>Kuře dejte do lednice hned po nákupu, na nejnižší polici do misky nebo uzavřené nádoby. Šťáva z masa tak neukápne na jiné potraviny. Pokud ho nestihnete připravit do 2 dnů, zamrazte ho v den nákupu, ne až poslední den.</p><h2>Jak bezpečně rozmrazit kuře</h2><p>Nejbezpečnější je rozmrazovat kuře v lednici, menší kousky přes noc, celé kuře i 1–2 dny. Rychleji to jde v uzavřeném sáčku ve studené vodě, kterou měníte každých 30 minut. Kuře nerozmrazujte na lince při pokojové teplotě. Maso rozmrazené v lednici připravte do 1–2 dnů.</p><h2>Jak poznat zkažené kuřecí maso</h2><p>Zkažené kuře má kyselý nebo nepříjemný zápach, lepkavý či slizký povrch a našedlou barvu. Pokud si nejste jisti, maso vyhoďte. Syrové kuře neomývejte pod tekoucí vodou, bakterie se tak rozstříkají po kuchyni, tepelná úprava je spolehlivě zničí.</p><h2>Zbytky z pečeného kuřete</h2><p>Maso z kostí oberte ještě teplé, dejte ho do nádoby a do 2 hodin do lednice. Hodí se do salátu, polévky nebo na sendviče během následujících 3–4 dnů.</p>",
+      "faq": [
+        {
+          "q": "Jak dlouho vydrží syrové kuře v lednici?",
+          "a": "1–2 dny. Pokud ho do té doby nepřipravíte, zamrazte ho."
+        },
+        {
+          "q": "Jak dlouho vydrží kuře v mrazáku?",
+          "a": "Celé kuře 12 měsíců, prsa, stehna a křídla 9 měsíců, mleté kuřecí maso 3–4 měsíce."
+        },
+        {
+          "q": "Mohu rozmrazené kuře znovu zamrazit?",
+          "a": "Pokud jste ho rozmrazili v lednici, ano, i když může ztratit na kvalitě. Kuře rozmrazené ve vodě nebo v mikrovlnce nejprve uvařte nebo upečte."
+        }
+      ]
+    },
+    "en": {
+      "slug": "how-long-does-chicken-last",
+      "name": "Chicken",
+      "title": "How long does chicken last in the fridge and freezer",
+      "description": "Raw chicken lasts 1–2 days in the fridge and 9–12 months in the freezer. Cooked chicken 3–4 days. How to store it and thaw it safely.",
+      "summary": "Raw chicken lasts only 1–2 days in the fridge. In the freezer a whole chicken keeps for 12 months, pieces for 9 months and mince for 3–4 months. Eat cooked or roast chicken within 3–4 days; frozen, it keeps for 4–6 months.",
+      "body": "<table><tr><th>Food</th><th>Fridge</th><th>Freezer</th><th>Room temperature</th></tr><tr><td>Whole chicken (raw)</td><td>1–2 days</td><td>12 months</td><td>—</td></tr><tr><td>Breasts, thighs, wings (raw)</td><td>1–2 days</td><td>9 months</td><td>—</td></tr><tr><td>Chicken mince</td><td>1–2 days</td><td>3–4 months</td><td>—</td></tr><tr><td>Cooked or roast chicken</td><td>3–4 days</td><td>4–6 months</td><td>2 hours max.</td></tr><tr><td>Chicken ham (opened)</td><td>3–5 days</td><td>1–2 months</td><td>—</td></tr></table><h2>How to store raw chicken</h2><p>Put chicken in the fridge straight after shopping, on the bottom shelf in a bowl or sealed container. That way juices from the meat cannot drip onto other food. If you will not cook it within 2 days, freeze it on the day you buy it, not on the last day.</p><h2>How to thaw chicken safely</h2><p>The safest way to thaw chicken is in the fridge: smaller pieces overnight, a whole chicken even 1–2 days. It is quicker in a sealed bag in cold water, changed every 30 minutes. Do not thaw chicken on the worktop at room temperature. Cook chicken thawed in the fridge within 1–2 days.</p><h2>How to tell if chicken has gone off</h2><p>Spoiled chicken has a sour or unpleasant smell, a sticky or slimy surface and a greyish colour. If you are not sure, throw the meat away. Do not rinse raw chicken under the tap, as this splashes bacteria around the kitchen; cooking destroys them reliably.</p><h2>Leftovers from roast chicken</h2><p>Strip the meat from the bones while it is still warm, put it in a container and into the fridge within 2 hours. It is good in salads, soups or sandwiches over the next 3–4 days.</p>",
+      "faq": [
+        {
+          "q": "How long does raw chicken last in the fridge?",
+          "a": "1–2 days. If you do not cook it by then, freeze it."
+        },
+        {
+          "q": "How long does chicken last in the freezer?",
+          "a": "A whole chicken 12 months, breasts, thighs and wings 9 months, chicken mince 3–4 months."
+        },
+        {
+          "q": "Can I refreeze thawed chicken?",
+          "a": "If you thawed it in the fridge, yes, although it may lose quality. Chicken thawed in water or in the microwave should be cooked or roasted first."
+        }
+      ]
+    }
+  }
+}

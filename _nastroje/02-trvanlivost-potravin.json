@@ -85,5 +85,6 @@
         }
       ]
     }
-  }
+  },
+  "children": "foods"
 }

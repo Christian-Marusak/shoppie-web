@@ -507,7 +507,10 @@ def main():
     f_groups, f_lastmod = features.build_all(guides.load())
     import tools
     t_groups, t_lastmod = tools.build_all()
-    g_groups, g_lastmod = f_groups + t_groups + g_groups, {**g_lastmod, **f_lastmod, **t_lastmod}
+    import foods
+    fd_groups, fd_lastmod = foods.build_all()
+    g_groups = f_groups + t_groups + fd_groups + g_groups
+    g_lastmod = {**g_lastmod, **f_lastmod, **t_lastmod, **fd_lastmod}
     (ROOT / "sitemap.xml").write_text(build_sitemap(pub, g_groups, g_lastmod), encoding="utf-8")
     drafts = [p["id"] for p in posts if p.get("draft")]
     print(f"Hotovo: {len(pub)} zverejnených článkov" + (f", koncepty: {', '.join(drafts)}" if drafts else ""))
