@@ -110,7 +110,46 @@ def check(path):
             slugs = {o["langs"][l]["slug"] + ".html" for o in others.values()}
             if not target.exists() and Path(href).name not in slugs:
                 errors.append(f"[{l}] neplatný odkaz: {href}")
+    errors += check_duplicates(p, others)
     errors += check_social(p)
+    return errors
+
+
+STOP = {"a", "aj", "na", "v", "vo", "do", "s", "so", "z", "zo", "k", "ku", "o", "pre", "pri", "po", "ako", "čo", "co",
+        "je", "sa", "si", "a", "i", "the", "and", "or", "of", "to", "in", "for", "on", "with", "how", "what", "your",
+        "vaše", "váš", "vás", "jak", "pro", "se", "ve", "za", "od", "bez", "kde", "kedy", "kdy", "2026", "2027"}
+
+
+def _words(s):
+    return {w for w in re.findall(r"\w+", s.lower()) if w not in STOP and len(w) > 2}
+
+
+def _similar(a, b):
+    a, b = _words(a), _words(b)
+    return len(a & b) / len(a | b) if a and b else 0.0
+
+
+def check_duplicates(p, others):
+    """Blokuje článok, ktorý je takmer rovnaký ako existujúci (rovnaké kľúčové slovo, podobný nadpis alebo text).
+    Google trestá množstvo podobných stránok bez pridanej hodnoty."""
+    errors = []
+    for l in LANGS:
+        L = p["langs"].get(l) or {}
+        if not L.get("keywords") or not L.get("title"):
+            continue
+        kw = L["keywords"][0].strip().lower()
+        body = _words(text(L.get("body", "")))
+        for o in others.values():
+            O = o["langs"].get(l) or {}
+            if not O.get("keywords"):
+                continue
+            if O["keywords"][0].strip().lower() == kw:
+                errors.append(f"[{l}] hlavné kľúčové slovo '{kw}' už má článok '{o['id']}'")
+            if _similar(L["title"], O.get("title", "")) >= 0.6:
+                errors.append(f"[{l}] nadpis je príliš podobný článku '{o['id']}': „{O.get('title')}“")
+            ob = _words(text(O.get("body", "")))
+            if body and ob and len(body & ob) / len(body | ob) >= 0.5:
+                errors.append(f"[{l}] text je príliš podobný článku '{o['id']}' (rovnaká téma) – vyberte inú tému alebo uhol")
     return errors
 
 

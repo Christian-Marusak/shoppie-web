@@ -61,29 +61,66 @@ https://shoppieapp.eu/sk/blog/. Pravidlá tu sú záväzné.
    - Pozri si vytvorenú fotku (`assets/blog/<id>.webp`). Ak je na nej text, logo, človek, telefón, alebo nesedí
      k téme či k `image_alt`, spusti skript znova (najviac 2-krát) alebo uprav `image_alt` podľa skutočnej fotky.
    - Ak kľúč chýba (kód 2) alebo Gemini zlyhá, pokračuj bez fotky a napíš to v záverečnej správe.
-6. **Príspevok na Facebook a Instagram** (len slovensky; plánuje ho do Meta Business Suite iná úloha na Macu):
-   - spusti `python3 _blog/social.py _blog/posts/<súbor>.json "<scéna po anglicky>" "<nadpis SK>" "<podnadpis SK>"`.
-     Nadpis má 3–6 slov (napr. „Upracte chladničku pred Vianocami“), podnadpis 3–7 slov (napr. „5 krokov k voľným policiam“).
-     Scéna: fotka k téme, stredoeurópske prostredie, bez ľudí, rúk, telefónov a značiek.
-   - Pozri si `assets/social/<id>.jpg` a nadpis aj podnadpis skontroluj **písmeno po písmene** vrátane diakritiky.
-     Ak je v nich chyba alebo je na obrázku iný text, spusti skript znova (spolu najviac 3 pokusy). Ak sa nepodarí,
-     odstráň pole `social` aj obrázok a napíš to v záverečnej správe.
-   - Do poľa `social` v JSON článku doplň `fb` a `ig` (obyčajný text s prázdnymi riadkami `\n\n`, nie HTML):
-     - 1. riadok: „Nový článok na blogu“ + emoji a háčik – otázka alebo situácia, ktorú čitateľ pozná,
-     - 3–5 krátkych bodov s emoji na začiatku (najdôležitejšie rady z článku, žiadne nové tvrdenia),
-     - veta „Celý postup nájdete v našom novom článku.“ (alebo podobná),
-     - `fb`: potom `👉 https://shoppieapp.eu/sk/blog/<slovenský slug>.html`, `ig`: `Odkaz nájdete v profile 🔗`,
-     - na koniec 5–8 hashtagov bez diakritiky, vždy `#shoppie #slovensko` (napr. `#vianoce #menejodpadu`).
-     - Vykanie, spolu najviac 700 znakov; funkcie Shoppie len zo zoznamu nižšie.
+6. **Príspevok na Facebook a Instagram sa teraz NErobí** (od 30. 11. 2026). Pole `social` ani `_blog/social.py`
+   nepoužívaj. Príspevky neskôr vyberieme ručne z článkov, ktoré majú najlepšie výsledky v Search Console.
+   Pôvodný postup (keď ho zadanie úlohy znova zapne):
+      - spusti `python3 _blog/social.py _blog/posts/<súbor>.json "<scéna po anglicky>" "<nadpis SK>" "<podnadpis SK>"`.
+        Nadpis má 3–6 slov (napr. „Upracte chladničku pred Vianocami“), podnadpis 3–7 slov (napr. „5 krokov k voľným policiam“).
+        Scéna: fotka k téme, stredoeurópske prostredie, bez ľudí, rúk, telefónov a značiek.
+      - Pozri si `assets/social/<id>.jpg` a nadpis aj podnadpis skontroluj **písmeno po písmene** vrátane diakritiky.
+        Ak je v nich chyba alebo je na obrázku iný text, spusti skript znova (spolu najviac 3 pokusy). Ak sa nepodarí,
+        odstráň pole `social` aj obrázok a napíš to v záverečnej správe.
+      - Do poľa `social` v JSON článku doplň `fb` a `ig` (obyčajný text s prázdnymi riadkami `\n\n`, nie HTML):
+        - 1. riadok: „Nový článok na blogu“ + emoji a háčik – otázka alebo situácia, ktorú čitateľ pozná,
+        - 3–5 krátkych bodov s emoji na začiatku (najdôležitejšie rady z článku, žiadne nové tvrdenia),
+        - veta „Celý postup nájdete v našom novom článku.“ (alebo podobná),
+        - `fb`: potom `👉 https://shoppieapp.eu/sk/blog/<slovenský slug>.html`, `ig`: `Odkaz nájdete v profile 🔗`,
+        - na koniec 5–8 hashtagov bez diakritiky, vždy `#shoppie #slovensko` (napr. `#vianoce #menejodpadu`).
+        - Vykanie, spolu najviac 700 znakov; funkcie Shoppie len zo zoznamu nižšie.
 7. Spusti `python3 _blog/check.py …` a `python3 _blog/build.py`.
 8. Ďalší postup (schválenie alebo zverejnenie) určuje zadanie úlohy.
 
 ## Témy (striedaj ich)
 
-1. Tipy na nákup a šetrenie (plánovanie, zľavy, rozpočet domácnosti, porovnávanie cien).
-2. Spotreba a menej vyhadzovania jedla (skladovanie, dátumy spotreby, mrazenie, zvyšky).
-3. Sezónne zoznamy (sviatky, grilovanie, návrat do školy, Veľká noc, chata). Píš ich **2–3 týždne vopred**.
-4. Návody na Shoppie (ako využiť funkciu na konkrétnu situáciu). Najviac **1 z 3 článkov**.
+1. **Tipy na nákup a šetrenie:** plánovanie, porovnávanie cien, týždenný nákup, nákup pre rodinu, nakupovanie s deťmi.
+2. **Zľavy a akcie:** Black Friday, Cyber Monday, povianočné a januárové výpredaje, letáky, ako nakupovať v zľavách
+   bez zbytočných nákupov. Píš ich 1–3 týždne pred akciou (Black Friday budúceho roka v októbri).
+3. **Ekonomika domácnosti:** rodinný rozpočet na potraviny, koľko stojí jedlo pre domácnosť v SK a CZ, ako znížiť
+   výdavky, metóda obálok, koľko eur stojí vyhodené jedlo. Len praktické rady o domácnosti, **žiadne rady o investovaní,
+   úveroch ani finančných produktoch.** Shoppie nemá rozpočet ani štatistiky výdavkov – nespájaj ho s nimi.
+4. **Hotové nákupné zoznamy:** „Nákupný zoznam na [Vianoce / guláš / grilovačku / týždenný nákup pre 4-člennú rodinu /
+   chatu / sťahovanie …]“. Zoznam ako odrážky `ul` rozdelené podľa kategórií (`h2`/`h3`), s množstvami, ktoré
+   si čitateľ upraví. Pridaj aj tip, ako zoznam použiť v Shoppie, ale len funkciami zo zoznamu nižšie
+   (napr. samostatný zoznam, koliesko obľúbených, pravidelné položky). **Netvrď, že sa zoznam dá do Shoppie
+   naimportovať alebo zdieľať z webu** – to zatiaľ nejde.
+5. **Spotreba a menej vyhadzovania jedla:** skladovanie, dátumy spotreby, mrazenie, zvyšky.
+6. **Sezónne témy** (sviatky, grilovanie, návrat do školy, Veľká noc, chata). Píš ich **2–3 týždne vopred**.
+7. **Návody na Shoppie** (ako využiť funkciu na konkrétnu situáciu). Najviac **1 z 5 článkov**.
+
+Pri 1–2 článkoch denne je ľahké písať takmer to isté. Každý článok musí mať **vlastnú otázku a vlastné hlavné
+kľúčové slovo**; `check.py` zastaví článok s rovnakým kľúčovým slovom, podobným nadpisom alebo podobným textom.
+Ak téma už existuje, zvoľ iný uhol (iná cieľová skupina, iná situácia, iný zoznam) alebo inú tému.
+
+## Kvalita pred počtom (najdôležitejšie pravidlo)
+
+Článok vyjde, len ak je pre čitateľa naozaj hodnotný. Radšej žiadny článok ako priemerný. Google trestá veľa
+podobného obsahu bez pridanej hodnoty a slabé články ťahajú dole celý web.
+
+Každý článok musí mať **aspoň 3 z týchto vecí**:
+- konkrétny postup, ktorý čitateľ hneď použije (kroky, kontrolný zoznam, hotový zoznam s množstvami),
+- vlastnú tabuľku alebo výpočet (napr. koľko stojí, koľko ušetríte, ako dlho vydrží), s uvedeným postupom výpočtu,
+- aktuálne čísla pre SK a CZ zo spoľahlivých zdrojov s odkazom,
+- miestne reálie (slovenské a české obchody, sviatky, zvyky, ceny v eurách a korunách),
+- odpoveď na otázku, ktorú najlepšie články v Google vynechali alebo vysvetľujú zle.
+
+Pred `check.py` si článok prečítaj ako čitateľ a odpovedz si úprimne:
+1. Dozvie sa čitateľ niečo, čo v prvých 3 výsledkoch Google nenájde? Čo konkrétne?
+2. Je každý odsek užitočný? Vyhoď úvodné frázy, opakovanie a všeobecné rady („plánujte dopredu“) bez konkrétneho návodu.
+3. Sedí každé číslo a fakt so zdrojom? Žiadne odhady vydávané za fakty.
+4. Odporučil by si ten článok kamarátovi?
+
+Ak je odpoveď na 1 alebo 4 „nie“, článok prepracuj, alebo zvoľ inú tému. Ak ani potom nie je hodnotný,
+**nič nezverejňuj** a v správe napíš, prečo si článok vynechal a aké témy navrhuješ.
 
 ## Štýl
 
@@ -92,6 +129,13 @@ https://shoppieapp.eu/sk/blog/. Pravidlá tu sú záväzné.
   Nikdy tykanie. V angličtine prirodzené „you“.
 - Na začiatku `summary`: krátka, priama odpoveď (tú citujú AI prehľady). Potom úvodný odsek, 4–7 nadpisov `h2`,
   odrážky alebo tabuľka tam, kde pomôžu, a **3–5 otázok vo FAQ** (formulované tak, ako sa ľudia pýtajú).
+- **Štruktúra pre AI odpovede (ChatGPT, Perplexity, AI prehľady v Google):**
+  - nadpisy `h2` formuluj ako otázky alebo jasné témy, ako ich ľudia hľadajú,
+  - **prvý odsek pod každým `h2` je priama odpoveď na 40–60 slov**, ktorá dáva zmysel aj samostatne; detaily až potom,
+  - v článku aspoň **2–3 konkrétne čísla so zdrojom** (odkaz), ideálne aktuálne dáta pre SK a CZ
+    (Štatistický úrad SR, ČSÚ, Eurostat, ministerstvá, spotrebiteľské organizácie),
+  - porovnania a postupy daj do tabuľky alebo číslovaného zoznamu,
+  - dátum článku nikdy umelo neposúvaj.
 - Hlavné kľúčové slovo v nadpise, v popise, v zhrnutí a v prvom odseku. Prirodzene, žiadne „vypchávanie“.
 - Konkrétne a užitočné rady. Žiadne vymyslené štatistiky. Ak uvádzaš číslo alebo fakt, musí byť z dôveryhodného
   zdroja a pridaj naň odkaz.

@@ -327,6 +327,9 @@ def build_article(p, lang):
     extra = "".join(jsonld(x) for x in ld)
     if p.get("draft"):
         extra += '  <meta name="robots" content="noindex">\n'
+    else:
+        # Google Discover shows large pictures only with this permission.
+        extra += '  <meta name="robots" content="max-image-preview:large">\n'
     alt_rel = {l: f"../../{l}/blog/{p['langs'][l]['slug']}.html" for l in LANGS}
     toc_html = ""
     if len(toc) >= 3:
