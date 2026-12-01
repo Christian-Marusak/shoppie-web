@@ -180,7 +180,7 @@ def build_page(d, lang):
     ld = [
         {"@context": "https://schema.org", "@type": "Dataset", "name": t["h1"], "description": t["desc"], "url": canonical,
          "inLanguage": lang, "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": True,
-         "creator": {"@id": f"{b.SITE}/#organization"}, "temporalCoverage": f"{d['series'][0]['month']}/{d['month']}",
+         "creator": {"@type": "Organization", "@id": f"{b.SITE}/#organization", "name": "Shoppie", "url": f"{b.SITE}/"}, "temporalCoverage": f"{d['series'][0]['month']}/{d['month']}",
          "spatialCoverage": ["Slovakia", "Czechia"], "dateModified": d["generated"],
          "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": f"{b.SITE}/assets/kosik/index-kosika.csv"}],
          "isBasedOn": [u for _, u in SOURCES[:2]]},
