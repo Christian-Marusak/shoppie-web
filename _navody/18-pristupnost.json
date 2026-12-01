@@ -24,7 +24,7 @@
         },
         {
           "title": "Tmavý režim",
-          "text": "<p>V <strong>Nastaveniach iPhonu → Zobrazenie a jas</strong> zvoľte <strong>Tmavý</strong>. Shoppie sa prispôsobí.</p>",
+          "text": "<p>V <strong>Nastaveniach iPhonu → Zobrazenie a jas</strong> zvoľte <strong>Tmavý</strong>. Shoppie sa prispôsobí.</p><p>Ak chcete mať Shoppie svetlé alebo tmavé nezávisle od iPhonu, zvoľte v Shoppie <strong>Nastavenia → Vzhľad → Svetlý alebo tmavý</strong>: <strong>Podľa iPhonu</strong>, <strong>Svetlý</strong> alebo <strong>Tmavý</strong>. Platí to len pre tento iPhone; widget a zamknutá obrazovka sa vždy riadia iPhonom.</p>",
           "img": "18-2"
         },
         {
@@ -40,6 +40,10 @@
         {
           "q": "Prečo sa pri veľkom písme Dokončiť zmenilo na ikonu?",
           "a": "Aby sa zmestil text položiek. Ikona ✓ robí to isté a jej popis sa ukáže po podržaní."
+        },
+        {
+          "q": "Dá sa mať Shoppie tmavé, aj keď je iPhone svetlý?",
+          "a": "Áno: v Shoppie zvoľte Nastavenia → Vzhľad → Tmavý."
         }
       ]
     },
@@ -61,7 +65,7 @@
         },
         {
           "title": "Tmavý režim",
-          "text": "<p>V <strong>Nastavení iPhonu → Zobrazení a jas</strong> zvolte <strong>Tmavý</strong>. Shoppie se přizpůsobí.</p>",
+          "text": "<p>V <strong>Nastavení iPhonu → Zobrazení a jas</strong> zvolte <strong>Tmavý</strong>. Shoppie se přizpůsobí.</p><p>Pokud chcete mít Shoppie světlé nebo tmavé nezávisle na iPhonu, zvolte v Shoppie <strong>Nastavení → Vzhled → Světlý nebo tmavý</strong>: <strong>Podle iPhonu</strong>, <strong>Světlý</strong> nebo <strong>Tmavý</strong>. Platí to jen pro tento iPhone; widget a zamčená obrazovka se vždy řídí iPhonem.</p>",
           "img": "18-2"
         },
         {
@@ -77,6 +81,10 @@
         {
           "q": "Proč se u velkého písma Dokončit změnilo na ikonu?",
           "a": "Aby se vešel text položek. Ikona ✓ dělá totéž a její popis se ukáže po podržení."
+        },
+        {
+          "q": "Dá se mít Shoppie tmavé, i když je iPhone světlý?",
+          "a": "Ano: v Shoppie zvolte Nastavení → Vzhled → Tmavý."
         }
       ]
     },
@@ -98,7 +106,7 @@
         },
         {
           "title": "Dark Mode",
-          "text": "<p>In <strong>iPhone Settings → Display &amp; Brightness</strong>, choose <strong>Dark</strong>. Shoppie adapts.</p>",
+          "text": "<p>In <strong>iPhone Settings → Display &amp; Brightness</strong>, choose <strong>Dark</strong>. Shoppie adapts.</p><p>To set Shoppie light or dark regardless of your iPhone, choose <strong>Settings → Appearance → Light or Dark</strong> in Shoppie: <strong>Like iPhone</strong>, <strong>Light</strong> or <strong>Dark</strong>. This applies to this iPhone only; the widget and the Lock Screen always follow your iPhone.</p>",
           "img": "18-2"
         },
         {
@@ -114,6 +122,10 @@
         {
           "q": "Why is Finish just an icon with larger text?",
           "a": "To leave room for your items. The ✓ icon does the same, and holding it shows the label."
+        },
+        {
+          "q": "Can Shoppie be dark while my iPhone is light?",
+          "a": "Yes: in Shoppie, choose Settings → Appearance → Dark."
         }
       ]
     },
@@ -135,7 +147,7 @@
         },
         {
           "title": "Dunkelmodus",
-          "text": "<p>Wählen Sie in <strong>Einstellungen → Anzeige &amp; Helligkeit</strong> die Option <strong>Dunkel</strong>. Shoppie passt sich an.</p>",
+          "text": "<p>Wählen Sie in <strong>Einstellungen → Anzeige &amp; Helligkeit</strong> die Option <strong>Dunkel</strong>. Shoppie passt sich an.</p><p>Soll Shoppie unabhängig vom iPhone hell oder dunkel sein, wählen Sie in Shoppie <strong>Einstellungen → Erscheinungsbild → Hell oder dunkel</strong>: <strong>Wie iPhone</strong>, <strong>Hell</strong> oder <strong>Dunkel</strong>. Das gilt nur für dieses iPhone; Widget und Sperrbildschirm richten sich immer nach dem iPhone.</p>",
           "img": "18-2"
         },
         {
@@ -151,9 +163,13 @@
         {
           "q": "Warum ist Abschließen bei großer Schrift nur ein Symbol?",
           "a": "Damit Platz für Ihre Artikel bleibt. Das Symbol ✓ macht dasselbe, und wenn Sie es gedrückt halten, sehen Sie die Beschriftung. Mehr dazu: <a href=\"../funkcie/barrierefreie-einkaufsliste.html\">Barrierefreie Einkaufsliste</a>."
+        },
+        {
+          "q": "Kann Shoppie dunkel sein, auch wenn mein iPhone hell ist?",
+          "a": "Ja: Wählen Sie in Shoppie Einstellungen → Erscheinungsbild → Dunkel."
         }
       ]
     }
   },
-  "updated": "2026-11-26"
+  "updated": "2026-12-01"
 }

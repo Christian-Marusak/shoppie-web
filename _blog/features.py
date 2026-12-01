@@ -6,7 +6,7 @@ Volá ho _blog/build.py (python3 _blog/build.py). Formát stránky funkcie:
   "guides": ["sken-blocku", "sken-nerozpoznal"],      # id návodov z _navody/
   "related": ["spotreba"],                             # id iných funkcií
   "shots": ["10-3", "12-1"],                           # max. 2 snímky z assets/navody/<id>-<jazyk>.webp
-  "langs": { "sk": { "slug", "name" (krátky názov na kartu), "title", "description", "keywords": [...],
+  "langs": { "sk": { "slug", "old_slugs": [...] (voliteľné – staré adresy, presmerujú sa), "name" (krátky názov na kartu), "title", "description", "keywords": [...],
                      "summary", "shots_alt": ["…", "…"], "body" (HTML, h2/h3/p/ul/ol/li/strong/em/a/table…),
                      "faq": [{"q", "a"}] }, "cs": {...}, "en": {...} }
 }
@@ -237,6 +237,8 @@ def build_all(guides):
             name = p["langs"][lang]["slug"] + ".html"
             keep.add(name)
             (d / name).write_text(build_page(p, lang, by_id, guides_by_id), encoding="utf-8")
+        b.write_redirects(d, [(p["langs"][lang].get("old_slugs"), p["langs"][lang]["slug"],
+                               p["langs"][lang]["title"], url(p, lang)) for p in feats], keep)
         for f in d.glob("*.html"):
             if f.name not in keep:
                 f.unlink()

@@ -35,7 +35,7 @@
       "faq": [
         {
           "q": "Čo všetko sa s domácnosťou zdieľa?",
-          "a": "Všetko okrem záruk a nastavení – zoznamy, história nákupov, Spotreba a pravidelné položky. Kto sa pridá, prinesie si aj svoje zoznamy."
+          "a": "Všetko okrem záruk a nastavení – zoznam so štítkami, história nákupov, Spotreba a pravidelné položky. Kto sa pridá, prinesie si aj svoje položky a štítky. Všetci v domácnosti potrebujú najnovšiu verziu Shoppie."
         },
         {
           "q": "Potrebuje pozvaný aplikáciu?",
@@ -70,7 +70,7 @@
       "faq": [
         {
           "q": "Co všechno se s domácností sdílí?",
-          "a": "Vše kromě záruk a nastavení – seznamy, historie nákupů, Spotřeba a pravidelné položky. Kdo se přidá, přinese si i své seznamy."
+          "a": "Vše kromě záruk a nastavení – seznam se štítky, historie nákupů, Spotřeba a pravidelné položky. Kdo se přidá, přinese si i své položky a štítky. Všichni v domácnosti potřebují nejnovější verzi Shoppie."
         },
         {
           "q": "Potřebuje pozvaný aplikaci?",
@@ -105,7 +105,7 @@
       "faq": [
         {
           "q": "What is shared with the household?",
-          "a": "Everything except warranties and settings – lists, shopping history, Pantry and regular items. Whoever joins brings their own lists too."
+          "a": "Everything except warranties and settings – the list with its tags, shopping history, Pantry and regular items. Whoever joins brings their own items and tags too. Everyone in the household needs the latest version of Shoppie."
         },
         {
           "q": "Does the person I invite need the app?",
@@ -140,7 +140,7 @@
       "faq": [
         {
           "q": "Was wird mit dem Haushalt geteilt?",
-          "a": "Alles außer Garantien und Einstellungen: Listen, Einkaufsverlauf, Vorrat, regelmäßige Artikel, Geschäfte mit ihrer Reihenfolge der Abteilungen, eigene Preise und Kundenkarten. Wer beitritt, bringt auch seine eigenen Listen mit. Mehr dazu: <a href=\"../funkcie/geteilte-einkaufsliste.html\">Geteilte Einkaufsliste</a>."
+          "a": "Alles außer Garantien und Einstellungen: die Liste mit ihren Tags, Einkaufsverlauf, Vorrat, regelmäßige Artikel, Geschäfte mit ihrer Reihenfolge der Abteilungen, eigene Preise und Kundenkarten. Wer beitritt, bringt auch seine eigenen Artikel und Tags mit. Alle im Haushalt brauchen die neueste Version von Shoppie. Mehr dazu: <a href=\"../funkcie/geteilte-einkaufsliste.html\">Geteilte Einkaufsliste</a>."
         },
         {
           "q": "Braucht die eingeladene Person die App?",
@@ -149,5 +149,5 @@
       ]
     }
   },
-  "updated": "2026-11-26"
+  "updated": "2026-12-01"
 }

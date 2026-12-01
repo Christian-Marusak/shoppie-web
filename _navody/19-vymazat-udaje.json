@@ -25,7 +25,7 @@
         },
         {
           "title": "Potvrďte",
-          "text": "<p>Potvrďte <strong>Vymazať</strong>. Pri histórii sa vymažú aj návrhy naučené z nej, pri Spotrebe aj pripomienky. Nedá sa to vrátiť späť. Zoznamy, pravidelné položky a záruky sa tu nemažú – tie zmažete priamo v aplikácii.</p>",
+          "text": "<p>Potvrďte <strong>Vymazať</strong>. Pri histórii sa vymažú aj návrhy naučené z nej, pri Spotrebe aj pripomienky. Nedá sa to vrátiť späť. Zoznam, štítky, pravidelné položky a záruky sa tu nemažú – tie zmažete priamo v aplikácii.</p>",
           "img": "19-2"
         },
         {
@@ -58,7 +58,7 @@
         },
         {
           "title": "Potvrďte",
-          "text": "<p>Potvrďte <strong>Smazat</strong>. U historie se smažou i návrhy naučené z ní, u Spotřeby i připomínky. Nelze to vrátit zpět. Seznamy, pravidelné položky a záruky se tu nemažou – ty smažete přímo v aplikaci.</p>",
+          "text": "<p>Potvrďte <strong>Smazat</strong>. U historie se smažou i návrhy naučené z ní, u Spotřeby i připomínky. Nelze to vrátit zpět. Seznam, štítky, pravidelné položky a záruky se tu nemažou – ty smažete přímo v aplikaci.</p>",
           "img": "19-2"
         },
         {
@@ -91,7 +91,7 @@
         },
         {
           "title": "Confirm",
-          "text": "<p>Confirm with <strong>Delete</strong>. Clearing history also removes the suggestions learned from it; clearing Pantry also removes its reminders. This can’t be undone. Lists, regular items and warranties aren’t deleted here – delete those directly in the app.</p>",
+          "text": "<p>Confirm with <strong>Delete</strong>. Clearing history also removes the suggestions learned from it; clearing Pantry also removes its reminders. This can’t be undone. The list, tags, regular items and warranties aren’t deleted here – delete those directly in the app.</p>",
           "img": "19-2"
         },
         {
@@ -124,7 +124,7 @@
         },
         {
           "title": "Bestätigen",
-          "text": "<p>Bestätigen Sie mit <strong>Löschen</strong>. Mit dem Verlauf verschwinden auch die daraus gelernten Vorschläge, mit dem Vorrat auch seine Erinnerungen. Das kann nicht rückgängig gemacht werden. Listen, regelmäßige Artikel und Garantien werden hier nicht gelöscht – die löschen Sie direkt in der App. Eigene Preise entfernen Sie in der <strong>Einkaufsschätzung</strong>, eine Kundenkarte in <strong>Einstellungen → Kundenkarten</strong> (Karte nach links wischen → <strong>Löschen</strong>).</p>",
+          "text": "<p>Bestätigen Sie mit <strong>Löschen</strong>. Mit dem Verlauf verschwinden auch die daraus gelernten Vorschläge, mit dem Vorrat auch seine Erinnerungen. Das kann nicht rückgängig gemacht werden. Die Liste, Tags, regelmäßige Artikel und Garantien werden hier nicht gelöscht – die löschen Sie direkt in der App. Eigene Preise entfernen Sie in der <strong>Einkaufsschätzung</strong>, eine Kundenkarte in <strong>Einstellungen → Kundenkarten</strong> (Karte nach links wischen → <strong>Löschen</strong>).</p>",
           "img": "19-2"
         },
         {
@@ -140,5 +140,5 @@
       ]
     }
   },
-  "updated": "2026-11-26"
+  "updated": "2026-12-01"
 }

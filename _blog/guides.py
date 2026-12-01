@@ -4,7 +4,7 @@ Volá ho _blog/build.py (python3 _blog/build.py). Formát návodu:
 {
   "id": "zdielat-zoznam", "order": 7, "group": "family", "updated": "RRRR-MM-DD",
   "related": ["odobrat-clena"],
-  "langs": { "sk": { "slug", "title", "description", "keywords": [...], "summary",
+  "langs": { "sk": { "slug", "old_slugs": [...] (voliteľné – staré adresy, presmerujú sa), "title", "description", "keywords": [...], "summary",
                      "steps": [{"title", "text" (HTML), "img": "07-1" (voliteľné)}],
                      "faq": [{"q", "a"}] }, "cs": {...}, "en": {...} }
 }
@@ -216,6 +216,8 @@ def build_all():
             name = g["langs"][lang]["slug"] + ".html"
             keep.add(name)
             (d / name).write_text(build_guide(g, lang, by_id), encoding="utf-8")
+        b.write_redirects(d, [(g["langs"][lang].get("old_slugs"), g["langs"][lang]["slug"],
+                               g["langs"][lang]["title"], url(g, lang)) for g in guides], keep)
         for f in d.glob("*.html"):
             if f.name not in keep:
                 f.unlink()

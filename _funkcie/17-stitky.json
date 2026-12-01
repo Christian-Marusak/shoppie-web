@@ -1,0 +1,168 @@
+{
+  "id": "stitky",
+  "order": 17,
+  "icon": "lists",
+  "updated": "2026-12-01",
+  "guides": [
+    "stitky-na-zozname",
+    "vytvorit-zoznam",
+    "zdielat-zoznam"
+  ],
+  "related": [
+    "nakupny-zoznam",
+    "spolocna-domacnost",
+    "zoznamy-historia",
+    "rezim-v-obchode"
+  ],
+  "shots": [],
+  "langs": {
+    "sk": {
+      "slug": "stitky-v-nakupnom-zozname",
+      "name": "Štítky",
+      "title": "Štítky v nákupnom zozname: jeden zoznam pre všetko",
+      "description": "Štítky v nákupnom zozname Shoppie: veci do záhrady, z drogérie či pre otca označíte farebným štítkom a jedným ťuknutím uvidíte len ich.",
+      "keywords": [
+        "štítky v nákupnom zozname",
+        "rozdeliť nákupný zoznam",
+        "nákupný zoznam drogéria",
+        "spoločný nákupný zoznam pre rodinu",
+        "kde sú moje ďalšie zoznamy"
+      ],
+      "summary": "Štítky v nákupnom zozname Shoppie nahrádzajú od verzie 1.2 viac zoznamov. Domácnosť má jeden zoznam a veci označíte štítkom, napríklad 🌱 Záhrada, 🧴 Drogéria alebo 👴 Otec. Ťuknutím na štítok nad zoznamom uvidíte len jeho veci, ďalším ťuknutím zase všetko. Po aktualizácii sa z ďalších zoznamov stali štítky a nič sa nevymazalo.",
+      "body": "<p>Domácnosť má v Shoppie od verzie 1.2 jeden nákupný zoznam. Namiesto prepínania medzi zoznamami si veci označíte <strong>štítkami</strong>, napríklad 🌱 Záhrada, 🧴 Drogéria alebo 👴 Otec. Štítok má názov, emoji a farbu, takže ho na zozname hneď spoznáte.</p><h2>Ako štítky fungujú</h2><ul><li>Keď má domácnosť aspoň jeden štítok, nad zoznamom je <strong>rad štítkov</strong>.</li><li>Ťuknutím sa štítok rozsvieti a uvidíte <strong>len jeho veci</strong>. Ďalším ťuknutím uvidíte zase všetko.</li><li>Pri každej položke je pod názvom jej farebný štítok.</li><li>Keď je štítok rozsvietený, nové veci dostanú tento štítok – aj tie z <a href=\"navrhy-a-koliesko-oblubenych.html\">návrhov a z kolieska</a> či z <a href=\"recept-do-nakupneho-zoznamu.html\">receptu z fotky</a>.</li></ul><h2>Ako dať veci štítok</h2><ol><li>Ťuknite na zelené tlačidlo <strong>+</strong>. Otvorí sa formulár položky.</li><li>V časti <strong>Štítok</strong> vyberte štítok, alebo ťuknite na <strong>Nový štítok</strong> a zadajte názov, emoji a farbu.</li><li>Keď štítok nevyberiete, vec bude bez štítku.</li></ol><p>Postup krok za krokom je v návode <a href=\"../navody/stitky-na-nakupnom-zozname.html\">Ako používať štítky na nákupnom zozname</a>.</p><h2>Správa štítkov</h2><p>Všetky štítky nájdete v <strong>Nastavenia → Zoznam a nákup → Štítky</strong>. Štítok tam pridáte, premenujete, zmeníte mu emoji alebo farbu, upravíte poradie alebo ho vymažete. Po vymazaní štítku ostanú veci na zozname, len bez neho – a to u celej domácnosti.</p><h2>Štítky v spoločnej domácnosti</h2><p>Štítky sa s <a href=\"zdielany-nakupny-zoznam.html\">domácnosťou</a> zdieľajú cez iCloud, rovnako ako zoznam. Upozornenie na nové položky je jedno pre celú domácnosť a vec so štítkom ho má pri názve, napríklad „Káva (Otec)“.</p><p><strong>Všetci v domácnosti potrebujú najnovšiu verziu Shoppie.</strong> Staršia verzia štítky nepozná a mohla by rovnako pomenované veci s rôznymi štítkami spojiť do jednej.</p><h2>Čo platí pre celý zoznam</h2><ul><li>Všetko, čo niečo počíta – <a href=\"odhad-ceny-nakupu.html\">odhad nákupu</a> aj <a href=\"statistiky-vydavkov-na-nakupy.html\">štatistiky</a> –, zatiaľ berie celý zoznam bez ohľadu na štítky.</li><li><a href=\"historia-nakupov.html\">História</a> si pamätá štítok každej položky a <strong>Pridať všetko do zoznamu</strong> vráti veci aj so štítkom.</li><li><a href=\"rezim-v-obchode.html\">Režim v obchode</a>, widget a zamknutá obrazovka ukazujú celý zoznam, režim v obchode aj so štítkami.</li></ul><h2>Po aktualizácii z verzie 1.1</h2><p>Prepínač zoznamov zmizol. Vaše ďalšie zoznamy sa zmenili na štítky s rovnakým názvom a emoji a ich položky, história, Spotreba aj pravidelné položky majú tento štítok. Prvý (hlavný) zoznam ostal bez štítku. Nič sa nevymazalo.</p><h2>Súkromie</h2><p>Štítky (názov, emoji a farba) sú vo vašom iPhone a vo vašom súkromnom iCloude a vidí ich celá domácnosť. Nám sa nič neposiela. Viac v <a href=\"../privacy.html\">zásadách ochrany súkromia</a>.</p>",
+      "faq": [
+        {
+          "q": "Kde sú moje ďalšie zoznamy?",
+          "a": "Po aktualizácii na verziu 1.2 sú z nich štítky s rovnakým názvom, nič sa nestratilo. Ťuknite na štítok nad zoznamom a uvidíte len jeho veci."
+        },
+        {
+          "q": "Ako pridám alebo zmením štítok?",
+          "a": "Vo formulári položky v časti Štítok, kde vytvoríte aj Nový štítok. Všetky štítky upravíte v Nastavenia → Zoznam a nákup → Štítky."
+        },
+        {
+          "q": "Ako zobrazím len veci s jedným štítkom?",
+          "a": "Ťuknite naň nad zoznamom. Ďalším ťuknutím uvidíte zase všetko."
+        },
+        {
+          "q": "Čo sa stane s vecami, keď štítok vymažem?",
+          "a": "Ostanú na zozname bez štítku, a to u všetkých v domácnosti."
+        },
+        {
+          "q": "Prečo musí mať celá domácnosť najnovšiu verziu?",
+          "a": "Staršie verzie štítky nepoznajú a mohli by rovnako pomenované veci spojiť do jednej."
+        }
+      ]
+    },
+    "cs": {
+      "slug": "stitky-v-nakupnim-seznamu",
+      "name": "Štítky",
+      "title": "Štítky v nákupním seznamu: jeden seznam pro všechno",
+      "description": "Štítky v nákupním seznamu Shoppie: věci na zahradu, z drogerie nebo pro tátu označíte barevným štítkem a jedním klepnutím uvidíte jen je.",
+      "keywords": [
+        "štítky v nákupním seznamu",
+        "rozdělit nákupní seznam",
+        "nákupní seznam drogerie",
+        "společný nákupní seznam pro rodinu",
+        "kde jsou moje další seznamy"
+      ],
+      "summary": "Štítky v nákupním seznamu Shoppie nahrazují od verze 1.2 více seznamů. Domácnost má jeden seznam a věci označíte štítkem, například 🌱 Zahrada, 🧴 Drogerie nebo 👴 Táta. Klepnutím na štítek nad seznamem uvidíte jen jeho věci, dalším klepnutím zase vše. Po aktualizaci se z dalších seznamů staly štítky a nic se nesmazalo.",
+      "body": "<p>Domácnost má v Shoppie od verze 1.2 jeden nákupní seznam. Místo přepínání mezi seznamy si věci označíte <strong>štítky</strong>, například 🌱 Zahrada, 🧴 Drogerie nebo 👴 Táta. Štítek má název, emoji a barvu, takže ho na seznamu hned poznáte.</p><h2>Jak štítky fungují</h2><ul><li>Když má domácnost aspoň jeden štítek, nad seznamem je <strong>řada štítků</strong>.</li><li>Klepnutím se štítek rozsvítí a uvidíte <strong>jen jeho věci</strong>. Dalším klepnutím uvidíte zase vše.</li><li>U každé položky je pod názvem její barevný štítek.</li><li>Když je štítek rozsvícený, nové věci dostanou tento štítek – i ty z <a href=\"navrhy-a-kolecko-oblibenych.html\">návrhů a z kolečka</a> nebo z <a href=\"recept-do-nakupniho-seznamu.html\">receptu z fotky</a>.</li></ul><h2>Jak dát věci štítek</h2><ol><li>Klepněte na zelené tlačítko <strong>+</strong>. Otevře se formulář položky.</li><li>V části <strong>Štítek</strong> vyberte štítek, nebo klepněte na <strong>Nový štítek</strong> a zadejte název, emoji a barvu.</li><li>Když štítek nevyberete, věc bude bez štítku.</li></ol><p>Postup krok za krokem najdete v návodu <a href=\"../navody/stitky-na-nakupnim-seznamu.html\">Jak používat štítky na nákupním seznamu</a>.</p><h2>Správa štítků</h2><p>Všechny štítky najdete v <strong>Nastavení → Seznam a nákup → Štítky</strong>. Štítek tam přidáte, přejmenujete, změníte mu emoji nebo barvu, upravíte pořadí nebo ho smažete. Po smazání štítku zůstanou věci na seznamu, jen bez něj – a to u celé domácnosti.</p><h2>Štítky ve společné domácnosti</h2><p>Štítky se s <a href=\"sdileny-nakupni-seznam.html\">domácností</a> sdílejí přes iCloud, stejně jako seznam. Upozornění na nové položky je jedno pro celou domácnost a věc se štítkem ho má u názvu, například „Káva (Táta)“.</p><p><strong>Všichni v domácnosti potřebují nejnovější verzi Shoppie.</strong> Starší verze štítky nezná a mohla by stejně pojmenované věci s různými štítky spojit do jedné.</p><h2>Co platí pro celý seznam</h2><ul><li>Vše, co něco počítá – <a href=\"odhad-ceny-nakupu.html\">odhad nákupu</a> i <a href=\"statistiky-vydaju-za-nakupy.html\">statistiky</a> –, zatím bere celý seznam bez ohledu na štítky.</li><li><a href=\"historie-nakupu.html\">Historie</a> si pamatuje štítek každé položky a <strong>Přidat vše do seznamu</strong> vrátí věci i se štítkem.</li><li><a href=\"rezim-v-obchode.html\">Režim v obchodě</a>, widget a zamčená obrazovka ukazují celý seznam, režim v obchodě i se štítky.</li></ul><h2>Po aktualizaci z verze 1.1</h2><p>Přepínač seznamů zmizel. Vaše další seznamy se změnily na štítky se stejným názvem a emoji a jejich položky, historie, Spotřeba i pravidelné položky mají tento štítek. První (hlavní) seznam zůstal bez štítku. Nic se nesmazalo.</p><h2>Soukromí</h2><p>Štítky (název, emoji a barva) jsou ve vašem iPhonu a ve vašem soukromém iCloudu a vidí je celá domácnost. Nám se nic neposílá. Víc v <a href=\"../privacy.html\">zásadách ochrany soukromí</a>.</p>",
+      "faq": [
+        {
+          "q": "Kde jsou moje další seznamy?",
+          "a": "Po aktualizaci na verzi 1.2 jsou z nich štítky se stejným názvem, nic se neztratilo. Klepněte na štítek nad seznamem a uvidíte jen jeho věci."
+        },
+        {
+          "q": "Jak přidám nebo změním štítek?",
+          "a": "Ve formuláři položky v části Štítek, kde vytvoříte i Nový štítek. Všechny štítky upravíte v Nastavení → Seznam a nákup → Štítky."
+        },
+        {
+          "q": "Jak zobrazím jen věci s jedním štítkem?",
+          "a": "Klepněte na něj nad seznamem. Dalším klepnutím uvidíte zase vše."
+        },
+        {
+          "q": "Co se stane s věcmi, když štítek smažu?",
+          "a": "Zůstanou na seznamu bez štítku, a to u všech v domácnosti."
+        },
+        {
+          "q": "Proč musí mít celá domácnost nejnovější verzi?",
+          "a": "Starší verze štítky neznají a mohly by stejně pojmenované věci spojit do jedné."
+        }
+      ]
+    },
+    "en": {
+      "slug": "shopping-list-tags",
+      "name": "Tags",
+      "title": "Shopping list tags: one list for everything",
+      "description": "Shopping list tags in Shoppie: mark things for the garden, the drugstore or Dad with a coloured tag, and see just those with one tap.",
+      "keywords": [
+        "shopping list tags",
+        "organise shopping list",
+        "shopping list for drugstore",
+        "shared family shopping list",
+        "where are my other lists"
+      ],
+      "summary": "Shopping list tags replace multiple lists in Shoppie 1.2. Your household has one list, and you mark things with a tag such as 🌱 Garden, 🧴 Drugstore or 👴 Dad. Tap a tag above the list to see only its items, tap it again to see everything. After the update, your other lists became tags and nothing was deleted.",
+      "body": "<p>From version 1.2, each household in Shoppie has one shopping list. Instead of switching between lists, you mark things with <strong>tags</strong>, such as 🌱 Garden, 🧴 Drugstore or 👴 Dad. A tag has a name, an emoji and a colour, so you spot it on the list straight away.</p><h2>How tags work</h2><ul><li>When your household has at least one tag, a <strong>row of tags</strong> appears above the list.</li><li>Tap a tag to light it up and see <strong>only its items</strong>. Tap it again to see everything.</li><li>Each item shows its coloured tag under the name.</li><li>While a tag is lit, new items get that tag – including items from <a href=\"shopping-suggestions-and-favourites-wheel.html\">suggestions and the wheel</a> or from a <a href=\"recipe-to-shopping-list.html\">recipe photo</a>.</li></ul><h2>How to tag an item</h2><ol><li>Tap the green <strong>+</strong> button. The item form opens.</li><li>Under <strong>Tag</strong>, choose a tag, or tap <strong>New Tag</strong> and enter a name, an emoji and a colour.</li><li>If you don’t choose a tag, the item has no tag.</li></ol><p>For a step-by-step version, see <a href=\"../navody/how-to-use-tags-on-shopping-list.html\">How to use tags on your shopping list</a>.</p><h2>Managing tags</h2><p>You’ll find all tags in <strong>Settings → List &amp; Shopping → Tags</strong>. There you can add, rename, change the emoji or colour, reorder or delete a tag. When you delete a tag, its items stay on the list, just without it – for the whole household.</p><h2>Tags in a shared household</h2><p>Tags are shared with your <a href=\"shared-shopping-list.html\">household</a> via iCloud, just like the list. The notification about new items is the same for the whole household, and an item with a tag shows it next to the name, for example “Coffee (Dad)”.</p><p><strong>Everyone in the household needs the latest version of Shoppie.</strong> An older version doesn’t know tags and could merge items with the same name but different tags into one.</p><h2>What still covers the whole list</h2><ul><li>Anything that counts – the <a href=\"grocery-cost-estimate.html\">shopping estimate</a> and <a href=\"grocery-spending-statistics.html\">statistics</a> – still uses the whole list, whatever the tags.</li><li><a href=\"shopping-history.html\">History</a> remembers each item’s tag, and <strong>Add All to List</strong> brings items back with their tags.</li><li><a href=\"store-mode.html\">Store mode</a>, the widget and the Lock Screen show the whole list; Store mode shows the tags too.</li></ul><h2>After updating from version 1.1</h2><p>The list switcher is gone. Your other lists became tags with the same name and emoji, and their items, history, Pantry and regular items carry that tag. The first (main) list stays without a tag. Nothing was deleted.</p><h2>Privacy</h2><p>Tags (name, emoji and colour) are stored on your iPhone and in your private iCloud, and the whole household can see them. Nothing is sent to us. More in the <a href=\"../privacy.html\">privacy policy</a>.</p>",
+      "faq": [
+        {
+          "q": "Where are my other lists?",
+          "a": "After the update to version 1.2 they became tags with the same name – nothing was lost. Tap a tag above the list to see only its items."
+        },
+        {
+          "q": "How do I add or change a tag?",
+          "a": "In the item form under Tag, where you can also create a New Tag. You can edit all tags in Settings → List & Shopping → Tags."
+        },
+        {
+          "q": "How do I see only the items with one tag?",
+          "a": "Tap the tag above the list. Tap it again to see everything."
+        },
+        {
+          "q": "What happens to items when I delete a tag?",
+          "a": "They stay on the list without a tag, for everyone in the household."
+        },
+        {
+          "q": "Why does the whole household need the latest version?",
+          "a": "Older versions don’t know tags and could merge items with the same name into one."
+        }
+      ]
+    },
+    "de": {
+      "slug": "tags-in-der-einkaufsliste",
+      "name": "Tags",
+      "title": "Tags in der Einkaufsliste: eine Liste für alles",
+      "description": "Tags in der Einkaufsliste von Shoppie: Markieren Sie Dinge für den Garten, die Drogerie oder Papa farbig und sehen Sie mit einem Tipp nur diese.",
+      "keywords": [
+        "Tags in der Einkaufsliste",
+        "Einkaufsliste sortieren",
+        "Einkaufsliste Drogerie",
+        "gemeinsame Einkaufsliste Familie",
+        "wo sind meine anderen Listen"
+      ],
+      "summary": "Tags in der Einkaufsliste ersetzen in Shoppie 1.2 die mehreren Listen. Ihr Haushalt hat eine Liste, und Sie markieren Dinge mit einem Tag, etwa 🌱 Garten, 🧴 Drogerie oder 👴 Papa. Tippen Sie über der Liste auf einen Tag, sehen Sie nur seine Artikel, ein weiterer Tipp zeigt wieder alles. Nach dem Update wurden Ihre weiteren Listen zu Tags, gelöscht wurde nichts.",
+      "body": "<p>Ab Version 1.2 hat jeder Haushalt in Shoppie eine Einkaufsliste. Statt zwischen Listen zu wechseln, markieren Sie Dinge mit <strong>Tags</strong>, etwa 🌱 Garten, 🧴 Drogerie oder 👴 Papa. Ein Tag hat einen Namen, ein Emoji und eine Farbe, so erkennen Sie ihn auf der Liste sofort.</p><h2>So funktionieren Tags</h2><ul><li>Sobald Ihr Haushalt mindestens einen Tag hat, erscheint über der Liste eine <strong>Reihe mit Tags</strong>.</li><li>Tippen Sie auf einen Tag, leuchtet er auf und Sie sehen <strong>nur seine Artikel</strong>. Ein weiterer Tipp zeigt wieder alles.</li><li>Unter dem Namen jedes Artikels steht sein farbiger Tag.</li><li>Leuchtet ein Tag, bekommen neue Artikel diesen Tag – auch Artikel aus den <a href=\"einkaufsvorschlaege-schnellauswahl-rad.html\">Vorschlägen und dem Rad</a> oder aus einem <a href=\"rezept-zur-einkaufsliste.html\">Rezept vom Foto</a>.</li></ul><h2>So geben Sie einem Artikel einen Tag</h2><ol><li>Tippen Sie auf die grüne Taste <strong>+</strong>. Das Artikelformular öffnet sich.</li><li>Wählen Sie unter <strong>Tag</strong> einen Tag aus, oder tippen Sie auf <strong>Neuer Tag</strong> und geben Sie Namen, Emoji und Farbe ein.</li><li>Wählen Sie keinen Tag, bleibt der Artikel ohne Tag.</li></ol><p>Eine Anleitung Schritt für Schritt finden Sie unter <a href=\"../navody/tags-auf-der-einkaufsliste.html\">Tags auf der Einkaufsliste verwenden</a>.</p><h2>Tags verwalten</h2><p>Alle Tags finden Sie unter <strong>Einstellungen → Liste &amp; Einkauf → Tags</strong>. Dort können Sie einen Tag hinzufügen, umbenennen, sein Emoji oder seine Farbe ändern, die Reihenfolge anpassen oder ihn löschen. Löschen Sie einen Tag, bleiben seine Artikel auf der Liste, nur ohne Tag – für den ganzen Haushalt.</p><h2>Tags im gemeinsamen Haushalt</h2><p>Tags werden mit Ihrem <a href=\"geteilte-einkaufsliste.html\">Haushalt</a> über iCloud geteilt, genau wie die Liste. Die Mitteilung über neue Artikel ist für den ganzen Haushalt dieselbe, und bei einem Artikel mit Tag steht dieser neben dem Namen, zum Beispiel „Kaffee (Papa)“.</p><p><strong>Alle im Haushalt brauchen die neueste Version von Shoppie.</strong> Eine ältere Version kennt keine Tags und könnte gleichnamige Artikel mit unterschiedlichen Tags zu einem zusammenführen.</p><h2>Was weiterhin für die ganze Liste gilt</h2><ul><li>Alles, was etwas berechnet – die <a href=\"einkaufskosten-schaetzen.html\">Einkaufsschätzung</a> und die <a href=\"ausgaben-statistik-einkauf.html\">Statistik</a> –, berücksichtigt vorerst die ganze Liste, unabhängig von den Tags.</li><li>Der <a href=\"einkaufsverlauf.html\">Verlauf</a> merkt sich den Tag jedes Artikels, und <strong>Alle zur Liste hinzufügen</strong> holt die Artikel mitsamt Tag zurück.</li><li>Der <a href=\"einkaufsmodus.html\">Einkaufsmodus</a>, das Widget und der Sperrbildschirm zeigen die ganze Liste, der Einkaufsmodus auch mit Tags.</li></ul><h2>Nach dem Update von Version 1.1</h2><p>Die Umschaltung zwischen Listen gibt es nicht mehr. Ihre weiteren Listen wurden zu Tags mit demselben Namen und Emoji, und ihre Artikel, der Verlauf, der Vorrat und die regelmäßigen Artikel tragen diesen Tag. Die erste (Haupt-)Liste bleibt ohne Tag. Gelöscht wurde nichts.</p><h2>Datenschutz</h2><p>Tags (Name, Emoji und Farbe) liegen auf Ihrem iPhone und in Ihrer privaten iCloud, und der ganze Haushalt sieht sie. An uns wird nichts gesendet. Mehr in der <a href=\"../privacy.html\">Datenschutzerklärung</a>.</p>",
+      "faq": [
+        {
+          "q": "Wo sind meine anderen Listen?",
+          "a": "Nach dem Update auf Version 1.2 wurden sie zu Tags mit demselben Namen – verloren ging nichts. Tippen Sie über der Liste auf einen Tag, dann sehen Sie nur seine Artikel."
+        },
+        {
+          "q": "Wie füge ich einen Tag hinzu oder ändere ihn?",
+          "a": "Im Artikelformular unter Tag, wo Sie auch einen Neuen Tag anlegen. Alle Tags bearbeiten Sie unter Einstellungen → Liste & Einkauf → Tags."
+        },
+        {
+          "q": "Wie sehe ich nur die Artikel mit einem Tag?",
+          "a": "Tippen Sie über der Liste auf den Tag. Ein weiterer Tipp zeigt wieder alles."
+        },
+        {
+          "q": "Was passiert mit den Artikeln, wenn ich einen Tag lösche?",
+          "a": "Sie bleiben ohne Tag auf der Liste, und zwar bei allen im Haushalt."
+        },
+        {
+          "q": "Warum braucht der ganze Haushalt die neueste Version?",
+          "a": "Ältere Versionen kennen keine Tags und könnten gleichnamige Artikel zu einem zusammenführen."
+        }
+      ]
+    }
+  }
+}

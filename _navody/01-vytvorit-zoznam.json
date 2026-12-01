@@ -4,7 +4,7 @@
   "group": "list",
   "related": [
     "kolesko-oblubenych",
-    "viac-zoznamov",
+    "stitky-na-zozname",
     "navrhy"
   ],
   "langs": {
@@ -21,7 +21,7 @@
       "steps": [
         {
           "title": "Otvorte nákupný zoznam",
-          "text": "<p>Po spustení Shoppie ste rovno v karte <strong>Zoznam</strong> s predvoleným zoznamom <strong>Potraviny</strong>. Netreba nič zakladať ani sa registrovať.</p>",
+          "text": "<p>Po spustení Shoppie ste rovno v karte <strong>Zoznam</strong>. Netreba nič zakladať ani sa registrovať.</p>",
           "img": "01-1"
         },
         {
@@ -66,7 +66,7 @@
       "steps": [
         {
           "title": "Otevřete nákupní seznam",
-          "text": "<p>Po spuštění Shoppie jste rovnou v kartě <strong>Seznam</strong> s výchozím seznamem <strong>Potraviny</strong>. Nic nemusíte zakládat ani se registrovat.</p>",
+          "text": "<p>Po spuštění Shoppie jste rovnou v kartě <strong>Seznam</strong>. Nic nemusíte zakládat ani se registrovat.</p>",
           "img": "01-1"
         },
         {
@@ -111,7 +111,7 @@
       "steps": [
         {
           "title": "Open your shopping list",
-          "text": "<p>When you open Shoppie, you start on the <strong>List</strong> tab with the default <strong>Groceries</strong> list. Nothing to set up and no sign-up.</p>",
+          "text": "<p>When you open Shoppie, you start on the <strong>List</strong> tab. Nothing to set up and no sign-up.</p>",
           "img": "01-1"
         },
         {
@@ -156,7 +156,7 @@
       "steps": [
         {
           "title": "Einkaufsliste öffnen",
-          "text": "<p>Wenn Sie Shoppie öffnen, sind Sie im Tab <strong>Liste</strong> mit der Standardliste <strong>Lebensmittel</strong>. Sie müssen nichts einrichten und sich nicht anmelden.</p>",
+          "text": "<p>Wenn Sie Shoppie öffnen, sind Sie direkt im Tab <strong>Liste</strong>. Sie müssen nichts einrichten und sich nicht anmelden.</p>",
           "img": "01-1"
         },
         {
@@ -189,5 +189,5 @@
       ]
     }
   },
-  "updated": "2026-11-26"
+  "updated": "2026-12-01"
 }

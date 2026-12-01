@@ -24,11 +24,11 @@
         },
         {
           "title": "Vlastník: odstrániť člena alebo zrušiť zdieľanie",
-          "text": "<p>Vyberte <strong>Odstrániť z domácnosti</strong> – zoznamy zostanú u vás a z druhého iPhonu zmiznú. Alebo <strong>Zrušiť zdieľanie</strong> – ostatní stratia prístup a vaše zoznamy zostanú u vás.</p>"
+          "text": "<p>Vyberte <strong>Odstrániť z domácnosti</strong> – zoznam zostane u vás a z druhého iPhonu zmizne. Alebo <strong>Zrušiť zdieľanie</strong> – ostatní stratia prístup a váš zoznam zostane u vás.</p>"
         },
         {
           "title": "Člen: odísť z domácnosti",
-          "text": "<p>Vyberte <strong>Odísť z domácnosti</strong>. Zoznamy zostanú vlastníkovi domácnosti a vy začnete s prázdnym zoznamom.</p>"
+          "text": "<p>Vyberte <strong>Odísť z domácnosti</strong>. Zoznam zostane vlastníkovi domácnosti a vy začnete s prázdnym zoznamom.</p>"
         }
       ],
       "faq": [
@@ -55,11 +55,11 @@
         },
         {
           "title": "Vlastník: odebrat člena nebo zrušit sdílení",
-          "text": "<p>Vyberte <strong>Odebrat z domácnosti</strong> – seznamy zůstanou u vás a z druhého iPhonu zmizí. Nebo <strong>Zrušit sdílení</strong> – ostatní ztratí přístup a vaše seznamy zůstanou u vás.</p>"
+          "text": "<p>Vyberte <strong>Odebrat z domácnosti</strong> – seznam zůstane u vás a z druhého iPhonu zmizí. Nebo <strong>Zrušit sdílení</strong> – ostatní ztratí přístup a váš seznam zůstane u vás.</p>"
         },
         {
           "title": "Člen: odejít z domácnosti",
-          "text": "<p>Vyberte <strong>Odejít z domácnosti</strong>. Seznamy zůstanou vlastníkovi domácnosti a vy začnete s prázdným seznamem.</p>"
+          "text": "<p>Vyberte <strong>Odejít z domácnosti</strong>. Seznam zůstane vlastníkovi domácnosti a vy začnete s prázdným seznamem.</p>"
         }
       ],
       "faq": [
@@ -86,11 +86,11 @@
         },
         {
           "title": "Owner: remove a member or stop sharing",
-          "text": "<p>Choose <strong>Remove from Household</strong> – the lists stay with you and disappear from the other iPhone. Or <strong>Stop Sharing</strong> – everyone else loses access and your lists stay with you.</p>"
+          "text": "<p>Choose <strong>Remove from Household</strong> – the list stays with you and disappears from the other iPhone. Or <strong>Stop Sharing</strong> – everyone else loses access and your list stays with you.</p>"
         },
         {
           "title": "Member: leave the household",
-          "text": "<p>Choose <strong>Leave Household</strong>. The lists stay with the household’s owner and you start with an empty list.</p>"
+          "text": "<p>Choose <strong>Leave Household</strong>. The list stays with the household’s owner and you start with an empty list.</p>"
         }
       ],
       "faq": [
@@ -113,15 +113,15 @@
       "steps": [
         {
           "title": "Mitglieder des Haushalts öffnen",
-          "text": "<p>Ganz oben im Tab <strong>Einstellungen</strong> finden Sie <strong>Mitglieder des Haushalts</strong> mit allen Personen, die Ihre Listen teilen.</p>"
+          "text": "<p>Ganz oben im Tab <strong>Einstellungen</strong> finden Sie <strong>Mitglieder des Haushalts</strong> mit allen Personen, die Ihre Liste teilen.</p>"
         },
         {
           "title": "Eigentümer: Mitglied entfernen oder Teilen beenden",
-          "text": "<p>Tippen Sie neben einem Namen auf <strong>⋯</strong> und wählen Sie <strong>Aus dem Haushalt entfernen</strong> – die Listen bleiben bei Ihnen und verschwinden vom anderen iPhone. Oder tippen Sie auf <strong>Teilen beenden</strong> – alle anderen verlieren den Zugriff, Ihre Listen bleiben bei Ihnen.</p>"
+          "text": "<p>Tippen Sie neben einem Namen auf <strong>⋯</strong> und wählen Sie <strong>Aus dem Haushalt entfernen</strong> – die Liste bleibt bei Ihnen und verschwindet vom anderen iPhone. Oder tippen Sie auf <strong>Teilen beenden</strong> – alle anderen verlieren den Zugriff, Ihre Liste bleibt bei Ihnen.</p>"
         },
         {
           "title": "Mitglied: Haushalt verlassen",
-          "text": "<p>Tippen Sie auf <strong>Haushalt verlassen</strong>. Die Listen bleiben beim Eigentümer des Haushalts, und Sie beginnen mit einer leeren Liste.</p>"
+          "text": "<p>Tippen Sie auf <strong>Haushalt verlassen</strong>. Die Liste bleibt beim Eigentümer des Haushalts, und Sie beginnen mit einer leeren Liste.</p>"
         }
       ],
       "faq": [
@@ -132,5 +132,5 @@
       ]
     }
   },
-  "updated": "2026-11-26"
+  "updated": "2026-12-01"
 }

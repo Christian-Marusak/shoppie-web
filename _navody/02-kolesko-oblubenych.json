@@ -16,7 +16,7 @@
         "koliesko obľúbených",
         "obľúbené položky"
       ],
-      "summary": "Podržte zelené tlačidlo +, posuňte prst na bublinu s položkou a pustite – položka je v zozname. Koliesko sa objaví po prvom dokončenom nákupe, lebo sa učí z vašej histórie. Čo ponúka, nastavíte v Nastavenia → Zoznam → Koliesko rýchleho pridávania.",
+      "summary": "Podržte zelené tlačidlo +, posuňte prst na bublinu s položkou a pustite – položka je v zozname. Koliesko sa objaví po prvom dokončenom nákupe, lebo sa učí z vašej histórie. Čo ponúka, nastavíte v Nastavenia → Vzhľad → Podržanie +.",
       "steps": [
         {
           "title": "Podržte tlačidlo +",
@@ -29,7 +29,7 @@
         },
         {
           "title": "Vyberte, čo koliesko ponúka",
-          "text": "<p>V <strong>Nastavenia → Zoznam → Koliesko rýchleho pridávania</strong> vyberte <strong>Odporúčané</strong>, <strong>Naposledy kúpené</strong> alebo <strong>Najčastejšie</strong>.</p>",
+          "text": "<p>V <strong>Nastavenia → Vzhľad → Podržanie +</strong> vyberte <strong>Odporúčané</strong>, <strong>Naposledy kúpené</strong> alebo <strong>Najčastejšie</strong>. Pri <strong>Vzhľad kolieska</strong> zvolíte <strong>Viac položiek</strong> alebo <strong>Celé názvy</strong>.</p>",
           "img": "02-2"
         }
       ],
@@ -49,7 +49,7 @@
         "kolečko oblíbených",
         "oblíbené položky"
       ],
-      "summary": "Podržte zelené tlačítko +, posuňte prst na bublinu s položkou a pusťte – položka je v seznamu. Kolečko se objeví po prvním dokončeném nákupu, protože se učí z vaší historie. Co nabízí, nastavíte v Nastavení → Seznam → Kolečko rychlého přidávání.",
+      "summary": "Podržte zelené tlačítko +, posuňte prst na bublinu s položkou a pusťte – položka je v seznamu. Kolečko se objeví po prvním dokončeném nákupu, protože se učí z vaší historie. Co nabízí, nastavíte v Nastavení → Vzhled → Podržení +.",
       "steps": [
         {
           "title": "Podržte tlačítko +",
@@ -62,7 +62,7 @@
         },
         {
           "title": "Vyberte, co kolečko nabízí",
-          "text": "<p>V <strong>Nastavení → Seznam → Kolečko rychlého přidávání</strong> vyberte <strong>Doporučené</strong>, <strong>Naposledy koupené</strong> nebo <strong>Nejčastější</strong>.</p>",
+          "text": "<p>V <strong>Nastavení → Vzhled → Podržení +</strong> vyberte <strong>Doporučené</strong>, <strong>Naposledy koupené</strong> nebo <strong>Nejčastější</strong>. U <strong>Vzhled kolečka</strong> zvolíte <strong>Více položek</strong> nebo <strong>Celé názvy</strong>.</p>",
           "img": "02-2"
         }
       ],
@@ -82,7 +82,7 @@
         "favourites wheel",
         "favourite items"
       ],
-      "summary": "Touch and hold the green + button, slide your finger to an item bubble and let go – it’s on your list. The wheel appears after your first finished trip, because it learns from your history. Choose what it offers in Settings → List → Quick add wheel.",
+      "summary": "Touch and hold the green + button, slide your finger to an item bubble and let go – it’s on your list. The wheel appears after your first finished trip, because it learns from your history. Choose what it offers in Settings → Appearance → Holding +.",
       "steps": [
         {
           "title": "Touch and hold +",
@@ -95,7 +95,7 @@
         },
         {
           "title": "Choose what the wheel offers",
-          "text": "<p>In <strong>Settings → List → Quick add wheel</strong>, choose <strong>Suggested</strong>, <strong>Recently bought</strong> or <strong>Most frequent</strong>.</p>",
+          "text": "<p>In <strong>Settings → Appearance → Holding +</strong>, choose <strong>Suggested</strong>, <strong>Recently bought</strong> or <strong>Most frequent</strong>. Under <strong>Wheel look</strong>, choose <strong>More Items</strong> or <strong>Whole Names</strong>.</p>",
           "img": "02-2"
         }
       ],
@@ -115,7 +115,7 @@
         "Schnellauswahl-Rad",
         "Lieblingsartikel Einkaufsliste"
       ],
-      "summary": "Halten Sie die grüne Taste + gedrückt, ziehen Sie den Finger auf eine Blase und lassen Sie los – so können Sie Artikel schnell hinzufügen. Das Rad erscheint nach Ihrem ersten abgeschlossenen Einkauf, weil es aus Ihrem Verlauf lernt. Was es anbietet und wie es aussieht, wählen Sie in Einstellungen → Liste &amp; Einkauf → Schnellauswahl-Rad.",
+      "summary": "Halten Sie die grüne Taste + gedrückt, ziehen Sie den Finger auf eine Blase und lassen Sie los – so können Sie Artikel schnell hinzufügen. Das Rad erscheint nach Ihrem ersten abgeschlossenen Einkauf, weil es aus Ihrem Verlauf lernt. Was es anbietet und wie es aussieht, wählen Sie in Einstellungen → Erscheinungsbild → + halten.",
       "steps": [
         {
           "title": "+ gedrückt halten",
@@ -128,7 +128,7 @@
         },
         {
           "title": "Rad einstellen",
-          "text": "<p>In <strong>Einstellungen → Liste &amp; Einkauf → Schnellauswahl-Rad</strong> wählen Sie <strong>Vorgeschlagen</strong>, <strong>Zuletzt gekauft</strong> oder <strong>Am häufigsten</strong>. Bei <strong>Aussehen des Rads</strong> wählen Sie <strong>Mehr Artikel</strong> (7 Artikel mit kurzen Namen) oder <strong>Ganze Namen</strong> (5 Artikel).</p>",
+          "text": "<p>In <strong>Einstellungen → Erscheinungsbild → + halten</strong> wählen Sie <strong>Vorgeschlagen</strong>, <strong>Zuletzt gekauft</strong> oder <strong>Am häufigsten</strong>. Bei <strong>Aussehen des Rads</strong> wählen Sie <strong>Mehr Artikel</strong> (7 Artikel mit kurzen Namen) oder <strong>Ganze Namen</strong> (5 Artikel).</p>",
           "img": "02-2"
         }
       ],
@@ -144,5 +144,5 @@
       ]
     }
   },
-  "updated": "2026-11-26"
+  "updated": "2026-12-01"
 }

@@ -30,7 +30,7 @@
         },
         {
           "title": "Pridajte položku znova",
-          "text": "<p>Otvorte nákup a položku <strong>potiahnite doprava</strong> → <strong>Pridať do zoznamu</strong>. Celý nákup naraz vrátite tlačidlom <strong>Pridať všetko do zoznamu</strong>.</p>",
+          "text": "<p>Otvorte nákup a položku <strong>potiahnite doprava</strong> → <strong>Pridať do zoznamu</strong>. Celý nákup naraz vrátite tlačidlom <strong>Pridať všetko do zoznamu</strong> – veci sa vrátia aj so štítkom.</p>",
           "img": "06-3"
         }
       ],
@@ -64,7 +64,7 @@
         },
         {
           "title": "Přidejte položku znovu",
-          "text": "<p>Otevřete nákup a položku <strong>přetáhněte doprava</strong> → <strong>Přidat do seznamu</strong>. Celý nákup najednou vrátíte tlačítkem <strong>Přidat vše do seznamu</strong>.</p>",
+          "text": "<p>Otevřete nákup a položku <strong>přetáhněte doprava</strong> → <strong>Přidat do seznamu</strong>. Celý nákup najednou vrátíte tlačítkem <strong>Přidat vše do seznamu</strong> – věci se vrátí i se štítkem.</p>",
           "img": "06-3"
         }
       ],
@@ -98,7 +98,7 @@
         },
         {
           "title": "Add an item again",
-          "text": "<p>Open a trip and <strong>swipe an item to the right</strong> → <strong>Add to List</strong>. To bring back the whole trip, use <strong>Add All to List</strong>.</p>",
+          "text": "<p>Open a trip and <strong>swipe an item to the right</strong> → <strong>Add to List</strong>. To bring back the whole trip, use <strong>Add All to List</strong> – items come back with their tags.</p>",
           "img": "06-3"
         }
       ],
@@ -132,7 +132,7 @@
         },
         {
           "title": "Artikel erneut hinzufügen",
-          "text": "<p>Öffnen Sie einen Einkauf und <strong>wischen Sie einen Artikel nach rechts</strong> → <strong>Zur Liste hinzufügen</strong>. Den ganzen Einkauf holen Sie mit <strong>Alle zur Liste hinzufügen</strong> zurück.</p>",
+          "text": "<p>Öffnen Sie einen Einkauf und <strong>wischen Sie einen Artikel nach rechts</strong> → <strong>Zur Liste hinzufügen</strong>. Den ganzen Einkauf holen Sie mit <strong>Alle zur Liste hinzufügen</strong> zurück – mitsamt Tags.</p>",
           "img": "06-3"
         }
       ],
@@ -148,5 +148,5 @@
       ]
     }
   },
-  "updated": "2026-11-26"
+  "updated": "2026-12-01"
 }

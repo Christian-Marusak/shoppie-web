@@ -291,6 +291,36 @@ def jsonld(obj):
     return f'  <script type="application/ld+json">\n{s}\n  </script>\n'
 
 
+def redirect_page(lang, title, target, canonical):
+    """Malá stránka, ktorá zo starej adresy (premenovaný slug) presmeruje na novú. GitHub Pages nemá 301."""
+    return f"""<!doctype html>
+<html lang="{lang}">
+<head>
+  <meta charset="utf-8">
+  <title>{e(title)} – Shoppie</title>
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="{canonical}">
+  <meta http-equiv="refresh" content="0; url={target}">
+  <script>location.replace("{target}" + location.hash)</script>
+</head>
+<body>
+  <p><a href="{target}">{e(title)}</a></p>
+</body>
+</html>
+"""
+
+
+def write_redirects(d, items, keep):
+    """items: [(old_slugs, new_slug, title, canonical)] – zapíše presmerovania a pridá ich do keep."""
+    for olds, new, title, canonical in items:
+        for old in olds or []:
+            name = old + ".html"
+            if name in keep:
+                sys.exit(f"{d}: starý slug {old} koliduje s existujúcou stránkou")
+            keep.add(name)
+            (d / name).write_text(redirect_page(d.parent.name, title, new + ".html", canonical), encoding="utf-8")
+
+
 def badge(lang, a):
     return (f'<a class="store-badge" href="{STORE[lang]}"><img src="{a}assets/badges/app-store-{lang}.svg" '
             f'alt="{T[lang]["badge_alt"]}" width="162" height="54"></a>')

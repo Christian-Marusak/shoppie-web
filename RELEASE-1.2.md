@@ -14,8 +14,12 @@ Vetva `release-1.2` obsahuje pripravené zmeny. Zverejniť **až v deň, keď 1.
 - Nemčina `/de/`: úvod, funkcie, návody, Datenschutz, Hilfe/FAQ, Barrierefreiheit (vykanie „Sie“). DE v prepínači jazykov, v presmerovaní podľa prehliadača (`index.html`, `accessibility.html`), na stránke 404, v hreflang a v `sitemap.xml`. Nemecký web nemá blog (odkaz Blog sa v DE nezobrazuje).
 - Doplnenie z 30. 11. 2026: bohatšie štatistiky (predpoklad útraty, pravidelné položky ↻, porovnanie s predchádzajúcim obdobím, kategórie v peniazoch, Spotreba – spotrebované/vyhodené, detail produktu) na stránke funkcie Štatistiky v SK/CS/EN/DE, predpoklad v dlaždici na úvode, nová otázka „Ako Shoppie odhaduje budúcu útratu?“ a oprava pauzy tlačidla režimu v obchode (po Dokončiť nákup 30 minút len pri tom istom obchode).
 - Odkaz do App Store pre DE: `https://apps.apple.com/de/app/id6832107172?l=de` (29. 11. overené: stránka existuje, nie 404).
+- Doplnenie z 1. 12. 2026: štítky namiesto viacerých zoznamov (nová funkcia Štítky, návod Štítky na zozname s presmerovaním zo starej adresy, funkcia 08 premenovaná na História nákupov s presmerovaním, 5 otázok v podpore), recept z fotky (funkcia Recept do zoznamu, nový návod, súkromie, otázka v podpore), Nastavenia → Vzhľad (koliesko teraz Vzhľad → Podržanie +, svetlý/tmavý, poradie formulára), 3 nové dlaždice na úvode. Presmerovania: pole `old_slugs` v JSON (`write_redirects()` v `_blog/build.py`). Nemecké texty na kontrolu: `RELEASE-1.2-de-kontrola-2026-12-01.md` (necommitnuté).
 
 ## Pred zverejnením doplniť
+
+- [ ] Snímky 1.2 pre funkcie História nákupov a Spoločná domácnosť (teraz snímka prepínača zoznamov 1.1) a pre nové návody Štítky na zozname a Recept z fotky.
+- [ ] Odpovede chatu aplikácie (poslané 1. 12.): obsah kolieska vo Vzhľade?, nový člen prinesie svoje štítky?, dá sa zmeniť štítok existujúcej položky?
 
 - [ ] **Christian skontroluje nemecké texty** (`de/*.html`, `"de"` v `_funkcie/*.json` a `_navody/*.json`).
 - [ ] Dátum „Účinné od“ v `sk/cs/en/de/privacy.html` (zástupný text `DÁTUM_VYDANIA_1_2`).

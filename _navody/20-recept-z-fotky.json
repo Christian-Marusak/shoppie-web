@@ -1,0 +1,184 @@
+{
+  "id": "recept-z-fotky",
+  "order": 20,
+  "group": "list",
+  "related": [
+    "stitky-na-zozname",
+    "vytvorit-zoznam"
+  ],
+  "langs": {
+    "sk": {
+      "slug": "recept-z-fotky-do-nakupneho-zoznamu",
+      "title": "Ako pridať recept z fotky do nákupného zoznamu",
+      "description": "Ako v Shoppie odfotiť recept z kuchárky, snímku obrazovky alebo recept písaný rukou a suroviny pridať do nákupného zoznamu.",
+      "keywords": [
+        "recept z fotky",
+        "recept z kuchárky do zoznamu",
+        "recept písaný rukou"
+      ],
+      "summary": "V zozname vpravo hore ťuknite na tlačidlo s príborom Recept z fotky a vyberte Odfotiť alebo Vybrať z galérie (až 4 fotky). Shoppie prečíta suroviny a ukáže ich na kontrolu. Ťuknutím na Pridať (N) ich pridáte na zoznam. Fotka sa číta priamo v iPhone a neukladá sa.",
+      "steps": [
+        {
+          "title": "Ťuknite na tlačidlo s príborom",
+          "text": "<p>V karte <strong>Zoznam</strong> ťuknite vpravo hore na tlačidlo s príborom <strong>Recept z fotky</strong>.</p>"
+        },
+        {
+          "title": "Odfoťte recept alebo ho vyberte z galérie",
+          "text": "<p>Ťuknite na <strong>Odfotiť</strong> a nasnímajte stránku s receptom, alebo na <strong>Vybrať z galérie</strong> a vyberte až 4 fotky naraz, napríklad dvojstranu z kuchárky. Funguje to s kuchárkou, snímkou obrazovky aj s receptom písaným rukou.</p>"
+        },
+        {
+          "title": "Skontrolujte suroviny",
+          "text": "<p>Shoppie prečíta suroviny (postup vynechá) a ukáže ich na kontrolu. Množstvo môžete upraviť a riadok, ktorý nechcete, potiahnutím zmažete. Veci, ktoré už na zozname máte, sú vopred neodškrtnuté.</p>"
+        },
+        {
+          "title": "Pridajte ich na zoznam",
+          "text": "<p>Ťuknite na <strong>Pridať (N)</strong> – N je počet vybraných surovín. Keď je nad zoznamom rozsvietený štítok, suroviny ho dostanú. Rovnaká vec sa na zozname nezdvojí.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Dá sa pridať recept z kuchárky alebo písaný rukou?",
+          "a": "Áno. V zozname ťuknite na tlačidlo s príborom a vyberte Odfotiť alebo Vybrať z galérie. Rukopis musí byť čitateľný; čo Shoppie prečíta zle, opravíte pred pridaním."
+        },
+        {
+          "q": "Ukladá Shoppie fotky receptov?",
+          "a": "Nie. Fotka sa číta priamo v iPhone pomocou Apple Vision, na iPhonoch s Apple Intelligence pomôže model Apple v zariadení. Fotky ani recepty sa neukladajú a nikam neposielajú."
+        },
+        {
+          "q": "Funguje ešte recept zo Safari?",
+          "a": "Áno. Na stránke s receptom ťuknite na Zdieľať → Shoppie, rovnako ako doteraz."
+        }
+      ]
+    },
+    "cs": {
+      "slug": "recept-z-fotky-do-nakupniho-seznamu",
+      "title": "Jak přidat recept z fotky do nákupního seznamu",
+      "description": "Jak v Shoppie vyfotit recept z kuchařky, snímek obrazovky nebo recept psaný rukou a suroviny přidat do nákupního seznamu.",
+      "keywords": [
+        "recept z fotky",
+        "recept z kuchařky do seznamu",
+        "recept psaný rukou"
+      ],
+      "summary": "V seznamu vpravo nahoře klepněte na tlačítko s příborem Recept z fotky a vyberte Vyfotit nebo Vybrat z galerie (až 4 fotky). Shoppie přečte suroviny a ukáže je ke kontrole. Klepnutím na Přidat (N) je přidáte na seznam. Fotka se čte přímo v iPhonu a neukládá se.",
+      "steps": [
+        {
+          "title": "Klepněte na tlačítko s příborem",
+          "text": "<p>V kartě <strong>Seznam</strong> klepněte vpravo nahoře na tlačítko s příborem <strong>Recept z fotky</strong>.</p>"
+        },
+        {
+          "title": "Vyfoťte recept nebo ho vyberte z galerie",
+          "text": "<p>Klepněte na <strong>Vyfotit</strong> a vyfoťte stránku s receptem, nebo na <strong>Vybrat z galerie</strong> a vyberte až 4 fotky najednou, například dvojstranu z kuchařky. Funguje to s kuchařkou, snímkem obrazovky i s receptem psaným rukou.</p>"
+        },
+        {
+          "title": "Zkontrolujte suroviny",
+          "text": "<p>Shoppie přečte suroviny (postup vynechá) a ukáže je ke kontrole. Množství můžete upravit a řádek, který nechcete, přetažením smažete. Věci, které už na seznamu máte, jsou předem neodškrtnuté.</p>"
+        },
+        {
+          "title": "Přidejte je na seznam",
+          "text": "<p>Klepněte na <strong>Přidat (N)</strong> – N je počet vybraných surovin. Když je nad seznamem rozsvícený štítek, suroviny ho dostanou. Stejná věc se na seznamu nezdvojí.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Dá se přidat recept z kuchařky nebo psaný rukou?",
+          "a": "Ano. V seznamu klepněte na tlačítko s příborem a vyberte Vyfotit nebo Vybrat z galerie. Rukopis musí být čitelný; co Shoppie přečte špatně, opravíte před přidáním."
+        },
+        {
+          "q": "Ukládá Shoppie fotky receptů?",
+          "a": "Ne. Fotka se čte přímo v iPhonu pomocí Apple Vision, na iPhonech s Apple Intelligence pomůže model Apple v zařízení. Fotky ani recepty se neukládají a nikam neposílají."
+        },
+        {
+          "q": "Funguje ještě recept ze Safari?",
+          "a": "Ano. Na stránce s receptem klepněte na Sdílet → Shoppie, stejně jako dosud."
+        }
+      ]
+    },
+    "en": {
+      "slug": "recipe-from-photo-to-shopping-list",
+      "title": "How to add a recipe from a photo to your shopping list",
+      "description": "How to photograph a cookbook page, a screenshot or a handwritten recipe in Shoppie and add the ingredients to your shopping list.",
+      "keywords": [
+        "recipe from photo",
+        "cookbook recipe to shopping list",
+        "handwritten recipe"
+      ],
+      "summary": "On your list, tap the cutlery button Recipe from Photo at the top right and choose Take Photo or Choose from Library (up to 4 photos). Shoppie reads the ingredients and shows them for review. Tap Add (N) to put them on your list. The photo is read on your iPhone and is not saved.",
+      "steps": [
+        {
+          "title": "Tap the cutlery button",
+          "text": "<p>On the <strong>List</strong> tab, tap the cutlery button <strong>Recipe from Photo</strong> at the top right.</p>"
+        },
+        {
+          "title": "Take a photo or choose one from your library",
+          "text": "<p>Tap <strong>Take Photo</strong> to photograph the recipe page, or <strong>Choose from Library</strong> to pick up to 4 photos at once, such as a two-page spread from a cookbook. It works with a cookbook, a screenshot and a handwritten recipe.</p>"
+        },
+        {
+          "title": "Check the ingredients",
+          "text": "<p>Shoppie reads the ingredients (it leaves out the method) and shows them for review. You can change a quantity, and swipe a row to delete it. Things already on your list start unticked.</p>"
+        },
+        {
+          "title": "Add them to your list",
+          "text": "<p>Tap <strong>Add (N)</strong> – N is the number of ingredients selected. If a tag above the list is lit, the ingredients get that tag. The same item is never added twice.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can I add a recipe from a cookbook or a handwritten one?",
+          "a": "Yes. On your list, tap the cutlery button and choose Take Photo or Choose from Library. Handwriting needs to be legible; anything Shoppie reads wrong, you can fix before adding."
+        },
+        {
+          "q": "Does Shoppie save recipe photos?",
+          "a": "No. The photo is read on your iPhone with Apple Vision, and on iPhones with Apple Intelligence Apple’s on-device model helps. Photos and recipes are not saved or sent anywhere."
+        },
+        {
+          "q": "Does sharing a recipe from Safari still work?",
+          "a": "Yes. On the recipe page, tap Share → Shoppie, just as before."
+        }
+      ]
+    },
+    "de": {
+      "slug": "rezept-vom-foto-zur-einkaufsliste",
+      "title": "Rezept vom Foto zur Einkaufsliste hinzufügen",
+      "description": "So fotografieren Sie in Shoppie eine Kochbuchseite, ein Bildschirmfoto oder ein handgeschriebenes Rezept und übernehmen die Zutaten in die Einkaufsliste.",
+      "keywords": [
+        "Rezept vom Foto",
+        "Rezept aus dem Kochbuch in die Einkaufsliste",
+        "handgeschriebenes Rezept"
+      ],
+      "summary": "Tippen Sie auf der Liste oben rechts auf die Taste mit dem Besteck, Rezept vom Foto, und wählen Sie Foto aufnehmen oder Aus Fotos auswählen (bis zu 4 Fotos). Shoppie liest die Zutaten und zeigt sie zur Kontrolle. Mit Hinzufügen (N) kommen sie auf die Liste. Das Foto wird auf dem iPhone gelesen und nicht gespeichert.",
+      "steps": [
+        {
+          "title": "Auf die Taste mit dem Besteck tippen",
+          "text": "<p>Tippen Sie im Tab <strong>Liste</strong> oben rechts auf die Taste mit dem Besteck, <strong>Rezept vom Foto</strong>.</p>"
+        },
+        {
+          "title": "Rezept fotografieren oder aus den Fotos wählen",
+          "text": "<p>Tippen Sie auf <strong>Foto aufnehmen</strong> und fotografieren Sie die Seite mit dem Rezept, oder auf <strong>Aus Fotos auswählen</strong> und wählen Sie bis zu 4 Fotos auf einmal, etwa eine Doppelseite aus dem Kochbuch. Das klappt mit einem Kochbuch, einem Bildschirmfoto und auch mit einem handgeschriebenen Rezept.</p>"
+        },
+        {
+          "title": "Zutaten prüfen",
+          "text": "<p>Shoppie liest die Zutaten (die Zubereitung lässt es weg) und zeigt sie zur Kontrolle. Sie können die Menge ändern und eine Zeile, die Sie nicht brauchen, durch Wischen löschen. Was schon auf Ihrer Liste steht, ist von Anfang an nicht angehakt.</p>"
+        },
+        {
+          "title": "Zur Liste hinzufügen",
+          "text": "<p>Tippen Sie auf <strong>Hinzufügen (N)</strong> – N ist die Zahl der ausgewählten Zutaten. Leuchtet über der Liste ein Tag, bekommen die Zutaten diesen Tag. Derselbe Artikel landet nicht doppelt auf der Liste.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Kann ich ein Rezept aus dem Kochbuch oder ein handgeschriebenes hinzufügen?",
+          "a": "Ja. Tippen Sie auf der Liste auf die Taste mit dem Besteck und wählen Sie Foto aufnehmen oder Aus Fotos auswählen. Die Handschrift muss lesbar sein; was Shoppie falsch liest, korrigieren Sie vor dem Hinzufügen."
+        },
+        {
+          "q": "Speichert Shoppie Fotos von Rezepten?",
+          "a": "Nein. Das Foto wird direkt auf dem iPhone mit Apple Vision gelesen, auf iPhones mit Apple Intelligence hilft das Apple-Modell auf dem Gerät. Fotos und Rezepte werden weder gespeichert noch irgendwohin gesendet."
+        },
+        {
+          "q": "Funktioniert das Teilen aus Safari weiterhin?",
+          "a": "Ja. Tippen Sie auf der Rezeptseite auf Teilen → Shoppie, wie bisher. Mehr dazu: <a href=\"../funkcie/rezept-zur-einkaufsliste.html\">Rezept zur Einkaufsliste</a>."
+        }
+      ]
+    }
+  },
+  "updated": "2026-12-01"
+}
