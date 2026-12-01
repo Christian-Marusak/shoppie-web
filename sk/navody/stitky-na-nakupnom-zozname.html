@@ -58,23 +58,30 @@
     {
       "@type": "HowToStep",
       "position": 3,
-      "name": "Zobrazte len veci s jedným štítkom",
-      "text": "Nad zoznamom je rad štítkov. Ťuknite na štítok – rozsvieti sa a uvidíte len jeho veci. Ďalším ťuknutím uvidíte zase celý zoznam.",
+      "name": "Zmeňte štítok veci na zozname",
+      "text": "Ťuknite na vec a vo formulári v časti Štítok ťuknite na iný štítok. Ďalším ťuknutím na vybraný štítok bude vec bez štítku. Rýchlejšie to ide, keď vec potiahnete doľava alebo ju podržíte a zvolíte Štítok. Ak už rovnaká vec s týmto štítkom na zozname je, ich množstvá sa sčítajú.",
       "url": "https://shoppieapp.eu/sk/navody/stitky-na-nakupnom-zozname.html#krok-3"
     },
     {
       "@type": "HowToStep",
       "position": 4,
-      "name": "Pridávajte rovno so štítkom",
-      "text": "Keď je štítok nad zoznamom rozsvietený, nové veci dostanú tento štítok – aj tie, ktoré pridáte z návrhov alebo z kolieska.",
+      "name": "Zobrazte len veci s jedným štítkom",
+      "text": "Nad zoznamom je rad štítkov. Ťuknite na štítok – rozsvieti sa a uvidíte len jeho veci. Ďalším ťuknutím uvidíte zase celý zoznam.",
       "url": "https://shoppieapp.eu/sk/navody/stitky-na-nakupnom-zozname.html#krok-4"
     },
     {
       "@type": "HowToStep",
       "position": 5,
-      "name": "Spravujte štítky v nastaveniach",
-      "text": "V Nastavenia → Zoznam a nákup → Štítky štítky pridáte, premenujete, zmeníte im emoji alebo farbu, upravíte poradie alebo ich vymažete. Po vymazaní štítku ostanú veci na zozname bez neho, u celej domácnosti.",
+      "name": "Pridávajte rovno so štítkom",
+      "text": "Keď je štítok nad zoznamom rozsvietený, nové veci dostanú tento štítok – aj tie, ktoré pridáte z návrhov alebo z kolieska.",
       "url": "https://shoppieapp.eu/sk/navody/stitky-na-nakupnom-zozname.html#krok-5"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Spravujte štítky v nastaveniach",
+      "text": "V Nastavenia → Zoznam a nákup → Štítky štítky pridáte, premenujete, zmeníte im emoji alebo farbu, upravíte poradie alebo ich vymažete. Po vymazaní štítku ostanú veci na zozname bez neho, u celej domácnosti. Ak tam rovnaká vec už je, ich množstvá sa sčítajú.",
+      "url": "https://shoppieapp.eu/sk/navody/stitky-na-nakupnom-zozname.html#krok-6"
     }
   ],
   "tool": {
@@ -132,10 +139,18 @@
     },
     {
       "@type": "Question",
+      "name": "Ako zmením štítok veci, ktorá už je na zozname?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ťuknite na ňu a vo formulári vyberte iný štítok, alebo ju potiahnite doľava či podržte a zvoľte Štítok. Ak už rovnaká vec s týmto štítkom na zozname je, ich množstvá sa sčítajú."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Čo sa stane s vecami, keď štítok vymažem?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ostanú na zozname bez štítku, a to u všetkých v domácnosti."
+        "text": "Ostanú na zozname bez štítku, u všetkých v domácnosti. Ak tam rovnaká vec už je, ich množstvá sa sčítajú."
       }
     }
   ]
@@ -166,8 +181,8 @@
     <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Úvod</a> › <a href="./">Návody</a> › Nákupný zoznam</nav>
     <article>
       <h1>Ako používať štítky na nákupnom zozname</h1>
-      <p class="meta">Aktualizované <time datetime="2026-12-01">1. decembra 2026</time> · 5 krokov</p>
-      <aside class="post-summary" aria-label="Stručne"><h2>Stručne</h2><p>Vo formulári položky vyberte v časti Štítok štítok alebo Nový štítok. Ťuknutím na štítok nad zoznamom uvidíte len jeho veci, ďalším ťuknutím zase všetko. Štítky spravujete v Nastavenia → Zoznam a nákup → Štítky. Ak ste mali vo verzii 1.1 viac zoznamov, sú z nich štítky s rovnakým názvom.</p></aside>
+      <p class="meta">Aktualizované <time datetime="2026-12-02">2. decembra 2026</time> · 6 krokov</p>
+      <aside class="post-summary" aria-label="Stručne"><h2>Stručne</h2><p>Vo formulári položky vyberte v časti Štítok štítok alebo Nový štítok. Štítok veci na zozname zmeníte, keď na ňu ťuknete a vyberiete iný, alebo ju potiahnete doľava či podržíte → Štítok. Ťuknutím na štítok nad zoznamom uvidíte len jeho veci, ďalším ťuknutím zase všetko. Štítky spravujete v Nastavenia → Zoznam a nákup → Štítky. Ak ste mali vo verzii 1.1 viac zoznamov, sú z nich štítky s rovnakým názvom.</p></aside>
       <ol class="howto-steps">
         <li class="howto-step" id="krok-1">
           <h2><span class="howto-num">Krok 1</span> Vyberte štítok vo formulári položky</h2>
@@ -178,16 +193,20 @@
           <div class="howto-text"><p>V časti <strong>Štítok</strong> ťuknite na <strong>Nový štítok</strong>. Zadajte názov (napríklad <em>Drogéria</em>), vyberte emoji a farbu.</p></div>
         </li>
         <li class="howto-step" id="krok-3">
-          <h2><span class="howto-num">Krok 3</span> Zobrazte len veci s jedným štítkom</h2>
-          <div class="howto-text"><p>Nad zoznamom je rad štítkov. Ťuknite na štítok – rozsvieti sa a uvidíte len jeho veci. Ďalším ťuknutím uvidíte zase celý zoznam.</p></div>
+          <h2><span class="howto-num">Krok 3</span> Zmeňte štítok veci na zozname</h2>
+          <div class="howto-text"><p>Ťuknite na vec a vo formulári v časti <strong>Štítok</strong> ťuknite na iný štítok. Ďalším ťuknutím na vybraný štítok bude vec bez štítku. Rýchlejšie to ide, keď vec <strong>potiahnete doľava</strong> alebo ju <strong>podržíte</strong> a zvolíte <strong>Štítok</strong>. Ak už rovnaká vec s týmto štítkom na zozname je, ich množstvá sa sčítajú.</p></div>
         </li>
         <li class="howto-step" id="krok-4">
-          <h2><span class="howto-num">Krok 4</span> Pridávajte rovno so štítkom</h2>
-          <div class="howto-text"><p>Keď je štítok nad zoznamom rozsvietený, nové veci dostanú tento štítok – aj tie, ktoré pridáte z návrhov alebo z kolieska.</p></div>
+          <h2><span class="howto-num">Krok 4</span> Zobrazte len veci s jedným štítkom</h2>
+          <div class="howto-text"><p>Nad zoznamom je rad štítkov. Ťuknite na štítok – rozsvieti sa a uvidíte len jeho veci. Ďalším ťuknutím uvidíte zase celý zoznam.</p></div>
         </li>
         <li class="howto-step" id="krok-5">
-          <h2><span class="howto-num">Krok 5</span> Spravujte štítky v nastaveniach</h2>
-          <div class="howto-text"><p>V <strong>Nastavenia → Zoznam a nákup → Štítky</strong> štítky pridáte, premenujete, zmeníte im emoji alebo farbu, upravíte poradie alebo ich vymažete. Po vymazaní štítku ostanú veci na zozname bez neho, u celej domácnosti.</p></div>
+          <h2><span class="howto-num">Krok 5</span> Pridávajte rovno so štítkom</h2>
+          <div class="howto-text"><p>Keď je štítok nad zoznamom rozsvietený, nové veci dostanú tento štítok – aj tie, ktoré pridáte z návrhov alebo z kolieska.</p></div>
+        </li>
+        <li class="howto-step" id="krok-6">
+          <h2><span class="howto-num">Krok 6</span> Spravujte štítky v nastaveniach</h2>
+          <div class="howto-text"><p>V <strong>Nastavenia → Zoznam a nákup → Štítky</strong> štítky pridáte, premenujete, zmeníte im emoji alebo farbu, upravíte poradie alebo ich vymažete. Po vymazaní štítku ostanú veci na zozname bez neho, u celej domácnosti. Ak tam rovnaká vec už je, ich množstvá sa sčítajú.</p></div>
         </li>
       </ol>
       <section class="post-faq" aria-labelledby="faq-h">
@@ -195,7 +214,8 @@
         <div class="card faq">
         <details><summary>Kde sú moje ďalšie zoznamy?</summary><div class="answer"><p>Po aktualizácii na verziu 1.2 sú z nich štítky s rovnakým názvom a emoji, nič sa nestratilo. Prvý (hlavný) zoznam ostal bez štítku.</p></div></details>
         <details><summary>Vidí moje štítky aj rodina?</summary><div class="answer"><p>Áno, štítky sa s domácnosťou zdieľajú cez iCloud rovnako ako zoznam. Všetci v domácnosti potrebujú najnovšiu verziu Shoppie.</p></div></details>
-        <details><summary>Čo sa stane s vecami, keď štítok vymažem?</summary><div class="answer"><p>Ostanú na zozname bez štítku, a to u všetkých v domácnosti.</p></div></details>
+        <details><summary>Ako zmením štítok veci, ktorá už je na zozname?</summary><div class="answer"><p>Ťuknite na ňu a vo formulári vyberte iný štítok, alebo ju potiahnite doľava či podržte a zvoľte Štítok. Ak už rovnaká vec s týmto štítkom na zozname je, ich množstvá sa sčítajú.</p></div></details>
+        <details><summary>Čo sa stane s vecami, keď štítok vymažem?</summary><div class="answer"><p>Ostanú na zozname bez štítku, u všetkých v domácnosti. Ak tam rovnaká vec už je, ich množstvá sa sčítajú.</p></div></details>
         </div>
       </section>
       <nav class="howto-related" aria-labelledby="rel-h"><h2 id="rel-h">Súvisiace návody</h2><ul><li><a href="ako-vytvorit-nakupny-zoznam-iphone.html">Ako vytvoriť nákupný zoznam na iPhone</a></li><li><a href="zdielat-nakupny-zoznam-s-rodinou-iphone.html">Ako zdieľať nákupný zoznam s rodinou na iPhone</a></li><li><a href="dokoncit-nakup-historia-nakupov.html">Ako dokončiť nákup a nájsť ho v histórii</a></li></ul></nav>

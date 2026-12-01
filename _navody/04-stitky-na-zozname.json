@@ -20,7 +20,7 @@
         "rozdeliť nákupný zoznam",
         "viac nákupných zoznamov"
       ],
-      "summary": "Vo formulári položky vyberte v časti Štítok štítok alebo Nový štítok. Ťuknutím na štítok nad zoznamom uvidíte len jeho veci, ďalším ťuknutím zase všetko. Štítky spravujete v Nastavenia → Zoznam a nákup → Štítky. Ak ste mali vo verzii 1.1 viac zoznamov, sú z nich štítky s rovnakým názvom.",
+      "summary": "Vo formulári položky vyberte v časti Štítok štítok alebo Nový štítok. Štítok veci na zozname zmeníte, keď na ňu ťuknete a vyberiete iný, alebo ju potiahnete doľava či podržíte → Štítok. Ťuknutím na štítok nad zoznamom uvidíte len jeho veci, ďalším ťuknutím zase všetko. Štítky spravujete v Nastavenia → Zoznam a nákup → Štítky. Ak ste mali vo verzii 1.1 viac zoznamov, sú z nich štítky s rovnakým názvom.",
       "steps": [
         {
           "title": "Vyberte štítok vo formulári položky",
@@ -29,6 +29,10 @@
         {
           "title": "Vytvorte nový štítok",
           "text": "<p>V časti <strong>Štítok</strong> ťuknite na <strong>Nový štítok</strong>. Zadajte názov (napríklad <em>Drogéria</em>), vyberte emoji a farbu.</p>"
+        },
+        {
+          "title": "Zmeňte štítok veci na zozname",
+          "text": "<p>Ťuknite na vec a vo formulári v časti <strong>Štítok</strong> ťuknite na iný štítok. Ďalším ťuknutím na vybraný štítok bude vec bez štítku. Rýchlejšie to ide, keď vec <strong>potiahnete doľava</strong> alebo ju <strong>podržíte</strong> a zvolíte <strong>Štítok</strong>. Ak už rovnaká vec s týmto štítkom na zozname je, ich množstvá sa sčítajú.</p>"
         },
         {
           "title": "Zobrazte len veci s jedným štítkom",
@@ -40,7 +44,7 @@
         },
         {
           "title": "Spravujte štítky v nastaveniach",
-          "text": "<p>V <strong>Nastavenia → Zoznam a nákup → Štítky</strong> štítky pridáte, premenujete, zmeníte im emoji alebo farbu, upravíte poradie alebo ich vymažete. Po vymazaní štítku ostanú veci na zozname bez neho, u celej domácnosti.</p>"
+          "text": "<p>V <strong>Nastavenia → Zoznam a nákup → Štítky</strong> štítky pridáte, premenujete, zmeníte im emoji alebo farbu, upravíte poradie alebo ich vymažete. Po vymazaní štítku ostanú veci na zozname bez neho, u celej domácnosti. Ak tam rovnaká vec už je, ich množstvá sa sčítajú.</p>"
         }
       ],
       "faq": [
@@ -53,8 +57,12 @@
           "a": "Áno, štítky sa s domácnosťou zdieľajú cez iCloud rovnako ako zoznam. Všetci v domácnosti potrebujú najnovšiu verziu Shoppie."
         },
         {
+          "q": "Ako zmením štítok veci, ktorá už je na zozname?",
+          "a": "Ťuknite na ňu a vo formulári vyberte iný štítok, alebo ju potiahnite doľava či podržte a zvoľte Štítok. Ak už rovnaká vec s týmto štítkom na zozname je, ich množstvá sa sčítajú."
+        },
+        {
           "q": "Čo sa stane s vecami, keď štítok vymažem?",
-          "a": "Ostanú na zozname bez štítku, a to u všetkých v domácnosti."
+          "a": "Ostanú na zozname bez štítku, u všetkých v domácnosti. Ak tam rovnaká vec už je, ich množstvá sa sčítajú."
         }
       ]
     },
@@ -70,7 +78,7 @@
         "rozdělit nákupní seznam",
         "více nákupních seznamů"
       ],
-      "summary": "Ve formuláři položky vyberte v části Štítek štítek nebo Nový štítek. Klepnutím na štítek nad seznamem uvidíte jen jeho věci, dalším klepnutím zase vše. Štítky spravujete v Nastavení → Seznam a nákup → Štítky. Pokud jste měli ve verzi 1.1 více seznamů, jsou z nich štítky se stejným názvem.",
+      "summary": "Ve formuláři položky vyberte v části Štítek štítek nebo Nový štítek. Štítek věci na seznamu změníte, když na ni klepnete a vyberete jiný, nebo ji přetáhnete doleva či podržíte → Štítek. Klepnutím na štítek nad seznamem uvidíte jen jeho věci, dalším klepnutím zase vše. Štítky spravujete v Nastavení → Seznam a nákup → Štítky. Pokud jste měli ve verzi 1.1 více seznamů, jsou z nich štítky se stejným názvem.",
       "steps": [
         {
           "title": "Vyberte štítek ve formuláři položky",
@@ -79,6 +87,10 @@
         {
           "title": "Vytvořte nový štítek",
           "text": "<p>V části <strong>Štítek</strong> klepněte na <strong>Nový štítek</strong>. Zadejte název (například <em>Drogerie</em>), vyberte emoji a barvu.</p>"
+        },
+        {
+          "title": "Změňte štítek věci na seznamu",
+          "text": "<p>Klepněte na věc a ve formuláři v části <strong>Štítek</strong> klepněte na jiný štítek. Dalším klepnutím na vybraný štítek bude věc bez štítku. Rychleji to jde, když věc <strong>přetáhnete doleva</strong> nebo ji <strong>podržíte</strong> a zvolíte <strong>Štítek</strong>. Pokud už stejná věc s tímto štítkem na seznamu je, jejich množství se sečtou.</p>"
         },
         {
           "title": "Zobrazte jen věci s jedním štítkem",
@@ -90,7 +102,7 @@
         },
         {
           "title": "Spravujte štítky v nastavení",
-          "text": "<p>V <strong>Nastavení → Seznam a nákup → Štítky</strong> štítky přidáte, přejmenujete, změníte jim emoji nebo barvu, upravíte pořadí nebo je smažete. Po smazání štítku zůstanou věci na seznamu bez něj, u celé domácnosti.</p>"
+          "text": "<p>V <strong>Nastavení → Seznam a nákup → Štítky</strong> štítky přidáte, přejmenujete, změníte jim emoji nebo barvu, upravíte pořadí nebo je smažete. Po smazání štítku zůstanou věci na seznamu bez něj, u celé domácnosti. Pokud tam stejná věc už je, jejich množství se sečtou.</p>"
         }
       ],
       "faq": [
@@ -103,8 +115,12 @@
           "a": "Ano, štítky se s domácností sdílejí přes iCloud stejně jako seznam. Všichni v domácnosti potřebují nejnovější verzi Shoppie."
         },
         {
+          "q": "Jak změním štítek věci, která už je na seznamu?",
+          "a": "Klepněte na ni a ve formuláři vyberte jiný štítek, nebo ji přetáhněte doleva či podržte a zvolte Štítek. Pokud už stejná věc s tímto štítkem na seznamu je, jejich množství se sečtou."
+        },
+        {
           "q": "Co se stane s věcmi, když štítek smažu?",
-          "a": "Zůstanou na seznamu bez štítku, a to u všech v domácnosti."
+          "a": "Zůstanou na seznamu bez štítku, u všech v domácnosti. Pokud tam stejná věc už je, jejich množství se sečtou."
         }
       ]
     },
@@ -120,7 +136,7 @@
         "organise shopping list",
         "multiple shopping lists"
       ],
-      "summary": "In the item form, choose a tag under Tag or create a New Tag. Tap a tag above the list to see only its items, tap it again to see everything. Manage tags in Settings → List & Shopping → Tags. If you had several lists in version 1.1, they are now tags with the same name.",
+      "summary": "In the item form, choose a tag under Tag or create a New Tag. To change the tag of an item on the list, tap it and choose another tag, or swipe it left or touch and hold it → Tag. Tap a tag above the list to see only its items, tap it again to see everything. Manage tags in Settings → List & Shopping → Tags. If you had several lists in version 1.1, they are now tags with the same name.",
       "steps": [
         {
           "title": "Choose a tag in the item form",
@@ -129,6 +145,10 @@
         {
           "title": "Create a new tag",
           "text": "<p>Under <strong>Tag</strong>, tap <strong>New Tag</strong>. Enter a name (for example <em>Drugstore</em>) and pick an emoji and a colour.</p>"
+        },
+        {
+          "title": "Change the tag of an item on the list",
+          "text": "<p>Tap the item and, under <strong>Tag</strong> in the form, tap another tag. Tapping the selected tag again leaves the item with no tag. It’s quicker to <strong>swipe the item left</strong> or <strong>touch and hold</strong> it and choose <strong>Tag</strong>. If the same item with that tag is already on the list, the quantities are added together.</p>"
         },
         {
           "title": "Show only the items with one tag",
@@ -140,7 +160,7 @@
         },
         {
           "title": "Manage tags in Settings",
-          "text": "<p>In <strong>Settings → List &amp; Shopping → Tags</strong> you can add, rename, change the emoji or colour, reorder or delete tags. When you delete a tag, its items stay on the list without it, for the whole household.</p>"
+          "text": "<p>In <strong>Settings → List &amp; Shopping → Tags</strong> you can add, rename, change the emoji or colour, reorder or delete tags. When you delete a tag, its items stay on the list without it, for the whole household. If the same item is already there, the quantities are added together.</p>"
         }
       ],
       "faq": [
@@ -153,8 +173,12 @@
           "a": "Yes, tags are shared with your household via iCloud, just like the list. Everyone in the household needs the latest version of Shoppie."
         },
         {
+          "q": "How do I change the tag of an item already on the list?",
+          "a": "Tap it and choose another tag in the form, or swipe it left or touch and hold it and choose Tag. If the same item with that tag is already on the list, the quantities are added together."
+        },
+        {
           "q": "What happens to items when I delete a tag?",
-          "a": "They stay on the list without a tag, for everyone in the household."
+          "a": "They stay on the list without a tag, for everyone in the household. If the same item is already there, the quantities are added together."
         }
       ]
     },
@@ -170,7 +194,7 @@
         "Einkaufsliste sortieren",
         "mehrere Einkaufslisten"
       ],
-      "summary": "Wählen Sie im Artikelformular unter Tag einen Tag aus oder legen Sie einen Neuen Tag an. Tippen Sie über der Liste auf einen Tag, sehen Sie nur seine Artikel, ein weiterer Tipp zeigt wieder alles. Ihre Tags verwalten Sie unter Einstellungen → Liste &amp; Einkauf → Tags. Hatten Sie in Version 1.1 mehrere Listen, sind daraus Tags mit demselben Namen geworden.",
+      "summary": "Wählen Sie im Artikelformular unter Tag einen Tag aus oder legen Sie einen Neuen Tag an. Den Tag eines Artikels auf der Liste ändern Sie, indem Sie darauf tippen und einen anderen Tag wählen oder ihn nach links wischen bzw. gedrückt halten → Tag. Tippen Sie über der Liste auf einen Tag, sehen Sie nur seine Artikel, ein weiterer Tipp zeigt wieder alles. Ihre Tags verwalten Sie unter Einstellungen → Liste &amp; Einkauf → Tags. Hatten Sie in Version 1.1 mehrere Listen, sind daraus Tags mit demselben Namen geworden.",
       "steps": [
         {
           "title": "Tag im Artikelformular wählen",
@@ -179,6 +203,10 @@
         {
           "title": "Neuen Tag anlegen",
           "text": "<p>Tippen Sie unter <strong>Tag</strong> auf <strong>Neuer Tag</strong>. Geben Sie einen Namen ein (zum Beispiel <em>Drogerie</em>) und wählen Sie ein Emoji und eine Farbe.</p>"
+        },
+        {
+          "title": "Tag eines Artikels auf der Liste ändern",
+          "text": "<p>Tippen Sie auf den Artikel und im Formular unter <strong>Tag</strong> auf einen anderen Tag. Tippen Sie noch einmal auf den gewählten Tag, bleibt der Artikel ohne Tag. Schneller geht es, wenn Sie den Artikel <strong>nach links wischen</strong> oder <strong>gedrückt halten</strong> und <strong>Tag</strong> wählen. Steht derselbe Artikel mit diesem Tag schon auf der Liste, werden die Mengen addiert.</p>"
         },
         {
           "title": "Nur Artikel mit einem Tag anzeigen",
@@ -190,7 +218,7 @@
         },
         {
           "title": "Tags in den Einstellungen verwalten",
-          "text": "<p>Unter <strong>Einstellungen → Liste &amp; Einkauf → Tags</strong> können Sie Tags hinzufügen, umbenennen, Emoji oder Farbe ändern, die Reihenfolge anpassen oder Tags löschen. Löschen Sie einen Tag, bleiben seine Artikel ohne Tag auf der Liste – für den ganzen Haushalt.</p>"
+          "text": "<p>Unter <strong>Einstellungen → Liste &amp; Einkauf → Tags</strong> können Sie Tags hinzufügen, umbenennen, Emoji oder Farbe ändern, die Reihenfolge anpassen oder Tags löschen. Löschen Sie einen Tag, bleiben seine Artikel ohne Tag auf der Liste – für den ganzen Haushalt. Steht derselbe Artikel dort schon, werden die Mengen addiert.</p>"
         }
       ],
       "faq": [
@@ -203,11 +231,15 @@
           "a": "Ja, Tags werden über iCloud mit Ihrem Haushalt geteilt, genau wie die Liste. Alle im Haushalt brauchen die neueste Version von Shoppie. Mehr dazu: <a href=\"../funkcie/tags-in-der-einkaufsliste.html\">Tags in der Einkaufsliste</a>."
         },
         {
+          "q": "Wie ändere ich den Tag eines Artikels, der schon auf der Liste steht?",
+          "a": "Tippen Sie darauf und wählen Sie im Formular einen anderen Tag, oder wischen Sie ihn nach links bzw. halten Sie ihn gedrückt und wählen Sie Tag. Steht derselbe Artikel mit diesem Tag schon auf der Liste, werden die Mengen addiert."
+        },
+        {
           "q": "Was passiert mit den Artikeln, wenn ich einen Tag lösche?",
-          "a": "Sie bleiben ohne Tag auf der Liste, und zwar bei allen im Haushalt."
+          "a": "Sie bleiben ohne Tag auf der Liste, bei allen im Haushalt. Steht derselbe Artikel dort schon, werden die Mengen addiert."
         }
       ]
     }
   },
-  "updated": "2026-12-01"
+  "updated": "2026-12-02"
 }
