@@ -42,6 +42,8 @@ def check(path):
         return errors
     if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", p["date"]):
         errors.append("date musí byť RRRR-MM-DD")
+    if "time" in p and not re.fullmatch(r"([01]\d|2[0-3]):[0-5]\d", str(p["time"])):
+        errors.append("time musí byť HH:MM (24 h, miestny čas)")
     others = {}
     for f in POSTS.glob("*.json"):
         if f.resolve() != Path(path).resolve():

@@ -14,14 +14,17 @@ Návod pre písanie článkov: _blog/README.md
 import html
 import json
 import re
+import subprocess
 import sys
-from datetime import date
+from datetime import date, datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
 POSTS = ROOT / "_blog" / "posts"
 SITE = "https://shoppieapp.eu"
 LANGS = ("sk", "cs", "en")
+TZ = ZoneInfo("Europe/Bratislava")
 AUTHOR = "Christián Marušák"
 EMAIL = "christianm@outlook.sk"
 
@@ -133,8 +136,30 @@ def load_posts():
         if p["date"] > date.today().isoformat() and not p.get("draft"):
             pass  # článok s budúcim dátumom sa zverejní, až keď príde jeho deň
         posts.append(p)
-    posts.sort(key=lambda p: (p["date"], p["id"]), reverse=True)
+    for p in posts:
+        p["_time"] = post_time(p)
+    # najnovší hore: deň, potom čas zverejnenia v ten deň (pri viacerých článkoch denne)
+    posts.sort(key=lambda p: (p["date"], p["_time"], p["id"]), reverse=True)
     return posts
+
+
+def post_time(p):
+    """Čas zverejnenia HH:MM (miestny čas, Europe/Bratislava).
+
+    Berie sa z poľa "time". Ak chýba, použije sa čas prvého commitu súboru v gite,
+    a ak súbor ešte nie je commitnutý, aktuálny čas (článok práve vychádza)."""
+    t = p.get("time")
+    if t:
+        return t
+    try:
+        out = subprocess.run(
+            ["git", "log", "--diff-filter=A", "--follow", "--format=%aI", "--", f"_blog/posts/{p['_file']}"],
+            cwd=ROOT, capture_output=True, text=True, timeout=10).stdout.split()
+    except (OSError, subprocess.SubprocessError):
+        out = []
+    if out:
+        return datetime.fromisoformat(out[-1]).astimezone(TZ).strftime("%H:%M")
+    return datetime.now(TZ).strftime("%H:%M")
 
 
 def visible(posts):
@@ -428,11 +453,11 @@ def build_index(posts, lang):
 """ + footer(lang, "../") + "\n</body>\n</html>\n"
 
 
-def rfc822(d):
+def rfc822(d, t="08:00"):
     from email.utils import format_datetime
-    from datetime import datetime, timezone
     y, m, dd = (int(x) for x in d.split("-"))
-    return format_datetime(datetime(y, m, dd, 8, 0, tzinfo=timezone.utc))
+    hh, mm = (int(x) for x in t.split(":"))
+    return format_datetime(datetime(y, m, dd, hh, mm, tzinfo=TZ))
 
 
 def build_feed(posts, lang):
@@ -442,7 +467,7 @@ def build_feed(posts, lang):
       <title>{e(p['langs'][lang]['title'])}</title>
       <link>{post_url(p, lang)}</link>
       <guid isPermaLink="true">{post_url(p, lang)}</guid>
-      <pubDate>{rfc822(p['date'])}</pubDate>
+      <pubDate>{rfc822(p['date'], p['_time'])}</pubDate>
       <description>{e(p['langs'][lang]['description'])}</description>
     </item>""" for p in posts[:30])
     return f"""<?xml version="1.0" encoding="UTF-8"?>

@@ -17,6 +17,7 @@ https://shoppieapp.eu/sk/blog/. Pravidlá tu sú záväzné.
 {
   "id": "kratky-identifikator",
   "date": "RRRR-MM-DD",
+  "time": "HH:MM",
   "langs": {
     "sk": {
       "slug": "url-adresa-clanku-bez-diakritiky",
@@ -33,6 +34,8 @@ https://shoppieapp.eu/sk/blog/. Pravidlá tu sú záväzné.
 }
 ```
 
+- `time` je čas zverejnenia (miestny čas, `TZ=Europe/Bratislava date +%H:%M`). Články z toho istého dňa
+  sa radia podľa neho, najnovší hore. Ak chýba, použije sa čas prvého commitu súboru.
 - Voliteľne `"image"` (vytvorí ho `_blog/image.py`) a v každom jazyku `"image_alt"` – popis fotky.
 - `body` je HTML. Povolené značky: `p, h2, h3, ul, ol, li, strong, em, a, table, tr, th, td, blockquote`.
   Žiadne `h1` (nadpis robí šablóna), žiadne obrázky, skripty ani štýly.

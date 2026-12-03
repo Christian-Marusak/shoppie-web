@@ -34,7 +34,8 @@ Napíš a priprav jeden nový článok na blog v slovenčine, češtine a angli�
      over dátum zverejnenia. Staršie použi len pri nadčasových faktoch (napr. bezpečnosť potravín), alebo ak novší
      neexistuje. Na každý zdroj daj v článku odkaz.
    - **AIO otázky** (AI prehľady, ChatGPT, Perplexity) pre každý jazyk.
-4. Vytvor `_blog/posts/<dnešný dátum>-<id>.json` s `date` = dnešný dátum.
+4. Vytvor `_blog/posts/<dnešný dátum>-<id>.json` s `date` = dnešný dátum a `time` = aktuálny čas
+   (`TZ=Europe/Bratislava date +%H:%M`). Podľa času sa radia články z toho istého dňa, najnovší hore.
 5. Vytvor fotku k článku podľa kroku 5 v README (`_blog/image.py`). Ak sa nedá, článok vyjde bez nej.
 6. Príspevok na sociálne siete NErob (pole `social` ani `_blog/social.py`).
 6b. **Kvalita:** prejdi sekciu „Kvalita pred počtom“ v README. Ak článok nie je naozaj hodnotný, prepracuj ho
