@@ -106,6 +106,27 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/about.html"/>
   </url>
   <url>
+    <loc>https://shoppieapp.eu/sk/shoppie-1-2.html</loc>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/shoppie-1-2.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/shoppie-1-2.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/shoppie-1-2.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/shoppie-1-2.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/cs/shoppie-1-2.html</loc>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/shoppie-1-2.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/shoppie-1-2.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/shoppie-1-2.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/shoppie-1-2.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/en/shoppie-1-2.html</loc>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/shoppie-1-2.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/shoppie-1-2.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/shoppie-1-2.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/shoppie-1-2.html"/>
+  </url>
+  <url>
     <loc>https://shoppieapp.eu/sk/blog/</loc>
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/blog/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/blog/"/>

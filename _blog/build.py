@@ -460,7 +460,7 @@ def build_feed(posts, lang):
 
 def build_sitemap(posts, extra_groups=(), extra_lastmod=None):
     groups = [{l: f"{SITE}/{l}/" for l in LANGS}]
-    for page in ("support", "privacy", "accessibility", "about"):
+    for page in ("support", "privacy", "accessibility", "about", "shoppie-1-2"):
         groups.append({l: f"{SITE}/{l}/{page}.html" for l in LANGS})
     groups.append({l: f"{SITE}/{l}/blog/" for l in LANGS})
     groups += list(extra_groups)
