@@ -1,4 +1,4 @@
-"""Stránky „Ako dlho vydrží …“ – generuje {sk,cs,en}/trvanlivost/ zo súborov _trvanlivost/*.json.
+"""Stránky „Ako dlho vydrží …“ – generuje {sk,cs,en,de}/trvanlivost/ zo súborov _trvanlivost/*.json.
 
 Volá ho _blog/build.py. Každá stránka patrí k nástroju „Ako dlho vydrží potravina“ (nastroje/trvanlivost-potravin.html).
 Formát:
@@ -22,7 +22,8 @@ import check as c
 
 SRC = b.ROOT / "_trvanlivost"
 e = b.e
-TOOL = {"sk": "trvanlivost-potravin.html", "cs": "trvanlivost-potravin.html", "en": "how-long-does-food-last.html"}
+TOOL = {"sk": "trvanlivost-potravin.html", "cs": "trvanlivost-potravin.html", "en": "how-long-does-food-last.html",
+        "de": "wie-lange-halten-lebensmittel.html"}
 S = {
     "sk": dict(tools="Nástroje", tool="Ako dlho vydrží potravina", summary="Stručne", faq="Časté otázky",
                sources="Zdroje", updated="Aktualizované", more="Ďalšie potraviny", all="Všetky potraviny v tabuľke",
@@ -33,6 +34,9 @@ S = {
     "en": dict(tools="Tools", tool="How long does food last", summary="In short", faq="Frequently asked questions",
                sources="Sources", updated="Updated", more="More foods", all="All foods in the table",
                note="Times assume a fridge at 5 °C or below (ideally around 4 °C) and a freezer at −18 °C. A “use by” date on the pack always comes first."),
+    "de": dict(tools="Tools", tool="Wie lange halten Lebensmittel", summary="Kurz gesagt", faq="Häufige Fragen",
+               sources="Quellen", updated="Aktualisiert am", more="Weitere Lebensmittel", all="Alle Lebensmittel in der Tabelle",
+               note="Die Zeiten gelten für einen Kühlschrank mit höchstens 5 °C (ideal sind etwa 4 °C) und einen Gefrierschrank mit −18 °C. Ein Verbrauchsdatum („zu verbrauchen bis“) auf der Verpackung geht immer vor."),
 }
 
 
@@ -101,7 +105,7 @@ def build_page(p, lang, items):
     ]
     faq = "".join(f'\n        <details><summary>{e(q["q"])}</summary><div class="answer"><p>{q["a"]}</p></div></details>'
                   for q in L["faq"])
-    src = "".join(f'<li><a href="{s["url"]}">{e(s["name"])}</a></li>' for s in p.get("sources", []))
+    src = "".join(f'<li><a href="{s["url"]}">{e(s.get("name_" + lang) or s["name"])}</a></li>' for s in p.get("sources", []))
     others = "".join(f'<li><a href="{o["langs"][lang]["slug"]}.html">{e(o["langs"][lang]["name"])}</a></li>'
                      for o in items if o["id"] != p["id"])
     upd = p.get("updated")

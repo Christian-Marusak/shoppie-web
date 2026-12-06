@@ -90,6 +90,28 @@
           "a": "Yes, in portions in freezer bags. It keeps for 2–3 months in the freezer."
         }
       ]
+    },
+    "de": {
+      "slug": "wie-lange-haelt-gekochter-reis",
+      "name": "Gekochter Reis",
+      "title": "Wie lange hält gekochter Reis im Kühlschrank und eingefroren?",
+      "description": "Gekochten Reis innerhalb von 2 Tagen essen, eingefroren hält er 2–3 Monate. Warum er schnell abkühlen muss, wie man ihn aufwärmt und rohen Reis lagert.",
+      "summary": "Essen Sie gekochten Reis innerhalb von 2 Tagen; die Europäische Behörde für Lebensmittelsicherheit (EFSA) rät, gekochte Speisen innerhalb von 48 Stunden zu essen. Eingefroren hält er 2–3 Monate. Kühlen Sie ihn nach dem Kochen rasch ab und stellen Sie ihn innerhalb von 2 Stunden in den Kühlschrank. Ungekochten Reis lagern Sie trocken und verbrauchen ihn bis zum Mindesthaltbarkeitsdatum.",
+      "body": "<table><tr><th>Lebensmittel</th><th>Kühlschrank</th><th>Gefrierschrank</th><th>Raumtemperatur</th></tr><tr><td>Gekochter Reis</td><td>innerhalb von 2 Tagen</td><td>2–3 Monate</td><td>höchstens 2 Stunden</td></tr><tr><td>Ungekochter weißer Reis</td><td>—</td><td>—</td><td>nach dem Datum auf der Packung</td></tr><tr><td>Ungekochter Naturreis</td><td>—</td><td>—</td><td>nach dem Datum auf der Packung</td></tr></table><h2>Warum muss Reis schnell abkühlen?</h2><p>Reis kann Sporen des Bakteriums Bacillus cereus enthalten, die das Kochen überstehen. Steht gekochter Reis lange im Warmen, vermehren sich die Bakterien und bilden ein Gift, das auch beim Aufwärmen nicht verschwindet. Lassen Sie Reis daher nicht bis zum Abend auf dem Herd stehen. Verteilen Sie ihn in einem flachen Gefäß und größere Mengen auf mehrere Behälter, wie die österreichische Agentur AGES rät. Lassen Sie ihn kurz abkühlen und stellen Sie ihn innerhalb von 2 Stunden in den Kühlschrank bei höchstens 5 °C.</p><h2>Wie wärmt man Reis richtig auf?</h2><p>Wärmen Sie nur so viel auf, wie Sie essen, und erhitzen Sie den Reis gründlich, bis er auch in der Mitte richtig heiß ist. Das deutsche Bundesinstitut für Risikobewertung (BfR) rät zu mindestens 70 °C für 2 Minuten im gesamten Lebensmittel. Geben Sie einen Löffel Wasser dazu und decken Sie ihn ab, damit er nicht austrocknet. Wärmen Sie denselben Reis höchstens einmal auf.</p><h2>Wie friert man Reis ein?</h2><p>Füllen Sie abgekühlten Reis portionsweise in Gefrierbeutel, drücken Sie die Luft heraus und streichen Sie den Beutel flach. So friert er schnell ein und taut schnell auf. Tauen Sie ihn im Kühlschrank auf oder erwärmen Sie ihn direkt aus dem Gefrierschrank. Bei −18 °C vermehren sich Bakterien nicht, die Qualität lässt aber mit der Zeit nach. Die finnische Lebensmittelbehörde (Ruokavirasto) nennt für Fertiggerichte im Gefrierschrank 3–4 Monate; wir empfehlen wie bei anderen gekochten Speisen 2–3 Monate.</p><h2>Woran erkennt man verdorbenen Reis?</h2><p>Verdorbener Reis ist schleimig, riecht sauer oder unangenehm oder zeigt Schimmel. Das Gift von Bacillus cereus kann aber geruchlos sein. Richten Sie sich bei Reis daher vor allem nach der Zeit und danach, wie schnell Sie ihn abgekühlt haben.</p>",
+      "faq": [
+        {
+          "q": "Wie lange hält gekochter Reis im Kühlschrank?",
+          "a": "Essen Sie ihn innerhalb von 2 Tagen, sofern Sie ihn nach dem Kochen schnell abgekühlt und innerhalb von 2 Stunden in den Kühlschrank gestellt haben. Die EFSA rät, gekochte Speisen innerhalb von 48 Stunden zu essen."
+        },
+        {
+          "q": "Kann man gekochten Reis über Nacht auf dem Herd lassen?",
+          "a": "Nein. Bei Raumtemperatur können sich darin Bakterien vermehren, und ihr Gift wird beim Aufwärmen nicht zerstört. Stellen Sie Reis innerhalb von 2 Stunden in den Kühlschrank."
+        },
+        {
+          "q": "Kann man gekochten Reis einfrieren?",
+          "a": "Ja, portionsweise in Gefrierbeuteln. Im Gefrierschrank hält er 2–3 Monate."
+        }
+      ]
     }
   }
 }

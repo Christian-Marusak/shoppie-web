@@ -142,6 +142,51 @@
           "a": "No. Shoppie doesn’t need an account. Your data stays on your iPhone and in your private iCloud."
         }
       ]
+    },
+    "de": {
+      "slug": "einkaufsliste-erstellen-iphone",
+      "title": "Einkaufsliste auf dem iPhone erstellen – so geht’s",
+      "description": "Schritt für Schritt: So erstellen Sie mit Shoppie auf dem iPhone eine Einkaufsliste und fügen Artikel und Mengen hinzu.",
+      "keywords": [
+        "Einkaufsliste erstellen",
+        "Einkaufsliste iPhone",
+        "Einkaufslisten-App"
+      ],
+      "summary": "Eine Einkaufsliste müssen Sie in Shoppie nicht erst anlegen: Sie ist bereit, sobald Sie die App öffnen. Tippen Sie auf die grüne Taste +, geben Sie ein, was Sie brauchen, und der Artikel landet samt Kategorie auf der Liste. Die Menge ändern Sie mit den Tasten − und + neben dem Artikel.",
+      "steps": [
+        {
+          "title": "Einkaufsliste öffnen",
+          "text": "<p>Wenn Sie Shoppie öffnen, sind Sie im Tab <strong>List</strong> (Liste) mit der Standardliste <strong>Groceries</strong> (Lebensmittel). Sie müssen nichts einrichten und sich nicht anmelden.</p>",
+          "img": "01-1"
+        },
+        {
+          "title": "Auf + tippen",
+          "text": "<p>Tippen Sie unten auf die grüne Taste <strong>+</strong>. Das Fenster <strong>Add Item</strong> (Artikel hinzufügen) öffnet sich.</p>"
+        },
+        {
+          "title": "Name und Menge eingeben",
+          "text": "<p>Geben Sie bei <strong>Name</strong> ein, was Sie brauchen, zum Beispiel <em>Zitronen</em>. Die Menge stellen Sie mit den grünen Tasten − und + ein und wählen eine Einheit (pcs = Stück, pack = Packung, kg, g, l, ml). Bei gängigen Produkten wählt Shoppie die Kategorie selbst.</p>",
+          "img": "01-2"
+        },
+        {
+          "title": "Bestätigen",
+          "text": "<p>Tippen Sie oben rechts auf das grüne <strong>✓</strong> oder drücken Sie auf der Tastatur die Eingabetaste. Der Artikel steht auf Ihrer Liste.</p>"
+        },
+        {
+          "title": "Im Geschäft abhaken",
+          "text": "<p>Liegt etwas im Einkaufswagen, tippen Sie auf den Kreis daneben. Der Artikel wandert zu <strong>In Cart</strong> (Im Wagen).</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ist Shoppie kostenlos?",
+          "a": "Ja. Shoppie ist kostenlos, ohne Werbung und ohne Anmeldung. Es läuft auf dem iPhone ab iOS 26."
+        },
+        {
+          "q": "Brauche ich ein Konto?",
+          "a": "Nein. Shoppie braucht kein Konto. Ihre Daten bleiben auf Ihrem iPhone und in Ihrer privaten iCloud. Mehr dazu: <a href=\"../funkcie/einkaufsliste-ohne-anmeldung.html\">Einkaufsliste ohne Anmeldung</a>."
+        }
+      ]
     }
   },
   "updated": "2026-11-26"

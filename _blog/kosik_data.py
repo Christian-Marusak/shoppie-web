@@ -57,6 +57,17 @@ BASKET = [
 ]
 
 
+# Nemecké názvy pre /de/index-kosika/ (id → názov)
+NAMES_DE = {
+    "chlieb": "Brot", "pecivo": "Brötchen", "mlieko": "Teilentrahmte Milch", "maslo": "Butter", "vajcia": "Eier",
+    "eidam": "Edamer", "tvaroh": "Quark", "jogurt": "Fruchtjoghurt (150 g)", "kura": "Ganzes Hähnchen",
+    "bravcove": "Schweinenacken", "sunka": "Schinken", "parky": "Würstchen", "zemiaky": "Kartoffeln", "cibula": "Zwiebeln",
+    "mrkva": "Karotten", "paradajky": "Tomaten", "paprika": "Paprika", "uhorka": "Salatgurke", "jablka": "Äpfel",
+    "banany": "Bananen", "ryza": "Reis", "cestoviny": "Eiernudeln", "muka": "Weizenmehl (Type 405 / glatt)", "olej": "Speiseöl",
+    "cukor": "Zucker",
+}
+
+
 def get(url, timeout=90):
     req = urllib.request.Request(url, headers={"User-Agent": "shoppieapp.eu basket index (open data)"})
     return urllib.request.urlopen(req, timeout=timeout).read()
@@ -128,7 +139,7 @@ def main():
     items = []
     for (bid, qty, unit, nsk, ncs, nen, *_r) in BASKET:
         cur, yr = last["items"][bid], by_m.get(year_m, {}).get("items", {}).get(bid, {})
-        items.append({"id": bid, "qty": qty, "unit": unit, "name": {"sk": nsk, "cs": ncs, "en": nen},
+        items.append({"id": bid, "qty": qty, "unit": unit, "name": {"sk": nsk, "cs": ncs, "en": nen, "de": NAMES_DE.get(bid, nen)},
                       "sk": cur["sk"], "cz": cur["cz"], "sk_yoy": pct(cur["sk"], yr.get("sk")), "cz_yoy": pct(cur["cz"], yr.get("cz"))})
     data = {
         "generated": str(date.today()), "month": last["month"],

@@ -116,6 +116,43 @@
           "a": "To leave room for your items. The ✓ icon does the same, and holding it shows the label."
         }
       ]
+    },
+    "de": {
+      "slug": "barrierefreiheit-voiceover-grosse-schrift",
+      "title": "Shoppie für alle: VoiceOver, größerer Text und Dunkelmodus",
+      "description": "Shoppie unterstützt VoiceOver, größeren Text, den Dunkelmodus und das Querformat. So schalten Sie es auf dem iPhone ein.",
+      "keywords": [
+        "barrierefreie Einkaufsliste",
+        "Einkaufsliste VoiceOver",
+        "größere Schrift iPhone"
+      ],
+      "summary": "Shoppie unterstützt VoiceOver, größeren Text und den Dunkelmodus und funktioniert auch im Querformat. Alles folgt den Einstellungen Ihres iPhone, in der App müssen Sie nichts einrichten.",
+      "steps": [
+        {
+          "title": "Größerer Text",
+          "text": "<p>Machen Sie die Schrift in <strong>Einstellungen → Anzeige &amp; Helligkeit → Textgröße</strong> größer. Shoppie passt sich an.</p>",
+          "img": "18-1"
+        },
+        {
+          "title": "Dunkelmodus",
+          "text": "<p>Wählen Sie in <strong>Einstellungen → Anzeige &amp; Helligkeit</strong> die Option <strong>Dunkel</strong>. Shoppie passt sich an.</p>",
+          "img": "18-2"
+        },
+        {
+          "title": "VoiceOver",
+          "text": "<p>Schalten Sie in <strong>Einstellungen → Bedienungshilfen → VoiceOver</strong> den Bildschirmleser ein. Artikel, Tasten und Vorschläge in Shoppie sind alle beschriftet.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Funktioniert Shoppie im Querformat?",
+          "a": "Ja, Shoppie funktioniert im Querformat und unterstützt auch das faltbare iPhone."
+        },
+        {
+          "q": "Warum ist „Finish“ bei größerem Text nur ein Symbol?",
+          "a": "Damit Platz für Ihre Artikel bleibt. Das Symbol ✓ macht dasselbe wie <strong>Finish</strong> (Abschließen), und wenn Sie es gedrückt halten, sehen Sie die Beschriftung. Mehr dazu: <a href=\"../funkcie/barrierefreie-einkaufsliste.html\">Barrierefreie Einkaufsliste</a>."
+        }
+      ]
     }
   },
   "updated": "2026-11-26"

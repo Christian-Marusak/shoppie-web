@@ -1,4 +1,4 @@
-"""Návody Shoppie – generuje {sk,cs,en}/navody/ zo súborov _navody/*.json.
+"""Návody Shoppie – generuje {sk,cs,en,de}/navody/ zo súborov _navody/*.json.
 
 Volá ho _blog/build.py (python3 _blog/build.py). Formát návodu:
 {
@@ -46,6 +46,16 @@ G = {
                shot="Screenshot", more="More questions are answered on the", support="Support page",
                groups={"list": "Shopping list", "family": "Family and household", "receipts": "Receipts",
                        "pantry": "Pantry and reminders", "warranties": "Warranties", "other": "Other"}),
+    "de": dict(nav="Anleitungen", title="Anleitungen – Shoppie", h1="Anleitungen", eyebrow="Schritt für Schritt",
+               desc="Kurze Anleitungen Schritt für Schritt: So nutzen Sie die Einkaufsliste Shoppie auf dem iPhone – Teilen mit der Familie, Kassenbon-Scan, Vorrat, Garantien und mehr.",
+               lead="Kurze Anleitungen Schritt für Schritt, damit Sie das Beste aus Shoppie herausholen.",
+               step="Schritt", steps="Schritte", steps_few="Schritte", updated="Aktualisiert am", summary="Kurz gesagt",
+               faq="Häufige Fragen", related="Ähnliche Anleitungen", back="Alle Anleitungen",
+               shot="Bildschirmfoto", more="Weitere Fragen beantworten wir auf der Seite", support="Hilfe",
+               app_note="Die App ist derzeit auf Englisch verfügbar – die deutsche Version kommt im Januar 2027 mit Version 1.2. "
+                        "Bis dahin nennen wir Tasten und Menüs so, wie sie in der App stehen (auf Englisch), mit der deutschen Bedeutung in Klammern.",
+               groups={"list": "Einkaufsliste", "family": "Familie und Haushalt", "receipts": "Kassenbons",
+                       "pantry": "Vorrat und Erinnerungen", "warranties": "Garantien", "other": "Sonstiges"}),
 }
 GROUP_ORDER = ("list", "family", "receipts", "pantry", "warranties", "other")
 ALLOWED = {"p", "ul", "ol", "li", "strong", "em", "a", "br", "kbd"}
@@ -75,6 +85,8 @@ def shot(img, lang):
     if not img:
         return None
     f = IMG / f"{img}-{lang}.webp"
+    if not f.is_file() and lang in b.SHOT_LANG:
+        f = IMG / f"{img}-{b.SHOT_LANG[lang]}.webp"
     if not f.is_file():
         return None
     from PIL import Image
@@ -84,9 +96,15 @@ def shot(img, lang):
 
 def n_steps(n, lang):
     t = G[lang]
-    if lang == "en":
-        return f"{n} {t['steps']}"
+    if lang in ("en", "de"):
+        return f"{n} {t['steps'] if n != 1 else t['step']}"
     return f"{n} {t['steps_few'] if 2 <= n <= 4 else t['steps']}"
+
+
+def note_html(lang):
+    """Upozornenie, že aplikácia zatiaľ nie je v jazyku stránky (DE do vydania 1.2)."""
+    n = G[lang].get("app_note")
+    return f'\n      <p class="app-lang-note" role="note">{n}</p>' if n else ""
 
 
 def build_guide(g, lang, by_id):
@@ -146,7 +164,7 @@ def build_guide(g, lang, by_id):
     <article>
       <h1>{e(L['title'])}</h1>
       <p class="meta">{meta}{n_steps(len(L['steps']), lang)}</p>
-      <aside class="post-summary" aria-label="{t['summary']}"><h2>{t['summary']}</h2><p>{L['summary']}</p></aside>
+      <aside class="post-summary" aria-label="{t['summary']}"><h2>{t['summary']}</h2><p>{L['summary']}</p></aside>{note_html(lang)}
       <ol class="howto-steps">{''.join(steps_html)}
       </ol>{faq_html}{rel_html}
       <p class="howto-more">{t['more']} <a href="../support.html">{t['support']}</a>.</p>
@@ -189,7 +207,7 @@ def build_hub(guides, lang):
   <div class="wrap">
     <p class="eyebrow">{t['eyebrow']}</p>
     <h1>{t['h1']}</h1>
-    <p class="lead">{t['lead']}</p>{''.join(sections)}
+    <p class="lead">{t['lead']}</p>{note_html(lang)}{''.join(sections)}
   </div>
 </main>
 """ + b.footer(lang, "../") + "\n</body>\n</html>\n"

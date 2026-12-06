@@ -25,7 +25,8 @@
     },
     {
       "name": "bezpecnostpotravin.cz (MZe ČR): Rozmrazování potravin",
-      "url": "https://bezpecnostpotravin.cz/termin/rozmrazovani-potravin/"
+      "url": "https://bezpecnostpotravin.cz/termin/rozmrazovani-potravin/",
+      "name_de": "bezpecnostpotravin.cz (Landwirtschaftsministerium CZ): Auftauen von Lebensmitteln"
     },
     {
       "name": "Livsmedelsverket (SE): Store food correctly",
@@ -96,6 +97,28 @@
         {
           "q": "Can I refreeze thawed chicken?",
           "a": "Do not refreeze raw thawed chicken. The FSAI advises refreezing thawed food only after it has been cooked to over 75 °C. You can freeze cooked or roast chicken once it has cooled."
+        }
+      ]
+    },
+    "de": {
+      "slug": "wie-lange-haelt-haehnchen",
+      "name": "Hähnchen",
+      "title": "Wie lange hält Hähnchen im Kühlschrank und eingefroren?",
+      "description": "Rohes Hähnchen hält 1–2 Tage im Kühlschrank und 3 Monate eingefroren. Gegartes innerhalb von 2 Tagen essen. So lagern und tauen Sie es sicher auf.",
+      "summary": "Rohes Hähnchen hält sich im Kühlschrank nur 1–2 Tage, nie über das Verbrauchsdatum („zu verbrauchen bis“) hinaus. Hähnchenhackfleisch garen Sie am Tag des Einkaufs, spätestens innerhalb von 1 Tag. Eingefroren behalten Hähnchen und Hähnchenhack 3 Monate ihre Qualität. Gegartes oder gebratenes Hähnchen essen Sie innerhalb von 2 Tagen; eingefroren hält es 2–3 Monate.",
+      "body": "<table><tr><th>Lebensmittel</th><th>Kühlschrank</th><th>Gefrierschrank</th><th>Raumtemperatur</th></tr><tr><td>Ganzes Hähnchen (roh)</td><td>1–2 Tage</td><td>3 Monate</td><td>—</td></tr><tr><td>Brust, Schenkel, Flügel (roh)</td><td>1–2 Tage</td><td>3 Monate</td><td>—</td></tr><tr><td>Hähnchenhackfleisch</td><td>am Tag des Einkaufs, spätestens innerhalb von 1 Tag</td><td>3 Monate</td><td>—</td></tr><tr><td>Gegartes oder gebratenes Hähnchen</td><td>innerhalb von 2 Tagen</td><td>2–3 Monate</td><td>höchstens 2 Stunden</td></tr><tr><td>Geflügelschinken (geöffnet)</td><td>3–5 Tage</td><td>1–2 Monate</td><td>—</td></tr></table><h2>Wie lagert man rohes Hähnchen?</h2><p>Legen Sie Hähnchen gleich nach dem Einkauf in den Kühlschrank, ins unterste Fach in eine Schüssel oder einen geschlossenen Behälter. So kann kein Fleischsaft auf andere Lebensmittel tropfen. Wenn Sie es nicht innerhalb von 2 Tagen zubereiten, frieren Sie es am Tag des Einkaufs ein, nicht erst am letzten Tag.</p><h2>Wie taut man Hähnchen sicher auf?</h2><p>Am sichersten tauen Sie Hähnchen im Kühlschrank auf: kleinere Stücke über Nacht, ein ganzes Hähnchen etwa einen Tag. Die irische Lebensmittelbehörde (FSAI) rechnet mit 24 Stunden pro 2 kg. Schneller geht es in einem dichten Beutel in kaltem Wasser, das Sie alle 30 Minuten wechseln. Laut dem tschechischen Portal bezpecnostpotravin.cz sollten Sie so aufgetautes Hähnchen sofort garen. Tauen Sie Hähnchen nicht bei Raumtemperatur auf der Arbeitsfläche auf. Im Kühlschrank aufgetautes Hähnchen garen Sie am besten sofort, spätestens am nächsten Tag.</p><h2>Woran erkennt man verdorbenes Hähnchen?</h2><p>Verdorbenes Hähnchen riecht sauer oder unangenehm, hat eine klebrige oder schmierige Oberfläche und eine gräuliche Farbe. Wenn Sie unsicher sind, werfen Sie das Fleisch weg. Spülen Sie rohes Hähnchen nicht unter dem Wasserhahn ab, denn dabei verspritzen Sie Bakterien in der ganzen Küche; beim Garen werden sie zuverlässig abgetötet.</p><h2>Reste vom Brathähnchen</h2><p>Lösen Sie das Fleisch noch warm von den Knochen, füllen Sie es in einen Behälter und stellen Sie es innerhalb von 2 Stunden in den Kühlschrank. In den nächsten 2 Tagen passt es gut in Salate, Suppen oder Sandwiches.</p>",
+      "faq": [
+        {
+          "q": "Wie lange hält rohes Hähnchen im Kühlschrank?",
+          "a": "1–2 Tage. Wenn Sie es bis dahin nicht zubereiten, frieren Sie es ein."
+        },
+        {
+          "q": "Wie lange hält Hähnchen im Gefrierschrank?",
+          "a": "Ganzes Hähnchen, Brust, Schenkel, Flügel und Hähnchenhackfleisch 3 Monate, wie das deutsche Bundesinstitut für Risikobewertung (BfR) rät. Die finnische Lebensmittelbehörde (Ruokavirasto) nennt für Hähnchenteile bis zu 9 Monate; wir geben die kürzere Zeit an. Bei −18 °C vermehren sich Bakterien nicht, die Qualität lässt aber mit der Zeit nach."
+        },
+        {
+          "q": "Kann man aufgetautes Hähnchen wieder einfrieren?",
+          "a": "Rohes aufgetautes Hähnchen frieren Sie nicht wieder ein. Die FSAI rät, aufgetaute Lebensmittel erst wieder einzufrieren, nachdem sie auf über 75 °C erhitzt wurden. Gegartes oder gebratenes Hähnchen können Sie nach dem Abkühlen einfrieren."
         }
       ]
     }

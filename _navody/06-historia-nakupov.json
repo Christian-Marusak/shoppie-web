@@ -108,6 +108,40 @@
           "a": "Shoppie learns from finished trips what you buy and how often, and uses that to suggest what you’re running out of."
         }
       ]
+    },
+    "de": {
+      "slug": "einkauf-abschliessen-verlauf",
+      "title": "Einkauf abschließen und im Einkaufsverlauf wiederfinden",
+      "description": "So schließen Sie einen Einkauf in Shoppie ab, finden Ihren Einkaufsverlauf mit Geschäft und Anzahl der Artikel und setzen Artikel erneut auf die Liste.",
+      "keywords": [
+        "Einkaufsverlauf",
+        "Einkauf abschließen",
+        "was habe ich zuletzt gekauft"
+      ],
+      "summary": "Liegt alles im Einkaufswagen, tippen Sie auf Finish (Abschließen). Der Einkauf wird mit Geschäft und Anzahl der Artikel im Verlauf gespeichert. Wischen Sie einen Artikel nach rechts, um ihn wieder auf die Liste zu setzen.",
+      "steps": [
+        {
+          "title": "Auf Finish tippen",
+          "text": "<p>Sobald mindestens ein Artikel abgehakt ist, erscheint neben der Taste + die Taste <strong>Finish</strong> (Abschließen). Tippen Sie darauf und bestätigen Sie mit <strong>Finish Shopping</strong> (Einkauf abschließen). Abgehakte Artikel werden im Verlauf gespeichert und von der Liste entfernt.</p>",
+          "img": "06-1"
+        },
+        {
+          "title": "Verlauf öffnen",
+          "text": "<p>Der Tab <strong>History</strong> (Verlauf) zeigt alle Ihre Einkäufe mit Datum, Geschäft und Anzahl der Artikel.</p>",
+          "img": "06-2"
+        },
+        {
+          "title": "Artikel erneut hinzufügen",
+          "text": "<p>Öffnen Sie einen Einkauf und <strong>wischen Sie einen Artikel nach rechts</strong> → <strong>Add to List</strong> (Zur Liste hinzufügen). Den ganzen Einkauf holen Sie mit <strong>Add All to List</strong> (Alle zur Liste hinzufügen) zurück.</p>",
+          "img": "06-3"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Warum sollte ich jeden Einkauf abschließen?",
+          "a": "Aus abgeschlossenen Einkäufen lernt Shoppie, was Sie wie oft kaufen, und schlägt Ihnen damit vor, was bald ausgeht. So geht’s: <a href=\"vorschlaege-was-fehlt.html\">Einkaufsvorschläge</a>."
+        }
+      ]
     }
   },
   "updated": "2026-11-26"

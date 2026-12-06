@@ -128,6 +128,43 @@
           "a": "Yes. The owner can remove a member or stop sharing, and a member can leave the household at any time."
         }
       ]
+    },
+    "de": {
+      "slug": "geteilte-einkaufsliste",
+      "name": "Gemeinsamer Haushalt",
+      "title": "Geteilte Einkaufsliste für die Familie über iCloud",
+      "description": "Einkaufsliste teilen mit Shoppie: Laden Sie Ihre Familie über iCloud in einen Haushalt ein. Listen, Verlauf und Vorrat sind für alle sofort aktuell.",
+      "keywords": [
+        "Einkaufsliste teilen",
+        "geteilte Einkaufsliste",
+        "Einkaufsliste Familie App",
+        "gemeinsame Einkaufsliste iPhone",
+        "Einkaufsliste iCloud synchronisieren"
+      ],
+      "summary": "Mit Shoppie können Sie Ihre Einkaufsliste teilen – über einen Haushalt in iCloud. Laden Sie Ihre Familie ein, und alle sehen dieselben Listen, den Einkaufsverlauf, den Vorrat und die regelmäßigen Artikel. Fügt jemand etwas hinzu oder hakt etwas ab, sehen es die anderen sofort.",
+      "shots_alt": [
+        "Das Menü der Einkaufslisten in Shoppie, das alle Mitglieder des Haushalts sehen",
+        "Die Liste wird nach unten gezogen und aktualisiert, während Daten aus iCloud geladen werden"
+      ],
+      "body": "<p>Wenn mehrere Personen einkaufen, bleibt der Zettel garantiert zu Hause liegen. Darum können Sie in Shoppie einen gemeinsamen Haushalt anlegen: Jedes Mitglied hat dieselbe Einkaufsliste auf dem eigenen iPhone und sieht Änderungen sofort. Wer im Geschäft ist, hakt ab, und wer zu Hause ist, kann noch etwas ergänzen.</p><h2>Was der Haushalt teilt</h2><ul><li><strong>Alle Einkaufslisten</strong> – Lebensmittel, Drogerie oder Ihre Weihnachtsliste.</li><li><strong>Einkaufsverlauf</strong> – wann und wo eingekauft wurde und wie viele Artikel es waren.</li><li><strong>Vorrat</strong> – gekaufte Lebensmittel mit Haltbarkeitsdatum, damit alle wissen, was bald gegessen werden sollte.</li><li><strong>Regelmäßige Artikel</strong> – Dinge, die sich am gewählten Tag selbst auf die Liste setzen.</li></ul><p>Garantien und Einstellungen werden nicht geteilt, sie bleiben Ihre eigenen.</p><h2>So funktioniert es</h2><ol><li>Suchen Sie im Tab <strong>Settings</strong> (Einstellungen) den Bereich <strong>Sharing</strong> (Teilen).</li><li>Tippen Sie auf <strong>Invite to Household</strong> (In den Haushalt einladen) und senden Sie die Einladung, zum Beispiel über Nachrichten oder Mail.</li><li>Die eingeladene Person öffnet sie auf ihrem iPhone mit Shoppie und tritt bei.</li><li>Wer beigetreten ist, sehen Sie unter <strong>Household Members</strong> (Mitglieder des Haushalts). Weitere Personen laden Sie mit <strong>Invite Someone Else</strong> (Weitere Person einladen) ein.</li></ol><p>Die ausführliche Anleitung finden Sie unter <a href=\"../navody/einkaufsliste-mit-familie-teilen-iphone.html\">Einkaufsliste mit der Familie teilen – auf dem iPhone</a>.</p><h2>Alle sehen Änderungen sofort</h2><p>Das Teilen läuft über iCloud, Sie müssen sich also nirgends registrieren – alle brauchen nur ein iPhone mit eingeschaltetem iCloud. Änderungen erscheinen in der Regel innerhalb weniger Sekunden. Sehen Sie die Änderungen Ihres Partners oder Ihrer Partnerin nicht, prüfen Sie, ob Sie beide iCloud eingeschaltet haben, im selben Haushalt sind und eine Internetverbindung haben, und ziehen Sie dann die Liste nach unten. Mehr dazu unter <a href=\"../navody/einkaufsliste-synchronisiert-nicht.html\">Einkaufsliste synchronisiert nicht? Das können Sie tun</a>.</p><h2>Sie behalten die Kontrolle über die Mitglieder</h2><p>Nur der Eigentümer des Haushalts kann Personen einladen. Er kann auch ein Mitglied entfernen oder das Teilen ganz beenden, und die Listen bleiben bei ihm. Ein Mitglied kann jederzeit mit <strong>Leave Household</strong> (Haushalt verlassen) austreten. Alle Möglichkeiten finden Sie unter <strong>⋯</strong> neben einem Namen in Household Members und in der Anleitung <a href=\"../navody/mitglied-entfernen-haushalt-verlassen.html\">Mitglied entfernen oder den Haushalt verlassen</a>.</p><h2>Wann ein gemeinsamer Haushalt hilft</h2><ul><li><strong>Familien</strong> – wer an einem Geschäft vorbeikommt, sieht, was gebraucht wird.</li><li><strong>Paare</strong> – nichts wird mehr doppelt gekauft, weil beide sehen, was schon abgehakt ist.</li><li><strong>Wohngemeinschaften</strong> – eine Liste für Hygieneartikel und das Nötigste.</li></ul><h2>Privat, auch wenn geteilt</h2><p>Die Daten des Haushalts liegen in Ihrer privaten iCloud und auf den iPhones der Mitglieder. Shoppie hat keinen Server, erfasst nichts über Sie und zeigt keine Werbung.</p>",
+      "faq": [
+        {
+          "q": "Was teilt der Haushalt?",
+          "a": "Listen, Einkaufsverlauf, Vorrat und regelmäßige Artikel. Garantien und Einstellungen werden nicht geteilt."
+        },
+        {
+          "q": "Was braucht die Person, die ich einlade?",
+          "a": "Ein iPhone mit Shoppie und eingeschaltetem iCloud. Eine Registrierung ist nicht nötig."
+        },
+        {
+          "q": "Wie schnell sehen andere meine Änderungen?",
+          "a": "In der Regel innerhalb weniger Sekunden, bei schwacher Verbindung manchmal etwas später. Ziehen Sie die Liste nach unten, um sie zu aktualisieren."
+        },
+        {
+          "q": "Kann ich das Teilen beenden?",
+          "a": "Ja. Der Eigentümer kann ein Mitglied entfernen oder das Teilen beenden, und ein Mitglied kann den Haushalt jederzeit verlassen."
+        }
+      ]
     }
   }
 }

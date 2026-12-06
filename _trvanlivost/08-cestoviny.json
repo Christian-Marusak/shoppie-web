@@ -86,6 +86,28 @@
           "a": "Close an opened pack well and keep it dry. The date on the pack is a best-before date; if the pasta is dry and free of pests, it is usually fine after that too."
         }
       ]
+    },
+    "de": {
+      "slug": "wie-lange-halten-gekochte-nudeln",
+      "name": "Gekochte Nudeln",
+      "title": "Wie lange halten gekochte Nudeln im Kühlschrank?",
+      "description": "Gekochte Nudeln innerhalb von 2 Tagen essen, eingefroren halten sie 1–2 Monate. Frische und getrocknete Nudeln: laut Packung. So kleben sie nicht zusammen.",
+      "summary": "Essen Sie gekochte Nudeln innerhalb von 2 Tagen; die Europäische Behörde für Lebensmittelsicherheit (EFSA) rät, gekochte Speisen innerhalb von 48 Stunden zu essen. Eingefroren halten sie 1–2 Monate. Nudelsalat mit rohen Zutaten essen Sie am Tag der Zubereitung, spätestens am nächsten Tag. Frische und getrocknete Nudeln verbrauchen Sie bis zum Datum auf der Packung.",
+      "body": "<table><tr><th>Lebensmittel</th><th>Kühlschrank</th><th>Gefrierschrank</th><th>Raumtemperatur</th></tr><tr><td>Gekochte Nudeln</td><td>innerhalb von 2 Tagen</td><td>1–2 Monate</td><td>höchstens 2 Stunden</td></tr><tr><td>Nudelsalat</td><td>innerhalb von 2 Tagen, mit rohen Zutaten (selbst gemachte Mayonnaise, rohe Zwiebel) am Tag der Zubereitung, spätestens am nächsten Tag</td><td>nicht empfohlen</td><td>—</td></tr><tr><td>Frische Nudeln (ungekocht)</td><td>bis zum Verbrauchsdatum („zu verbrauchen bis“)</td><td>nach den Angaben des Herstellers</td><td>—</td></tr><tr><td>Getrocknete Nudeln</td><td>—</td><td>—</td><td>nach dem Datum auf der Packung</td></tr></table><h2>Wie lagert man gekochte Nudeln?</h2><p>Mischen Sie die Nudeln nach dem Abgießen mit einem Teelöffel Öl, damit sie nicht zusammenkleben, lassen Sie sie kurz abkühlen und stellen Sie sie innerhalb von 2 Stunden in einem verschlossenen Behälter in den Kühlschrank. Bewahren Sie Nudeln und Soße nach Möglichkeit getrennt auf: Nudeln in Soße saugen sie auf und werden schneller weich. Die österreichische Agentur AGES warnt, dass sich Bacillus cereus nicht nur in Reis, sondern auch in Nudeln vermehren kann, wenn sie lange ungekühlt stehen. Verteilen Sie größere Mengen daher auf mehrere Behälter, damit sie schnell abkühlen.</p><h2>Wie wärmt man Nudeln auf?</h2><p>Am besten tauchen Sie sie 30–60 Sekunden in kochendes Wasser oder erwärmen sie in der Pfanne mit etwas Soße. In der Mikrowelle decken Sie sie ab und geben einen Löffel Wasser dazu, sonst trocknen sie aus.</p><h2>Kann man Nudeln einfrieren?</h2><p>Ja, am besten al dente gekocht und portionsweise. Sie halten 1–2 Monate. Nudelaufläufe, Lasagne und Nudeln in Soße lassen sich gut einfrieren, Nudelsalate mit Mayonnaise dagegen nicht.</p><h2>Woran erkennt man verdorbene Nudeln?</h2><p>Verdorbene Nudeln sind schleimig, riechen sauer oder zeigen Schimmel. Wenn Nudeln länger als 2 Stunden bei Raumtemperatur standen, werfen Sie sie sicherheitshalber weg. Die finnische Lebensmittelbehörde (Ruokavirasto) warnt, dass solche Speisen Bakteriengifte enthalten können, die beim Aufwärmen nicht zerstört werden.</p>",
+      "faq": [
+        {
+          "q": "Wie lange halten gekochte Nudeln im Kühlschrank?",
+          "a": "Innerhalb von 2 Tagen in einem verschlossenen Behälter, mit oder ohne Soße. Die EFSA rät, gekochte Speisen innerhalb von 48 Stunden zu essen."
+        },
+        {
+          "q": "Kann man gekochte Nudeln einfrieren?",
+          "a": "Ja, portionsweise; sie halten 1–2 Monate. Am besten lassen sich al dente gekochte Nudeln und Nudelaufläufe einfrieren."
+        },
+        {
+          "q": "Wie lange halten getrocknete Nudeln nach dem Datum?",
+          "a": "Verschließen Sie eine geöffnete Packung gut und lagern Sie sie trocken. Das Datum auf der Packung ist ein Mindesthaltbarkeitsdatum; sind die Nudeln trocken und frei von Schädlingen, sind sie meist auch danach noch in Ordnung."
+        }
+      ]
     }
   }
 }

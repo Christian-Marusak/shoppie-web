@@ -1081,3 +1081,10 @@ h3, h4 { font-weight: 600; letter-spacing: -0.012em; }
 .food-note h2 { font-size: 14px; text-transform: uppercase; letter-spacing: .06em; margin: 0 0 6px; color: color-mix(in srgb, #FF9500 70%, var(--text)); }
 .food-note p { margin: 0 0 6px; font-size: 15px; color: var(--text-2); }
 .food-note p:last-child { margin-bottom: 0; }
+
+/* Hinweis: App ist (noch) nicht in der Sprache der Seite – DE bis Version 1.2 (Januar 2027) */
+.app-lang-note { background: var(--tint); border: 1px solid color-mix(in srgb, var(--green) 30%, var(--line)); border-radius: 14px;
+  padding: 12px 16px; margin: 18px 0; font-size: 16px; color: var(--text); }
+.app-lang-note strong { color: var(--green-strong); }
+.hero .app-lang-note { margin: 14px 0 0; max-width: 34em; }
+.get-app .app-lang-note { margin: 16px auto; max-width: 34em; }

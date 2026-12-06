@@ -128,6 +128,43 @@
           "a": "Yes. Pantry is shared with your household through iCloud, so everyone sees what needs eating."
         }
       ]
+    },
+    "de": {
+      "slug": "vorrat-ablaufdatum",
+      "name": "Vorrat",
+      "title": "App für Haltbarkeitsdaten: der Vorrat in Shoppie fürs iPhone",
+      "description": "Shoppie trägt gekaufte Lebensmittel mit geschätztem Ablaufdatum ein und erinnert Sie morgens, was zuerst weg muss. Weniger Lebensmittel im Müll.",
+      "keywords": [
+        "App für Haltbarkeitsdaten",
+        "Mindesthaltbarkeitsdatum im Blick",
+        "Erinnerung Ablaufdatum",
+        "Lebensmittel abgelaufen",
+        "Lebensmittelverschwendung vermeiden App"
+      ],
+      "summary": "Der Vorrat in Shoppie ist eine App für Haltbarkeitsdaten, die sich selbst füllt: Gekaufte Lebensmittel erscheinen mit einem geschätzten Haltbarkeitsdatum, das Sie ändern können. Jeden Morgen erinnert Shoppie Sie, was zuerst gegessen werden sollte, und auf Wunsch entfernt es Abgelaufenes von selbst.",
+      "shots_alt": [
+        "Der Tab Pantry mit den Kacheln All, Soon, Expired und Fresh über der Liste der Lebensmittel",
+        "Details eines Lebensmittels mit dem Datum Use by und den Tasten Used Up und Thrown Away"
+      ],
+      "body": "<p>Der Joghurt ganz hinten im Kühlschrank, der vergessene Käse, das alt gewordene Brot. Der Vorrat in Shoppie zeigt Ihnen, was Sie zu Hause haben und was zuerst gegessen werden sollte – ohne alles abzutippen oder eine Tabelle zu führen.</p><h2>Was der Vorrat kann</h2><ul><li><strong>Lebensmittel erscheinen von selbst</strong>, wenn Sie einen Einkauf abschließen oder einen Kassenbon scannen.</li><li><strong>Schätzt das Haltbarkeitsdatum</strong>, das Sie jederzeit an die Packung anpassen können.</li><li><strong>Die Kacheln All / Soon / Expired / Fresh</strong> (Alle / Bald / Abgelaufen / Frisch) zeigen, was fällig ist, und dienen zugleich als Filter.</li><li><strong>Erinnert Sie morgens</strong>, was Sie bald essen sollten.</li><li>Auf Wunsch <strong>entfernt er abgelaufene Lebensmittel</strong> automatisch – standardmäßig ist das ausgeschaltet.</li></ul><h2>So funktioniert es</h2><ol><li>Tippen Sie auf den Tab <strong>Pantry</strong> (Vorrat).</li><li>Tippen Sie auf ein Lebensmittel, um die Details mit dem Datum <strong>Use by</strong> (Haltbar bis) zu öffnen. Korrigieren Sie jedes als „estimate“ (geschätzt) markierte Datum nach der Packung.</li><li>Wenn Sie etwas aufgebraucht haben, <strong>wischen Sie nach rechts</strong> → <strong>Used Up</strong> (Verbraucht). Muss es weg, <strong>wischen Sie nach links</strong> → <strong>Thrown Away</strong> (Weggeworfen).</li><li>Schalten Sie unter <strong>Settings → Notifications</strong> (Einstellungen → Mitteilungen) die Option <strong>Use-by reminders</strong> (Erinnerungen vor Ablauf) ein.</li></ol><p>Eine Anleitung Schritt für Schritt mit Bildschirmfotos finden Sie unter <a href=\"../navody/ablaufdatum-lebensmittel-app.html\">Ablaufdatum von Lebensmitteln per App im Blick behalten</a>.</p><h2>Eine Erinnerung am Morgen, was gegessen werden sollte</h2><p>Shoppie schickt Ihnen morgens eine Mitteilung mit den Lebensmitteln, die zuerst gegessen werden sollten. Unter <strong>Remind me</strong> (Erinnern) wählen Sie <strong>On the day</strong> (am Ablauftag) oder 1, 2, 3 oder 7 Tage vorher, unter <strong>Time</strong> (Uhrzeit) eine Stunde zwischen 6:00 und 21:00 Uhr. Die Erinnerungen plant Ihr iPhone selbst – wir senden keine Push-Mitteilungen von einem Server. Mehr dazu unter <a href=\"../navody/erinnerung-ablaufdatum.html\">Morgendliche Erinnerung vor dem Ablaufdatum einrichten</a>.</p><h2>Abgelaufene Lebensmittel automatisch entfernen</h2><p>Sie möchten Abgelaufenes nicht von Hand aussortieren? Ändern Sie unter <strong>Settings → Pantry → Remove from Pantry</strong> (Aus dem Vorrat entfernen) die Einstellung <strong>Never</strong> (Nie) auf nach 1, 2, 3 oder 7 Tagen und wählen Sie dann unter <strong>Count as</strong> (Zählen als), ob es als Used Up oder Thrown Away gilt. Die Einstellung gilt für den ganzen Haushalt und funktioniert auch mit geschätzten Daten. Siehe <a href=\"../navody/lebensmittel-nach-ablaufdatum-entfernen.html\">Abgelaufene Lebensmittel automatisch entfernen</a>.</p><h2>Ein Vorrat für den ganzen Haushalt</h2><p>Wenn Sie über iCloud einen Haushalt teilen, sehen alle Mitglieder denselben Vorrat. Markiert Ihr Partner oder Ihre Partnerin die Milch als verbraucht, sehen Sie es sofort. Alles bleibt auf Ihren iPhones und in Ihrer privaten iCloud.</p><h2>Tipps, um weniger Lebensmittel wegzuwerfen</h2><ul><li>Vergleichen Sie das geschätzte Datum nach dem Einkauf mit der Packung – maßgeblich ist das Datum auf der Verpackung.</li><li>Stellen Sie die Erinnerung ein oder zwei Tage früher ein, damit Sie Zeit haben, eine Mahlzeit zu planen.</li><li>Werfen Sie vor dem Einkauf einen Blick auf die Kachel <strong>Soon</strong>, damit Sie nichts kaufen, was Sie schon haben.</li></ul>",
+      "faq": [
+        {
+          "q": "Muss ich Lebensmittel von Hand in den Vorrat eintragen?",
+          "a": "Nein. Lebensmittel erscheinen von selbst im Vorrat, wenn Sie einen Einkauf abschließen oder einen Kassenbon scannen, mit einem geschätzten Haltbarkeitsdatum."
+        },
+        {
+          "q": "Kann ich das geschätzte Datum ändern?",
+          "a": "Ja. Tippen Sie auf das Lebensmittel und ändern Sie in den Details das Datum Use by. Maßgeblich ist das Datum auf der Verpackung."
+        },
+        {
+          "q": "Entfernt Shoppie abgelaufene Lebensmittel automatisch?",
+          "a": "Nur wenn Sie es unter Settings → Pantry → Remove from Pantry einschalten. Standardmäßig ist Never eingestellt."
+        },
+        {
+          "q": "Sieht meine Familie den Vorrat?",
+          "a": "Ja. Der Vorrat wird über iCloud mit Ihrem Haushalt geteilt, sodass alle sehen, was bald gegessen werden sollte."
+        }
+      ]
     }
   }
 }

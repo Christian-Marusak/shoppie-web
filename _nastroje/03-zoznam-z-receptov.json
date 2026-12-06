@@ -84,6 +84,33 @@
           "a": "Copy the list with one button. In Shoppie you then add foods quickly with suggestions and the favourites wheel."
         }
       ]
+    },
+    "de": {
+      "slug": "einkaufsliste-aus-rezepten",
+      "name": "Einkaufsliste aus Rezepten",
+      "title": "Einkaufsliste aus Rezepten – kostenloser Generator",
+      "description": "Fügen Sie die Zutaten aus einem oder mehreren Rezepten ein und erhalten Sie eine Einkaufsliste mit zusammengerechneten Mengen, sortiert nach Abteilungen im Supermarkt.",
+      "h1": "Einkaufsliste aus Rezepten",
+      "lead": "Sie kochen für die ganze Woche? Fügen Sie die Zutaten aus allen Rezepten auf einmal ein. Das Tool fasst gleiche Lebensmittel zusammen, rechnet die Mengen zusammen und sortiert die Liste nach Abteilungen, damit Sie im Laden nicht hin und her laufen.",
+      "how": "<p>Jede Zeile wird in Menge, Einheit und Lebensmittel zerlegt. Gramm und Kilogramm werden in eine Einheit umgerechnet, ebenso Milliliter und Liter. Gleiche Lebensmittel werden zusammengefasst, auch wenn sie unterschiedlich geschrieben sind (zum Beispiel „Zwiebel“ und „2 Zwiebeln“). Mengen wie „1,5 kg“, „1/2 TL“ oder „½ TL“ werden erkannt.</p><p>Die Lebensmittel werden nach einem Katalog mit mehr als 500 gängigen Produkten sortiert, den auch die App Shoppie verwendet. Was nicht im Katalog steht, finden Sie am Ende unter Sonstiges. Wasser wird weggelassen.</p><p>Die fertige Liste können Sie in Ihre Notizen oder eine Nachricht kopieren oder ausdrucken.</p>",
+      "faq": [
+        {
+          "q": "Wie erstelle ich eine Einkaufsliste aus Rezepten?",
+          "a": "Kopieren Sie die Zutaten aus allen Rezepten, die Sie kochen möchten, fügen Sie sie hier ein (eine pro Zeile) und klicken Sie auf Einkaufsliste erstellen. Gleiche Lebensmittel werden zusammengerechnet und die Liste wird nach Abteilungen sortiert."
+        },
+        {
+          "q": "Speichern Sie meine Rezepte?",
+          "a": "Nein. Alles wird in Ihrem Browser verarbeitet, es wird nichts gesendet oder gespeichert."
+        },
+        {
+          "q": "Welche Einheiten versteht das Tool?",
+          "a": "Gramm, Kilogramm, Milliliter, Deziliter, Liter, Stück, Esslöffel und Teelöffel (EL, TL), Tassen, Becher, Packungen, Dosen, Bund, Zehen und Prisen."
+        },
+        {
+          "q": "Kann ich die Liste in die App Shoppie übernehmen?",
+          "a": "Kopieren Sie die Liste mit einem Klick. In Shoppie fügen Sie Lebensmittel dann schnell über Vorschläge und das Schnellauswahl-Rad hinzu."
+        }
+      ]
     }
   }
 }

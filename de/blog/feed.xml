@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Blog – Shoppie</title>
+    <link>https://shoppieapp.eu/de/blog/</link>
+    <description>Tipps zum Einkaufen, Sparen und gegen Lebensmittelverschwendung von den Machern der App Shoppie.</description>
+    <language>de</language>
+    <atom:link href="https://shoppieapp.eu/de/blog/feed.xml" rel="self" type="application/rss+xml"/>
+  </channel>
+</rss>

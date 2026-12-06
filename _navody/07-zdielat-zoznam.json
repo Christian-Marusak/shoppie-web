@@ -112,6 +112,41 @@
           "a": "Yes – an iPhone with Shoppie, signed in to iCloud."
         }
       ]
+    },
+    "de": {
+      "slug": "einkaufsliste-mit-familie-teilen-iphone",
+      "title": "Einkaufsliste mit der Familie teilen – auf dem iPhone",
+      "description": "So laden Sie Ihre Familie über iCloud in einen gemeinsamen Haushalt in Shoppie ein und teilen die Einkaufsliste – alle sehen Änderungen sofort.",
+      "keywords": [
+        "Einkaufsliste mit der Familie teilen",
+        "geteilte Einkaufsliste",
+        "Einkaufsliste teilen iPhone"
+      ],
+      "summary": "Tippen Sie in den Einstellungen von Shoppie unter Sharing auf Invite to Household und senden Sie die Einladung, etwa per Nachrichten. Das Teilen läuft über iCloud, alle brauchen also nur ein iPhone mit iCloud. Geteilt wird alles außer Garantien und Einstellungen.",
+      "steps": [
+        {
+          "title": "Teilen öffnen",
+          "text": "<p>Im Tab <strong>Settings</strong> (Einstellungen) finden Sie den Bereich <strong>Sharing</strong> (Teilen). Sehen Sie dort einen Hinweis zur Anmeldung, melden Sie sich in den iPhone-Einstellungen bei iCloud an.</p>"
+        },
+        {
+          "title": "Einladung senden",
+          "text": "<p>Tippen Sie auf <strong>Invite to Household</strong> (In den Haushalt einladen) und wählen Sie, wie Sie die Einladung senden – zum Beispiel per Nachrichten oder Mail. Die eingeladene Person öffnet sie auf ihrem iPhone und tritt bei. Nur der Eigentümer des Haushalts kann einladen.</p>"
+        },
+        {
+          "title": "Mitglieder prüfen",
+          "text": "<p>Unter <strong>Household Members</strong> (Mitglieder des Haushalts) sehen Sie, wer beigetreten ist. Bei Personen, die noch nicht beigetreten sind, steht „Hasn’t accepted yet“ (noch nicht angenommen). Weitere Personen laden Sie mit <strong>Invite Someone Else</strong> (Weitere Person einladen) ein.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Was wird mit dem Haushalt geteilt?",
+          "a": "Alles außer Garantien und Einstellungen: Listen, Einkaufsverlauf, Vorrat und regelmäßige Artikel. Wer beitritt, bringt auch seine eigenen Listen mit. Mehr dazu: <a href=\"../funkcie/geteilte-einkaufsliste.html\">Geteilte Einkaufsliste</a>."
+        },
+        {
+          "q": "Braucht die eingeladene Person die App?",
+          "a": "Ja – ein iPhone mit Shoppie, angemeldet bei iCloud."
+        }
+      ]
     }
   },
   "updated": "2026-11-26"

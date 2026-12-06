@@ -93,6 +93,35 @@
           "a": "Yes. Auto-remove applies to the whole household, and it works with estimated dates too."
         }
       ]
+    },
+    "de": {
+      "slug": "lebensmittel-nach-ablaufdatum-entfernen",
+      "title": "Abgelaufene Lebensmittel automatisch entfernen",
+      "description": "So entfernt Shoppie abgelaufene Lebensmittel automatisch aus dem Vorrat – 1, 2, 3 oder 7 Tage nach dem Ablaufdatum, für den ganzen Haushalt.",
+      "keywords": [
+        "abgelaufene Lebensmittel automatisch entfernen",
+        "Lebensmittel nach Ablaufdatum",
+        "Lebensmittelverschwendung reduzieren"
+      ],
+      "summary": "In Settings → Pantry → Remove from Pantry wählen Sie, wie viele Tage nach dem Ablaufdatum Lebensmittel von selbst aus dem Vorrat verschwinden (nach 1, 2, 3 oder 7 Tagen) und ob sie als verbraucht oder weggeworfen zählen. Standard ist Never (Nie), und die Einstellung gilt für den ganzen Haushalt.",
+      "steps": [
+        {
+          "title": "Remove from Pantry öffnen",
+          "text": "<p>Tippen Sie im Tab <strong>Settings</strong> (Einstellungen) unter <strong>Pantry</strong> (Vorrat) auf <strong>Remove from Pantry</strong> (Aus dem Vorrat entfernen) und ändern Sie <strong>Never</strong> (Nie) in eine Anzahl Tage (nach 1, 2, 3 oder 7 Tagen).</p>",
+          "img": "14-1"
+        },
+        {
+          "title": "Festlegen, wie es zählt",
+          "text": "<p>Bei <strong>Count as</strong> (Zählen als) wählen Sie <strong>Used Up</strong> (Verbraucht) oder <strong>Thrown Away</strong> (Weggeworfen). Diese Zeile erscheint, sobald Sie eine Anzahl Tage gewählt haben.</p>",
+          "img": "14-2"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Gilt die Einstellung auch für meine Familie?",
+          "a": "Ja. Das automatische Entfernen gilt für den ganzen Haushalt und funktioniert auch mit geschätzten Daten."
+        }
+      ]
     }
   },
   "updated": "2026-11-26"

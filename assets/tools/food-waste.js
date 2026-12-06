@@ -26,7 +26,7 @@
       tips: [
         'Pečivo zamrazte hneď po kúpe a rozmrazujte po kúskoch. Chlieb v mrazničke vydrží asi 3 mesiace.',
         'Ovocie a zeleninu kupujte na 2–3 dni a mäkké plody dajte navrch. Pozrite si, <a href="trvanlivost-potravin.html">ako dlho vydrží</a> ktorá potravina.',
-        'Varte menšie porcie a zvyšky zamrazte do 2 dní. Uvarené jedlo vydrží v chladničke 3–4 dni.',
+        'Varte menšie porcie. Uvarené jedlo zjedzte do 2 dní, alebo ho dovtedy zamrazte.',
         'Pred nákupom pozrite do chladničky a píšte si zoznam. Pomôže aj <a href="nakupny-zoznam-z-receptov.html">nákupný zoznam z receptov</a> na celý týždeň.'
       ],
       app: 'V aplikácii Shoppie vidíte v časti <a href="../funkcie/spotreba.html">Spotreba</a>, čo treba zjesť najskôr, a ráno vám to pripomenie.',
@@ -51,7 +51,7 @@
       tips: [
         'Pečivo zamrazte hned po nákupu a rozmrazujte po kouscích. Chléb v mrazáku vydrží asi 3 měsíce.',
         'Ovoce a zeleninu kupujte na 2–3 dny a měkké plody dejte navrch. Podívejte se, <a href="trvanlivost-potravin.html">jak dlouho vydrží</a> která potravina.',
-        'Vařte menší porce a zbytky zamrazte do 2 dnů. Uvařené jídlo vydrží v lednici 3–4 dny.',
+        'Vařte menší porce. Uvařené jídlo snězte do 2 dnů, nebo ho do té doby zamrazte.',
         'Před nákupem se podívejte do lednice a pište si seznam. Pomůže i <a href="nakupni-seznam-z-receptu.html">nákupní seznam z receptů</a> na celý týden.'
       ],
       app: 'V aplikaci Shoppie vidíte v části <a href="../funkcie/spotreba.html">Spotřeba</a>, co je potřeba sníst nejdřív, a ráno vám to připomene.',
@@ -76,11 +76,36 @@
       tips: [
         'Freeze bread straight after buying and thaw it slice by slice. Bread keeps about 3 months in the freezer.',
         'Buy fruit and veg for 2–3 days at a time and keep soft fruit on top. Check <a href="how-long-does-food-last.html">how long each food lasts</a>.',
-        'Cook smaller portions and freeze leftovers within 2 days. Cooked food keeps 3–4 days in the fridge.',
+        'Cook smaller portions. Eat cooked food within 2 days, or freeze it before then.',
         'Check the fridge and write a list before you shop. A <a href="shopping-list-from-recipes.html">shopping list from recipes</a> for the whole week helps too.'
       ],
       app: 'In the Shoppie app, <a href="../funkcie/food-expiry-tracker.html">Pantry</a> shows what to eat first and reminds you in the morning.',
       note: 'This is an estimate, not a measurement. Note down what you throw away for a week for a more accurate figure.'
+    },
+    de: {
+      cur: '€', perKg: 2.5, spend: 167,
+      people: 'Wie viele Personen leben in Ihrem Haushalt?', spendL: 'Wie viel gibt eine Person im Monat für Lebensmittel aus (€)?',
+      spendHint: 'In Deutschland sind es im Schnitt rund 167 € pro Person: 335 € je Haushalt und Monat für Nahrungsmittel (Destatis, EVS 2023) bei 2,01 Personen je Haushalt (Destatis, Mikrozensus 2025).',
+      q: [
+        ['Wie oft werfen Sie Brot oder Brötchen weg?', ['Fast nie', 'Manchmal', 'Oft']],
+        ['Wie oft verdirbt bei Ihnen Obst oder Gemüse?', ['Fast nie', 'Manchmal', 'Oft']],
+        ['Wie oft werfen Sie gekochte Reste weg?', ['Fast nie', 'Manchmal', 'Oft']],
+        ['Schauen Sie vor dem Einkauf in den Kühlschrank und schreiben eine Liste?', ['Immer', 'Manchmal', 'Fast nie']]
+      ],
+      calc: 'Berechnen',
+      res: 'Ihr Haushalt wirft nach unserer Schätzung Lebensmittel in diesem Wert weg:', year: 'pro Jahr', perPerson: 'pro Person', month: 'pro Monat',
+      kg: 'Das sind etwa {kg} kg Lebensmittel pro Person und Jahr.',
+      cmp: 'Zum Vergleich: Laut Eurostat warfen Haushalte in der EU 2024 im Schnitt 69 kg Lebensmittel pro Person weg, in Österreich ebenfalls 69 kg. Für Deutschland gibt es für 2024 noch keinen Wert, 2023 waren es 76 kg.',
+      share: 'Schätzung: etwa {p} % dessen, was Sie für Lebensmittel ausgeben.',
+      tipsH: 'Wo Sie am meisten sparen',
+      tips: [
+        'Frieren Sie Brot gleich nach dem Kauf ein und tauen Sie es scheibenweise auf. Im Gefrierfach hält Brot etwa 3 Monate.',
+        'Kaufen Sie Obst und Gemüse für 2–3 Tage und legen Sie weiche Früchte nach oben. Sehen Sie nach, <a href="wie-lange-halten-lebensmittel.html">wie lange welches Lebensmittel hält</a>.',
+        'Kochen Sie kleinere Portionen und frieren Sie Reste rechtzeitig ein. Gekochtes hält im Kühlschrank etwa 2 Tage.',
+        'Schauen Sie vor dem Einkauf in den Kühlschrank und schreiben Sie eine Liste. Auch eine <a href="einkaufsliste-aus-rezepten.html">Einkaufsliste aus Rezepten</a> für die ganze Woche hilft.'
+      ],
+      app: 'In der Shoppie-App zeigt Ihnen der <a href="../funkcie/vorrat-ablaufdatum.html">Vorrat</a> (<strong>Pantry</strong>), was Sie zuerst essen sollten, und erinnert Sie morgens daran.',
+      note: 'Das ist eine Schätzung, keine Messung. Genauer wird es, wenn Sie eine Woche lang notieren, was Sie wegwerfen.'
     }
   }[lang];
 
@@ -88,7 +113,7 @@
   var ADJ = [[-1, 0, 3], [-2, 0, 4], [-1, 0, 3], [-2, 0, 2]];
   var BASE = 11;
 
-  function fmt(n) { return Math.round(n).toLocaleString(lang === 'en' ? 'en-GB' : lang); }
+  function fmt(n) { return Math.round(n).toLocaleString({ en: 'en-GB', de: 'de-DE' }[lang] || lang); }
   function money(n) { return lang === 'en' ? T.cur + fmt(n) : fmt(n) + ' ' + T.cur; }
 
   root.innerHTML =

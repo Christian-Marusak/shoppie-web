@@ -105,6 +105,39 @@
           "a": "No. Shoppie collects no data and has no server. Everything stays on your iPhone and in your private iCloud."
         }
       ]
+    },
+    "de": {
+      "slug": "shoppie-daten-loeschen-icloud",
+      "title": "Shoppie-Daten löschen: in der App und in iCloud",
+      "description": "So leeren Sie in Shoppie den Einkaufsverlauf und den Vorrat und entfernen alle Daten der App von Ihrem iPhone und aus iCloud.",
+      "keywords": [
+        "Shoppie-Daten löschen",
+        "App-Daten löschen iCloud",
+        "Einkaufsverlauf löschen"
+      ],
+      "summary": "Einkaufsverlauf und Vorrat leeren Sie in Settings → Data. Alle Daten von Shoppie in iCloud löschen Sie in den iPhone-Einstellungen → [Ihr Name] → iCloud → Speicher verwalten → Shoppie. Shoppie sammelt nichts über Sie, Ihre Daten haben Sie also selbst in der Hand.",
+      "steps": [
+        {
+          "title": "Verlauf oder Vorrat leeren",
+          "text": "<p>Tippen Sie im Tab <strong>Settings</strong> (Einstellungen) unter <strong>Data</strong> (Daten) auf <strong>Clear Shopping History</strong> (Einkaufsverlauf löschen) oder <strong>Clear Pantry</strong> (Vorrat leeren).</p>",
+          "img": "19-1"
+        },
+        {
+          "title": "Bestätigen",
+          "text": "<p>Bestätigen Sie mit <strong>Delete</strong> (Löschen). Mit dem Verlauf verschwinden auch die daraus gelernten Vorschläge, mit dem Vorrat auch seine Erinnerungen. Das kann nicht rückgängig gemacht werden. Listen, regelmäßige Artikel und Garantien werden hier nicht gelöscht – die löschen Sie direkt in der App.</p>",
+          "img": "19-2"
+        },
+        {
+          "title": "Daten in iCloud löschen",
+          "text": "<p>Alles andere entfernen Sie in <strong>Einstellungen → [Ihr Name] → iCloud → Speicher verwalten → Shoppie</strong>. Wenn Sie die App löschen, verschwinden die auf Ihrem iPhone gespeicherten Daten.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Haben Sie Daten über mich?",
+          "a": "Nein. Shoppie sammelt keine Daten und hat keinen Server. Alles bleibt auf Ihrem iPhone und in Ihrer privaten iCloud. Mehr dazu: <a href=\"../funkcie/einkaufsliste-ohne-anmeldung.html\">Einkaufsliste ohne Anmeldung</a>."
+        }
+      ]
     }
   },
   "updated": "2026-11-26"

@@ -5,7 +5,8 @@
   "sources": [
     {
       "name": "Nariadenie (ES) č. 589/2008 – obchodné normy pre vajcia (EUR-Lex)",
-      "url": "https://eur-lex.europa.eu/eli/reg/2008/589/oj"
+      "url": "https://eur-lex.europa.eu/eli/reg/2008/589/oj",
+      "name_de": "Verordnung (EG) Nr. 589/2008 – Vermarktungsnormen für Eier (EUR-Lex)"
     },
     {
       "name": "BfR (DE): Fragen und Antworten zu Ostereiern",
@@ -96,6 +97,28 @@
         {
           "q": "Can I eat an egg after its best-before date?",
           "a": "According to the German institute BfR, an egg past its best-before date can usually still be eaten, but only thoroughly cooked, never in a dish with raw egg. The Austrian agency AGES advises using eggs from day 22 after laying (6 days before the date) only in thoroughly cooked dishes. Young children, pregnant women, older people and people who are ill should only eat fully cooked eggs."
+        }
+      ]
+    },
+    "de": {
+      "slug": "wie-lange-halten-eier",
+      "name": "Eier",
+      "title": "Wie lange halten Eier im Kühlschrank (und gekocht)?",
+      "description": "Rohe Eier bis zum Datum auf der Packung (in der EU höchstens 28 Tage nach dem Legen), hart gekochte binnen einer Woche. Lagerung und alte Eier erkennen.",
+      "summary": "Bewahren Sie rohe Eier im Kühlschrank auf und verbrauchen Sie sie bis zum Mindesthaltbarkeitsdatum, das in der EU höchstens 28 Tage nach dem Legen liegt. Hart gekochte Eier, die nicht in kaltem Wasser abgeschreckt wurden, halten sich eine Woche im Kühlschrank. Getrenntes rohes Eiweiß und Eigelb verbrauchen Sie so bald wie möglich. Ganze Eier in der Schale nicht einfrieren.",
+      "body": "<table><tr><th>Lebensmittel</th><th>Kühlschrank</th><th>Gefrierschrank</th><th>Raumtemperatur</th></tr><tr><td>Rohe Eier in der Schale</td><td>bis zum Datum auf der Packung (höchstens 28 Tage nach dem Legen)</td><td>nicht empfohlen</td><td>—</td></tr><tr><td>Hart gekochte Eier, ungeschält</td><td>1 Woche (nur wenige Tage, wenn in kaltem Wasser abgeschreckt)</td><td>nicht empfohlen</td><td>—</td></tr><tr><td>Rohes Eiweiß oder Eigelb</td><td>so bald wie möglich, innerhalb von 1 Tag</td><td>möglich, die Qualität lässt mit der Zeit nach</td><td>—</td></tr><tr><td>Eiergerichte (Rührei, Quiche)</td><td>innerhalb von 2 Tagen</td><td>2–3 Monate</td><td>—</td></tr></table><h2>Wie lagert man Eier richtig?</h2><p>Eier gehören in den Kühlschrank, am besten in der Originalverpackung im mittleren Fach. Die österreichische Agentur AGES rät, sie immer am selben Platz aufzubewahren und nicht in der Tür, die sich bei jedem Öffnen am stärksten erwärmt. Die Verpackung schützt vor Gerüchen und zeigt das Mindesthaltbarkeitsdatum. Waschen Sie Eier vor dem Lagern nicht, denn das beschädigt die Schutzschicht der Schale.</p><h2>Woran erkennt man ein altes oder verdorbenes Ei?</h2><p>Ein verdorbenes Ei erkennen Sie beim Aufschlagen am Geruch, oft auch an wässrigem Eiweiß und einem flachen, zerlaufenden Eigelb. Der bekannte Wassertest zeigt nur das Alter: Ein frisches Ei bleibt am Boden liegen, ein älteres richtet sich auf und ein sehr altes schwimmt, weil die Luftkammer im Inneren gewachsen ist. Laut der österreichischen Agentur AGES ist ein Ei, das schwimmt oder mit dem stumpfen Ende aus dem Wasser ragt, nicht mehr zum Verzehr geeignet. Verwenden Sie es nicht.</p><h2>Kann man Eier einfrieren?</h2><p>Nicht ganz in der Schale, denn die Schale platzt beim Einfrieren. Schlagen Sie die Eier auf, verquirlen Sie sie und frieren Sie sie in kleinen Portionen ein, oder frieren Sie Eiweiß und Eigelb getrennt ein. Bei −18 °C vermehren sich Bakterien nicht, die Qualität lässt aber mit der Zeit nach; verbrauchen Sie sie daher innerhalb weniger Monate. Tauen Sie sie im Kühlschrank auf und verwenden Sie sie zum Backen oder für ein Omelett.</p><h2>Gekochte Eier nach Ostern</h2><p>Hart gekochte Eier mit unbeschädigter Schale empfehlen wir innerhalb einer Woche zu essen, wenn Sie sie nach dem Kochen nicht in kaltem Wasser abgeschreckt haben (das deutsche Bundesinstitut für Risikobewertung, BfR, lässt bis zu 4 Wochen zu). Das BfR warnt außerdem, dass beim Abschrecken in kaltem Wasser Bakterien durch die Schale eindringen; solche Eier halten sich nur wenige Tage. Ein geschältes Ei essen Sie so bald wie möglich. Laut der österreichischen AGES können gefärbte, hart gekochte Eier mit unbeschädigter Schale bei Raumtemperatur aufbewahrt werden, wenn sie vorher nicht im Kühlschrank waren; geschälte oder angeschlagene Eier gehören aber sofort in den Kühlschrank.</p>",
+      "faq": [
+        {
+          "q": "Wie lange hält ein hart gekochtes Ei?",
+          "a": "1 Woche im Kühlschrank, wenn die Schale unbeschädigt ist und Sie es nach dem Kochen nicht in kaltem Wasser abgeschreckt haben. Sonst nur wenige Tage. Einfrieren empfehlen wir nicht, denn das Eiweiß wird nach dem Auftauen gummiartig."
+        },
+        {
+          "q": "Müssen Eier in den Kühlschrank?",
+          "a": "Im Supermarkt liegen Eier meist nicht im Kühlregal. Zu Hause sollten Sie sie aber in den Kühlschrank legen und nicht unnötig herausnehmen, damit sich auf der Schale kein Kondenswasser bildet."
+        },
+        {
+          "q": "Kann man Eier nach dem Mindesthaltbarkeitsdatum noch essen?",
+          "a": "Laut dem deutschen BfR kann ein Ei nach Ablauf des Mindesthaltbarkeitsdatums meist noch gegessen werden, aber nur gut durcherhitzt, nie in Speisen mit rohem Ei. Die österreichische AGES rät, Eier ab dem 22. Tag nach dem Legen (6 Tage vor dem Datum) nur noch für durcherhitzte Speisen zu verwenden. Kleinkinder, Schwangere, ältere und kranke Menschen sollten nur vollständig durchgegarte Eier essen."
         }
       ]
     }

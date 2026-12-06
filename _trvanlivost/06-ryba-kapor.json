@@ -90,6 +90,28 @@
           "a": "Raw salmon 2–3 months. For vacuum-packed smoked salmon, follow the manufacturer’s instructions and the “use by” date on the pack."
         }
       ]
+    },
+    "de": {
+      "slug": "wie-lange-haelt-fisch",
+      "name": "Fisch und Karpfen",
+      "title": "Wie lange hält Fisch (und Karpfen) frisch und eingefroren?",
+      "description": "Rohen Fisch am Tag des Einkaufs garen, spätestens am nächsten Tag. Eingefroren hält er 2–3 Monate. So lagern und tauen Sie den Weihnachtskarpfen richtig auf.",
+      "summary": "Rohen Fisch garen Sie am Tag des Einkaufs, spätestens am nächsten Tag. Eingefroren behalten magerer und fetter Fisch (Kabeljau, Lachs, Makrele) 2–3 Monate ihre Qualität, ebenso der Weihnachtskarpfen. Gegarten Fisch essen Sie innerhalb von 2 Tagen. Vakuumverpackten Räucherlachs lagern Sie so, wie es auf der Packung steht.",
+      "body": "<table><tr><th>Lebensmittel</th><th>Kühlschrank</th><th>Gefrierschrank</th><th>Raumtemperatur</th></tr><tr><td>Magerer Fisch (Kabeljau, Forelle, Filets)</td><td>am Tag des Einkaufs, spätestens innerhalb von 1 Tag</td><td>2–3 Monate</td><td>—</td></tr><tr><td>Fetter Fisch (Lachs, Makrele, Thunfisch)</td><td>am Tag des Einkaufs, spätestens innerhalb von 1 Tag</td><td>2–3 Monate</td><td>—</td></tr><tr><td>Karpfen (in Portionen zerteilt)</td><td>am Tag des Einkaufs, spätestens innerhalb von 1 Tag</td><td>2–3 Monate*</td><td>—</td></tr><tr><td>Gegarter oder gebratener Fisch</td><td>innerhalb von 2 Tagen</td><td>1–2 Monate</td><td>höchstens 2 Stunden</td></tr><tr><td>Vakuumverpackter kalt geräucherter Fisch, z. B. Lachs (ungeöffnet)</td><td>bis zum Verbrauchsdatum („zu verbrauchen bis“), bei höchstens 3 °C</td><td>nach den Angaben des Herstellers</td><td>—</td></tr></table><p>* Die finnische Lebensmittelbehörde (Ruokavirasto) nennt für Fischfilets 2–3 Monate im Gefrierschrank. Dieselbe Zeit empfehlen wir für in Portionen zerteilten Karpfen.</p><h2>Wie lagert man frischen Fisch?</h2><p>Legen Sie Fisch gleich nach dem Einkauf in den Kühlschrank, in den kältesten Bereich, verpackt oder in einem Behälter. Die finnische Lebensmittelbehörde (Ruokavirasto) rät, Fisch am Tag des Einkaufs zuzubereiten; garen Sie ihn spätestens am nächsten Tag. Wenn das nicht geht, frieren Sie ihn am Tag des Einkaufs ein. Frischer Fisch riecht mild nach Wasser, hat eine glänzende Haut, klare Augen und festes Fleisch, das auf Druck zurückfedert.</p><h2>Der Weihnachtskarpfen</h2><p>Wenn Sie Karpfen schon einige Tage vor Weihnachten in Portionen zerteilt kaufen, legen Sie ihn sofort in den Gefrierschrank oder garen Sie ihn am Tag des Einkaufs, spätestens am nächsten Tag. Tauen Sie Fisch aus dem Gefrierschrank in der Nacht vor Heiligabend im Kühlschrank auf, am besten auf einem Teller, mit Frischhaltefolie abgedeckt. Garen Sie aufgetauten Karpfen noch am Tag des Auftauens und frieren Sie ihn nicht wieder ein. Die irische Lebensmittelbehörde (FSAI) rät, aufgetaute Lebensmittel so bald wie möglich zuzubereiten.</p><h2>Wie friert man Fisch ein?</h2><p>Säubern Sie den Fisch, tupfen Sie ihn trocken und verpacken Sie ihn portionsweise in Beutel, aus denen Sie die Luft herausdrücken. Fetter Fisch wird bei langem Einfrieren gelb und ranzig; verbrauchen Sie ihn daher innerhalb von 2–3 Monaten. Beschriften Sie die Beutel mit dem Datum.</p><h2>Räucherlachs</h2><p>Vakuumverpackten kalt geräucherten Lachs bewahren Sie im Kühlschrank bei höchstens 3 °C auf, wie die finnische Lebensmittelbehörde (Ruokavirasto) rät, und essen ihn spätestens bis zum Verbrauchsdatum. Nach dem Öffnen essen Sie ihn so bald wie möglich. Das deutsche Bundesinstitut für Risikobewertung (BfR) warnt vor Listerien: Schwangere, Kleinkinder, ältere Menschen und Menschen mit geschwächter Immunabwehr sollten geräucherten oder gebeizten Lachs nur gegart essen.</p><h2>Woran erkennt man verdorbenen Fisch?</h2><p>Verdorbener Fisch riecht stark nach Ammoniak oder sauer, hat milchig trübe Augen und weiches Fleisch, das zerfällt. Essen Sie solchen Fisch nicht, auch nicht nach dem Garen.</p>",
+      "faq": [
+        {
+          "q": "Wie lange hält Karpfen im Gefrierschrank?",
+          "a": "Wir empfehlen bis zu 2–3 Monate, wie bei Fischfilets. Bei −18 °C vermehren sich Bakterien nicht, die Qualität lässt aber mit der Zeit nach und das Fett wird ranzig."
+        },
+        {
+          "q": "Wie lange hält roher Fisch im Kühlschrank?",
+          "a": "Garen Sie ihn am Tag des Einkaufs, spätestens am nächsten Tag. Wenn das nicht geht, frieren Sie ihn am Tag des Einkaufs ein."
+        },
+        {
+          "q": "Wie lange hält Lachs im Gefrierschrank?",
+          "a": "Roher Lachs 2–3 Monate. Bei vakuumverpacktem Räucherlachs richten Sie sich nach den Angaben des Herstellers und dem Verbrauchsdatum („zu verbrauchen bis“) auf der Packung."
+        }
+      ]
     }
   }
 }
