@@ -165,7 +165,7 @@
         },
         {
           "title": "Name und Menge eingeben",
-          "text": "<p>Geben Sie bei <strong>Name</strong> ein, was Sie brauchen, zum Beispiel <em>Zitronen</em>. Die Menge stellen Sie mit den grünen Tasten − und + ein und wählen eine Einheit (pcs = Stück, pack = Packung, kg, g, l, ml). Bei gängigen Produkten wählt Shoppie die Kategorie selbst.</p>",
+          "text": "<p>Geben Sie bei <strong>Name</strong> ein, was Sie brauchen, zum Beispiel <em>Zitronen</em>. Die Menge stellen Sie mit den grünen Tasten − und + ein und wählen eine Einheit (pcs = Stück, pack = Packung, kg, g, l, ml). Bei gängigen Produkten wählt Shoppie die Kategorie selbst. Bis zur deutschen Version im Januar 2027 erkennt die App dafür englische Namen (z. B. <em>Lemons</em>), bei deutschen Namen wählen Sie die Kategorie im Abschnitt <strong>Category</strong> (Kategorie) selbst.</p>",
           "img": "01-2"
         },
         {
