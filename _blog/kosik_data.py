@@ -63,7 +63,7 @@ NAMES_DE = {
     "eidam": "Edamer", "tvaroh": "Quark", "jogurt": "Fruchtjoghurt (150 g)", "kura": "Ganzes Hähnchen",
     "bravcove": "Schweinenacken", "sunka": "Schinken", "parky": "Würstchen", "zemiaky": "Kartoffeln", "cibula": "Zwiebeln",
     "mrkva": "Karotten", "paradajky": "Tomaten", "paprika": "Paprika", "uhorka": "Salatgurke", "jablka": "Äpfel",
-    "banany": "Bananen", "ryza": "Reis", "cestoviny": "Eiernudeln", "muka": "Weizenmehl (glatt)", "olej": "Speiseöl",
+    "banany": "Bananen", "ryza": "Reis", "cestoviny": "Eiernudeln", "muka": "Weizenmehl (Type 405 / glatt)", "olej": "Speiseöl",
     "cukor": "Zucker",
 }
 

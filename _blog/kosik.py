@@ -22,7 +22,7 @@ MONTHS_IN = {  # „v októbri 2026“
     "en": MONTHS["en"],
     "de": MONTHS["de"],
 }
-UNIT_DE = {"ks": "Stk.", "×10 ks": "×10 Stk."}
+UNIT_DE = {"ks": "Stk.", "×10 ks": "× 10 Stk."}
 
 T = {
     "sk": dict(
@@ -111,7 +111,9 @@ SOURCES = [
     ("Štatistický úrad SR, STATdata: sp1828ms – Priemerné spotrebiteľské ceny vybraných výrobkov", "https://statdata.statistics.sk/public/ui/dc/"),
     ("Český statistický úřad, DataStat: CEN0101N a CEN0101D – Průměrné spotřebitelské ceny vybraných druhů zboží", "https://data.csu.gov.cz/datastat/info/SADA/CEN0101N"),
     ("Podmínky pro využívání statistických údajů ČSÚ (CC BY 4.0)", "https://csu.gov.cz/podminky_pro_vyuzivani_a_dalsi_zverejnovani_statistickych_udaju_csu"),
-    ("ECB: mesačný priemerný kurz CZK/EUR", "https://data.ecb.europa.eu/data/datasets/EXR/EXR.M.CZK.EUR.SP00.A"),
+    ({"sk": "ECB: mesačný priemerný kurz CZK/EUR", "cs": "ECB: měsíční průměrný kurz CZK/EUR",
+      "en": "ECB: monthly average CZK/EUR exchange rate", "de": "EZB: monatlicher Durchschnittskurs CZK/EUR"},
+     "https://data.ecb.europa.eu/data/datasets/EXR/EXR.M.CZK.EUR.SP00.A"),
 ]
 
 
@@ -204,7 +206,7 @@ def build_page(d, lang):
     fill = dict(m=m_in, sk=eur(d["sk"], lang), cz=czk(d["cz"], lang) if lang not in ("en", "de") else czk(d["cz"], lang) + f" ({eur(d['cz_eur'], lang)})")
     faq = [(q, a.format(**fill)) for q, a in t["faq"]]
     faq_html = "".join(f'\n        <details><summary>{e(q)}</summary><div class="answer"><p>{a}</p></div></details>' for q, a in faq)
-    src = "".join(f'<li><a href="{u}">{e(n)}</a></li>' for n, u in SOURCES)
+    src = "".join(f'<li><a href="{u}">{e(n[lang] if isinstance(n, dict) else n)}</a></li>' for n, u in SOURCES)
     ld = [
         {"@context": "https://schema.org", "@type": "Dataset", "name": t["h1"], "description": t["desc"], "url": canonical,
          "inLanguage": lang, "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": True,

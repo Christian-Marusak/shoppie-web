@@ -140,7 +140,7 @@
         },
         {
           "title": "Garantie hinzufügen",
-          "text": "<p>Tippen Sie im Tab Warranties auf <strong>+</strong>. Tragen Sie unter <strong>New Warranty</strong> (Neue Garantie) das Produkt, bei <strong>Store</strong> das Geschäft, bei <strong>Purchased</strong> das Kaufdatum und bei <strong>Warranty</strong> die Garantiedauer ein (in der EU mindestens 24 Monate). Unter <strong>Note</strong> (Notiz) notieren Sie zum Beispiel eine Seriennummer.</p>",
+          "text": "<p>Tippen Sie im Tab Warranties auf <strong>+</strong>. Tragen Sie unter <strong>New Warranty</strong> (Neue Garantie) das Produkt, bei <strong>Store</strong> das Geschäft, bei <strong>Purchased</strong> das Kaufdatum und bei <strong>Warranty</strong> die Dauer der Garantie bzw. Gewährleistung ein (gesetzliche Gewährleistung in der EU: mindestens 2 Jahre). Unter <strong>Note</strong> (Notiz) notieren Sie zum Beispiel eine Seriennummer.</p>",
           "img": "15-2"
         },
         {

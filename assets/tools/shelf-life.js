@@ -34,7 +34,7 @@
     de: {
       label: 'Lebensmittel suchen', ph: 'z. B. Schinken, Reis, Joghurt…', all: 'Alle',
       cats: { dairy: 'Milchprodukte & Eier', meat: 'Fleisch & Fisch', cooked: 'Gekochtes', bakery: 'Brot & Backwaren', produce: 'Obst & Gemüse', pantry: 'Geöffnete Packungen' },
-      fridge: 'Kühlschrank', freezer: 'Gefrierfach', pantry: 'Zimmertemperatur', food: 'Lebensmittel',
+      fridge: 'Kühlschrank', freezer: 'Gefrierschrank', pantry: 'Raumtemperatur', food: 'Lebensmittel',
       label_txt: 'laut Angabe auf der Packung', months: 'mehrere Monate', no: 'nicht empfohlen', ripe: 'bis sie reif sind', ripe7: 'reif etwa 7 Tage', none: '—',
       none_found: 'Dieses Lebensmittel haben wir noch nicht in der Tabelle.', count: 'Lebensmittel:',
       u: { d: ['Tag', 'Tage', 'Tage'], w: ['Woche', 'Wochen', 'Wochen'], m: ['Monat', 'Monate', 'Monate'], y: ['Jahr', 'Jahre', 'Jahre'] }

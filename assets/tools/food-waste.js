@@ -84,7 +84,7 @@
     },
     de: {
       cur: '€', perKg: 2.5, spend: 167,
-      people: 'Wie viele Personen leben in Ihrem Haushalt', spendL: 'Wie viel gibt eine Person im Monat für Lebensmittel aus (€)',
+      people: 'Wie viele Personen leben in Ihrem Haushalt?', spendL: 'Wie viel gibt eine Person im Monat für Lebensmittel aus (€)?',
       spendHint: 'In Deutschland sind es im Schnitt rund 167 € pro Person: 335 € je Haushalt und Monat für Nahrungsmittel (Destatis, EVS 2023) bei 2,01 Personen je Haushalt (Destatis, Mikrozensus 2025).',
       q: [
         ['Wie oft werfen Sie Brot oder Brötchen weg?', ['Fast nie', 'Manchmal', 'Oft']],
@@ -101,7 +101,7 @@
       tips: [
         'Frieren Sie Brot gleich nach dem Kauf ein und tauen Sie es scheibenweise auf. Im Gefrierfach hält Brot etwa 3 Monate.',
         'Kaufen Sie Obst und Gemüse für 2–3 Tage und legen Sie weiche Früchte nach oben. Sehen Sie nach, <a href="wie-lange-halten-lebensmittel.html">wie lange welches Lebensmittel hält</a>.',
-        'Kochen Sie kleinere Portionen und frieren Sie Reste innerhalb von 2 Tagen ein. Gekochtes hält im Kühlschrank 3–4 Tage.',
+        'Kochen Sie kleinere Portionen und frieren Sie Reste rechtzeitig ein. Gekochtes hält im Kühlschrank etwa 2 Tage.',
         'Schauen Sie vor dem Einkauf in den Kühlschrank und schreiben Sie eine Liste. Auch eine <a href="einkaufsliste-aus-rezepten.html">Einkaufsliste aus Rezepten</a> für die ganze Woche hilft.'
       ],
       app: 'In der Shoppie-App zeigt Ihnen der <a href="../funkcie/vorrat-ablaufdatum.html">Vorrat</a> (<strong>Pantry</strong>), was Sie zuerst essen sollten, und erinnert Sie morgens daran.',
