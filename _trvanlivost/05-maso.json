@@ -1,15 +1,35 @@
 {
   "id": "maso",
   "order": 5,
-  "updated": "2026-11-30",
+  "updated": "2026-12-06",
   "sources": [
     {
-      "name": "USDA FSIS FoodKeeper (CC0)",
-      "url": "https://catalog.data.gov/dataset/fsis-foodkeeper-data"
+      "name": "Ruokavirasto (Evira, FI): Tips och råd om trygg matlagning",
+      "url": "https://www.ruokavirasto.fi/globalassets/tietoa-meista/julkaisut/esitteet/elintarvikkeet/tips_och_rad_om_trygg_matlagning.pdf"
     },
     {
-      "name": "USDA FSIS: The Big Thaw – Safe Defrosting Methods",
-      "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/big-thaw-safe-defrosting-methods"
+      "name": "BfR (DE): Lebensmittelinfektionen im Privathaushalt",
+      "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
+    },
+    {
+      "name": "BfR (DE): Vorkochen für mehrere Tage",
+      "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/vorkochen-fuer-mehrere-tage/"
+    },
+    {
+      "name": "EFSA: Food date labelling (Safe2Eat)",
+      "url": "https://www.efsa.europa.eu/en/safe2eat/food-date-labelling"
+    },
+    {
+      "name": "FSAI (IE): Food storage",
+      "url": "https://www.fsai.ie/consumer-advice/food-safety-and-hygiene/storage"
+    },
+    {
+      "name": "bezpecnostpotravin.cz (MZe ČR): Rozmrazování potravin",
+      "url": "https://bezpecnostpotravin.cz/termin/rozmrazovani-potravin/"
+    },
+    {
+      "name": "Livsmedelsverket (SE): Store food correctly",
+      "url": "https://www.livsmedelsverket.se/en/food-habits-health-and-environment/food-loss-and-waste/plan-wisely-and-use-leftovers/forvara-maten-ratt/"
     }
   ],
   "langs": {
@@ -17,21 +37,21 @@
       "slug": "ako-dlho-vydrzi-maso",
       "name": "Mäso (hovädzie, bravčové, mleté)",
       "title": "Ako dlho vydrží mäso v chladničke a mrazničke",
-      "description": "Hovädzie a bravčové mäso vydrží v chladničke 3–5 dní, mleté 1–2 dni. V mrazničke 4–12 mesiacov. Ako mäso skladovať, mraziť a rozmraziť.",
-      "summary": "Surové hovädzie a bravčové mäso v kuse vydrží v chladničke 3–5 dní, mleté mäso len 1–2 dni. V mrazničke vydržia kusy mäsa 4–12 mesiacov, mleté mäso 3–4 mesiace a surové klobásy 1–2 mesiace.",
-      "body": "<table><tr><th>Potravina</th><th>Chladnička</th><th>Mraznička</th><th>Izbová teplota</th></tr><tr><td>Hovädzie a bravčové v kuse, rezne, kotlety</td><td>3–5 dní</td><td>4–12 mesiacov</td><td>—</td></tr><tr><td>Mleté mäso</td><td>1–2 dni</td><td>3–4 mesiace</td><td>—</td></tr><tr><td>Surové klobásy a čerstvé mäsové zmesi</td><td>1–2 dni</td><td>1–2 mesiace</td><td>—</td></tr><tr><td>Slanina</td><td>1 týždeň</td><td>1 mesiac</td><td>—</td></tr><tr><td>Uvarené alebo upečené mäso</td><td>3–4 dni</td><td>2–3 mesiace</td><td>max. 2 hodiny</td></tr></table><h2>Prečo mleté mäso vydrží kratšie</h2><p>Baktérie sú hlavne na povrchu mäsa. Pri mletí sa povrch premieša s celým mäsom, preto mleté mäso vydrží v chladničke len 1–2 dni, kým kus mäsa 3–5 dní. Mleté mäso preto kupujte v deň varenia alebo ho hneď zamrazte.</p><h2>Ako mäso správne zamraziť</h2><p>Mäso zamrazte v deň nákupu, rozdelené na porcie, ktoré naraz použijete. Z vrecka vytlačte vzduch a mleté mäso vyrovnajte na plocho, zmrazí aj rozmrazí rýchlejšie. Vrecko označte dátumom. Kratší čas v tabuľke (4 mesiace) platí pre najlepšiu chuť, mäso je pri −18 °C bezpečné aj dlhšie.</p><h2>Ako mäso bezpečne rozmraziť</h2><p>Mäso rozmrazujte v chladničke na tanieri, väčší kus aj 24 hodín. Rýchlejšie to ide v uzavretom vrecku v studenej vode, ktorú meníte každých 30 minút. Na linke pri izbovej teplote mäso nerozmrazujte. Mäso rozmrazené v chladničke pripravte do 1–2 dní, mleté hneď.</p><h2>Ako spoznať pokazené mäso</h2><p>Pokazené mäso má kyslý alebo hnilobný zápach a lepkavý povrch. Zmena farby mletého mäsa vnútri balenia na sivohnedú je bežná a sama o sebe neznamená, že je pokazené, rozhoduje zápach a dátum.</p>",
+      "description": "Hovädzie a bravčové mäso vydrží v chladničke 3–5 dní, mleté mäso pripravte v deň nákupu. Ako mäso skladovať, mraziť a bezpečne rozmraziť.",
+      "summary": "Surové hovädzie a bravčové mäso v kuse vydrží v chladničke 3–5 dní, nie dlhšie ako dátum „spotrebujte do“ na obale. Mleté mäso pripravte v deň nákupu, najneskôr do 1 dňa. V mrazničke si hovädzie udrží kvalitu 3–6 mesiacov, bravčové a mleté mäso 3–4 mesiace.",
+      "body": "<table><tr><th>Potravina</th><th>Chladnička</th><th>Mraznička</th><th>Izbová teplota</th></tr><tr><td>Hovädzie v kuse, rezne</td><td>3–5 dní</td><td>3–6 mesiacov</td><td>—</td></tr><tr><td>Bravčové v kuse, rezne, kotlety</td><td>3–5 dní</td><td>3–4 mesiace</td><td>—</td></tr><tr><td>Mleté mäso</td><td>v deň nákupu, najneskôr do 1 dňa</td><td>3–4 mesiace</td><td>—</td></tr><tr><td>Surové klobásy a čerstvé mäsové zmesi</td><td>do 1 dňa</td><td>1–2 mesiace</td><td>—</td></tr><tr><td>Slanina</td><td>podľa dátumu na obale</td><td>1 mesiac</td><td>—</td></tr><tr><td>Uvarené alebo upečené mäso</td><td>do 2 dní</td><td>2–3 mesiace</td><td>max. 2 hodiny</td></tr></table><h2>Prečo mleté mäso vydrží kratšie</h2><p>Baktérie sú hlavne na povrchu mäsa. Pri mletí sa povrch premieša s celým mäsom, preto mleté mäso vydrží v chladničke najviac 1 deň, kým kus mäsa 3–5 dní. Nemecký úrad BfR odporúča mleté mäso spotrebovať v deň nákupu, ak chladnička neudrží teplotu 2 °C. Mleté mäso preto kupujte v deň varenia alebo ho hneď zamrazte.</p><h2>Ako mäso správne zamraziť</h2><p>Mäso zamrazte v deň nákupu, rozdelené na porcie, ktoré naraz použijete. Z vrecka vytlačte vzduch a mleté mäso vyrovnajte na plocho, zmrazí aj rozmrazí rýchlejšie. Vrecko označte dátumom. Pri −18 °C sa baktérie nemnožia, kvalita mäsa však časom klesá, preto ho spotrebujte v lehotách z tabuľky. Vychádzajú z fínskeho úradu Ruokavirasto a nemeckého BfR, pri rozdiele uvádzame kratšiu dobu.</p><h2>Ako mäso bezpečne rozmraziť</h2><p>Mäso rozmrazujte v chladničke na tanieri, väčší kus aj 24 hodín. Írsky úrad FSAI ráta 24 hodín na každé 2 kg. Rýchlejšie to ide v uzavretom vrecku v studenej vode, ktorú meníte každých 30 minút, a potom ho hneď tepelne upravte. Na linke pri izbovej teplote mäso nerozmrazujte. Mäso rozmrazené v chladničke pripravte najlepšie hneď, najneskôr na druhý deň, mleté vždy hneď. Rozmrazené surové mäso znova nezmrazujte, zamraziť ho môžete až po uvarení.</p><h2>Ako spoznať pokazené mäso</h2><p>Pokazené mäso má kyslý alebo hnilobný zápach a lepkavý povrch. Ak má mäso zápach alebo je lepkavé, vyhoďte ho, aj keď je ešte v dátume. Pri pochybnostiach ho radšej vyhoďte.</p>",
       "faq": [
         {
           "q": "Ako dlho vydrží mäso v mrazničke?",
-          "a": "Hovädzie a bravčové v kuse 4–12 mesiacov, mleté mäso 3–4 mesiace, surové klobásy a slanina 1–2 mesiace."
+          "a": "Hovädzie v kuse 3–6 mesiacov, bravčové 3–4 mesiace, mleté mäso 3–4 mesiace, surové klobásy 1–2 mesiace a slanina 1 mesiac."
         },
         {
           "q": "Ako dlho vydrží mleté mäso v chladničke?",
-          "a": "1–2 dni od nákupu. Ak ho dovtedy nepripravíte, zamrazte ho."
+          "a": "Pripravte ho v deň nákupu, najneskôr do 1 dňa. Ak ho nestihnete pripraviť, zamrazte ho hneď v deň nákupu."
         },
         {
           "q": "Je mäso po roku v mrazničke ešte dobré?",
-          "a": "Pri stálych −18 °C je bezpečné, ale môže stratiť chuť a vysušiť sa (namrazenie). Na najlepšiu kvalitu ho spotrebujte v časoch z tabuľky."
+          "a": "Pri stálych −18 °C sa v ňom baktérie nemnožia, kvalita však časom klesá: mäso stráca chuť a vysychá (namrazenie) a tuk môže zažltnúť. Dodržte lehoty z tabuľky, pri bravčovom 3–4 mesiace, pri hovädzom 3–6 mesiacov."
         }
       ]
     },
@@ -39,21 +59,21 @@
       "slug": "jak-dlouho-vydrzi-maso",
       "name": "Maso (hovězí, vepřové, mleté)",
       "title": "Jak dlouho vydrží maso v lednici a mrazáku",
-      "description": "Hovězí a vepřové maso vydrží v lednici 3–5 dní, mleté 1–2 dny. V mrazáku 4–12 měsíců. Jak maso skladovat, mrazit a rozmrazit.",
-      "summary": "Syrové hovězí a vepřové maso v kuse vydrží v lednici 3–5 dní, mleté maso jen 1–2 dny. V mrazáku vydrží kusy masa 4–12 měsíců, mleté maso 3–4 měsíce a syrové klobásy 1–2 měsíce.",
-      "body": "<table><tr><th>Potravina</th><th>Lednice</th><th>Mrazák</th><th>Pokojová teplota</th></tr><tr><td>Hovězí a vepřové v kuse, řízky, kotlety</td><td>3–5 dní</td><td>4–12 měsíců</td><td>—</td></tr><tr><td>Mleté maso</td><td>1–2 dny</td><td>3–4 měsíce</td><td>—</td></tr><tr><td>Syrové klobásy a čerstvé masové směsi</td><td>1–2 dny</td><td>1–2 měsíce</td><td>—</td></tr><tr><td>Slanina</td><td>1 týden</td><td>1 měsíc</td><td>—</td></tr><tr><td>Uvařené nebo upečené maso</td><td>3–4 dny</td><td>2–3 měsíce</td><td>max. 2 hodiny</td></tr></table><h2>Proč mleté maso vydrží kratší dobu</h2><p>Bakterie jsou hlavně na povrchu masa. Při mletí se povrch promíchá s celým masem, proto mleté maso vydrží v lednici jen 1–2 dny, zatímco kus masa 3–5 dní. Mleté maso proto kupujte v den vaření nebo ho hned zamrazte.</p><h2>Jak maso správně zamrazit</h2><p>Maso zamrazte v den nákupu, rozdělené na porce, které najednou spotřebujete. Ze sáčku vytlačte vzduch a mleté maso rozložte naplocho, rychleji zmrzne i rozmrzne. Sáček označte datem. Kratší doba v tabulce (4 měsíce) platí pro nejlepší chuť, maso je při −18 °C bezpečné i déle.</p><h2>Jak maso bezpečně rozmrazit</h2><p>Maso rozmrazujte v lednici na talíři, větší kus i 24 hodin. Rychleji to jde v uzavřeném sáčku ve studené vodě, kterou měníte každých 30 minut. Na lince při pokojové teplotě maso nerozmrazujte. Maso rozmrazené v lednici připravte do 1–2 dnů, mleté hned.</p><h2>Jak poznat zkažené maso</h2><p>Zkažené maso má kyselý nebo hnilobný zápach a lepkavý povrch. Změna barvy mletého masa uvnitř balení na šedohnědou je běžná a sama o sobě neznamená, že je zkažené, rozhoduje zápach a datum.</p>",
+      "description": "Hovězí a vepřové maso vydrží v lednici 3–5 dní, mleté maso připravte v den nákupu. Jak maso skladovat, mrazit a bezpečně rozmrazit.",
+      "summary": "Syrové hovězí a vepřové maso v kuse vydrží v lednici 3–5 dní, ne déle než datum „spotřebujte do“ na obalu. Mleté maso připravte v den nákupu, nejpozději do 1 dne. V mrazáku si hovězí udrží kvalitu 3–6 měsíců, vepřové a mleté maso 3–4 měsíce.",
+      "body": "<table><tr><th>Potravina</th><th>Lednice</th><th>Mrazák</th><th>Pokojová teplota</th></tr><tr><td>Hovězí v kuse, řízky</td><td>3–5 dní</td><td>3–6 měsíců</td><td>—</td></tr><tr><td>Vepřové v kuse, řízky, kotlety</td><td>3–5 dní</td><td>3–4 měsíce</td><td>—</td></tr><tr><td>Mleté maso</td><td>v den nákupu, nejpozději do 1 dne</td><td>3–4 měsíce</td><td>—</td></tr><tr><td>Syrové klobásy a čerstvé masové směsi</td><td>do 1 dne</td><td>1–2 měsíce</td><td>—</td></tr><tr><td>Slanina</td><td>podle data na obalu</td><td>1 měsíc</td><td>—</td></tr><tr><td>Uvařené nebo upečené maso</td><td>do 2 dnů</td><td>2–3 měsíce</td><td>max. 2 hodiny</td></tr></table><h2>Proč mleté maso vydrží kratší dobu</h2><p>Bakterie jsou hlavně na povrchu masa. Při mletí se povrch promíchá s celým masem, proto mleté maso vydrží v lednici nejvýš 1 den, zatímco kus masa 3–5 dní. Německý úřad BfR doporučuje mleté maso spotřebovat v den nákupu, pokud lednice neudrží teplotu 2 °C. Mleté maso proto kupujte v den vaření nebo ho hned zamrazte.</p><h2>Jak maso správně zamrazit</h2><p>Maso zamrazte v den nákupu, rozdělené na porce, které najednou spotřebujete. Ze sáčku vytlačte vzduch a mleté maso rozložte naplocho, rychleji zmrzne i rozmrzne. Sáček označte datem. Při −18 °C se bakterie nemnoží, kvalita masa však časem klesá, proto ho spotřebujte v lhůtách z tabulky. Vycházejí z finského úřadu Ruokavirasto a německého BfR, při rozdílu uvádíme kratší dobu.</p><h2>Jak maso bezpečně rozmrazit</h2><p>Maso rozmrazujte v lednici na talíři, větší kus i 24 hodin. Irský úřad FSAI počítá 24 hodin na každé 2 kg. Rychleji to jde v uzavřeném sáčku ve studené vodě, kterou měníte každých 30 minut, a pak ho hned tepelně upravte. Na lince při pokojové teplotě maso nerozmrazujte. Maso rozmrazené v lednici připravte nejlépe hned, nejpozději druhý den, mleté vždy hned. Rozmrazené syrové maso znovu nezmrazujte, zamrazit ho můžete až po uvaření.</p><h2>Jak poznat zkažené maso</h2><p>Zkažené maso má kyselý nebo hnilobný zápach a lepkavý povrch. Pokud maso zapáchá nebo je lepkavé, vyhoďte ho, i když je ještě v datu. Při pochybnostech ho raději vyhoďte.</p>",
       "faq": [
         {
           "q": "Jak dlouho vydrží maso v mrazáku?",
-          "a": "Hovězí a vepřové v kuse 4–12 měsíců, mleté maso 3–4 měsíce, syrové klobásy a slanina 1–2 měsíce."
+          "a": "Hovězí v kuse 3–6 měsíců, vepřové 3–4 měsíce, mleté maso 3–4 měsíce, syrové klobásy 1–2 měsíce a slanina 1 měsíc."
         },
         {
           "q": "Jak dlouho vydrží mleté maso v lednici?",
-          "a": "1–2 dny od nákupu. Pokud ho do té doby nepřipravíte, zamrazte ho."
+          "a": "Připravte ho v den nákupu, nejpozději do 1 dne. Pokud ho nestihnete připravit, zamrazte ho hned v den nákupu."
         },
         {
           "q": "Je maso po roce v mrazáku ještě dobré?",
-          "a": "Při stálých −18 °C je bezpečné, ale může ztratit chuť a vysušit se (spálení mrazem). Pro nejlepší kvalitu ho spotřebujte v dobách z tabulky."
+          "a": "Při stálých −18 °C se v něm bakterie nemnoží, kvalita však časem klesá: maso ztrácí chuť a vysychá (spálení mrazem) a tuk může žluknout. Dodržte lhůty z tabulky, u vepřového 3–4 měsíce, u hovězího 3–6 měsíců."
         }
       ]
     },
@@ -61,21 +81,21 @@
       "slug": "how-long-does-meat-last",
       "name": "Meat (beef, pork, mince)",
       "title": "How long does meat last in the fridge and freezer",
-      "description": "Beef and pork last 3–5 days in the fridge, mince 1–2 days. In the freezer 4–12 months. How to store, freeze and thaw meat.",
-      "summary": "Raw beef and pork joints last 3–5 days in the fridge, mince only 1–2 days. In the freezer, cuts of meat keep for 4–12 months, mince for 3–4 months and raw sausages for 1–2 months.",
-      "body": "<table><tr><th>Food</th><th>Fridge</th><th>Freezer</th><th>Room temperature</th></tr><tr><td>Beef and pork joints, steaks, chops</td><td>3–5 days</td><td>4–12 months</td><td>—</td></tr><tr><td>Mince</td><td>1–2 days</td><td>3–4 months</td><td>—</td></tr><tr><td>Raw sausages and fresh meat mixtures</td><td>1–2 days</td><td>1–2 months</td><td>—</td></tr><tr><td>Bacon</td><td>1 week</td><td>1 month</td><td>—</td></tr><tr><td>Cooked or roast meat</td><td>3–4 days</td><td>2–3 months</td><td>2 hours max.</td></tr></table><h2>Why mince does not keep as long</h2><p>Bacteria live mainly on the surface of meat. Mincing mixes the surface through all the meat, which is why mince lasts only 1–2 days in the fridge, while a whole piece lasts 3–5 days. So buy mince on the day you cook it or freeze it straight away.</p><h2>How to freeze meat properly</h2><p>Freeze meat on the day you buy it, divided into portions you will use at once. Squeeze the air out of the bag and flatten mince so it freezes and thaws faster. Label the bag with the date. The shorter time in the table (4 months) is for the best flavour; at −18 °C the meat stays safe for longer.</p><h2>How to thaw meat safely</h2><p>Thaw meat in the fridge on a plate; a larger piece can take 24 hours. It is quicker in a sealed bag in cold water, changed every 30 minutes. Do not thaw meat on the worktop at room temperature. Cook meat thawed in the fridge within 1–2 days, and mince straight away.</p><h2>How to tell if meat has gone off</h2><p>Spoiled meat smells sour or putrid and has a sticky surface. Mince turning greyish-brown inside the pack is common and does not on its own mean it has gone off; the smell and the date are what count.</p>",
+      "description": "Beef and pork last 3–5 days in the fridge; cook mince on the day you buy it. How to store meat, freeze it and thaw it safely.",
+      "summary": "Raw beef and pork joints last 3–5 days in the fridge, and never beyond the “use by” date on the pack. Cook mince on the day you buy it, within 1 day at the latest. In the freezer beef keeps its quality for 3–6 months, pork and mince for 3–4 months.",
+      "body": "<table><tr><th>Food</th><th>Fridge</th><th>Freezer</th><th>Room temperature</th></tr><tr><td>Beef joints, steaks</td><td>3–5 days</td><td>3–6 months</td><td>—</td></tr><tr><td>Pork joints, steaks, chops</td><td>3–5 days</td><td>3–4 months</td><td>—</td></tr><tr><td>Mince</td><td>on the day of purchase, within 1 day at the latest</td><td>3–4 months</td><td>—</td></tr><tr><td>Raw sausages and fresh meat mixtures</td><td>within 1 day</td><td>1–2 months</td><td>—</td></tr><tr><td>Bacon</td><td>follow the date on the pack</td><td>1 month</td><td>—</td></tr><tr><td>Cooked or roast meat</td><td>within 2 days</td><td>2–3 months</td><td>2 hours max.</td></tr></table><h2>Why mince does not keep as long</h2><p>Bacteria live mainly on the surface of meat. Mincing mixes the surface through all the meat, which is why mince lasts no more than 1 day in the fridge, while a whole piece lasts 3–5 days. The German institute BfR advises using mince on the day of purchase if your fridge cannot hold 2 °C. So buy mince on the day you cook it or freeze it straight away.</p><h2>How to freeze meat properly</h2><p>Freeze meat on the day you buy it, divided into portions you will use at once. Squeeze the air out of the bag and flatten mince so it freezes and thaws faster. Label the bag with the date. Bacteria do not multiply at −18 °C, but the quality of meat drops over time, so use it within the times in the table. They are based on the Finnish Food Authority (Ruokavirasto) and the German BfR; where they differ, we give the shorter time.</p><h2>How to thaw meat safely</h2><p>Thaw meat in the fridge on a plate; a larger piece can take 24 hours. The Food Safety Authority of Ireland (FSAI) allows 24 hours for every 2 kg. It is quicker in a sealed bag in cold water, changed every 30 minutes, and then cook it straight away. Do not thaw meat on the worktop at room temperature. Cook meat thawed in the fridge ideally straight away, at the latest the next day, and mince always straight away. Do not refreeze raw thawed meat; you can freeze it only once it is cooked.</p><h2>How to tell if meat has gone off</h2><p>Spoiled meat smells sour or putrid and has a sticky surface. If meat smells off or feels sticky, throw it away, even if it is still within its date. If in doubt, throw it out.</p>",
       "faq": [
         {
           "q": "How long does meat last in the freezer?",
-          "a": "Beef and pork joints 4–12 months, mince 3–4 months, raw sausages and bacon 1–2 months."
+          "a": "Beef joints 3–6 months, pork 3–4 months, mince 3–4 months, raw sausages 1–2 months and bacon 1 month."
         },
         {
           "q": "How long does mince last in the fridge?",
-          "a": "1–2 days from purchase. If you do not cook it by then, freeze it."
+          "a": "Cook it on the day you buy it, within 1 day at the latest. If you cannot cook it in time, freeze it on the day of purchase."
         },
         {
           "q": "Is meat still good after a year in the freezer?",
-          "a": "At a constant −18 °C it is safe, but it may lose flavour and dry out (freezer burn). For the best quality, use it within the times in the table."
+          "a": "At a constant −18 °C bacteria do not multiply in it, but quality drops over time: the meat loses flavour and dries out (freezer burn), and the fat can turn rancid. Stick to the times in the table: 3–4 months for pork, 3–6 months for beef."
         }
       ]
     }

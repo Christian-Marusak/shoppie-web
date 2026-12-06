@@ -1074,3 +1074,10 @@ h3, h4 { font-weight: 600; letter-spacing: -0.012em; }
 .teaser-cards li:nth-child(12) { --c: var(--pink); --r: -2.2deg; }
 .is-in .teaser-cards li:nth-child(9) { transition-delay: .56s; } .is-in .teaser-cards li:nth-child(10) { transition-delay: .63s; }
 .is-in .teaser-cards li:nth-child(11) { transition-delay: .7s; }  .is-in .teaser-cards li:nth-child(12) { transition-delay: .77s; }
+
+/* Upozornenie pri obsahu o potravinách (food_note v _blog/build.py) */
+.food-note { margin: 28px 0; padding: 16px 18px; border-radius: 14px;
+  border: 1px solid color-mix(in srgb, #FF9500 45%, var(--line)); background: color-mix(in srgb, #FF9500 8%, transparent); }
+.food-note h2 { font-size: 14px; text-transform: uppercase; letter-spacing: .06em; margin: 0 0 6px; color: color-mix(in srgb, #FF9500 70%, var(--text)); }
+.food-note p { margin: 0 0 6px; font-size: 15px; color: var(--text-2); }
+.food-note p:last-child { margin-bottom: 0; }

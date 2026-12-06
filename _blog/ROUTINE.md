@@ -34,6 +34,9 @@ Napíš a priprav jeden nový článok na blog v slovenčine, češtine a angli�
      over dátum zverejnenia. Staršie použi len pri nadčasových faktoch (napr. bezpečnosť potravín), alebo ak novší
      neexistuje. Na každý zdroj daj v článku odkaz.
    - **AIO otázky** (AI prehľady, ChatGPT, Perplexity) pre každý jazyk.
+   - **Bezpečnosť potravín (pokyn používateľa 6. 12. 2026):** ak článok hovorí o skladovaní, trvanlivosti, mrazení,
+     rozmrazovaní, teplotách alebo surových potravinách, dodrž sekciu „Bezpečnosť potravín“ v README – len zdroje EÚ,
+     pole `"food": true`, pri rozdielnych zdrojoch opatrnejšia hodnota.
 4. Vytvor `_blog/posts/<dnešný dátum>-<id>.json` s `date` = dnešný dátum a `time` = aktuálny čas
    (`TZ=Europe/Bratislava date +%H:%M`). Podľa času sa radia články z toho istého dňa, najnovší hore.
 5. Vytvor fotku k článku podľa kroku 5 v README (`_blog/image.py`). Ak sa nedá, článok vyjde bez nej.

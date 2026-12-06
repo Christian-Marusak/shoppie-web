@@ -125,6 +125,27 @@ Pred `check.py` si článok prečítaj ako čitateľ a odpovedz si úprimne:
 Ak je odpoveď na 1 alebo 4 „nie“, článok prepracuj, alebo zvoľ inú tému. Ak ani potom nie je hodnotný,
 **nič nezverejňuj** a v správe napíš, prečo si článok vynechal a aké témy navrhuješ.
 
+## Bezpečnosť potravín (pokyn používateľa 6. 12. 2026)
+
+Píšeme pre ľudí na Slovensku a v Česku, preto pri jedle platia **pravidlá a odporúčania EÚ**. Rady z USA alebo
+Veľkej Británie u nás nemusia platiť (napr. vajcia sa v USA umývajú, v EÚ nie – iné skladovanie aj lehoty).
+
+- Článok o skladovaní, trvanlivosti, mrazení, rozmrazovaní, príprave alebo surových potravinách má v JSON
+  `"food": true`. Web pod ním automaticky zobrazí upozornenie a odkaz na Právne upozornenie (`legal.html`).
+- **Čísla o bezpečnosti** (dni v chladničke, teploty, doba v mrazničke, teplota vo vnútri mäsa, „po dátume ešte…“)
+  ber **len zo zdrojov EÚ**:
+  - EÚ: EFSA (efsa.europa.eu), legislatíva EUR-Lex, Európska komisia (food.ec.europa.eu),
+  - SK: ŠVPS SR (svps.sk), ÚVZ SR (uvzsr.sk), MPRV SR; CZ: SZPI (szpi.gov.cz), SZÚ (szu.cz), bezpecnostpotravin.cz,
+  - úrady iných štátov EÚ: BfR, AGES, FSAI, ANSES, Livsmedelsverket a pod.
+- **Nikdy** nepoužívaj ako zdroj úrady mimo EÚ (USDA/FSIS, FDA, foodsafety.gov, CDC, UK FSA, NHS, Food Standards
+  Scotland, Kanada, Austrália…). `check.py` článok s takým odkazom odmietne.
+- Článok, ktorý uvádza teploty alebo lehoty skladovania, musí mať v každom jazyku aspoň **2 odkazy na rôzne zdroje EÚ**.
+- Ak sa zdroje líšia, uveď **opatrnejšiu hodnotu** (kratšia lehota, vyššia teplota pri tepelnej úprave).
+  Ak číslo v zdroji EÚ nenájdeš, neuvádzaj ho – napíš všeobecnú radu a odkáž na pokyny výrobcu na obale.
+- Pri surovom mäse, rybách, vajciach, nepasterizovanom mlieku a klíčkoch vždy spomeň rizikové skupiny (tehotné ženy,
+  malé deti, starší ľudia, oslabená imunita) a že „spotrebujte do“ na obale má prednosť.
+- Nikdy nepíš, že niečo je „určite bezpečné“; píš „podľa odporúčania <úradu>“.
+
 ## Štýl
 
 - Dĺžka **600–900 slov** na jazyk (vrátane zhrnutia a FAQ).

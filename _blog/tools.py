@@ -125,7 +125,7 @@ def build_page(t, lang, tools):
     <section class="post-body tool-how" aria-labelledby="how-h">
       <h2 id="how-h">{n['how']}</h2>
 {L['how']}
-    </section>{foods_html}{faq_html(L.get('faq'), lang)}
+    </section>{foods_html}{faq_html(L.get('faq'), lang)}{b.food_note(lang, "../", upd) if t.get("children") == "foods" else ""}
     <aside class="post-cta">
       <img src="../../assets/logo.svg" data-xmas="../../assets/img/xmas/icon-christmas.png" alt="{b.T[lang]['logo_alt']}" width="64" height="64">
       <div><h2>{n['cta_h']}</h2><p>{n['cta_p']}</p></div>

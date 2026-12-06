@@ -1,11 +1,35 @@
 {
   "id": "vajcia",
   "order": 1,
-  "updated": "2026-11-30",
+  "updated": "2026-12-06",
   "sources": [
     {
-      "name": "USDA FSIS FoodKeeper (CC0)",
-      "url": "https://catalog.data.gov/dataset/fsis-foodkeeper-data"
+      "name": "Nariadenie (ES) č. 589/2008 – obchodné normy pre vajcia (EUR-Lex)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2008/589/oj"
+    },
+    {
+      "name": "BfR (DE): Fragen und Antworten zu Ostereiern",
+      "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/ausgewaehlte-fragen-und-antworten-zu-ostereiern/"
+    },
+    {
+      "name": "AGES (AT): Eier",
+      "url": "https://www.ages.at/themen/lebensmittelsicherheit/tierische-lebensmittel/eier/"
+    },
+    {
+      "name": "BfR (DE): Lebensmittelinfektionen im Privathaushalt",
+      "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
+    },
+    {
+      "name": "BfR (DE): Vorkochen für mehrere Tage",
+      "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/vorkochen-fuer-mehrere-tage/"
+    },
+    {
+      "name": "EFSA: Food date labelling (Safe2Eat)",
+      "url": "https://www.efsa.europa.eu/en/safe2eat/food-date-labelling"
+    },
+    {
+      "name": "Livsmedelsverket (SE): Store food correctly",
+      "url": "https://www.livsmedelsverket.se/en/food-habits-health-and-environment/food-loss-and-waste/plan-wisely-and-use-leftovers/forvara-maten-ratt/"
     }
   ],
   "langs": {
@@ -13,13 +37,13 @@
       "slug": "ako-dlho-vydrzia-vajcia",
       "name": "Vajcia",
       "title": "Ako dlho vydržia vajcia v chladničke (aj varené)",
-      "description": "Surové vajcia vydržia v chladničke 3–5 týždňov, vajcia natvrdo 1 týždeň. Ako ich skladovať, ako spoznať staré vajce a či sa dajú zamraziť.",
-      "summary": "Surové vajcia v škrupine vydržia v chladničke 3–5 týždňov, vajcia uvarené natvrdo 1 týždeň. Samotné bielky a žĺtky vydržia 2–4 dni, zamrazené až 12 mesiacov. Celé vajcia v škrupine nemrazte, praskajú.",
-      "body": "<table><tr><th>Potravina</th><th>Chladnička</th><th>Mraznička</th><th>Izbová teplota</th></tr><tr><td>Surové vajcia v škrupine</td><td>3–5 týždňov</td><td>neodporúča sa</td><td>—</td></tr><tr><td>Vajcia uvarené natvrdo</td><td>1 týždeň</td><td>neodporúča sa</td><td>—</td></tr><tr><td>Surové bielky alebo žĺtky</td><td>2–4 dni</td><td>12 mesiacov</td><td>—</td></tr><tr><td>Jedlá z vajec (praženica, quiche)</td><td>3–4 dni</td><td>2–3 mesiace</td><td>—</td></tr></table><h2>Ako skladovať vajcia</h2><p>Vajcia patria do chladničky, najlepšie v pôvodnom obale na strednej polici. Dvere chladničky sú na vajcia najhoršie miesto, lebo sa pri otváraní najviac zohrievajú. Obal ich chráni pred pachmi a nesie dátum minimálnej trvanlivosti. Vajcia pred uložením neumývajte, umytím sa poškodí ochranná vrstva na škrupine.</p><h2>Ako spoznať staré alebo pokazené vajce</h2><p>Pokazené vajce spoznáte podľa zápachu po rozbití, často aj podľa vodnatého bielka a rozliateho žĺtka. Známa skúška vo vode ukáže len vek: čerstvé vajce ostane ležať na dne, staršie sa postaví a veľmi staré pláva, lebo sa v ňom zväčšila vzduchová bublina. Plávajúce vajce nemusí byť pokazené, ale radšej ho rozbite zvlášť do misky.</p><h2>Dajú sa vajcia zamraziť?</h2><p>Celé vajcia v škrupine nie, škrupina pri mrazení praská. Vajcia rozbite, rozšľahajte a zamrazte v malých dávkach, alebo zvlášť zamrazte bielky a žĺtky. Vydržia až 12 mesiacov. Rozmrazujte ich v chladničke a použite na pečenie alebo do omelety.</p><h2>Varené vajcia po Veľkej noci</h2><p>Vajcia natvrdo vydržia v chladničke týždeň, so škrupinou aj bez nej. Ak ostali farbené vajcia celý deň pri izbovej teplote na stole, zjedzte ich čo najskôr.</p>",
+      "description": "Surové vajcia spotrebujte do dátumu na obale (v EÚ najviac 28 dní od znášky), vajcia natvrdo do týždňa. Ako ich skladovať a spoznať staré vajce.",
+      "summary": "Surové vajcia v škrupine skladujte v chladničke a spotrebujte do dátumu minimálnej trvanlivosti na obale. V EÚ je to najviac 28 dní od znášky. Vajcia natvrdo, ktoré ste neschladili studenou vodou, vydržia v chladničke týždeň. Oddelené surové bielky a žĺtky spotrebujte čo najskôr. Celé vajcia v škrupine nemrazte, praskajú.",
+      "body": "<table><tr><th>Potravina</th><th>Chladnička</th><th>Mraznička</th><th>Izbová teplota</th></tr><tr><td>Surové vajcia v škrupine</td><td>do dátumu na obale (najviac 28 dní od znášky)</td><td>neodporúča sa</td><td>—</td></tr><tr><td>Vajcia uvarené natvrdo, neošúpané</td><td>1 týždeň (schladené studenou vodou len pár dní)</td><td>neodporúča sa</td><td>—</td></tr><tr><td>Surové bielky alebo žĺtky</td><td>čo najskôr, najneskôr do 1 dňa</td><td>dajú sa, kvalita časom klesá</td><td>—</td></tr><tr><td>Jedlá z vajec (praženica, quiche)</td><td>do 2 dní</td><td>2–3 mesiace</td><td>—</td></tr></table><h2>Ako skladovať vajcia</h2><p>Vajcia patria do chladničky, najlepšie v pôvodnom obale na strednej polici. Rakúsky úrad AGES odporúča dávať ich stále na to isté miesto, nie do dverí, lebo tie sa pri otváraní najviac zohrievajú. Obal ich chráni pred pachmi a nesie dátum minimálnej trvanlivosti. Vajcia pred uložením neumývajte, umytím sa poškodí ochranná vrstva na škrupine.</p><h2>Ako spoznať staré alebo pokazené vajce</h2><p>Pokazené vajce spoznáte podľa zápachu po rozbití, často aj podľa vodnatého bielka a rozliateho žĺtka. Známa skúška vo vode ukáže len vek: čerstvé vajce ostane ležať na dne, staršie sa postaví a veľmi staré pláva, lebo sa v ňom zväčšila vzduchová bublina. Podľa rakúskeho úradu AGES vajce, ktoré pláva alebo vyčnieva tupým koncom z vody, už nie je vhodné na jedenie. Nepoužívajte ho.</p><h2>Dajú sa vajcia zamraziť?</h2><p>Celé vajcia v škrupine nie, škrupina pri mrazení praská. Vajcia rozbite, rozšľahajte a zamrazte v malých dávkach, alebo zvlášť zamrazte bielky a žĺtky. Pri −18 °C sa baktérie nemnožia, kvalita však časom klesá, preto ich spotrebujte v priebehu niekoľkých mesiacov. Rozmrazujte ich v chladničke a použite na pečenie alebo do omelety.</p><h2>Varené vajcia po Veľkej noci</h2><p>Vajcia natvrdo v neporušenej škrupine odporúčame zjesť do týždňa, ak ste ich po uvarení neschladili studenou vodou (nemecký úrad BfR pripúšťa až 4 týždne). Ten istý úrad upozorňuje, že pri schladení studenou vodou sa cez škrupinu dostanú dnu baktérie a vajcia vydržia len pár dní. Ošúpané vajce zjedzte čo najskôr. Farbené vajcia natvrdo v neporušenej škrupine môžu podľa rakúskeho úradu AGES stáť aj pri izbovej teplote, ak predtým neboli v chladničke. Ošúpané alebo popraskané však dajte hneď do chladničky.</p>",
       "faq": [
         {
           "q": "Ako dlho vydrží vajce uvarené natvrdo?",
-          "a": "V chladničke 1 týždeň. Mraziť ho neodporúčame, bielok po rozmrazení zgumovatie."
+          "a": "V chladničke 1 týždeň, ak je v neporušenej škrupine a po uvarení ste ho nechladili studenou vodou. Inak len pár dní. Mraziť ho neodporúčame, bielok po rozmrazení zgumovatie."
         },
         {
           "q": "Musia byť vajcia v chladničke?",
@@ -27,7 +51,7 @@
         },
         {
           "q": "Môžem zjesť vajce po dátume minimálnej trvanlivosti?",
-          "a": "Krátko po dátume býva vajce v poriadku, ak bolo v chladničke a po rozbití nezapácha. Použite ho radšej do jedla, ktoré dobre prepečiete alebo uvaríte."
+          "a": "Podľa nemeckého úradu BfR sa vajce po dátume minimálnej trvanlivosti dá zvyčajne ešte zjesť, ale len dôkladne tepelne upravené, nikdy do jedla so surovým vajcom. Rakúsky úrad AGES radí používať vajcia už od 22. dňa po znáške (6 dní pred dátumom) len do dôkladne tepelne upravených jedál. Malé deti, tehotné ženy, starší a chorí ľudia by mali jesť len úplne tepelne upravené vajcia."
         }
       ]
     },
@@ -35,13 +59,13 @@
       "slug": "jak-dlouho-vydrzi-vejce",
       "name": "Vejce",
       "title": "Jak dlouho vydrží vejce v lednici (i vařená)",
-      "description": "Syrová vejce vydrží v lednici 3–5 týdnů, vejce natvrdo 1 týden. Jak je skladovat, jak poznat staré vejce a zda se dají zamrazit.",
-      "summary": "Syrová vejce ve skořápce vydrží v lednici 3–5 týdnů, vejce uvařená natvrdo 1 týden. Samotné bílky a žloutky vydrží 2–4 dny, zamrazené až 12 měsíců. Celá vejce ve skořápce nemrazte, praskají.",
-      "body": "<table><tr><th>Potravina</th><th>Lednice</th><th>Mrazák</th><th>Pokojová teplota</th></tr><tr><td>Syrová vejce ve skořápce</td><td>3–5 týdnů</td><td>nedoporučuje se</td><td>—</td></tr><tr><td>Vejce uvařená natvrdo</td><td>1 týden</td><td>nedoporučuje se</td><td>—</td></tr><tr><td>Syrové bílky nebo žloutky</td><td>2–4 dny</td><td>12 měsíců</td><td>—</td></tr><tr><td>Pokrmy z vajec (míchaná vejce, quiche)</td><td>3–4 dny</td><td>2–3 měsíce</td><td>—</td></tr></table><h2>Jak skladovat vejce</h2><p>Vejce patří do lednice, nejlépe v původním obalu na prostřední polici. Dveře lednice jsou pro vejce nejhorší místo, protože se při otevírání nejvíc ohřívají. Obal je chrání před pachy a je na něm datum minimální trvanlivosti. Vejce před uložením neumývejte, mytím se poškodí ochranná vrstva na skořápce.</p><h2>Jak poznat staré nebo zkažené vejce</h2><p>Zkažené vejce poznáte podle zápachu po rozbití, často i podle vodnatého bílku a rozlitého žloutku. Známá zkouška ve vodě ukáže jen stáří: čerstvé vejce zůstane ležet na dně, starší se postaví a velmi staré plave, protože se v něm zvětšila vzduchová bublina. Plovoucí vejce nemusí být zkažené, ale raději ho rozklepněte zvlášť do misky.</p><h2>Dají se vejce zamrazit?</h2><p>Celá vejce ve skořápce ne, skořápka při mrazení praská. Vejce rozklepněte, rozšlehejte a zamrazte v malých dávkách, nebo zamrazte zvlášť bílky a žloutky. Vydrží až 12 měsíců. Rozmrazujte je v lednici a použijte na pečení nebo do omelety.</p><h2>Vařená vejce po Velikonocích</h2><p>Vejce natvrdo vydrží v lednici týden, se skořápkou i bez ní. Pokud zůstala barvená vejce celý den při pokojové teplotě na stole, snězte je co nejdříve.</p>",
+      "description": "Syrová vejce spotřebujte do data na obalu (v EU nejvýše 28 dní od snášky), vejce natvrdo do týdne. Jak je skladovat a poznat staré vejce.",
+      "summary": "Syrová vejce ve skořápce skladujte v lednici a spotřebujte do data minimální trvanlivosti na obalu. V EU je to nejvýše 28 dní od snášky. Vejce natvrdo, která jste nezchladili studenou vodou, vydrží v lednici týden. Oddělené syrové bílky a žloutky spotřebujte co nejdříve. Celá vejce ve skořápce nemrazte, praskají.",
+      "body": "<table><tr><th>Potravina</th><th>Lednice</th><th>Mrazák</th><th>Pokojová teplota</th></tr><tr><td>Syrová vejce ve skořápce</td><td>do data na obalu (nejvýše 28 dní od snášky)</td><td>nedoporučuje se</td><td>—</td></tr><tr><td>Vejce uvařená natvrdo, neoloupaná</td><td>1 týden (zchlazená studenou vodou jen pár dní)</td><td>nedoporučuje se</td><td>—</td></tr><tr><td>Syrové bílky nebo žloutky</td><td>co nejdříve, nejpozději do 1 dne</td><td>dají se, kvalita časem klesá</td><td>—</td></tr><tr><td>Pokrmy z vajec (míchaná vejce, quiche)</td><td>do 2 dní</td><td>2–3 měsíce</td><td>—</td></tr></table><h2>Jak skladovat vejce</h2><p>Vejce patří do lednice, nejlépe v původním obalu na prostřední polici. Rakouský úřad AGES doporučuje dávat je stále na stejné místo, ne do dveří, protože ty se při otevírání nejvíc ohřívají. Obal je chrání před pachy a je na něm datum minimální trvanlivosti. Vejce před uložením neumývejte, mytím se poškodí ochranná vrstva na skořápce.</p><h2>Jak poznat staré nebo zkažené vejce</h2><p>Zkažené vejce poznáte podle zápachu po rozbití, často i podle vodnatého bílku a rozlitého žloutku. Známá zkouška ve vodě ukáže jen stáří: čerstvé vejce zůstane ležet na dně, starší se postaví a velmi staré plave, protože se v něm zvětšila vzduchová bublina. Podle rakouského úřadu AGES vejce, které plave nebo vyčnívá tupým koncem z vody, už není vhodné k jídlu. Nepoužívejte ho.</p><h2>Dají se vejce zamrazit?</h2><p>Celá vejce ve skořápce ne, skořápka při mrazení praská. Vejce rozklepněte, rozšlehejte a zamrazte v malých dávkách, nebo zamrazte zvlášť bílky a žloutky. Při −18 °C se bakterie nemnoží, kvalita však časem klesá, proto je spotřebujte v průběhu několika měsíců. Rozmrazujte je v lednici a použijte na pečení nebo do omelety.</p><h2>Vařená vejce po Velikonocích</h2><p>Vejce natvrdo v neporušené skořápce doporučujeme sníst do týdne, pokud jste je po uvaření nezchladili studenou vodou (německý úřad BfR připouští až 4 týdny). Tentýž úřad upozorňuje, že při zchlazení studenou vodou proniknou skořápkou dovnitř bakterie a vejce vydrží jen pár dní. Oloupané vejce snězte co nejdříve. Barvená vejce natvrdo v neporušené skořápce mohou podle rakouského úřadu AGES stát i při pokojové teplotě, pokud předtím nebyla v lednici. Oloupaná nebo popraskaná však dejte hned do lednice.</p>",
       "faq": [
         {
           "q": "Jak dlouho vydrží vejce uvařené natvrdo?",
-          "a": "V lednici 1 týden. Mrazit ho nedoporučujeme, bílek je po rozmrazení gumový."
+          "a": "V lednici 1 týden, pokud je v neporušené skořápce a po uvaření jste ho nechladili studenou vodou. Jinak jen pár dní. Mrazit ho nedoporučujeme, bílek je po rozmrazení gumový."
         },
         {
           "q": "Musí být vejce v lednici?",
@@ -49,7 +73,7 @@
         },
         {
           "q": "Mohu sníst vejce po datu minimální trvanlivosti?",
-          "a": "Krátce po datu bývá vejce v pořádku, pokud bylo v lednici a po rozbití nezapáchá. Použijte ho raději do jídla, které dobře propečete nebo provaříte."
+          "a": "Podle německého úřadu BfR lze vejce po datu minimální trvanlivosti obvykle ještě sníst, ale jen důkladně tepelně upravené, nikdy do jídla se syrovým vejcem. Rakouský úřad AGES radí používat vejce už od 22. dne po snášce (6 dní před datem) jen do důkladně tepelně upravených jídel. Malé děti, těhotné ženy, starší a nemocní lidé by měli jíst jen zcela tepelně upravená vejce."
         }
       ]
     },
@@ -57,13 +81,13 @@
       "slug": "how-long-do-eggs-last",
       "name": "Eggs",
       "title": "How long do eggs last in the fridge (and boiled)",
-      "description": "Raw eggs last 3–5 weeks in the fridge, hard-boiled eggs 1 week. How to store them, how to spot an old egg and whether you can freeze them.",
-      "summary": "Raw eggs in their shells last 3–5 weeks in the fridge, hard-boiled eggs 1 week. Separated whites and yolks last 2–4 days, or up to 12 months frozen. Do not freeze whole eggs in their shells, as they crack.",
-      "body": "<table><tr><th>Food</th><th>Fridge</th><th>Freezer</th><th>Room temperature</th></tr><tr><td>Raw eggs in shell</td><td>3–5 weeks</td><td>not recommended</td><td>—</td></tr><tr><td>Hard-boiled eggs</td><td>1 week</td><td>not recommended</td><td>—</td></tr><tr><td>Raw egg whites or yolks</td><td>2–4 days</td><td>12 months</td><td>—</td></tr><tr><td>Egg dishes (scrambled eggs, quiche)</td><td>3–4 days</td><td>2–3 months</td><td>—</td></tr></table><h2>How to store eggs</h2><p>Eggs belong in the fridge, ideally in their original box on the middle shelf. The fridge door is the worst place for eggs, because it warms up the most each time you open it. The box protects them from odours and shows the best-before date. Do not wash eggs before storing them, as washing damages the protective layer on the shell.</p><h2>How to tell if an egg is old or bad</h2><p>You can recognise a bad egg by its smell when you crack it, and often by a watery white and a flat, runny yolk. The well-known water test only shows age: a fresh egg stays lying on the bottom, an older one stands up and a very old one floats, because the air pocket inside has grown. A floating egg is not necessarily bad, but crack it into a separate bowl first to be safe.</p><h2>Can you freeze eggs?</h2><p>Not whole in their shells, as the shell cracks when frozen. Crack the eggs, beat them and freeze them in small portions, or freeze the whites and yolks separately. They keep for up to 12 months. Thaw them in the fridge and use them for baking or in an omelette.</p><h2>Boiled eggs after Easter</h2><p>Hard-boiled eggs keep for a week in the fridge, peeled or unpeeled. If painted Easter eggs have spent a whole day on the table at room temperature, eat them as soon as possible.</p>",
+      "description": "Use raw eggs by the date on the pack (in the EU at most 28 days after laying), hard-boiled eggs within a week. How to store them and spot old eggs.",
+      "summary": "Keep raw eggs in the fridge and use them by the best-before date, which in the EU is at most 28 days after laying. Hard-boiled eggs that were not cooled in cold water keep for a week in the fridge. Use separated raw whites and yolks as soon as possible. Do not freeze whole eggs in their shells.",
+      "body": "<table><tr><th>Food</th><th>Fridge</th><th>Freezer</th><th>Room temperature</th></tr><tr><td>Raw eggs in shell</td><td>by the date on the pack (at most 28 days after laying)</td><td>not recommended</td><td>—</td></tr><tr><td>Hard-boiled eggs, unpeeled</td><td>1 week (only a few days if cooled in cold water)</td><td>not recommended</td><td>—</td></tr><tr><td>Raw egg whites or yolks</td><td>as soon as possible, within 1 day</td><td>possible, quality drops over time</td><td>—</td></tr><tr><td>Egg dishes (scrambled eggs, quiche)</td><td>within 2 days</td><td>2–3 months</td><td>—</td></tr></table><h2>How to store eggs</h2><p>Eggs belong in the fridge, ideally in their original box on the middle shelf. The Austrian agency AGES advises keeping them always in the same spot, not in the door, which warms up the most each time you open it. The box protects them from odours and shows the best-before date. Do not wash eggs before storing them, as washing damages the protective layer on the shell.</p><h2>How to tell if an egg is old or bad</h2><p>You can recognise a bad egg by its smell when you crack it, and often by a watery white and a flat, runny yolk. The well-known water test only shows age: a fresh egg stays lying on the bottom, an older one stands up and a very old one floats, because the air pocket inside has grown. According to the Austrian agency AGES, an egg that floats or sticks out of the water with its blunt end is no longer fit to eat. Do not use it.</p><h2>Can you freeze eggs?</h2><p>Not whole in their shells, as the shell cracks when frozen. Crack the eggs, beat them and freeze them in small portions, or freeze the whites and yolks separately. Bacteria do not multiply at −18 °C, but quality drops over time, so use them within a few months. Thaw them in the fridge and use them for baking or in an omelette.</p><h2>Boiled eggs after Easter</h2><p>We recommend eating hard-boiled eggs in an intact shell within a week if you did not cool them in cold water after cooking (the German BfR allows up to 4 weeks). BfR also warns that cooling in cold water lets bacteria in through the shell, so the eggs keep only a few days. Eat a peeled egg as soon as possible. According to Austria's AGES, dyed hard-boiled eggs with an intact shell can be kept at room temperature if they have not been in the fridge before, but put peeled or cracked ones in the fridge straight away.</p>",
       "faq": [
         {
           "q": "How long does a hard-boiled egg last?",
-          "a": "1 week in the fridge. We do not recommend freezing it, as the white turns rubbery after thawing."
+          "a": "1 week in the fridge if the shell is intact and you did not cool it in cold water after cooking. Otherwise only a few days. We do not recommend freezing it, as the white turns rubbery after thawing."
         },
         {
           "q": "Do eggs need to be kept in the fridge?",
@@ -71,7 +95,7 @@
         },
         {
           "q": "Can I eat an egg after its best-before date?",
-          "a": "Shortly after the date an egg is usually fine if it has been kept in the fridge and does not smell when cracked. Use it in a dish that you bake or cook thoroughly."
+          "a": "According to the German institute BfR, an egg past its best-before date can usually still be eaten, but only thoroughly cooked, never in a dish with raw egg. The Austrian agency AGES advises using eggs from day 22 after laying (6 days before the date) only in thoroughly cooked dishes. Young children, pregnant women, older people and people who are ill should only eat fully cooked eggs."
         }
       ]
     }

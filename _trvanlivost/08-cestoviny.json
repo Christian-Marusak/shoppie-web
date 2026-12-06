@@ -1,11 +1,23 @@
 {
   "id": "cestoviny",
   "order": 8,
-  "updated": "2026-11-30",
+  "updated": "2026-12-06",
   "sources": [
     {
-      "name": "USDA FSIS FoodKeeper (CC0)",
-      "url": "https://catalog.data.gov/dataset/fsis-foodkeeper-data"
+      "name": "EFSA: Food date labelling (Safe2Eat)",
+      "url": "https://www.efsa.europa.eu/en/safe2eat/food-date-labelling"
+    },
+    {
+      "name": "BfR (DE): Vorkochen für mehrere Tage",
+      "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/vorkochen-fuer-mehrere-tage/"
+    },
+    {
+      "name": "AGES (AT): Bacillus cereus",
+      "url": "https://www.ages.at/mensch/krankheit/krankheitserreger-von-a-bis-z/bacillus-cereus"
+    },
+    {
+      "name": "Ruokavirasto (Evira, FI): Tips och råd om trygg matlagning",
+      "url": "https://www.ruokavirasto.fi/globalassets/tietoa-meista/julkaisut/esitteet/elintarvikkeet/tips_och_rad_om_trygg_matlagning.pdf"
     }
   ],
   "langs": {
@@ -13,13 +25,13 @@
       "slug": "ako-dlho-vydrzia-varene-cestoviny",
       "name": "Varené cestoviny",
       "title": "Ako dlho vydržia varené cestoviny v chladničke",
-      "description": "Varené cestoviny vydržia v chladničke 3–5 dní, v mrazničke 1–2 mesiace. Čerstvé cestoviny 1–2 dni, suché 2 roky. Ako ich uložiť, aby sa nezlepili.",
-      "summary": "Varené cestoviny vydržia v chladničke 3–5 dní a v mrazničke 1–2 mesiace. Čerstvé (nevarené) cestoviny vydržia v chladničke 1–2 dni. Suché cestoviny vydržia v špajzi 2 roky, po otvorení 1 rok.",
-      "body": "<table><tr><th>Potravina</th><th>Chladnička</th><th>Mraznička</th><th>Izbová teplota</th></tr><tr><td>Varené cestoviny</td><td>3–5 dní</td><td>1–2 mesiace</td><td>max. 2 hodiny</td></tr><tr><td>Cestovinový šalát</td><td>3–5 dní</td><td>neodporúča sa</td><td>—</td></tr><tr><td>Čerstvé cestoviny (nevarené)</td><td>1–2 dni</td><td>2 mesiace</td><td>—</td></tr><tr><td>Suché cestoviny</td><td>—</td><td>—</td><td>2 roky, po otvorení 1 rok</td></tr></table><h2>Ako uložiť varené cestoviny</h2><p>Cestoviny po scedení premiešajte s lyžičkou oleja, aby sa nezlepili, nechajte ich krátko vychladnúť a do 2 hodín dajte do uzavretej nádoby v chladničke. Ak sa dá, skladujte cestoviny a omáčku oddelene. Cestoviny v omáčke nasiaknu a rýchlejšie zmäknú.</p><h2>Ako cestoviny ohriať</h2><p>Najlepšie ich ponorte na 30–60 sekúnd do vriacej vody alebo ich ohrejte na panvici s trochou omáčky. V mikrovlnke ich prikryte a pridajte lyžicu vody, inak vyschnú.</p><h2>Dajú sa cestoviny zamraziť?</h2><p>Áno, najlepšie uvarené na skus (al dente) a po porciách. Vydržia 1–2 mesiace. Zapečené cestoviny, lasagne či cestoviny v omáčke sa mrazia dobre, cestovinové šaláty s majonézou nie.</p><h2>Ako spoznať pokazené cestoviny</h2><p>Pokazené cestoviny sú slizké, majú kyslý zápach alebo pleseň. Ak ste cestoviny nechali dlhšie ako 2 hodiny pri izbovej teplote, radšej ich vyhoďte.</p>",
+      "description": "Varené cestoviny zjedzte do 2 dní, v mrazničke vydržia 1–2 mesiace. Čerstvé a suché cestoviny podľa obalu. Ako ich uložiť, aby sa nezlepili.",
+      "summary": "Varené cestoviny zjedzte do 2 dní, európsky úrad EFSA odporúča zjesť uvarené jedlo do 48 hodín. V mrazničke vydržia 1–2 mesiace. Cestovinový šalát so surovými zložkami zjedzte v deň prípravy, najneskôr na druhý deň. Čerstvé aj suché cestoviny spotrebujte podľa dátumu na obale.",
+      "body": "<table><tr><th>Potravina</th><th>Chladnička</th><th>Mraznička</th><th>Izbová teplota</th></tr><tr><td>Varené cestoviny</td><td>do 2 dní</td><td>1–2 mesiace</td><td>max. 2 hodiny</td></tr><tr><td>Cestovinový šalát</td><td>do 2 dní, so surovými zložkami (domáca majonéza, surová cibuľa) v deň prípravy, najneskôr na druhý deň</td><td>neodporúča sa</td><td>—</td></tr><tr><td>Čerstvé cestoviny (nevarené)</td><td>podľa dátumu „spotrebujte do“</td><td>podľa pokynov výrobcu</td><td>—</td></tr><tr><td>Suché cestoviny</td><td>—</td><td>—</td><td>podľa dátumu na obale</td></tr></table><h2>Ako uložiť varené cestoviny</h2><p>Cestoviny po scedení premiešajte s lyžičkou oleja, aby sa nezlepili, nechajte ich krátko vychladnúť a do 2 hodín dajte do uzavretej nádoby v chladničke. Ak sa dá, skladujte cestoviny a omáčku oddelene. Cestoviny v omáčke nasiaknu a rýchlejšie zmäknú. Rakúsky úrad AGES upozorňuje, že v cestovinách aj v ryži sa môže množiť baktéria Bacillus cereus, ak dlho stoja bez chladenia. Väčšie množstvo preto rozdeľte do viacerých nádob, aby rýchlo vychladlo.</p><h2>Ako cestoviny ohriať</h2><p>Najlepšie ich ponorte na 30–60 sekúnd do vriacej vody alebo ich ohrejte na panvici s trochou omáčky. V mikrovlnke ich prikryte a pridajte lyžicu vody, inak vyschnú.</p><h2>Dajú sa cestoviny zamraziť?</h2><p>Áno, najlepšie uvarené na skus (al dente) a po porciách. Vydržia 1–2 mesiace. Zapečené cestoviny, lasagne či cestoviny v omáčke sa mrazia dobre, cestovinové šaláty s majonézou nie.</p><h2>Ako spoznať pokazené cestoviny</h2><p>Pokazené cestoviny sú slizké, majú kyslý zápach alebo pleseň. Ak ste cestoviny nechali dlhšie ako 2 hodiny pri izbovej teplote, radšej ich vyhoďte. Fínsky úrad Ruokavirasto upozorňuje, že v takom jedle môžu byť toxíny baktérií, ktoré ohrev nezničí.</p>",
       "faq": [
         {
           "q": "Ako dlho vydržia varené cestoviny v chladničke?",
-          "a": "3–5 dní v uzavretej nádobe. Cestoviny v omáčke radšej do 3–4 dní."
+          "a": "Do 2 dní v uzavretej nádobe, aj v omáčke. Európsky úrad EFSA odporúča zjesť uvarené jedlo do 48 hodín."
         },
         {
           "q": "Môžem varené cestoviny zamraziť?",
@@ -27,7 +39,7 @@
         },
         {
           "q": "Ako dlho vydržia suché cestoviny po dátume?",
-          "a": "Suché cestoviny vydržia 2 roky, po otvorení 1 rok. Dátum na obale je minimálna trvanlivosť, ak sú suché a bez škodcov, bývajú v poriadku aj neskôr."
+          "a": "Otvorené balenie dobre uzavrite a skladujte v suchu. Dátum na obale je minimálna trvanlivosť, ak sú suché a bez škodcov, bývajú v poriadku aj neskôr."
         }
       ]
     },
@@ -35,13 +47,13 @@
       "slug": "jak-dlouho-vydrzi-varene-testoviny",
       "name": "Vařené těstoviny",
       "title": "Jak dlouho vydrží vařené těstoviny v lednici",
-      "description": "Vařené těstoviny vydrží v lednici 3–5 dní, v mrazáku 1–2 měsíce. Čerstvé těstoviny 1–2 dny, suché 2 roky. Jak je uložit, aby se neslepily.",
-      "summary": "Vařené těstoviny vydrží v lednici 3–5 dní a v mrazáku 1–2 měsíce. Čerstvé (nevařené) těstoviny vydrží v lednici 1–2 dny. Suché těstoviny vydrží ve spíži 2 roky, po otevření 1 rok.",
-      "body": "<table><tr><th>Potravina</th><th>Lednice</th><th>Mrazák</th><th>Pokojová teplota</th></tr><tr><td>Vařené těstoviny</td><td>3–5 dní</td><td>1–2 měsíce</td><td>max. 2 hodiny</td></tr><tr><td>Těstovinový salát</td><td>3–5 dní</td><td>nedoporučuje se</td><td>—</td></tr><tr><td>Čerstvé těstoviny (nevařené)</td><td>1–2 dny</td><td>2 měsíce</td><td>—</td></tr><tr><td>Suché těstoviny</td><td>—</td><td>—</td><td>2 roky, po otevření 1 rok</td></tr></table><h2>Jak uložit vařené těstoviny</h2><p>Těstoviny po scezení promíchejte s lžičkou oleje, aby se neslepily, nechte je krátce vychladnout a do 2 hodin je dejte do uzavřené nádoby v lednici. Pokud to jde, skladujte těstoviny a omáčku odděleně. Těstoviny v omáčce nasáknou a rychleji změknou.</p><h2>Jak těstoviny ohřát</h2><p>Nejlépe je ponořte na 30–60 sekund do vroucí vody nebo je ohřejte na pánvi s trochou omáčky. V mikrovlnce je přikryjte a přidejte lžíci vody, jinak vyschnou.</p><h2>Dají se těstoviny zamrazit?</h2><p>Ano, nejlépe uvařené na skus (al dente) a po porcích. Vydrží 1–2 měsíce. Zapečené těstoviny, lasagne či těstoviny v omáčce se mrazí dobře, těstovinové saláty s majonézou ne.</p><h2>Jak poznat zkažené těstoviny</h2><p>Zkažené těstoviny jsou slizké, mají kyselý zápach nebo plíseň. Pokud jste těstoviny nechali déle než 2 hodiny při pokojové teplotě, raději je vyhoďte.</p>",
+      "description": "Vařené těstoviny snězte do 2 dnů, v mrazáku vydrží 1–2 měsíce. Čerstvé a suché těstoviny podle obalu. Jak je uložit, aby se neslepily.",
+      "summary": "Vařené těstoviny snězte do 2 dnů, evropský úřad EFSA doporučuje sníst uvařené jídlo do 48 hodin. V mrazáku vydrží 1–2 měsíce. Těstovinový salát se syrovými složkami snězte v den přípravy, nejpozději druhý den. Čerstvé i suché těstoviny spotřebujte podle data na obalu.",
+      "body": "<table><tr><th>Potravina</th><th>Lednice</th><th>Mrazák</th><th>Pokojová teplota</th></tr><tr><td>Vařené těstoviny</td><td>do 2 dnů</td><td>1–2 měsíce</td><td>max. 2 hodiny</td></tr><tr><td>Těstovinový salát</td><td>do 2 dnů, se syrovými složkami (domácí majonéza, syrová cibule) v den přípravy, nejpozději druhý den</td><td>nedoporučuje se</td><td>—</td></tr><tr><td>Čerstvé těstoviny (nevařené)</td><td>podle data „spotřebujte do“</td><td>podle pokynů výrobce</td><td>—</td></tr><tr><td>Suché těstoviny</td><td>—</td><td>—</td><td>podle data na obalu</td></tr></table><h2>Jak uložit vařené těstoviny</h2><p>Těstoviny po scezení promíchejte s lžičkou oleje, aby se neslepily, nechte je krátce vychladnout a do 2 hodin je dejte do uzavřené nádoby v lednici. Pokud to jde, skladujte těstoviny a omáčku odděleně. Těstoviny v omáčce nasáknou a rychleji změknou. Rakouský úřad AGES upozorňuje, že v těstovinách i v rýži se může množit bakterie Bacillus cereus, pokud dlouho stojí bez chlazení. Větší množství proto rozdělte do více nádob, aby rychle vychladlo.</p><h2>Jak těstoviny ohřát</h2><p>Nejlépe je ponořte na 30–60 sekund do vroucí vody nebo je ohřejte na pánvi s trochou omáčky. V mikrovlnce je přikryjte a přidejte lžíci vody, jinak vyschnou.</p><h2>Dají se těstoviny zamrazit?</h2><p>Ano, nejlépe uvařené na skus (al dente) a po porcích. Vydrží 1–2 měsíce. Zapečené těstoviny, lasagne či těstoviny v omáčce se mrazí dobře, těstovinové saláty s majonézou ne.</p><h2>Jak poznat zkažené těstoviny</h2><p>Zkažené těstoviny jsou slizké, mají kyselý zápach nebo plíseň. Pokud jste těstoviny nechali déle než 2 hodiny při pokojové teplotě, raději je vyhoďte. Finský úřad Ruokavirasto upozorňuje, že v takovém jídle mohou být toxiny bakterií, které ohřev nezničí.</p>",
       "faq": [
         {
           "q": "Jak dlouho vydrží vařené těstoviny v lednici?",
-          "a": "3–5 dní v uzavřené nádobě. Těstoviny v omáčce raději do 3–4 dnů."
+          "a": "Do 2 dnů v uzavřené nádobě, i v omáčce. Evropský úřad EFSA doporučuje sníst uvařené jídlo do 48 hodin."
         },
         {
           "q": "Mohu vařené těstoviny zamrazit?",
@@ -49,7 +61,7 @@
         },
         {
           "q": "Jak dlouho vydrží suché těstoviny po datu?",
-          "a": "Suché těstoviny vydrží 2 roky, po otevření 1 rok. Datum na obalu je minimální trvanlivost, pokud jsou suché a bez škůdců, bývají v pořádku i později."
+          "a": "Otevřené balení dobře uzavřete a skladujte v suchu. Datum na obalu je minimální trvanlivost, pokud jsou suché a bez škůdců, bývají v pořádku i později."
         }
       ]
     },
@@ -57,13 +69,13 @@
       "slug": "how-long-does-cooked-pasta-last",
       "name": "Cooked pasta",
       "title": "How long does cooked pasta last in the fridge",
-      "description": "Cooked pasta lasts 3–5 days in the fridge and 1–2 months in the freezer. Fresh pasta 1–2 days, dried 2 years. How to store it so it does not stick.",
-      "summary": "Cooked pasta lasts 3–5 days in the fridge and 1–2 months in the freezer. Fresh (uncooked) pasta lasts 1–2 days in the fridge. Dried pasta keeps for 2 years in the cupboard, or 1 year once opened.",
-      "body": "<table><tr><th>Food</th><th>Fridge</th><th>Freezer</th><th>Room temperature</th></tr><tr><td>Cooked pasta</td><td>3–5 days</td><td>1–2 months</td><td>2 hours max.</td></tr><tr><td>Pasta salad</td><td>3–5 days</td><td>not recommended</td><td>—</td></tr><tr><td>Fresh pasta (uncooked)</td><td>1–2 days</td><td>2 months</td><td>—</td></tr><tr><td>Dried pasta</td><td>—</td><td>—</td><td>2 years, 1 year once opened</td></tr></table><h2>How to store cooked pasta</h2><p>After draining, toss the pasta with a teaspoon of oil so it does not stick together, let it cool briefly and within 2 hours put it in a sealed container in the fridge. If possible, store pasta and sauce separately. Pasta in sauce soaks it up and goes soft faster.</p><h2>How to reheat pasta</h2><p>It is best to dip it into boiling water for 30–60 seconds or warm it in a frying pan with a little sauce. In the microwave, cover it and add a spoonful of water, otherwise it dries out.</p><h2>Can you freeze pasta?</h2><p>Yes, ideally cooked al dente and in portions. It keeps for 1–2 months. Pasta bakes, lasagne and pasta in sauce freeze well, but pasta salads with mayonnaise do not.</p><h2>How to tell if pasta has gone bad</h2><p>Spoiled pasta is slimy, smells sour or shows mould. If you left pasta at room temperature for more than 2 hours, it is safer to throw it away.</p>",
+      "description": "Eat cooked pasta within 2 days; it keeps 1–2 months in the freezer. Fresh and dried pasta: follow the pack. How to store it so it does not stick.",
+      "summary": "Eat cooked pasta within 2 days; the European Food Safety Authority (EFSA) advises eating cooked food within 48 hours. It keeps 1–2 months in the freezer. Eat pasta salad with raw ingredients on the day you make it, or the next day at the latest. Use fresh and dried pasta by the date on the pack.",
+      "body": "<table><tr><th>Food</th><th>Fridge</th><th>Freezer</th><th>Room temperature</th></tr><tr><td>Cooked pasta</td><td>within 2 days</td><td>1–2 months</td><td>2 hours max.</td></tr><tr><td>Pasta salad</td><td>within 2 days, with raw ingredients (homemade mayonnaise, raw onion) on the day of making, next day at the latest</td><td>not recommended</td><td>—</td></tr><tr><td>Fresh pasta (uncooked)</td><td>by the “use by” date</td><td>follow the manufacturer’s instructions</td><td>—</td></tr><tr><td>Dried pasta</td><td>—</td><td>—</td><td>follow the date on the pack</td></tr></table><h2>How to store cooked pasta</h2><p>After draining, toss the pasta with a teaspoon of oil so it does not stick together, let it cool briefly and within 2 hours put it in a sealed container in the fridge. If possible, store pasta and sauce separately. Pasta in sauce soaks it up and goes soft faster. The Austrian agency AGES warns that Bacillus cereus can multiply in pasta as well as rice if it is left unchilled for long. So split larger amounts between several containers to cool them quickly.</p><h2>How to reheat pasta</h2><p>It is best to dip it into boiling water for 30–60 seconds or warm it in a frying pan with a little sauce. In the microwave, cover it and add a spoonful of water, otherwise it dries out.</p><h2>Can you freeze pasta?</h2><p>Yes, ideally cooked al dente and in portions. It keeps for 1–2 months. Pasta bakes, lasagne and pasta in sauce freeze well, but pasta salads with mayonnaise do not.</p><h2>How to tell if pasta has gone bad</h2><p>Spoiled pasta is slimy, smells sour or shows mould. If you left pasta at room temperature for more than 2 hours, it is safer to throw it away. The Finnish Food Authority (Ruokavirasto) warns that such food may contain bacterial toxins that reheating does not destroy.</p>",
       "faq": [
         {
           "q": "How long does cooked pasta last in the fridge?",
-          "a": "3–5 days in a sealed container. Pasta in sauce is best eaten within 3–4 days."
+          "a": "Within 2 days in a sealed container, with or without sauce. EFSA advises eating cooked food within 48 hours."
         },
         {
           "q": "Can I freeze cooked pasta?",
@@ -71,7 +83,7 @@
         },
         {
           "q": "How long does dried pasta last after the date?",
-          "a": "Dried pasta keeps for 2 years, or 1 year once opened. The date on the pack is a best-before date; if the pasta is dry and free of pests, it is usually fine after that too."
+          "a": "Close an opened pack well and keep it dry. The date on the pack is a best-before date; if the pasta is dry and free of pests, it is usually fine after that too."
         }
       ]
     }

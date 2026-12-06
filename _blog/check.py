@@ -28,6 +28,50 @@ NOT_FEATURES = r"(widget|poznámk|poznámek|note[s]? to|item notes|rozpočet|roz
 APP_WORDS = r"(shoppie|aplikáci|aplikaci|the app\b|in the app)"
 
 
+# Bezpečnosť potravín (pokyn používateľa 6. 12. 2026): čísla o skladovaní, teplotách a príprave len zo zdrojov EÚ.
+FOOD_WORDS = r"(°C|chladnič|chladnick|lednic|mrazni|mrazák|mrazak|mrazen|mrazit|zamraz|rozmraz|surov|syrov|trvanliv|baktéri|bakteri|salmonel|listéri|listeri|fridge|freez|thaw|raw |shelf life|bacteria)"
+# Oficiálne zdroje EÚ a členských štátov (úrady pre potraviny, zdravie, legislatíva)
+EU_SOURCES = ("efsa.europa.eu", "eur-lex.europa.eu", "food.ec.europa.eu", "ec.europa.eu", "europa.eu",
+              "svps.sk", "uvzsr.sk", "mpsr.sk", "szpi.gov.cz", "szu.cz", "szu.gov.cz", "bezpecnostpotravin.cz", "mze.gov.cz",
+              "bfr.bund.de", "bmel.de", "verbraucherzentrale.de", "ages.at", "baes.gv.at", "fsai.ie", "anses.fr",
+              "livsmedelsverket.se", "foedevarestyrelsen.dk", "ruokavirasto.fi", "voedingscentrum.nl", "nvwa.nl",
+              "afsca.be", "aesan.gob.es", "salute.gov.it", "nebih.gov.hu", "gov.pl", "berlin.de")
+# Úrady mimo EÚ – nesmú byť zdrojom čísel o bezpečnosti potravín
+NON_EU_FOOD = ("usda.gov", "fsis.usda.gov", "fda.gov", "foodsafety.gov", "cdc.gov", "food.gov.uk", "nhs.uk",
+               "foodstandards.gov.scot", "inspection.canada.ca", "canada.ca", "foodstandards.gov.au",
+               "foodsafety.asn.au", "mpi.govt.nz")
+
+
+def _host(url):
+    m = re.match(r"https?://([^/]+)", url)
+    return m.group(1).lower().removeprefix("www.") if m else ""
+
+
+def check_food(p):
+    """Články o potravinách: povinné "food": true, aspoň 2 odkazy na zdroje EÚ, žiadne úrady mimo EÚ."""
+    errors = []
+    L = p["langs"].get("sk", {})
+    blob = L.get("body", "") + " " + " ".join(q.get("a", "") for q in L.get("faq", []))
+    hits = len(re.findall(FOOD_WORDS, text(blob), re.I))
+    if hits >= 6 and not p.get("food"):
+        errors.append(f"článok je o potravinách ({hits} výrazov ako chladnička/mraznička/°C) – doplňte \"food\": true")
+    if not p.get("food"):
+        return errors
+    durations = len(re.findall(r"\d+\s*(?:[–-]|až)?\s*\d*\s*(?:dní|dni|dňa|dňoch|týžd\w*|mesiac\w*|hodín|hodiny|hodinu)\b", text(blob)))
+    strict = "°C" in blob or durations >= 3  # článok uvádza teploty alebo lehoty skladovania
+    for l in LANGS:
+        Lx = p["langs"].get(l, {})
+        links = re.findall(r'href="(https?://[^"]+)"', Lx.get("body", "") + " ".join(q.get("a", "") for q in Lx.get("faq", [])))
+        hosts = [_host(u) for u in links]
+        eu = {h for h in hosts if any(h == d or h.endswith("." + d) for d in EU_SOURCES)}
+        bad = sorted({h for h in hosts if any(h == d or h.endswith("." + d) for d in NON_EU_FOOD)})
+        if strict and len(eu) < 2:
+            errors.append(f"[{l}] článok o potravinách potrebuje aspoň 2 odkazy na rôzne zdroje EÚ (EFSA, EUR-Lex, ŠVPS SR, ÚVZ SR, SZPI, SZÚ, BfR, AGES, FSAI…), má {len(eu)}")
+        if bad:
+            errors.append(f"[{l}] zdroj mimo EÚ pri článku o potravinách: {', '.join(bad)} – nahraďte zdrojom EÚ")
+    return errors
+
+
 def text(html):
     return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html)).strip()
 
@@ -119,6 +163,7 @@ def check(path):
                 errors.append(f"[{l}] neplatný odkaz: {href}")
     errors += check_duplicates(p, others)
     errors += check_social(p)
+    errors += check_food(p)
     return errors
 
 

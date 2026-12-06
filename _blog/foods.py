@@ -4,12 +4,13 @@ Volá ho _blog/build.py. Každá stránka patrí k nástroju „Ako dlho vydrž�
 Formát:
 {
   "id": "vajcia", "order": 1, "updated": "RRRR-MM-DD",
-  "sources": [{"name": "USDA FSIS FoodKeeper", "url": "https://catalog.data.gov/dataset/fsis-foodkeeper-data"}],
+  "sources": [{"name": "EFSA: Food date labelling (Safe2Eat)", "url": "https://www.efsa.europa.eu/en/safe2eat/food-date-labelling"}, ...],
   "langs": { "sk": { "slug", "name" (krátky názov do zoznamov), "title" (max. 65 znakov), "description" (110–160),
                      "summary" (priama odpoveď, max. 60 slov), "body" (HTML, aspoň 3× h2, tabuľka časov), "faq": [{"q","a"}] },
              "cs": {...}, "en": {...} }
 }
-Pravidlá: vykanie, žiadne vymyslené čísla (len overené zdroje), každá stránka musí mať vlastný užitočný obsah
+Pravidlá: vykanie, žiadne vymyslené čísla – lehoty a teploty len zo zdrojov EÚ (EFSA, Ruokavirasto, BfR, FSAI, AGES, EUR-Lex,
+bezpecnostpotravin.cz…), nikdy USDA/FDA/UK; kde EÚ číslo nedáva, „podľa dátumu na obale“. Každá stránka musí mať vlastný užitočný obsah
 (ako skladovať, ako spoznať pokazené, mrazenie) – žiadne šablónové vety bez obsahu.
 """
 import json
@@ -25,13 +26,13 @@ TOOL = {"sk": "trvanlivost-potravin.html", "cs": "trvanlivost-potravin.html", "e
 S = {
     "sk": dict(tools="Nástroje", tool="Ako dlho vydrží potravina", summary="Stručne", faq="Časté otázky",
                sources="Zdroje", updated="Aktualizované", more="Ďalšie potraviny", all="Všetky potraviny v tabuľke",
-               note="Časy platia pre chladničku do 4 °C a mrazničku pri −18 °C. Dátum „spotrebujte do“ na obale má vždy prednosť."),
+               note="Časy platia pre chladničku do 5 °C (ideálne okolo 4 °C) a mrazničku pri −18 °C. Dátum „spotrebujte do“ na obale má vždy prednosť."),
     "cs": dict(tools="Nástroje", tool="Jak dlouho vydrží potravina", summary="Stručně", faq="Časté otázky",
                sources="Zdroje", updated="Aktualizováno", more="Další potraviny", all="Všechny potraviny v tabulce",
-               note="Časy platí pro lednici do 4 °C a mrazák při −18 °C. Datum „spotřebujte do“ na obalu má vždy přednost."),
+               note="Časy platí pro lednici do 5 °C (ideálně kolem 4 °C) a mrazák při −18 °C. Datum „spotřebujte do“ na obalu má vždy přednost."),
     "en": dict(tools="Tools", tool="How long does food last", summary="In short", faq="Frequently asked questions",
                sources="Sources", updated="Updated", more="More foods", all="All foods in the table",
-               note="Times assume a fridge at 4 °C or below and a freezer at −18 °C. A “use by” date on the pack always comes first."),
+               note="Times assume a fridge at 5 °C or below (ideally around 4 °C) and a freezer at −18 °C. A “use by” date on the pack always comes first."),
 }
 
 
@@ -123,7 +124,7 @@ def build_page(p, lang, items):
         <div class="card faq">{faq}
         </div>
       </section>
-      <section class="post-body"><h2>{t['sources']}</h2><ul>{src}</ul></section>
+      <section class="post-body"><h2>{t['sources']}</h2><ul>{src}</ul></section>{b.food_note(lang, "../", upd)}
       <aside class="post-cta">
         <img src="../../assets/logo.svg" data-xmas="../../assets/img/xmas/icon-christmas.png" alt="{b.T[lang]['logo_alt']}" width="64" height="64">
         <div><h2>{b.T[lang]['cta_h']}</h2><p>{b.T[lang]['cta_p']}</p></div>

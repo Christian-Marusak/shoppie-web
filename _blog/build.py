@@ -43,6 +43,8 @@ MONTHS = {
 }
 T = {
     "sk": dict(
+        legal="Právne upozornenie", food_h="Dôležité upozornenie", checked="Obsah sme naposledy skontrolovali", food_more="Viac v časti",
+        food_p="Informácie na tejto stránke sú všeobecné a orientačné. Vychádzajú z odporúčaní európskych a národných úradov pre bezpečnosť potravín, ktoré uvádzame v texte. Nenahrádzajú pokyny výrobcu na obale ani radu lekára či iného odborníka. Ak potravina vyzerá, vonia alebo chutí inak ako zvyčajne, nejedzte ju. Tehotné ženy, malé deti, starší ľudia a ľudia s oslabenou imunitou by mali byť pri surových a nedostatočne tepelne upravených potravinách (mäso, ryby, vajcia, nepasterizované mlieko) obzvlášť opatrní.",
         locale="sk_SK", skip="Preskočiť na obsah", menu="Hlavné menu", lang_label="Jazyk",
         home="Úvod", features="Funkcie", roadmap="Čo chystáme", guides="Návody", blog="Blog", support="Podpora", privacy="Súkromie", logo_alt="Logo aplikácie Shoppie", a11y="Prístupnosť", about="O Shoppie", tools="Nástroje", follow="Sledujte nás",
         blog_title="Blog – Shoppie",
@@ -59,6 +61,8 @@ T = {
         names={"sk": "Slovenčina", "cs": "Čeština", "en": "English"},
     ),
     "cs": dict(
+        legal="Právní upozornění", food_h="Důležité upozornění", checked="Obsah jsme naposledy zkontrolovali", food_more="Více v části",
+        food_p="Informace na této stránce jsou obecné a orientační. Vycházejí z doporučení evropských a národních úřadů pro bezpečnost potravin, které uvádíme v textu. Nenahrazují pokyny výrobce na obalu ani radu lékaře či jiného odborníka. Pokud potravina vypadá, voní nebo chutná jinak než obvykle, nejezte ji. Těhotné ženy, malé děti, starší lidé a lidé s oslabenou imunitou by měli být u syrových a nedostatečně tepelně upravených potravin (maso, ryby, vejce, nepasterované mléko) obzvlášť opatrní.",
         locale="cs_CZ", skip="Přeskočit na obsah", menu="Hlavní menu", lang_label="Jazyk",
         home="Úvod", features="Funkce", roadmap="Co chystáme", guides="Návody", blog="Blog", support="Podpora", privacy="Soukromí", logo_alt="Logo aplikace Shoppie", a11y="Přístupnost", about="O Shoppie", tools="Nástroje", follow="Sledujte nás",
         blog_title="Blog – Shoppie",
@@ -75,6 +79,8 @@ T = {
         names={"sk": "Slovenčina", "cs": "Čeština", "en": "English"},
     ),
     "en": dict(
+        legal="Legal notice", food_h="Important notice", checked="Content last checked on", food_more="More in our",
+        food_p="The information on this page is general guidance only. It is based on recommendations from European and national food safety authorities, which we cite in the text. It does not replace the manufacturer’s instructions on the pack or advice from a doctor or other professional. If food looks, smells or tastes different from usual, do not eat it. Pregnant women, young children, older people and people with weakened immunity should take extra care with raw or undercooked food (meat, fish, eggs, unpasteurised milk).",
         locale="en_GB", skip="Skip to content", menu="Main menu", lang_label="Language",
         home="Home", features="Features", roadmap="What’s coming", guides="Guides", blog="Blog", support="Support", privacy="Privacy", logo_alt="Shoppie app logo", a11y="Accessibility", about="About", tools="Tools", follow="Follow us",
         blog_title="Blog – Shoppie",
@@ -244,12 +250,80 @@ def footer(lang, up):
       <a href="{up}privacy.html">{t['privacy']}</a> ·
       <a href="{up}accessibility.html">{t['a11y']}</a> ·
       <a href="{up}about.html">{t['about']}</a> ·
+      <a href="{up}legal.html">{t['legal']}</a> ·
       <a href="mailto:{EMAIL}">{EMAIL}</a>
     </nav>
     <p class="footer-social">{t['follow']}: <a href="https://www.facebook.com/profile.php?id=61597168731425" rel="me noopener">Facebook</a> · <a href="https://www.instagram.com/theshoppieapp/" rel="me noopener">Instagram</a> · <a href="https://www.pinterest.com/shoppieapp/" rel="me noopener">Pinterest</a></p>
     <p>© {date.today().year} {AUTHOR}</p>
   </div>
 </footer>"""
+
+
+def food_note(lang, up, checked=None):
+    """Upozornenie pod obsahom o potravinách (články s "food": true, stránky trvanlivosti, nástroj)."""
+    t = T[lang]
+    when = (f'<p class="meta">{t["checked"]} <time datetime="{checked}">{fmt_date(checked, lang)}</time>.</p>'
+            if checked else "")
+    return (f'\n      <aside class="food-note" aria-labelledby="food-note-h"><h2 id="food-note-h">{t["food_h"]}</h2>'
+            f'<p>{t["food_p"]} {t["food_more"]} <a href="{up}legal.html">{t["legal"]}</a>.</p>{when}</aside>')
+
+
+LEGAL_UPDATED = "2026-12-06"
+LEGAL = {
+    "sk": dict(desc="Právne upozornenie webu Shoppie: informatívny charakter obsahu, bezpečnosť potravín, obmedzenie zodpovednosti a nahlásenie chyby.",
+               lead="Stručne: obsah webu je informatívny. Pri potravinách majú vždy prednosť pokyny výrobcu na obale a ak si nie ste istí, potravinu nejedzte.",
+               upd="Aktualizované", sections=[
+        ("Informatívny charakter obsahu", "Články, návody, nástroje a tabuľky na shoppieapp.eu (napríklad trvanlivosť potravín, kalkulačky a Index košíka) majú len informatívny a vzdelávací charakter. Nie sú odbornou, lekárskou, výživovou ani právnou radou."),
+        ("Bezpečnosť potravín", "Údaje o skladovaní, trvanlivosti, mrazení, rozmrazovaní a príprave potravín sú orientačné. Vychádzajú z verejných odporúčaní európskych a národných úradov pre bezpečnosť potravín (napríklad EFSA, ŠVPS SR, ÚVZ SR, SZPI), ktoré pri obsahu uvádzame. Skutočná trvanlivosť závisí od konkrétneho výrobku, balenia, teploty a zaobchádzania. Vždy má prednosť dátum a pokyny výrobcu na obale. Ak potravina vyzerá, vonia alebo chutí inak ako zvyčajne, nejedzte ju. Tehotné ženy, malé deti, starší ľudia a ľudia s oslabenou imunitou by mali byť pri surových a nedostatočne tepelne upravených potravinách obzvlášť opatrní a v prípade pochybností sa poradiť s lekárom."),
+        ("Ceny a čísla", "Index košíka a ďalšie prepočty sú naše vlastné výpočty z oficiálnych údajov (Štatistický úrad SR, Český statistický úřad, Európska centrálna banka). Nie sú oficiálnou štatistikou a ceny v konkrétnych obchodoch sa môžu líšiť."),
+        ("Obmedzenie zodpovednosti", "Obsah pripravujeme starostlivo a pravidelne ho kontrolujeme, nevieme však zaručiť, že je vždy úplný, presný a aktuálny. V rozsahu, ktorý dovoľujú právne predpisy, nezodpovedáme za škodu, ktorá by vznikla použitím informácií z tohto webu. O tom, ako informácie použijete, rozhodujete vy."),
+        ("Odkazy na iné weby", "Na zdroje a iné weby odkazujeme pre vaše pohodlie. Za ich obsah a dostupnosť nezodpovedáme."),
+        ("Našli ste chybu?", "Napíšte nám na <a href=\"mailto:{email}\">{email}</a>. Chybu preveríme a opravíme čo najskôr."),
+        ("Prevádzkovateľ", "Web shoppieapp.eu prevádzkuje {author}. Ako narábame s údajmi, nájdete v časti <a href=\"privacy.html\">Súkromie</a>."),
+    ]),
+    "cs": dict(desc="Právní upozornění webu Shoppie: informativní povaha obsahu, bezpečnost potravin, omezení odpovědnosti a nahlášení chyby.",
+               lead="Stručně: obsah webu je informativní. U potravin mají vždy přednost pokyny výrobce na obalu, a pokud si nejste jisti, potravinu nejezte.",
+               upd="Aktualizováno", sections=[
+        ("Informativní povaha obsahu", "Články, návody, nástroje a tabulky na shoppieapp.eu (například trvanlivost potravin, kalkulačky a Index košíku) mají pouze informativní a vzdělávací povahu. Nejsou odbornou, lékařskou, výživovou ani právní radou."),
+        ("Bezpečnost potravin", "Údaje o skladování, trvanlivosti, mrazení, rozmrazování a přípravě potravin jsou orientační. Vycházejí z veřejných doporučení evropských a národních úřadů pro bezpečnost potravin (například EFSA, SZPI, SZÚ, ŠVPS SR), které u obsahu uvádíme. Skutečná trvanlivost závisí na konkrétním výrobku, balení, teplotě a zacházení. Vždy má přednost datum a pokyny výrobce na obalu. Pokud potravina vypadá, voní nebo chutná jinak než obvykle, nejezte ji. Těhotné ženy, malé děti, starší lidé a lidé s oslabenou imunitou by měli být u syrových a nedostatečně tepelně upravených potravin obzvlášť opatrní a v případě pochybností se poradit s lékařem."),
+        ("Ceny a čísla", "Index košíku a další přepočty jsou naše vlastní výpočty z oficiálních údajů (Štatistický úrad SR, Český statistický úřad, Evropská centrální banka). Nejsou oficiální statistikou a ceny v konkrétních obchodech se mohou lišit."),
+        ("Omezení odpovědnosti", "Obsah připravujeme pečlivě a pravidelně jej kontrolujeme, nemůžeme však zaručit, že je vždy úplný, přesný a aktuální. V rozsahu, který dovolují právní předpisy, neodpovídáme za škodu, která by vznikla použitím informací z tohoto webu. O tom, jak informace použijete, rozhodujete vy."),
+        ("Odkazy na jiné weby", "Na zdroje a jiné weby odkazujeme pro vaše pohodlí. Za jejich obsah a dostupnost neodpovídáme."),
+        ("Našli jste chybu?", "Napište nám na <a href=\"mailto:{email}\">{email}</a>. Chybu prověříme a opravíme co nejdříve."),
+        ("Provozovatel", "Web shoppieapp.eu provozuje {author}. Jak nakládáme s údaji, najdete v části <a href=\"privacy.html\">Soukromí</a>."),
+    ]),
+    "en": dict(desc="Shoppie legal notice: informational nature of the content, food safety, limitation of liability and how to report a mistake.",
+               lead="In short: the content of this website is for information only. For food, the manufacturer’s instructions on the pack always come first, and if in doubt, do not eat it.",
+               upd="Updated", sections=[
+        ("Information only", "Articles, guides, tools and tables on shoppieapp.eu (for example food shelf life, calculators and the Basket Index) are for information and education only. They are not professional, medical, nutritional or legal advice."),
+        ("Food safety", "Information on storing, shelf life, freezing, thawing and preparing food is guidance only. It is based on public recommendations from European and national food safety authorities (for example EFSA and the Slovak and Czech food authorities), which we cite alongside the content. Actual shelf life depends on the specific product, packaging, temperature and handling. The date and instructions on the pack always come first. If food looks, smells or tastes different from usual, do not eat it. Pregnant women, young children, older people and people with weakened immunity should take extra care with raw or undercooked food and ask a doctor if in doubt."),
+        ("Prices and figures", "The Basket Index and other figures are our own calculations from official data (Statistical Office of the Slovak Republic, Czech Statistical Office, European Central Bank). They are not official statistics, and prices in individual shops may differ."),
+        ("Limitation of liability", "We prepare the content carefully and review it regularly, but we cannot guarantee that it is always complete, accurate and up to date. To the extent permitted by law, we are not liable for any loss arising from the use of information on this website. How you use the information is your decision."),
+        ("Links to other websites", "We link to sources and other websites for your convenience. We are not responsible for their content or availability."),
+        ("Found a mistake?", "Email us at <a href=\"mailto:{email}\">{email}</a>. We will check it and fix it as soon as possible."),
+        ("Operator", "shoppieapp.eu is run by {author}. How we handle data is described in <a href=\"privacy.html\">Privacy</a>."),
+    ]),
+}
+
+
+def build_legal(lang):
+    t, L = T[lang], LEGAL[lang]
+    canonical = f"{SITE}/{lang}/legal.html"
+    alternates = {l: f"{SITE}/{l}/legal.html" for l in LANGS}
+    secs = "".join(f"\n      <section>\n        <h2>{e(h)}</h2>\n      <p>{txt.format(email=EMAIL, author=AUTHOR)}</p>\n      </section>"
+                   for h, txt in L["sections"])
+    return head(lang, f'{t["legal"]} – Shoppie', L["desc"], canonical, alternates, "website", up="") + \
+        header(lang, "", {l: f"../{l}/legal.html" for l in LANGS}, "") + f"""
+<main id="main" class="page">
+  <div class="wrap">
+    <h1>{t['legal']}</h1>
+    <p class="meta">{L['upd']} <time datetime="{LEGAL_UPDATED}">{fmt_date(LEGAL_UPDATED, lang)}</time></p>
+    <p class="lead">{L['lead']}</p>
+    <article class="card policy">{secs}
+    </article>
+  </div>
+</main>
+""" + footer(lang, "") + "\n</body>\n</html>\n"
 
 
 def head(lang, title, desc, canonical, alternates, og_type, extra="", up="../", og=None):
@@ -398,7 +472,7 @@ def build_article(p, lang):
       <aside class="post-summary" aria-label="{t['summary']}"><h2>{t['summary']}</h2><p>{L['summary']}</p></aside>{toc_html}
       <div class="post-body">
 {body}
-      </div>{faq_html}
+      </div>{faq_html}{food_note(lang, "../", updated or p["date"]) if p.get("food") else ""}
       <aside class="post-cta">
         <img src="../../assets/logo.svg" data-xmas="../../assets/img/xmas/icon-christmas.png" alt="{T[lang]['logo_alt']}" width="64" height="64">
         <div><h2>{t['cta_h']}</h2><p>{t['cta_p']}</p></div>
@@ -485,7 +559,7 @@ def build_feed(posts, lang):
 
 def build_sitemap(posts, extra_groups=(), extra_lastmod=None):
     groups = [{l: f"{SITE}/{l}/" for l in LANGS}]
-    for page in ("support", "privacy", "accessibility", "about", "shoppie-1-2"):
+    for page in ("support", "privacy", "accessibility", "about", "legal", "shoppie-1-2"):
         groups.append({l: f"{SITE}/{l}/{page}.html" for l in LANGS})
     groups.append({l: f"{SITE}/{l}/blog/" for l in LANGS})
     groups += list(extra_groups)
@@ -527,6 +601,8 @@ def main():
                 f.unlink()
         (d / "index.html").write_text(build_index(pub, lang), encoding="utf-8")
         (d / "feed.xml").write_text(build_feed(pub, lang), encoding="utf-8")
+    for lang in LANGS:
+        (ROOT / lang / "legal.html").write_text(build_legal(lang), encoding="utf-8")
     import guides
     g_groups, g_lastmod = guides.build_all()
     import features

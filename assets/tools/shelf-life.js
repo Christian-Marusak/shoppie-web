@@ -1,4 +1,4 @@
-/* Ako dlho vydrží potravina – vyhľadávanie v tabuľke (údaje: USDA FSIS FoodKeeper, CC0). Beží v prehliadači. */
+/* Ako dlho vydrží potravina – vyhľadávanie v tabuľke. Údaje: odporúčania úradov EÚ (EFSA, Ruokavirasto, BfR, FSAI, AGES), kde číslo z EÚ nie je, „podľa údajov na obale“ (kód label: neotvorené balenie podľa dátumu, otvorené podľa údaja „po otvorení spotrebujte do…“). Hodnoty pri ovocí, zelenine a v mrazničke sú odporúčania pre kvalitu. Beží v prehliadači. */
 (function () {
   var root = document.getElementById('tool');
   if (!root) return;
@@ -11,7 +11,7 @@
       label: 'Hľadať potravinu', ph: 'napr. šunka, ryža, jogurt…', all: 'Všetko',
       cats: { dairy: 'Mliečne a vajcia', meat: 'Mäso a ryby', cooked: 'Uvarené jedlo', bakery: 'Pečivo', produce: 'Ovocie a zelenina', pantry: 'Otvorené balenia' },
       fridge: 'Chladnička', freezer: 'Mraznička', pantry: 'Pri izbovej teplote', food: 'Potravina',
-      label_txt: 'podľa dátumu na obale', no: 'neodporúča sa', ripe: 'kým nedozrejú', ripe7: 'po dozretí asi 7 dní', none: '—',
+      label_txt: 'podľa údajov na obale', months: 'niekoľko mesiacov', no: 'neodporúča sa', ripe: 'kým nedozrejú', ripe7: 'po dozretí asi 7 dní', none: '—',
       none_found: 'Takú potravinu v tabuľke zatiaľ nemáme.', count: 'Počet potravín:',
       u: { d: ['deň', 'dni', 'dní'], w: ['týždeň', 'týždne', 'týždňov'], m: ['mesiac', 'mesiace', 'mesiacov'], y: ['rok', 'roky', 'rokov'] }
     },
@@ -19,7 +19,7 @@
       label: 'Hledat potravinu', ph: 'např. šunka, rýže, jogurt…', all: 'Vše',
       cats: { dairy: 'Mléčné a vejce', meat: 'Maso a ryby', cooked: 'Uvařené jídlo', bakery: 'Pečivo', produce: 'Ovoce a zelenina', pantry: 'Otevřená balení' },
       fridge: 'Lednice', freezer: 'Mrazák', pantry: 'Při pokojové teplotě', food: 'Potravina',
-      label_txt: 'podle data na obalu', no: 'nedoporučuje se', ripe: 'dokud nedozrají', ripe7: 'po dozrání asi 7 dní', none: '—',
+      label_txt: 'podle údajů na obalu', months: 'několik měsíců', no: 'nedoporučuje se', ripe: 'dokud nedozrají', ripe7: 'po dozrání asi 7 dní', none: '—',
       none_found: 'Takovou potravinu v tabulce zatím nemáme.', count: 'Počet potravin:',
       u: { d: ['den', 'dny', 'dní'], w: ['týden', 'týdny', 'týdnů'], m: ['měsíc', 'měsíce', 'měsíců'], y: ['rok', 'roky', 'let'] }
     },
@@ -27,7 +27,7 @@
       label: 'Search for a food', ph: 'e.g. ham, rice, yogurt…', all: 'All',
       cats: { dairy: 'Dairy & eggs', meat: 'Meat & fish', cooked: 'Cooked food', bakery: 'Bakery', produce: 'Fruit & veg', pantry: 'Opened packs' },
       fridge: 'Fridge', freezer: 'Freezer', pantry: 'Room temperature', food: 'Food',
-      label_txt: 'follow the date on the pack', no: 'not recommended', ripe: 'until ripe', ripe7: 'about 7 days once ripe', none: '—',
+      label_txt: 'as stated on the pack', months: 'several months', no: 'not recommended', ripe: 'until ripe', ripe7: 'about 7 days once ripe', none: '—',
       none_found: 'We don’t have that food in the table yet.', count: 'Foods:',
       u: { d: ['day', 'days', 'days'], w: ['week', 'weeks', 'weeks'], m: ['month', 'months', 'months'], y: ['year', 'years', 'years'] }
     }
@@ -38,6 +38,7 @@
   function dur(code) {
     if (!code) return T.none;
     if (code === 'label') return T.label_txt;
+    if (code === 'months') return T.months;
     if (code === 'no') return T.no;
     if (code === 'ripe') return T.ripe;
     if (code === 'ripe7') return T.ripe7;
