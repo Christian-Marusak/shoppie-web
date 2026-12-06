@@ -19,7 +19,7 @@ cookie lištu, pätu „Folgen Sie uns“ a blog DE.
 - `_blog/build.py`: `main` má `LANGS` so `"de"`, `BLOG_LANGS` = jazyky povinné pre každý článok, `BLOG_EMPTY`
   (skrytie odkazu Blog bez nemeckých článkov), `OG_LANG`, `BADGE_LANG`, `SHOT_LANG`. Verzia z `release-1.2`
   (nemecký web bez blogu) sa NEMÁ použiť – blog DE na `main` existuje. Z `release-1.2` prevziať len `write_redirects()`/`old_slugs`.
-- `_blog/check.py`: ponechať `main` (DE povinná od 7. 12. 2026, nemecké tvary tykania, BfR/BZfE/AGES).
+- `_blog/check.py`: ponechať `main` (DE voliteľná – len témy vhodné pre DE/AT, nemecké tvary tykania, BfR/BZfE/AGES).
   `NOT_FEATURES` upraviť podľa 1.2 (widget, poznámky, zamknutá obrazovka sú v 1.2 hotové – rovnako pre SK/CS/EN).
 
 ## Texty, ktoré pri vydaní 1.2 treba zmeniť (hľadať „Januar 2027“, „1.2“, „auf Englisch“)
