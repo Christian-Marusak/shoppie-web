@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generátor blogu Shoppie.
 
-Každý článok je jeden súbor _blog/posts/<id>.json so všetkými jazykmi (sk, cs, en povinne; de pri nových článkoch).
+Každý článok je jeden súbor _blog/posts/<id>.json so všetkými jazykmi (sk, cs, en povinne; de voliteľne).
 Spustenie (z koreňa repozitára):  python3 _blog/build.py
 
 Skript vytvorí/prepíše:
@@ -24,7 +24,7 @@ ROOT = Path(__file__).resolve().parent.parent
 POSTS = ROOT / "_blog" / "posts"
 SITE = "https://shoppieapp.eu"
 LANGS = ("sk", "cs", "en", "de")  # jazyky webu
-BLOG_LANGS = ("sk", "cs", "en")  # jazyky, ktoré musí mať každý článok blogu; "de" je voliteľná (povinná pre nové – check.py)
+BLOG_LANGS = ("sk", "cs", "en")  # jazyky, ktoré musí mať každý článok blogu; "de" je voliteľná (len témy vhodné pre DE/AT)
 OG_LANG = {"de": "en"}  # jazyky bez vlastného assets/og-<jazyk>.png
 BADGE_LANG = {"de": "en"}  # jazyky bez vlastného odznaku assets/badges/app-store-<jazyk>.svg (oficiálny nemecký zatiaľ nemáme)
 SHOT_LANG = {"de": "en"}  # snímky aplikácie: aplikácia 1.1 nie je po nemecky, DE stránky ukazujú anglické snímky

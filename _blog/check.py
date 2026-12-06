@@ -13,8 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 POSTS = ROOT / "_blog" / "posts"
 LANGS = ("sk", "cs", "en", "de")
-REQUIRED = ("sk", "cs", "en")  # každý článok
-DE_REQUIRED_FROM = "2026-12-07"  # články s týmto alebo neskorším dátumom musia mať aj nemčinu (pokyn používateľa 6. 12. 2026)
+REQUIRED = ("sk", "cs", "en")  # každý článok; "de" je voliteľná – len pri témach vhodných pre DE/AT (pokyn používateľa 6. 12. 2026)
 ALLOWED_TAGS = {"p", "h2", "h3", "ul", "ol", "li", "strong", "em", "a", "table", "tr", "th", "td", "blockquote", "br"}
 
 # Tykanie (2. osoba jednotného čísla) – časté tvary
@@ -79,9 +78,8 @@ def check_food(p):
 
 
 def langs_of(p):
-    """Jazyky, ktoré článok musí mať / má: sk, cs, en vždy; de pri nových článkoch povinne, pri starších ak ju majú."""
-    need_de = str(p.get("date", "")) >= DE_REQUIRED_FROM
-    return [l for l in LANGS if l in REQUIRED or need_de or l in p.get("langs", {})]
+    """Jazyky, ktoré sa kontrolujú: sk, cs, en vždy; de len ak ju článok má (potom pre ňu platia všetky kontroly)."""
+    return [l for l in LANGS if l in REQUIRED or l in p.get("langs", {})]
 
 
 def text(html):
@@ -121,7 +119,7 @@ def check(path):
     for l in langs_of(p):
         L = p["langs"].get(l)
         if not L:
-            errors.append(f"[{l}] chýba jazyk" + (" (nemčina je povinná pre články od " + DE_REQUIRED_FROM + ", pozri _blog/README.md)" if l == "de" else ""))
+            errors.append(f"[{l}] chýba jazyk")
             continue
         missing = [k for k in ("slug", "title", "description", "keywords", "summary", "body", "faq") if not L.get(k)]
         if missing:

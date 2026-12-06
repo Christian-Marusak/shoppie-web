@@ -5,9 +5,9 @@ https://shoppieapp.eu/sk/blog/. Pravidlá tu sú záväzné.
 
 ## Ako blog funguje
 
-- Každý článok je **jeden súbor** `_blog/posts/RRRR-MM-DD-<id>.json` so všetkými jazykmi: sk, cs, en a **de**.
-  Nemčina je **povinná pre každý článok s dátumom od 7. 12. 2026** (`check.py` ju vyžaduje); staršie články ju nemajú
-  a neprekladajú sa. Nemecká verzia je na `/de/blog/` (pozri sekciu „Nemecká verzia (DE)“ nižšie).
+- Každý článok je **jeden súbor** `_blog/posts/RRRR-MM-DD-<id>.json` so slovenčinou, češtinou a angličtinou (povinné)
+  a **voliteľne nemčinou** (`de`) – len ak téma naozaj platí aj pre čitateľov v Nemecku a Rakúsku
+  (pozri sekciu „Nemecká verzia (DE)“ nižšie). Staršie články sa do nemčiny neprekladajú. Nemecké články sú na `/de/blog/`.
 - Stránky, zoznam článkov, RSS a `sitemap.xml` vytvára skript: `python3 _blog/build.py`.
   HTML v `sk/blog/`, `cs/blog/`, `en/blog/`, `de/blog/` a `sitemap.xml` **nikdy neupravuj ručne**.
   Kým nie je žiadny nemecký článok, odkaz Blog sa na nemeckom webe nezobrazuje a `/de/blog/` má `noindex`;
@@ -34,7 +34,7 @@ https://shoppieapp.eu/sk/blog/. Pravidlá tu sú záväzné.
     },
     "cs": { … },
     "en": { … },
-    "de": { … }
+    "de": { … }   ← len pri téme vhodnej pre DE/AT
   }
 }
 ```
@@ -58,7 +58,8 @@ https://shoppieapp.eu/sk/blog/. Pravidlá tu sú záväzné.
      pre každý jazyk zvlášť (SK, CS, EN, DE – nemecké hľadania v Nemecku a Rakúsku),
    - **AIO kľúčové slová**: otázky, na ktoré odpovedajú AI prehľady v Google, ChatGPT a Perplexity.
    Vyber **jedno hlavné kľúčové slovo** na jazyk a 3–5 vedľajších.
-3. **Napíš článok** v slovenčine, potom v češtine, angličtine a nemčine. Nie doslovný preklad:
+3. **Rozhodni, či bude aj nemecká verzia** (sekcia „Nemecká verzia (DE)“). **Napíš článok** v slovenčine, potom v češtine,
+   angličtine a prípadne v nemčine. Nie doslovný preklad:
    každý jazyk má vlastné kľúčové slová a miestne reálie (SK: kapustnica, CS: rybí polévka, cukroví; EN: všeobecné;
    DE: Nemecko a Rakúsko – pozri sekciu „Nemecká verzia (DE)“).
 4. **Vytvor súbor** článku.
@@ -91,8 +92,20 @@ https://shoppieapp.eu/sk/blog/. Pravidlá tu sú záväzné.
 
 ## Nemecká verzia (DE) – pokyn používateľa 6. 12. 2026
 
-Nemecký web (`/de/`) oslovuje ľudí v **Nemecku a Rakúsku**. Každý nový článok má aj `"de"` s rovnakými poľami
-ako ostatné jazyky (slug bez diakritiky: ä→ae, ö→oe, ü→ue, ß→ss; title max. 65 znakov; popis 110–160; 600–900 slov;
+Nemecký web (`/de/`) oslovuje ľudí v **Nemecku a Rakúsku**. Nemčina **nie je povinná**. Píš ju len vtedy, keď téma
+naozaj platí aj pre čitateľa v DE/AT:
+
+- **DE áno:** trvanlivosť a skladovanie potravín, mrazenie a rozmrazovanie, menej vyhadzovania jedla, šetrenie pri nákupe,
+  plánovanie nákupov a jedálnička, hotové nákupné zoznamy (s nemeckými/rakúskymi jedlami), všeobecné návody
+  (napr. „Mindesthaltbarkeitsdatum vs. Verbrauchsdatum“, „Wie lange hält gekochter Reis“, „Wocheneinkauf planen“),
+  návody na Shoppie.
+- **DE nie:** lokálne slovenské a české témy – ceny a výdavky v SK/CZ (ŠÚ SR, ČSÚ, Index košíka), slovenské/české sviatky,
+  zvyky a jedlá (kapustnica, kapor na Štedrý deň ako hlavná téma), otváracie hodiny a akcie slovenských/českých obchodov,
+  lehoty či pravidlá podľa slovenského alebo českého práva (napr. vrátenie tovaru, reklamácie).
+- Ak je téma len čiastočne vhodná, DE napíš, iba ak z nej vieš urobiť plnohodnotný článok pre DE/AT (vlastné reálie,
+  nemecké/rakúske zdroje). Inak DE vynechaj – radšej žiadna nemčina ako preklad slovenských reálií.
+
+Ak článok `"de"` má, platia preň všetky kontroly `check.py` ako pre ostatné jazyky a rovnaké polia (slug bez diakritiky: ä→ae, ö→oe, ü→ue, ß→ss; title max. 65 znakov; popis 110–160; 600–900 slov;
 3–5 FAQ; vlastné hlavné kľúčové slovo, ako ho ľudia píšu v Google.de / Google.at).
 
 - **Vykanie „Sie/Ihr/Ihnen“**, nikdy du/dich/dein (`check.py` to kontroluje). O nás „wir“. Úvodzovky „…“,
