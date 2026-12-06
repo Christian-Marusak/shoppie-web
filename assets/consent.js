@@ -1,6 +1,27 @@
 /* Cookie lišta a Google Analytics 4.
    GA sa načíta AŽ po kliknutí na „Prijať“. Bez súhlasu sa nič nenačíta a nič sa neukladá okrem voľby
    v localStorage. Voľbu zmeníte odkazom „Cookies“ v pätičke. Meriace ID je nižšie (GA_ID). */
+/* Výber jazyka: z tlačidiel SK/CS/EN/DE urobí rozbaľovacie menu (6. 12. 2026, aby sa hlavička zmestila na mobil). */
+(function langMenu() {
+  if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', langMenu); return; }
+  var ul = document.querySelector('nav ul.lang');
+  if (!ul) return;
+  var cur = ul.querySelector('a[aria-current="true"]');
+  var code = cur ? (cur.querySelector('[aria-hidden="true"]') || cur).textContent.trim() : 'Lang';
+  var nav = ul.parentNode;
+  var btn = document.createElement('button');
+  btn.type = 'button'; btn.className = 'lang-btn';
+  btn.setAttribute('aria-haspopup', 'true'); btn.setAttribute('aria-expanded', 'false');
+  btn.setAttribute('aria-label', (nav.getAttribute('aria-label') || 'Language') + ': ' + (cur ? cur.title : code));
+  btn.textContent = code;
+  nav.classList.add('lang-dd');
+  nav.insertBefore(btn, ul);
+  function set(open) { ul.classList.toggle('open', open); btn.setAttribute('aria-expanded', open ? 'true' : 'false'); }
+  btn.addEventListener('click', function (e) { e.stopPropagation(); set(!ul.classList.contains('open')); });
+  document.addEventListener('click', function (e) { if (!nav.contains(e.target)) set(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { set(false); btn.focus(); } });
+})();
+
 (function () {
   var GA_ID = 'G-L5L1CW94VC';          // napr. 'G-ABC123XYZ' z Google Analytics → Správca → Dátové toky
   var KEY = 'shoppie-consent';

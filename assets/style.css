@@ -813,7 +813,7 @@ section.get-app { padding: 32px 20px 64px; }
 }
 .privacy-note p.eyebrow, .get-app p.eyebrow, .duo-sticky p.eyebrow { color: var(--link); margin: 0 0 12px; }
 .page .post-list, .page .howto-list, .page .feature-list, .page .howto-steps { padding-left: 0; }
-.post-list { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+.post-list { grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); }
 .post-card { display: flex; flex-direction: column; }
 .post-card > p:not(.meta) { flex: 1; }
 
@@ -1088,3 +1088,26 @@ h3, h4 { font-weight: 600; letter-spacing: -0.012em; }
 .app-lang-note strong { color: var(--green-strong); }
 .hero .app-lang-note { margin: 14px 0 0; max-width: 34em; }
 .get-app .app-lang-note { margin: 16px auto; max-width: 34em; }
+
+/* Výber jazyka ako rozbaľovacie menu (assets/consent.js pridá tlačidlo; bez JS ostanú pôvodné tlačidlá) */
+.lang-dd { position: relative; }
+.lang-btn {
+  display: flex; align-items: center; gap: 6px; height: 36px; padding: 0 12px; border-radius: 999px; cursor: pointer;
+  font: inherit; font-size: 14px; font-weight: 600; color: var(--text);
+  background: color-mix(in srgb, var(--card) 80%, transparent); border: 1px solid var(--line);
+}
+.lang-btn:hover { background: var(--card); }
+.lang-btn::after {
+  content: ""; width: 7px; height: 7px; margin-top: -3px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor;
+  transform: rotate(45deg); transition: transform .2s;
+}
+.lang-btn[aria-expanded="true"]::after { transform: rotate(-135deg); margin-top: 3px; }
+.lang-dd .lang { display: none; }
+.lang-dd .lang.open {
+  display: flex; flex-direction: column; gap: 2px; position: absolute; right: 0; top: calc(100% + 8px); z-index: 60;
+  min-width: 150px; padding: 6px; border-radius: 16px; background: var(--card); box-shadow: 0 12px 40px rgba(0,0,0,.25);
+}
+.lang-dd .lang.open a { padding: 9px 12px; border-radius: 10px; font-size: 15px; color: var(--text); }
+.lang-dd .lang.open a:hover { background: color-mix(in srgb, var(--text) 6%, transparent); }
+.lang-dd .lang.open .sr-only { position: static; width: auto; height: auto; margin: 0; clip: auto; overflow: visible; white-space: nowrap; }
+.lang-dd .lang.open [aria-hidden="true"] { display: inline-block; min-width: 28px; opacity: .6; }
