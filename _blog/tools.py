@@ -1,4 +1,4 @@
-"""Bezplatné nástroje – generuje {sk,cs,en}/nastroje/ zo súborov _nastroje/*.json.
+"""Bezplatné nástroje – generuje {sk,cs,en,de}/nastroje/ zo súborov _nastroje/*.json.
 
 Volá ho _blog/build.py. Nástroj beží celý v prehliadači (assets/tools/<script>.js), nič neposiela na server.
 Formát:
@@ -50,6 +50,18 @@ N = {
                private="Everything is calculated in your browser. We never send or store what you enter.",
                cta_h="Keep your shopping in order on iPhone", cta_p="Shoppie is a shopping list that learns from your "
                "shopping and keeps an eye on best-before dates. Free, no ads, no sign-up."),
+    "de": dict(h1="Kostenlose Tools", title="Kostenlose Tools für Einkauf und Lebensmittel – Shoppie",
+               desc="Kostenlose Tools im Browser: wie viel Essen Sie wegwerfen, wie lange Lebensmittel halten "
+                    "und eine Einkaufsliste aus Rezepten. Ohne Anmeldung, wir speichern nichts.",
+               lead="Praktische Helfer für Einkauf und Lebensmittel. Sie laufen direkt im Browser, ohne Anmeldung, "
+                    "und nichts, was Sie eingeben, verlässt Ihr Gerät.",
+               eyebrow="Kostenlos, ohne Anmeldung", open="Tool öffnen", all="Alle Tools",
+               faq="Häufige Fragen", how="So funktioniert es", detail="Mehr zu einzelnen Lebensmitteln", others="Weitere Tools", updated="Aktualisiert am",
+               noscript="Dieses Tool benötigt JavaScript.",
+               private="Alles wird in Ihrem Browser berechnet. Was Sie eingeben, senden und speichern wir nicht.",
+               cta_h="Einkäufe im Griff – auch auf dem iPhone", cta_p="Shoppie ist eine Einkaufsliste, die aus Ihren Einkäufen "
+               "lernt und Haltbarkeitsdaten im Blick behält. Kostenlos, ohne Werbung und ohne Anmeldung. Die App ist derzeit auf Englisch "
+               "verfügbar – die deutsche Version kommt im Januar 2027 mit Version 1.2."),
 }
 
 
@@ -149,7 +161,8 @@ def build_hub(tools, lang):
     if kd.exists():
         kt = {"sk": ("Index košíka Shoppie", "Koľko stojí týždenný nákup 25 základných potravín na Slovensku a v Česku. Mesačne z oficiálnych cien.", "Pozrieť index"),
               "cs": ("Index košíku Shoppie", "Kolik stojí týdenní nákup 25 základních potravin v Česku a na Slovensku. Měsíčně z oficiálních cen.", "Zobrazit index"),
-              "en": ("Shoppie Basket Index", "What a weekly shop of 25 basic foods costs in Slovakia and Czechia. Monthly, from official prices.", "View the index")}[lang]
+              "en": ("Shoppie Basket Index", "What a weekly shop of 25 basic foods costs in Slovakia and Czechia. Monthly, from official prices.", "View the index"),
+              "de": ("Shoppie Warenkorb-Index", "Was ein Wocheneinkauf mit 25 Grundnahrungsmitteln in der Slowakei und in Tschechien kostet. Monatlich aus amtlichen Preisen.", "Index ansehen")}[lang]
         cards += f"""
       <li><a class="card howto-card" href="../index-kosika/"><h2>{kt[0]}</h2><p>{kt[1]}</p><span class="post-more" aria-hidden="true">{kt[2]} →</span></a></li>"""
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": n["title"], "description": n["desc"],

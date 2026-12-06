@@ -13,7 +13,7 @@ Každý článok musí byť pre čitateľa naozaj hodnotný. Radšej žiadny čl
 
 ## Úloha
 
-Napíš a priprav jeden nový článok na blog v slovenčine, češtine a angličtine.
+Napíš a priprav jeden nový článok na blog v slovenčine, češtine, angličtine a nemčine (nemčina je povinná od 7. 12. 2026).
 
 1. Prečítaj si `_blog/README.md` celý a dodržuj ho. Sú tam pravidlá, formát, témy, kvalita, štruktúra pre AI odpovede
    a zoznam toho, čo aplikácia naozaj vie.
@@ -34,6 +34,8 @@ Napíš a priprav jeden nový článok na blog v slovenčine, češtine a angli�
      over dátum zverejnenia. Staršie použi len pri nadčasových faktoch (napr. bezpečnosť potravín), alebo ak novší
      neexistuje. Na každý zdroj daj v článku odkaz.
    - **AIO otázky** (AI prehľady, ChatGPT, Perplexity) pre každý jazyk.
+   - **Nemčina (DE/AT):** kľúčové slová a reálie pre Nemecko a Rakúsko, ceny v €, zdroje pri jedle BfR/BZfE/AGES/EFSA;
+     slovenské a české údaje v nemčine jasne označ alebo vynechaj. Dodrž sekciu „Nemecká verzia (DE)“ v README.
    - **Bezpečnosť potravín (pokyn používateľa 6. 12. 2026):** ak článok hovorí o skladovaní, trvanlivosti, mrazení,
      rozmrazovaní, teplotách alebo surových potravinách, dodrž sekciu „Bezpečnosť potravín“ v README – len zdroje EÚ,
      pole `"food": true`, pri rozdielnych zdrojoch opatrnejšia hodnota.
@@ -60,15 +62,15 @@ Napíš a priprav jeden nový článok na blog v slovenčine, češtine a angli�
 ## Po zverejnení
 
 - Počkaj, kým bude článok naživo (opakuj `curl -s -o /dev/null -w "%{http_code}" <URL>` každých 15 s, najviac 5 minút)
-  a over, že všetky tri jazykové verzie vracajú 200.
-- Potom ohlás nový článok vyhľadávačom: `python3 _blog/indexnow.py <SK URL> <CS URL> <EN URL>` (Bing, Seznam).
+  a over, že všetky jazykové verzie (SK, CS, EN, DE) vracajú 200.
+- Potom ohlás nový článok vyhľadávačom: `python3 _blog/indexnow.py <SK URL> <CS URL> <EN URL> <DE URL>` (Bing, Seznam).
   Ak zlyhá, nevadí, len to spomeň v správe.
-- Ukonči stručnou správou: nadpis a odkazy na SK, CS a EN verziu.
+- Ukonči stručnou správou: nadpis a odkazy na SK, CS, EN a DE verziu.
 
 ## Nikdy
 
-- Neupravuj nič mimo `_blog/posts/`, `assets/blog/`, `sk/blog/`, `cs/blog/`, `en/blog/` a `sitemap.xml`
-  (`assets/blog/` mení len `image.py`, posledné štyri len `build.py`).
+- Neupravuj nič mimo `_blog/posts/`, `assets/blog/`, `sk/blog/`, `cs/blog/`, `en/blog/`, `de/blog/` a `sitemap.xml`
+  (`assets/blog/` mení len `image.py`, ostatné len `build.py`; `build.py` smie zmeniť aj odkaz Blog na stránkach v `de/`).
 - Nemeň `_blog/README.md`, `_blog/build.py`, `_blog/check.py`, `_blog/image.py`, `_blog/social.py`, `_blog/indexnow.py` ani iné stránky webu.
 - Na sociálne siete nič nepriprav, neposielaj ani nezverejňuj.
 - API kľúč nikdy nevypisuj ani neukladaj do repozitára.

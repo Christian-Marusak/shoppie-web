@@ -13,7 +13,9 @@
     cs: { text: 'Cookies nám pomáhají zjistit, které články a návody vás zajímají, abychom mohli web dělat lepším. Používáme k tomu Google Analytics. Volbu můžete kdykoli změnit odkazem „Cookies“ v patičce.',
           yes: 'Přijmout', no: 'Odmítnout', more: 'Více o cookies', link: 'Cookies' },
     en: { text: 'Cookies help us see which articles and guides you find useful, so we can make the website better. We use Google Analytics for this. You can change your choice any time with the “Cookies” link in the footer.',
-          yes: 'Accept', no: 'Reject', more: 'More about cookies', link: 'Cookies' }
+          yes: 'Accept', no: 'Reject', more: 'More about cookies', link: 'Cookies' },
+    de: { text: 'Cookies helfen uns zu erkennen, welche Artikel und Anleitungen Sie nützlich finden, damit wir die Website verbessern können. Dafür nutzen wir Google Analytics. Ihre Wahl können Sie jederzeit über den Link „Cookies“ in der Fußzeile ändern.',
+          yes: 'Akzeptieren', no: 'Ablehnen', more: 'Mehr zu Cookies', link: 'Cookies' }
   }[lang] || null;
   if (!T) return;
 

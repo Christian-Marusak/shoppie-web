@@ -81,6 +81,31 @@
       ],
       app: 'In the Shoppie app, <a href="../funkcie/food-expiry-tracker.html">Pantry</a> shows what to eat first and reminds you in the morning.',
       note: 'This is an estimate, not a measurement. Note down what you throw away for a week for a more accurate figure.'
+    },
+    de: {
+      cur: '€', perKg: 2.5, spend: 167,
+      people: 'Wie viele Personen leben in Ihrem Haushalt', spendL: 'Wie viel gibt eine Person im Monat für Lebensmittel aus (€)',
+      spendHint: 'In Deutschland sind es im Schnitt rund 167 € pro Person: 335 € je Haushalt und Monat für Nahrungsmittel (Destatis, EVS 2023) bei 2,01 Personen je Haushalt (Destatis, Mikrozensus 2025).',
+      q: [
+        ['Wie oft werfen Sie Brot oder Brötchen weg?', ['Fast nie', 'Manchmal', 'Oft']],
+        ['Wie oft verdirbt bei Ihnen Obst oder Gemüse?', ['Fast nie', 'Manchmal', 'Oft']],
+        ['Wie oft werfen Sie gekochte Reste weg?', ['Fast nie', 'Manchmal', 'Oft']],
+        ['Schauen Sie vor dem Einkauf in den Kühlschrank und schreiben eine Liste?', ['Immer', 'Manchmal', 'Fast nie']]
+      ],
+      calc: 'Berechnen',
+      res: 'Ihr Haushalt wirft nach unserer Schätzung Lebensmittel in diesem Wert weg:', year: 'pro Jahr', perPerson: 'pro Person', month: 'pro Monat',
+      kg: 'Das sind etwa {kg} kg Lebensmittel pro Person und Jahr.',
+      cmp: 'Zum Vergleich: Laut Eurostat warfen Haushalte in der EU 2024 im Schnitt 69 kg Lebensmittel pro Person weg, in Österreich ebenfalls 69 kg. Für Deutschland gibt es für 2024 noch keinen Wert, 2023 waren es 76 kg.',
+      share: 'Schätzung: etwa {p} % dessen, was Sie für Lebensmittel ausgeben.',
+      tipsH: 'Wo Sie am meisten sparen',
+      tips: [
+        'Frieren Sie Brot gleich nach dem Kauf ein und tauen Sie es scheibenweise auf. Im Gefrierfach hält Brot etwa 3 Monate.',
+        'Kaufen Sie Obst und Gemüse für 2–3 Tage und legen Sie weiche Früchte nach oben. Sehen Sie nach, <a href="wie-lange-halten-lebensmittel.html">wie lange welches Lebensmittel hält</a>.',
+        'Kochen Sie kleinere Portionen und frieren Sie Reste innerhalb von 2 Tagen ein. Gekochtes hält im Kühlschrank 3–4 Tage.',
+        'Schauen Sie vor dem Einkauf in den Kühlschrank und schreiben Sie eine Liste. Auch eine <a href="einkaufsliste-aus-rezepten.html">Einkaufsliste aus Rezepten</a> für die ganze Woche hilft.'
+      ],
+      app: 'In der Shoppie-App zeigt Ihnen der <a href="../funkcie/vorrat-ablaufdatum.html">Vorrat</a> (<strong>Pantry</strong>), was Sie zuerst essen sollten, und erinnert Sie morgens daran.',
+      note: 'Das ist eine Schätzung, keine Messung. Genauer wird es, wenn Sie eine Woche lang notieren, was Sie wegwerfen.'
     }
   }[lang];
 
@@ -88,7 +113,7 @@
   var ADJ = [[-1, 0, 3], [-2, 0, 4], [-1, 0, 3], [-2, 0, 2]];
   var BASE = 11;
 
-  function fmt(n) { return Math.round(n).toLocaleString(lang === 'en' ? 'en-GB' : lang); }
+  function fmt(n) { return Math.round(n).toLocaleString({ en: 'en-GB', de: 'de-DE' }[lang] || lang); }
   function money(n) { return lang === 'en' ? T.cur + fmt(n) : fmt(n) + ' ' + T.cur; }
 
   root.innerHTML =

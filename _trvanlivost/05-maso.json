@@ -25,7 +25,8 @@
     },
     {
       "name": "bezpecnostpotravin.cz (MZe ČR): Rozmrazování potravin",
-      "url": "https://bezpecnostpotravin.cz/termin/rozmrazovani-potravin/"
+      "url": "https://bezpecnostpotravin.cz/termin/rozmrazovani-potravin/",
+      "name_de": "bezpecnostpotravin.cz (Landwirtschaftsministerium CZ): Auftauen von Lebensmitteln"
     },
     {
       "name": "Livsmedelsverket (SE): Store food correctly",
@@ -96,6 +97,28 @@
         {
           "q": "Is meat still good after a year in the freezer?",
           "a": "At a constant −18 °C bacteria do not multiply in it, but quality drops over time: the meat loses flavour and dries out (freezer burn), and the fat can turn rancid. Stick to the times in the table: 3–4 months for pork, 3–6 months for beef."
+        }
+      ]
+    },
+    "de": {
+      "slug": "wie-lange-haelt-fleisch",
+      "name": "Fleisch (Rind, Schwein, Hackfleisch)",
+      "title": "Wie lange hält Fleisch im Kühlschrank und eingefroren?",
+      "description": "Rind- und Schweinefleisch halten 3–5 Tage im Kühlschrank, Hackfleisch garen Sie am Tag des Einkaufs. Fleisch richtig lagern, einfrieren und sicher auftauen.",
+      "summary": "Rohes Rind- und Schweinefleisch am Stück hält 3–5 Tage im Kühlschrank, aber nie über das Verbrauchsdatum („zu verbrauchen bis“) auf der Packung hinaus. Hackfleisch (in Österreich Faschiertes) garen Sie am Tag des Einkaufs, spätestens innerhalb von 1 Tag. Eingefroren behält Rindfleisch 3–6 Monate seine Qualität, Schweinefleisch und Hackfleisch 3–4 Monate.",
+      "body": "<table><tr><th>Lebensmittel</th><th>Kühlschrank</th><th>Gefrierschrank</th><th>Raumtemperatur</th></tr><tr><td>Rindfleisch am Stück, Steaks</td><td>3–5 Tage</td><td>3–6 Monate</td><td>—</td></tr><tr><td>Schweinefleisch am Stück, Schnitzel, Koteletts</td><td>3–5 Tage</td><td>3–4 Monate</td><td>—</td></tr><tr><td>Hackfleisch</td><td>am Tag des Einkaufs, spätestens innerhalb von 1 Tag</td><td>3–4 Monate</td><td>—</td></tr><tr><td>Rohe Bratwürste und frische Fleischzubereitungen</td><td>innerhalb von 1 Tag</td><td>1–2 Monate</td><td>—</td></tr><tr><td>Speck (Bacon)</td><td>nach dem Datum auf der Packung</td><td>1 Monat</td><td>—</td></tr><tr><td>Gegartes oder gebratenes Fleisch</td><td>innerhalb von 2 Tagen</td><td>2–3 Monate</td><td>höchstens 2 Stunden</td></tr></table><h2>Warum hält Hackfleisch kürzer?</h2><p>Bakterien sitzen vor allem an der Oberfläche von Fleisch. Beim Hacken wird die Oberfläche durch das ganze Fleisch verteilt; deshalb hält Hackfleisch im Kühlschrank höchstens 1 Tag, ein ganzes Stück dagegen 3–5 Tage. Das deutsche Bundesinstitut für Risikobewertung (BfR) rät, Hackfleisch am Tag des Einkaufs zu verbrauchen, wenn Ihr Kühlschrank keine 2 °C halten kann. Kaufen Sie Hackfleisch also am Tag, an dem Sie es zubereiten, oder frieren Sie es sofort ein.</p><h2>Wie friert man Fleisch richtig ein?</h2><p>Frieren Sie Fleisch am Tag des Einkaufs ein, aufgeteilt in Portionen, die Sie jeweils auf einmal verbrauchen. Drücken Sie die Luft aus dem Beutel und streichen Sie Hackfleisch flach, damit es schneller einfriert und auftaut. Beschriften Sie den Beutel mit dem Datum. Bei −18 °C vermehren sich Bakterien nicht, die Qualität des Fleisches lässt aber mit der Zeit nach; verbrauchen Sie es daher innerhalb der Zeiten in der Tabelle. Sie beruhen auf Angaben der finnischen Lebensmittelbehörde (Ruokavirasto) und des deutschen BfR; wo sie sich unterscheiden, nennen wir die kürzere Zeit.</p><h2>Wie taut man Fleisch sicher auf?</h2><p>Tauen Sie Fleisch im Kühlschrank auf einem Teller auf; ein größeres Stück kann 24 Stunden brauchen. Die irische Lebensmittelbehörde (FSAI) rechnet mit 24 Stunden pro 2 kg. Schneller geht es in einem dichten Beutel in kaltem Wasser, das Sie alle 30 Minuten wechseln; danach garen Sie das Fleisch sofort. Tauen Sie Fleisch nicht bei Raumtemperatur auf der Arbeitsfläche auf. Im Kühlschrank aufgetautes Fleisch garen Sie am besten sofort, spätestens am nächsten Tag, Hackfleisch immer sofort. Rohes aufgetautes Fleisch frieren Sie nicht wieder ein; einfrieren können Sie es erst, wenn es gegart ist.</p><h2>Woran erkennt man verdorbenes Fleisch?</h2><p>Verdorbenes Fleisch riecht sauer oder faulig und hat eine klebrige Oberfläche. Wenn Fleisch unangenehm riecht oder sich klebrig anfühlt, werfen Sie es weg, auch wenn das Datum noch nicht abgelaufen ist. Im Zweifel gilt: wegwerfen.</p>",
+      "faq": [
+        {
+          "q": "Wie lange hält Fleisch im Gefrierschrank?",
+          "a": "Rindfleisch am Stück 3–6 Monate, Schweinefleisch 3–4 Monate, Hackfleisch 3–4 Monate, rohe Bratwürste 1–2 Monate und Speck 1 Monat."
+        },
+        {
+          "q": "Wie lange hält Hackfleisch im Kühlschrank?",
+          "a": "Garen Sie es am Tag des Einkaufs, spätestens innerhalb von 1 Tag. Wenn Sie es nicht rechtzeitig zubereiten können, frieren Sie es am Tag des Einkaufs ein."
+        },
+        {
+          "q": "Ist Fleisch nach einem Jahr im Gefrierschrank noch gut?",
+          "a": "Bei konstant −18 °C vermehren sich darin keine Bakterien, die Qualität lässt aber mit der Zeit nach: Das Fleisch verliert Geschmack und trocknet aus (Gefrierbrand), und das Fett kann ranzig werden. Halten Sie sich an die Zeiten in der Tabelle: 3–4 Monate für Schweinefleisch, 3–6 Monate für Rindfleisch."
         }
       ]
     }

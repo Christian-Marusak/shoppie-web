@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Generátor blogu Shoppie.
 
-Každý článok je jeden súbor _blog/posts/<id>.json so všetkými tromi jazykmi.
+Každý článok je jeden súbor _blog/posts/<id>.json so všetkými jazykmi (sk, cs, en povinne; de pri nových článkoch).
 Spustenie (z koreňa repozitára):  python3 _blog/build.py
 
 Skript vytvorí/prepíše:
-  {sk,cs,en}/blog/index.html      – zoznam článkov
+  {sk,cs,en,de}/blog/index.html      – zoznam článkov
   {sk,cs,en}/blog/<slug>.html     – jednotlivé články
   {sk,cs,en}/blog/feed.xml        – RSS
   sitemap.xml                     – mapa celého webu
@@ -23,7 +23,12 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parent.parent
 POSTS = ROOT / "_blog" / "posts"
 SITE = "https://shoppieapp.eu"
-LANGS = ("sk", "cs", "en")
+LANGS = ("sk", "cs", "en", "de")  # jazyky webu
+BLOG_LANGS = ("sk", "cs", "en")  # jazyky, ktoré musí mať každý článok blogu; "de" je voliteľná (povinná pre nové – check.py)
+OG_LANG = {"de": "en"}  # jazyky bez vlastného assets/og-<jazyk>.png
+BADGE_LANG = {"de": "en"}  # jazyky bez vlastného odznaku assets/badges/app-store-<jazyk>.svg (oficiálny nemecký zatiaľ nemáme)
+SHOT_LANG = {"de": "en"}  # snímky aplikácie: aplikácia 1.1 nie je po nemecky, DE stránky ukazujú anglické snímky
+BLOG_EMPTY = set()  # jazyky, v ktorých zatiaľ nie je žiadny zverejnený článok (odkaz Blog sa v nich nezobrazuje); nastaví main()
 TZ = ZoneInfo("Europe/Bratislava")
 AUTHOR = "Christián Marušák"
 EMAIL = "christianm@outlook.sk"
@@ -32,6 +37,7 @@ STORE = {
     "sk": "https://apps.apple.com/sk/app/id6832107172?l=sk",
     "cs": "https://apps.apple.com/cz/app/id6832107172?l=cs",
     "en": "https://apps.apple.com/sk/app/id6832107172",
+    "de": "https://apps.apple.com/de/app/id6832107172?l=de",
 }
 MONTHS = {
     "sk": ["januára", "februára", "marca", "apríla", "mája", "júna", "júla", "augusta",
@@ -40,6 +46,8 @@ MONTHS = {
            "září", "října", "listopadu", "prosince"],
     "en": ["January", "February", "March", "April", "May", "June", "July", "August",
            "September", "October", "November", "December"],
+    "de": ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August",
+           "September", "Oktober", "November", "Dezember"],
 }
 T = {
     "sk": dict(
@@ -58,7 +66,7 @@ T = {
         cta_p="Nákupný zoznam pre iPhone, ktorý sa učí. Zadarmo, bez reklám a bez registrácie.",
         badge_alt="Stiahnuť v App Store", rss="RSS kanál blogu Shoppie",
         og_alt="Shoppie – nákupný zoznam pre iPhone, ukážky aplikácie",
-        names={"sk": "Slovenčina", "cs": "Čeština", "en": "English"},
+        names={"sk": "Slovenčina", "cs": "Čeština", "en": "English", "de": "Deutsch"},
     ),
     "cs": dict(
         legal="Právní upozornění", food_h="Důležité upozornění", checked="Obsah jsme naposledy zkontrolovali", food_more="Více v části",
@@ -76,7 +84,7 @@ T = {
         cta_p="Nákupní seznam pro iPhone, který se učí. Zdarma, bez reklam a bez registrace.",
         badge_alt="Stáhnout v App Store", rss="RSS kanál blogu Shoppie",
         og_alt="Shoppie – nákupní seznam pro iPhone, ukázky aplikace",
-        names={"sk": "Slovenčina", "cs": "Čeština", "en": "English"},
+        names={"sk": "Slovenčina", "cs": "Čeština", "en": "English", "de": "Deutsch"},
     ),
     "en": dict(
         legal="Legal notice", food_h="Important notice", checked="Content last checked on", food_more="More in our",
@@ -94,13 +102,36 @@ T = {
         cta_p="The iPhone shopping list that learns. Free, no ads and no sign-up.",
         badge_alt="Download on the App Store", rss="Shoppie blog RSS feed",
         og_alt="Shoppie – shopping list for iPhone, app screenshots",
-        names={"sk": "Slovenčina", "cs": "Čeština", "en": "English"},
+        names={"sk": "Slovenčina", "cs": "Čeština", "en": "English", "de": "Deutsch"},
+    ),
+    "de": dict(
+        legal="Rechtliche Hinweise", food_h="Wichtiger Hinweis", checked="Inhalt zuletzt geprüft am", food_more="Mehr dazu unter",
+        food_p="Die Informationen auf dieser Seite sind allgemein und dienen nur zur Orientierung. Sie beruhen auf Empfehlungen europäischer und nationaler Behörden für Lebensmittelsicherheit, die wir im Text nennen. Sie ersetzen weder die Hinweise des Herstellers auf der Verpackung noch den Rat einer Ärztin, eines Arztes oder anderer Fachleute. Wenn ein Lebensmittel anders aussieht, riecht oder schmeckt als sonst, essen Sie es nicht. Schwangere, kleine Kinder, ältere Menschen und Menschen mit geschwächtem Immunsystem sollten bei rohen oder nicht ausreichend erhitzten Lebensmitteln (Fleisch, Fisch, Eier, Rohmilch) besonders vorsichtig sein.",
+        locale="de_DE", skip="Zum Inhalt springen", menu="Hauptmenü", lang_label="Sprache",
+        home="Startseite", features="Funktionen", roadmap="Was kommt", guides="Anleitungen", blog="Blog", support="Hilfe", privacy="Datenschutz", logo_alt="Logo der App Shoppie", a11y="Barrierefreiheit", about="Über Shoppie", tools="Tools", follow="Folgen Sie uns",
+        blog_title="Blog – Shoppie",
+        blog_desc="Tipps zum Einkaufen, Sparen und gegen Lebensmittelverschwendung von den Machern der App Shoppie.",
+        blog_lead="Tipps zum Einkaufen, Sparen und gegen Lebensmittelverschwendung. Regelmäßig neue Artikel.",
+        empty="Die ersten Artikel auf Deutsch erscheinen in Kürze.",
+        read="Min. Lesezeit", published="Veröffentlicht am", updated="Aktualisiert am",
+        summary="Kurz gesagt", toc="Inhalt", faq="Häufige Fragen", back="Zurück zum Blog",
+        read_more="Artikel lesen",
+        cta_h="Shoppie ausprobieren", blog_eyebrow="Tipps für Einkauf und Haushalt",
+        cta_p="Die Einkaufsliste fürs iPhone, die dazulernt. Kostenlos, ohne Werbung und ohne Anmeldung. Die App ist derzeit auf Englisch verfügbar – die deutsche Version kommt im Januar 2027 mit Version 1.2.",
+        badge_alt="Laden im App Store", rss="RSS-Feed des Shoppie-Blogs",
+        og_alt="Shoppie – Einkaufsliste fürs iPhone, Bildschirmfotos der App",
+        names={"sk": "Slovenčina", "cs": "Čeština", "en": "English", "de": "Deutsch"},
     ),
 }
 
 e = html.escape
 CUR_PAGE = ' aria-current="page"'
 CUR_TRUE = ' aria-current="true"'
+
+
+def post_langs(p):
+    """Jazyky, v ktorých článok existuje (sk, cs, en vždy; de len ak ho článok má)."""
+    return [l for l in LANGS if l in p["langs"]]
 
 
 def fmt_date(d, lang):
@@ -112,7 +143,8 @@ def fmt_date(d, lang):
 
 def slugify(text):
     s = text.lower()
-    table = str.maketrans("áäčďéěíĺľňóôŕřšťúůýž", "aacdeeillnoorrstuuyz")
+    s = s.replace("ß", "ss")
+    table = str.maketrans("áäčďéěíĺľňóôŕřšťúůýžöü", "aacdeeillnoorrstuuyzou")
     s = s.translate(table)
     s = re.sub(r"[^a-z0-9]+", "-", s).strip("-")
     return s or "sekcia"
@@ -133,7 +165,9 @@ def load_posts():
         for l in LANGS:
             L = p["langs"].get(l)
             if not L:
-                sys.exit(f"{f.name}: chýba jazyk '{l}'")
+                if l in BLOG_LANGS:
+                    sys.exit(f"{f.name}: chýba jazyk '{l}'")
+                continue
             for k in ("slug", "title", "description", "summary", "body"):
                 if not L.get(k):
                     sys.exit(f"{f.name}/{l}: chýba pole '{k}'")
@@ -199,11 +233,11 @@ def add_heading_ids(body):
 def header(lang, current, alt_links, up):
     t = T[lang]
     items = [
-        (f"{up}", t["home"], current == "home"),
+        (f"{up or './'}", t["home"], current == "home"),
         (f"{up}funkcie/", t["features"], current == "features"),
-        (f"{up}#roadmap", t["roadmap"], False),
+        (f"{up or './'}#roadmap", t["roadmap"], False),
         (f"{up}navody/", t["guides"], current == "guides"),
-        (f"{up}blog/", t["blog"], current == "blog"),
+        *([(f"{up}blog/", t["blog"], current == "blog")] if lang not in BLOG_EMPTY else []),
         (f"{up}support.html", t["support"], False),
         (f"{up}privacy.html", t["privacy"], False),
     ]
@@ -211,7 +245,7 @@ def header(lang, current, alt_links, up):
         f'<a href="{h}"{CUR_PAGE if cur else ""}>{e(lbl)}</a>' for h, lbl, cur in items
     )
     langs = "".join(
-        f'<li><a href="{alt_links[l]}" hreflang="{l}" lang="{l}" title="{t["names"][l]}"'
+        f'<li><a href="{alt_links.get(l, f"../{up}{l}/")}" hreflang="{l}" lang="{l}" title="{t["names"][l]}"'
         f'{CUR_TRUE if l == lang else ""}><span aria-hidden="true">{l.upper()}</span>'
         f'<span class="sr-only">{t["names"][l]}</span></a></li>'
         for l in LANGS
@@ -239,13 +273,13 @@ def header(lang, current, alt_links, up):
 
 def footer(lang, up):
     t = T[lang]
+    blog = f'      <a href="{up}blog/">{t["blog"]}</a> ·\n' if lang not in BLOG_EMPTY else ""
     return f"""<footer class="site-footer">
   <div class="wrap">
     <nav aria-label="Shoppie">
       <a href="{up}funkcie/">{t['features']}</a> ·
       <a href="{up}navody/">{t['guides']}</a> ·
-      <a href="{up}blog/">{t['blog']}</a> ·
-      <a href="{up}nastroje/">{t['tools']}</a> ·
+{blog}      <a href="{up}nastroje/">{t['tools']}</a> ·
       <a href="{up}support.html">{t['support']}</a> ·
       <a href="{up}privacy.html">{t['privacy']}</a> ·
       <a href="{up}accessibility.html">{t['a11y']}</a> ·
@@ -303,6 +337,17 @@ LEGAL = {
         ("Found a mistake?", "Email us at <a href=\"mailto:{email}\">{email}</a>. We will check it and fix it as soon as possible."),
         ("Operator", "shoppieapp.eu is run by {author}. How we handle data is described in <a href=\"privacy.html\">Privacy</a>."),
     ]),
+    "de": dict(desc="Rechtliche Hinweise der Website Shoppie: informativer Charakter der Inhalte, Lebensmittelsicherheit, Haftungsausschluss und Fehler melden.",
+               lead="Kurz gesagt: Die Inhalte dieser Website dienen nur der Information. Bei Lebensmitteln gelten immer zuerst die Hinweise des Herstellers auf der Verpackung – und im Zweifel essen Sie das Lebensmittel nicht.",
+               upd="Aktualisiert am", sections=[
+        ("Nur zur Information", "Artikel, Anleitungen, Tools und Tabellen auf shoppieapp.eu (zum Beispiel zur Haltbarkeit von Lebensmitteln, Rechner und der Warenkorb-Index) dienen nur der Information und Bildung. Sie sind keine fachliche, medizinische, ernährungsbezogene oder rechtliche Beratung."),
+        ("Lebensmittelsicherheit", "Angaben zum Lagern, zur Haltbarkeit, zum Einfrieren, Auftauen und Zubereiten von Lebensmitteln dienen nur zur Orientierung. Sie beruhen auf öffentlichen Empfehlungen europäischer und nationaler Behörden für Lebensmittelsicherheit (zum Beispiel EFSA, BfR und AGES), die wir beim jeweiligen Inhalt nennen. Wie lange ein Lebensmittel tatsächlich hält, hängt vom Produkt, der Verpackung, der Temperatur und dem Umgang damit ab. Datum und Hinweise des Herstellers auf der Verpackung gehen immer vor. Wenn ein Lebensmittel anders aussieht, riecht oder schmeckt als sonst, essen Sie es nicht. Schwangere, kleine Kinder, ältere Menschen und Menschen mit geschwächtem Immunsystem sollten bei rohen oder nicht ausreichend erhitzten Lebensmitteln besonders vorsichtig sein und im Zweifel ärztlichen Rat einholen."),
+        ("Preise und Zahlen", "Der Warenkorb-Index und andere Berechnungen sind unsere eigenen Berechnungen auf Grundlage amtlicher Daten (Statistisches Amt der Slowakischen Republik, Tschechisches Statistikamt, Europäische Zentralbank). Sie sind keine amtliche Statistik, und die Preise in einzelnen Geschäften können abweichen."),
+        ("Haftungsausschluss", "Wir erstellen die Inhalte sorgfältig und prüfen sie regelmäßig, können aber nicht garantieren, dass sie immer vollständig, richtig und aktuell sind. Soweit gesetzlich zulässig, haften wir nicht für Schäden, die durch die Nutzung der Informationen auf dieser Website entstehen. Wie Sie die Informationen verwenden, entscheiden Sie selbst."),
+        ("Links zu anderen Websites", "Auf Quellen und andere Websites verlinken wir zu Ihrer Information. Für deren Inhalt und Verfügbarkeit sind wir nicht verantwortlich."),
+        ("Einen Fehler gefunden?", "Schreiben Sie uns an <a href=\"mailto:{email}\">{email}</a>. Wir prüfen den Hinweis und korrigieren den Fehler so schnell wie möglich."),
+        ("Betreiber", "Die Website shoppieapp.eu wird von {author} betrieben. Wie wir mit Daten umgehen, lesen Sie unter <a href=\"privacy.html\">Datenschutz</a>."),
+    ]),
 }
 
 
@@ -332,6 +377,9 @@ def head(lang, title, desc, canonical, alternates, og_type, extra="", up="../", 
         title = title[: -len(" – Shoppie")]
     a = "../" + up
     alts = "\n".join(f'  <link rel="alternate" hreflang="{l}" href="{u}">' for l, u in alternates.items())
+    rss = (f'  <link rel="alternate" type="application/rss+xml" title="{e(t["rss"])}" href="{SITE}/{lang}/blog/feed.xml">\n'
+           if lang not in BLOG_EMPTY else "")
+    xdef = f'  <link rel="alternate" hreflang="x-default" href="{alternates["sk"]}">\n' if "sk" in alternates else ""
     return f"""<!doctype html>
 <html lang="{lang}">
 <head>
@@ -349,7 +397,7 @@ def head(lang, title, desc, canonical, alternates, og_type, extra="", up="../", 
   <meta property="og:title" content="{e(title)}">
   <meta property="og:description" content="{e(desc)}">
   <meta property="og:url" content="{canonical}">
-  <meta property="og:image" content="{og['url'] if og else f'{SITE}/assets/og-{lang}.png'}">
+  <meta property="og:image" content="{og['url'] if og else f'{SITE}/assets/og-{OG_LANG.get(lang, lang)}.png'}">
   <meta property="og:image:width" content="{og['w'] if og else 1200}">
   <meta property="og:image:height" content="{og['h'] if og else 630}">
   <meta property="og:image:alt" content="{e(og['alt'] if og else t['og_alt'])}">
@@ -360,9 +408,7 @@ def head(lang, title, desc, canonical, alternates, og_type, extra="", up="../", 
   <link rel="icon" href="{a}favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="{a}apple-touch-icon.png">
 {alts}
-  <link rel="alternate" hreflang="x-default" href="{alternates['sk']}">
-  <link rel="alternate" type="application/rss+xml" title="{e(t['rss'])}" href="{SITE}/{lang}/blog/feed.xml">
-  <link rel="stylesheet" href="{a}assets/style.css">
+{xdef}{rss}  <link rel="stylesheet" href="{a}assets/style.css">
   <script src="{a}assets/xmas.js"></script>
   <script src="{a}assets/consent.js"></script>
 {extra}</head>
@@ -386,7 +432,7 @@ def store_link(lang, campaign):
 
 
 def badge(lang, a, campaign="web"):
-    return (f'<a class="store-badge" href="{e(store_link(lang, campaign))}"><img src="{a}assets/badges/app-store-{lang}.svg" '
+    return (f'<a class="store-badge" href="{e(store_link(lang, campaign))}"><img src="{a}assets/badges/app-store-{BADGE_LANG.get(lang, lang)}.svg" '
             f'alt="{T[lang]["badge_alt"]}" width="162" height="54"></a>')
 
 
@@ -402,7 +448,7 @@ def build_article(p, lang):
     total_words = words(L["summary"]) + words(body) + sum(words(q["q"]) + words(q["a"]) for q in faq)
     minutes = max(1, round(total_words / 200))
     canonical = post_url(p, lang)
-    alternates = {l: post_url(p, l) for l in LANGS}
+    alternates = {l: post_url(p, l) for l in post_langs(p)}
     updated = p.get("updated")
     ld = [{
         "@context": "https://schema.org",
@@ -415,7 +461,7 @@ def build_article(p, lang):
         "author": {"@type": "Person", "name": AUTHOR},
         "publisher": {"@type": "Organization", "name": "Shoppie",
                       "logo": {"@type": "ImageObject", "url": f"{SITE}/assets/icon-512.png"}},
-        "image": f"{SITE}/{p['image'].get('share') or p['image']['file']}" if p.get("image") else f"{SITE}/assets/og-{lang}.png",
+        "image": f"{SITE}/{p['image'].get('share') or p['image']['file']}" if p.get("image") else f"{SITE}/assets/og-{OG_LANG.get(lang, lang)}.png",
         "mainEntityOfPage": canonical,
         "keywords": ", ".join(L.get("keywords", [])),
         "wordCount": total_words,
@@ -442,7 +488,8 @@ def build_article(p, lang):
     else:
         # Google Discover shows large pictures only with this permission.
         extra += '  <meta name="robots" content="max-image-preview:large">\n'
-    alt_rel = {l: f"../../{l}/blog/{p['langs'][l]['slug']}.html" for l in LANGS}
+    alt_rel = {l: f"../../{l}/blog/{p['langs'][l]['slug']}.html" for l in post_langs(p)}
+    alt_rel.update({l: f"../../{l}/blog/" for l in LANGS if l not in alt_rel})  # jazyk bez prekladu → zoznam článkov
     toc_html = ""
     if len(toc) >= 3:
         lis = "".join(f'<li><a href="#{hid}">{e(txt)}</a></li>' for hid, txt in toc)
@@ -513,6 +560,11 @@ def build_index(posts, lang):
         "blogPost": [{"@type": "BlogPosting", "headline": p["langs"][lang]["title"],
                       "datePublished": p["date"], "url": post_url(p, lang)} for p in posts],
     })
+    if not posts:
+        ld += '  <meta name="robots" content="noindex">\n'
+        alternates = {lang: canonical}
+    else:
+        alternates = {l: u for l, u in alternates.items() if l not in BLOG_EMPTY}
     return head(lang, t["blog_title"], t["blog_desc"], canonical, alternates, "website", ld) + \
         header(lang, "blog", alt_rel, "../") + f"""
 <main id="main" class="page blog">
@@ -561,11 +613,11 @@ def build_sitemap(posts, extra_groups=(), extra_lastmod=None):
     groups = [{l: f"{SITE}/{l}/" for l in LANGS}]
     for page in ("support", "privacy", "accessibility", "about", "legal", "shoppie-1-2"):
         groups.append({l: f"{SITE}/{l}/{page}.html" for l in LANGS})
-    groups.append({l: f"{SITE}/{l}/blog/" for l in LANGS})
+    groups.append({l: f"{SITE}/{l}/blog/" for l in LANGS if l not in BLOG_EMPTY})
     groups += list(extra_groups)
     lastmod = dict(extra_lastmod or {})
     for p in posts:
-        g = {l: post_url(p, l) for l in LANGS}
+        g = {l: post_url(p, l) for l in post_langs(p)}
         groups.append(g)
         for u in g.values():
             lastmod[u] = p.get("updated") or p["date"]
@@ -582,27 +634,49 @@ def build_sitemap(posts, extra_groups=(), extra_lastmod=None):
             + "\n".join(out) + "\n</urlset>\n")
 
 
+STATIC_PAGES = ("index.html", "support.html", "privacy.html", "accessibility.html", "about.html", "shoppie-1-2.html")
+
+
+def sync_static_blog_links():
+    """Ručne písané stránky (úvod, podpora…) majú odkaz Blog medzi značkami <!--blog-->…<!--/blog--> (menu)
+    a <!--blogf-->…<!--/blogf--> (päta). V jazyku bez článkov (BLOG_EMPTY) sa odkaz skryje, po prvom článku sa sám objaví."""
+    for lang in LANGS:
+        on = lang not in BLOG_EMPTY
+        link = f'<a href="blog/">{T[lang]["blog"]}</a>'
+        for name in STATIC_PAGES:
+            f = ROOT / lang / name
+            if not f.is_file():
+                continue
+            s = f.read_text(encoding="utf-8")
+            new = re.sub(r"<!--blog-->.*?<!--/blog-->", f"<!--blog-->{link if on else ''}<!--/blog-->", s, flags=re.S)
+            new = re.sub(r"<!--blogf-->.*?<!--/blogf-->", f"<!--blogf-->{chr(10) + '      ' + link + ' ·' if on else ''}<!--/blogf-->", new, flags=re.S)
+            if new != s:
+                f.write_text(new, encoding="utf-8")
+
+
 def main():
     posts = load_posts()
     pub = visible(posts)
+    BLOG_EMPTY.clear()
+    BLOG_EMPTY.update(l for l in LANGS if not any(l in p["langs"] for p in pub))
     for lang in LANGS:
         d = ROOT / lang / "blog"
         d.mkdir(parents=True, exist_ok=True)
         keep = {"index.html", "feed.xml"}
-        for p in posts:
-            if p in pub or p.get("draft"):
-                keep.add(p["langs"][lang]["slug"] + ".html")
-        for p in posts:
-            if p in pub or p.get("draft"):
-                (d / f"{p['langs'][lang]['slug']}.html").write_text(build_article(p, lang), encoding="utf-8")
+        mine = [p for p in posts if lang in p["langs"] and (p in pub or p.get("draft"))]
+        for p in mine:
+            keep.add(p["langs"][lang]["slug"] + ".html")
+            (d / f"{p['langs'][lang]['slug']}.html").write_text(build_article(p, lang), encoding="utf-8")
         # odstráni stránky článkov, ktoré už nemajú zdrojový súbor
         for f in d.glob("*.html"):
             if f.name not in keep:
                 f.unlink()
-        (d / "index.html").write_text(build_index(pub, lang), encoding="utf-8")
-        (d / "feed.xml").write_text(build_feed(pub, lang), encoding="utf-8")
+        lpub = [p for p in pub if lang in p["langs"]]
+        (d / "index.html").write_text(build_index(lpub, lang), encoding="utf-8")
+        (d / "feed.xml").write_text(build_feed(lpub, lang), encoding="utf-8")
     for lang in LANGS:
         (ROOT / lang / "legal.html").write_text(build_legal(lang), encoding="utf-8")
+    sync_static_blog_links()
     import guides
     g_groups, g_lastmod = guides.build_all()
     import features
@@ -621,4 +695,5 @@ def main():
 
 
 if __name__ == "__main__":
+    sys.modules["build"] = sys.modules[__name__]  # guides, features… robia „import build“ – nech zdieľajú BLOG_EMPTY
     main()

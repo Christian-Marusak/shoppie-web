@@ -127,6 +127,43 @@
           "a": "No. Suggestions are calculated on your iPhone and nothing is sent anywhere."
         }
       ]
+    },
+    "de": {
+      "slug": "einkaufsvorschlaege-schnellauswahl-rad",
+      "name": "Vorschläge und Rad",
+      "title": "Einkaufsvorschläge und Schnellauswahl-Rad für Favoriten",
+      "description": "Shoppie lernt aus Ihren Einkäufen: Es schlägt vor, was Ihnen wohl ausgeht, und das Schnellauswahl-Rad fügt Häufiges mit einer Bewegung hinzu.",
+      "keywords": [
+        "Einkaufsvorschläge",
+        "Schnellauswahl-Rad",
+        "was geht mir aus",
+        "Einkaufsliste schnell füllen",
+        "App, die erinnert, was man kaufen muss"
+      ],
+      "summary": "Einkaufsvorschläge in Shoppie zeigen Ihnen, was Ihnen wahrscheinlich ausgeht. Shoppie lernt aus Ihren abgeschlossenen Einkäufen und zeigt die Vorschläge oben in Ihrer Liste. Halten Sie + gedrückt, um das Schnellauswahl-Rad zu öffnen, und fügen Sie häufige Artikel mit einer Fingerbewegung hinzu.",
+      "shots_alt": [
+        "„You might need“ oben in der Liste mit vorgeschlagenen Artikeln und der Taste Add All",
+        "Das Schnellauswahl-Rad mit Artikelblasen rund um die gedrückte Taste +"
+      ],
+      "body": "<p>Die meisten Dinge kaufen Sie immer wieder: Milch, Brot, Kaffee, Brötchen. Darum wartet Shoppie nicht, bis Sie selbst daran denken. Es lernt aus Ihren abgeschlossenen Einkäufen, was Sie wie oft kaufen, und hilft Ihnen auf zwei Arten – mit Vorschlägen und mit dem Schnellauswahl-Rad.</p><h2>Vorschläge: was Ihnen ausgeht</h2><p>Wenn es Zeit wird, etwas zu kaufen, das Sie sonst um diese Zeit kaufen, zeigt Shoppie es oben in Ihrer Liste unter <strong>„You might need“</strong> (Vielleicht brauchen Sie). Sie müssen nichts einrichten – kaufen Sie einfach wie gewohnt ein und schließen Sie jeden Einkauf ab. Nach ein paar Einkäufen erscheinen die Vorschläge von selbst.</p><ul><li>Tippen Sie auf <strong>+</strong> neben einem Artikel, um nur diesen hinzuzufügen.</li><li>Tippen Sie auf <strong>Add All</strong> (Alle hinzufügen), um alle Vorschläge auf einmal hinzuzufügen.</li></ul><p>Die Anleitung <a href=\"../navody/vorschlaege-was-fehlt.html\">Einkaufsvorschläge: Wie Shoppie erkennt, was Ihnen ausgeht</a> erklärt das im Detail.</p><h2>Schnellauswahl-Rad: mit einer Bewegung hinzufügen</h2><p>Für die Dinge, die Sie am häufigsten kaufen, müssen Sie nichts tippen. Halten Sie die grüne Taste <strong>+</strong> gedrückt, um das Schnellauswahl-Rad zu öffnen, und fügen Sie einen Artikel hinzu, ohne die Tastatur zu berühren.</p><h2>So funktioniert es</h2><ol><li>Statt zu tippen, <strong>halten Sie</strong> die grüne Taste <strong>+</strong> <strong>gedrückt</strong>. Rundherum erscheint ein Rad aus Blasen.</li><li>Ziehen Sie den Finger, ohne ihn anzuheben, zu einer Artikelblase, zum Beispiel Brötchen.</li><li>Lassen Sie los. Der Artikel steht sofort auf Ihrer Liste.</li></ol><p>Bildschirmfotos finden Sie unter <a href=\"../navody/schnellauswahl-rad-favoriten.html\">Artikel schnell hinzufügen mit dem Schnellauswahl-Rad</a>.</p><h2>Wählen Sie, was das Rad anbietet</h2><p>Unter <strong>Settings → List → Quick add wheel</strong> (Einstellungen → Liste → Schnellauswahl-Rad) legen Sie fest, was das Rad zeigt:</p><ul><li><strong>Suggested</strong> (Vorgeschlagen) – was Shoppie gerade empfiehlt.</li><li><strong>Recently bought</strong> (Zuletzt gekauft) – was Sie zuletzt gekauft haben.</li><li><strong>Most frequent</strong> (Am häufigsten) – die Dinge, die Sie am häufigsten kaufen.</li></ul><p>Das Rad erscheint nach Ihrem ersten abgeschlossenen Einkauf, weil es aus Ihrem Verlauf lernt.</p><h2>Vorschläge, Rad oder regelmäßige Artikel?</h2><p>Alle drei ersparen Ihnen das Tippen, aber jedes passt zu einer anderen Situation:</p><ul><li><strong>Vorschläge</strong> – wenn Sie nichts vergessen möchten und Shoppie gern schätzen lassen, was zur Neige geht.</li><li><strong>Schnellauswahl-Rad</strong> – wenn Sie wissen, was Sie möchten, und es so schnell wie möglich hinzufügen wollen, auch im Geschäft.</li><li><strong>Regelmäßige Artikel</strong> – wenn Sie etwas immer am selben Tag kaufen, etwa jeden Freitag. Sie setzen sich am gewählten Tag selbst auf Ihre Liste.</li></ul><h2>Es lernt auf Ihrem iPhone</h2><p>Vorschläge und das Rad werden auf Ihrem iPhone berechnet. Ihre Einkäufe werden nirgendwohin gesendet, Shoppie hat keinen Server und erfasst nichts über Sie. Je mehr Einkäufe Sie abschließen, desto besser werden die Vorschläge.</p>",
+      "faq": [
+        {
+          "q": "Warum schlägt Shoppie noch nichts vor?",
+          "a": "Vorschläge brauchen ein paar abgeschlossene Einkäufe. Kaufen Sie wie gewohnt ein und schließen Sie jeden Einkauf ab – dann erscheinen die Vorschläge."
+        },
+        {
+          "q": "Warum sehe ich das Schnellauswahl-Rad nicht?",
+          "a": "Das Rad lernt aus Ihren Einkäufen und erscheint deshalb, sobald mindestens ein abgeschlossener Einkauf im Verlauf ist."
+        },
+        {
+          "q": "Kann ich ändern, was das Rad anbietet?",
+          "a": "Ja. Wählen Sie unter Settings → List → Quick add wheel die Option Suggested, Recently bought oder Most frequent."
+        },
+        {
+          "q": "Sendet Shoppie meine Einkäufe an einen Server?",
+          "a": "Nein. Die Vorschläge werden auf Ihrem iPhone berechnet, und nichts wird irgendwohin gesendet."
+        }
+      ]
     }
   }
 }

@@ -128,6 +128,43 @@
           "a": "Before saving you can rename an item, change its category or leave it out. A sharp photo of the whole receipt in good light helps most."
         }
       ]
+    },
+    "de": {
+      "slug": "kassenbon-scanner",
+      "name": "Kassenbon scannen",
+      "title": "Kassenbon-Scanner fürs iPhone: Artikel und Preise sofort",
+      "description": "Shoppie scannt Ihren Kassenbon und erkennt Artikel und Preise samt Rabatten. Direkt auf dem iPhone, offline und ohne etwas hochzuladen.",
+      "keywords": [
+        "Kassenbon-Scanner",
+        "Kassenbon scannen App",
+        "Kassenbon scannen iPhone",
+        "Kassenbon scannen offline",
+        "Kassenbon im Einkaufsverlauf"
+      ],
+      "summary": "Der Kassenbon-Scanner in Shoppie macht aus einem Papierbon eine Liste mit Artikeln und Preisen. Ein Foto genügt: Shoppie erkennt Artikel und Rabatte, speichert den Einkauf im Verlauf und übernimmt Lebensmittel in den Vorrat. Alles passiert direkt auf Ihrem iPhone, auch offline.",
+      "shots_alt": [
+        "Shoppie bietet an, einen Kassenbon zu fotografieren oder aus Ihren Fotos auszuwählen",
+        "Ergebnis des Kassenbon-Scans mit Geschäft, Datum, Gesamtbetrag und Artikeln mit Preisen"
+      ],
+      "body": "<p>Kassenbons gehen verloren und verblassen. Der Kassenbon-Scanner in Shoppie macht daraus in Sekunden eine übersichtliche Aufzeichnung: was Sie gekauft haben, was es gekostet hat und wo. Und weil der Scan Lebensmittel erkennt, hilft er Ihnen auch dabei, den Überblick zu behalten, was bald gegessen werden sollte.</p><h2>Was der Kassenbon-Scanner kann</h2><ul><li><strong>Erkennt Artikel und Preise</strong>, auch Rabatte, die auf dem Bon stehen.</li><li><strong>Liest Geschäft, Datum und Gesamtbetrag</strong>.</li><li><strong>Speichert den Einkauf im Verlauf</strong>, sodass Sie ihn jederzeit wiederfinden.</li><li><strong>Übernimmt Lebensmittel in den Vorrat</strong>, mit einem geschätzten Mindesthaltbarkeitsdatum.</li><li>Auf Wunsch <strong>räumt er Ihre Einkaufsliste auf</strong> und entfernt die gekauften Artikel.</li></ul><h2>So funktioniert es</h2><ol><li>Tippen Sie im Tab <strong>List</strong> (Liste) auf das Symbol <strong>Scan receipt</strong> (Kassenbon scannen).</li><li>Fotografieren Sie den Kassenbon oder wählen Sie ihn aus Ihren Fotos.</li><li>Prüfen Sie die Artikel – benennen Sie einen um, ändern Sie seine Kategorie oder lassen Sie ihn weg.</li><li>Tippen Sie auf <strong>Save</strong> (Sichern). Fertig.</li></ol><p>Eine Anleitung Schritt für Schritt mit Bildschirmfotos finden Sie unter <a href=\"../navody/kassenbon-scannen-iphone.html\">Kassenbon scannen mit dem iPhone – so geht’s</a>.</p><h2>Warum sich das Scannen lohnt</h2><p>Ein Scan erspart Ihnen Arbeit an mehreren Stellen. Lebensmittel erscheinen im Vorrat, ohne dass Sie etwas eintippen, und Shoppie erinnert Sie morgens, was Sie essen sollten, bevor es verdirbt. Im Verlauf sehen Sie schnell, wann Sie etwas gekauft haben, und mit einem Wisch nach rechts setzen Sie einen Artikel wieder auf Ihre Liste. Außerdem lernt Shoppie aus abgeschlossenen Einkäufen, was Ihnen bald ausgeht.</p><h2>Datenschutz: Der Kassenbon verlässt Ihr iPhone nie</h2><p>Der Text wird mit Apple Vision direkt auf Ihrem iPhone gelesen, deshalb funktioniert der Scan auf jedem iPhone mit iOS 26, auch ohne Verbindung. Auf iPhones mit Apple Intelligence hilft zusätzlich Apples Modell auf dem Gerät bei den Produktnamen. Das Foto wird nie hochgeladen, und Shoppie hat weder einen Server noch Benutzerkonten.</p><h2>Tipps für das beste Ergebnis</h2><ul><li>Streichen Sie den Bon glatt und fotografieren Sie ihn vollständig.</li><li>Achten Sie auf gutes Licht und ein scharfes Foto.</li><li>Scannen Sie bald nach dem Einkauf – Thermopapier verblasst.</li><li>Benennen Sie Abkürzungen vor dem Speichern in verständliche Namen um.</li></ul>",
+      "faq": [
+        {
+          "q": "Funktioniert der Kassenbon-Scanner offline?",
+          "a": "Ja. Der Kassenbon wird auf Ihrem iPhone gelesen und nichts wird irgendwohin gesendet, deshalb funktioniert es sogar im Flugmodus."
+        },
+        {
+          "q": "Erkennt Shoppie Rabatte auf dem Kassenbon?",
+          "a": "Ja, der Scan erfasst Artikel und Preise einschließlich der Rabatte, die auf dem Bon stehen."
+        },
+        {
+          "q": "Wo wird ein gescannter Einkauf gespeichert?",
+          "a": "In Ihrem Einkaufsverlauf. Lebensmittel erscheinen außerdem im Vorrat, mit einem geschätzten Mindesthaltbarkeitsdatum."
+        },
+        {
+          "q": "Was tun, wenn der Scan etwas falsch erkennt?",
+          "a": "Vor dem Speichern können Sie einen Artikel umbenennen, seine Kategorie ändern oder ihn weglassen. Am meisten hilft ein scharfes Foto des ganzen Bons bei gutem Licht."
+        }
+      ]
     }
   }
 }

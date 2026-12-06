@@ -82,6 +82,28 @@
           "a": "Go by the date on the pack and keep the butter well wrapped. If it changes colour or taste, or smells off, do not use it."
         }
       ]
+    },
+    "de": {
+      "slug": "wie-lange-haelt-butter",
+      "name": "Butter",
+      "title": "Wie lange hält Butter im Kühlschrank, eingefroren und draußen?",
+      "description": "Butter im Kühlschrank lagern, nach dem Datum auf der Packung richten; sie lässt sich gut einfrieren. So wird sie nicht ranzig und so viel darf draußen bleiben.",
+      "summary": "Bewahren Sie Butter im Kühlschrank auf und verbrauchen Sie sie bis zum Datum auf der Packung. Sie lässt sich für mehrere Monate einfrieren, die Qualität lässt aber mit der Zeit nach. Halten Sie sie gut verpackt, denn sie nimmt leicht Gerüche an, und lassen Sie nur eine kleine Menge in einer Butterdose außerhalb des Kühlschranks.",
+      "body": "<table><tr><th>Lebensmittel</th><th>Kühlschrank</th><th>Gefrierschrank</th><th>Raumtemperatur</th></tr><tr><td>Butter</td><td>nach dem Datum auf der Packung</td><td>mehrere Monate</td><td>1–2 Tage (eine kleine Menge)</td></tr><tr><td>Kräuter- und Würzbutter</td><td>siehe Packung</td><td>—</td><td>—</td></tr></table><h2>Wie lagert man Butter?</h2><p>Bewahren Sie Butter in der Originalverpackung oder in einer geschlossenen Butterdose im Kühlschrank auf. Legen Sie sie nicht in die Tür, wo die Temperatur am stärksten schwankt. Butter nimmt leicht Gerüche von Zwiebeln, Käse oder Wurst an; halten Sie sie daher verpackt.</p><h2>Butter außerhalb des Kühlschranks</h2><p>Wenn Sie weiche, streichfähige Butter möchten, lassen Sie nur so viel außerhalb des Kühlschranks, wie Sie in 1–2 Tagen verbrauchen. Stellen Sie die Butterdose nicht neben den Herd und nicht in die Sonne. Im Sommer stellen Sie die Butter besser zurück in den Kühlschrank.</p><h2>Wie friert man Butter ein?</h2><p>Butter lässt sich sehr gut einfrieren, auch in der Weihnachtszeit, wenn Sie im Angebot mehr kaufen. Frieren Sie sie in der Originalverpackung und zusätzlich in einem Beutel ein, damit sie keine Gerüche aus dem Gefrierschrank annimmt. Die schwedische Lebensmittelbehörde (Livsmedelsverket) zählt Butter zu den Lebensmitteln, die man einfrieren kann. Bei −18 °C vermehren sich Bakterien nicht, Fett kann aber mit der Zeit ranzig werden; verbrauchen Sie sie daher innerhalb weniger Monate. Tauen Sie sie über Nacht im Kühlschrank auf; zum Backen können Sie sie sogar gefroren reiben.</p><h2>Woran erkennt man ranzige Butter?</h2><p>Ranzige Butter hat eine dunkelgelbe Schicht an der Oberfläche, schmeckt säuerlich oder bitter und riecht alt. Eine dünne, dunklere Schicht an der Oberfläche können Sie abschaben, wenn der Rest in Ordnung ist. Butter mit Schimmel werfen Sie vollständig weg, wie es das deutsche Bundesinstitut für Risikobewertung (BfR) für alle Lebensmittel mit sichtbarem Schimmel rät.</p>",
+      "faq": [
+        {
+          "q": "Wie lange hält Butter außerhalb des Kühlschranks?",
+          "a": "1–2 Tage bei Raumtemperatur, in einer geschlossenen Butterdose, fern von Wärme und Sonnenlicht."
+        },
+        {
+          "q": "Kann man Butter einfrieren?",
+          "a": "Ja. In der Originalverpackung und in einem Beutel können Sie sie für mehrere Monate einfrieren. Bei −18 °C vermehren sich Bakterien nicht, die Qualität lässt aber mit der Zeit nach."
+        },
+        {
+          "q": "Wie lange hält angebrochene Butter im Kühlschrank?",
+          "a": "Richten Sie sich nach dem Datum auf der Packung und halten Sie die Butter gut verpackt. Wenn sie Farbe oder Geschmack verändert oder unangenehm riecht, verwenden Sie sie nicht mehr."
+        }
+      ]
     }
   }
 }

@@ -109,6 +109,40 @@
           "a": "Yes, Pantry is shared with your household, so everyone sees what needs eating."
         }
       ]
+    },
+    "de": {
+      "slug": "ablaufdatum-lebensmittel-app",
+      "title": "Ablaufdatum von Lebensmitteln per App im Blick behalten",
+      "description": "So behalten Sie das Ablaufdatum von Lebensmitteln im Vorrat von Shoppie im Blick und markieren, was Sie verbraucht und was Sie weggeworfen haben.",
+      "keywords": [
+        "Ablaufdatum Lebensmittel App",
+        "Mindesthaltbarkeitsdatum im Blick",
+        "Lebensmittelverschwendung vermeiden"
+      ],
+      "summary": "Gekaufte Lebensmittel erscheinen von selbst im Tab Pantry (Vorrat), mit einem geschätzten oder Ihrem eigenen Ablaufdatum. Die Kacheln oben zeigen, was bald abläuft und was schon abgelaufen ist. Wischen Sie nach rechts für Used Up (Verbraucht) oder nach links für Thrown Away (Weggeworfen).",
+      "steps": [
+        {
+          "title": "Vorrat öffnen",
+          "text": "<p>Tippen Sie auf den Tab <strong>Pantry</strong> (Vorrat). Die Kacheln <strong>All / Soon / Expired / Fresh</strong> (Alle / Bald / Abgelaufen / Frisch) dienen auch als Filter.</p>",
+          "img": "12-1"
+        },
+        {
+          "title": "Als verbraucht oder weggeworfen markieren",
+          "text": "<p><strong>Nach rechts wischen</strong> → <strong>Used Up</strong> (Verbraucht), oder <strong>nach links wischen</strong> → <strong>Thrown Away</strong> (Weggeworfen).</p>",
+          "img": "12-2"
+        },
+        {
+          "title": "Datum in den Details anpassen",
+          "text": "<p>Tippen Sie auf ein Lebensmittel, um die Details mit dem Datum <strong>Use by</strong> (Verbrauchen bis) und den Tasten Used Up / Thrown Away zu öffnen. Korrigieren Sie ein Datum mit dem Hinweis „estimate“ (geschätzt) nach der Verpackung – es zählt das Datum auf der Verpackung.</p>",
+          "img": "12-3"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Sieht meine Familie den Vorrat?",
+          "a": "Ja, der Vorrat wird mit Ihrem Haushalt geteilt. So sehen alle, was bald gegessen werden sollte. Mehr dazu: <a href=\"../funkcie/vorrat-ablaufdatum.html\">Vorrat und Ablaufdatum</a>."
+        }
+      ]
     }
   },
   "updated": "2026-11-26"

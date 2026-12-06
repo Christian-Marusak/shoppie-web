@@ -117,6 +117,43 @@
           "a": "Yes, in Settings → Features → Regular Items."
         }
       ]
+    },
+    "de": {
+      "slug": "regelmaessige-artikel",
+      "title": "Regelmäßige Artikel einrichten: automatisch auf die Liste",
+      "description": "So richten Sie in Shoppie regelmäßige Artikel ein – etwa Kaffee alle 2 Wochen –, die automatisch auf Ihre Einkaufsliste kommen.",
+      "keywords": [
+        "regelmäßige Artikel",
+        "wiederkehrende Einkäufe",
+        "Einkaufsliste automatisch"
+      ],
+      "summary": "Für Dinge, die Sie regelmäßig kaufen, legen Sie fest, wie oft Sie sie kaufen. Shoppie setzt sie dann am gewählten Tag von selbst auf Ihre Einkaufsliste.",
+      "steps": [
+        {
+          "title": "Regelmäßige Artikel öffnen",
+          "text": "<p>Tippen Sie im Tab <strong>List</strong> (Liste) oben rechts auf <strong>⋯</strong> und wählen Sie <strong>Regular Items</strong> (Regelmäßige Artikel). Oder halten Sie einen Artikel auf der Liste gedrückt und wählen Sie <strong>Add Regularly</strong> (Regelmäßig hinzufügen).</p>",
+          "img": "05-1"
+        },
+        {
+          "title": "Festlegen, wie oft",
+          "text": "<p>Tippen Sie auf <strong>+</strong> (Add Regular Item), geben Sie den Artikel ein, schalten Sie <strong>Repeat</strong> (Wiederholen) ein und stellen Sie zum Beispiel <em>alle 2 Wochen</em> ein (Days / Weeks / Months, also Tage / Wochen / Monate). Unter <strong>Next time</strong> (Nächstes Mal) sehen Sie, wann der Artikel hinzugefügt wird.</p>",
+          "img": "05-2"
+        },
+        {
+          "title": "Shoppie fügt ihn hinzu",
+          "text": "<p>Am gewählten Tag erscheint der Artikel auf Ihrer Liste. Wischen Sie ihn nach rechts, um ihn zu pausieren.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Kommen regelmäßige Artikel auch bei meiner Familie an?",
+          "a": "Ja. Regelmäßige Artikel werden mit Ihrem Haushalt geteilt und erscheinen auf der Liste aller Mitglieder."
+        },
+        {
+          "q": "Kann ich die Funktion ausschalten?",
+          "a": "Ja, in <strong>Settings → Features → Regular Items</strong> (Einstellungen → Funktionen → Regelmäßige Artikel). Mehr dazu: <a href=\"../funkcie/regelmaessige-einkaeufe.html\">Regelmäßige Einkäufe</a>."
+        }
+      ]
     }
   },
   "updated": "2026-11-26"

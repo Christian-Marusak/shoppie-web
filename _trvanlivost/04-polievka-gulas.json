@@ -90,6 +90,28 @@
           "a": "Within 2 days. If you cannot eat it in time, freeze it; it keeps for 2–3 months."
         }
       ]
+    },
+    "de": {
+      "slug": "wie-lange-haelt-suppe",
+      "name": "Suppe, Brühe und Gulasch",
+      "title": "Wie lange halten Suppe, Brühe und Gulasch im Kühlschrank?",
+      "description": "Suppe, Brühe, Krautsuppe und Gulasch halten 2 Tage im Kühlschrank und 2–3 Monate eingefroren. So kühlen Sie sie schnell ab und wärmen sie sicher auf.",
+      "summary": "Essen Sie selbst gekochte Suppe, Brühe, Krautsuppe und Gulasch innerhalb von 2 Tagen; die Europäische Behörde für Lebensmittelsicherheit (EFSA) rät, gekochte Speisen innerhalb von 48 Stunden zu essen. Eingefroren halten sie 2–3 Monate. Den Topf nicht über Nacht auf dem Herd stehen lassen: Stellen Sie das Essen innerhalb von 2 Stunden kalt und kochen Sie es beim Aufwärmen auf.",
+      "body": "<table><tr><th>Lebensmittel</th><th>Kühlschrank</th><th>Gefrierschrank</th><th>Raumtemperatur</th></tr><tr><td>Selbst gekochte Brühe</td><td>innerhalb von 2 Tagen</td><td>2–3 Monate</td><td>höchstens 2 Stunden</td></tr><tr><td>Suppen (auch Krautsuppe)</td><td>innerhalb von 2 Tagen</td><td>2–3 Monate</td><td>höchstens 2 Stunden</td></tr><tr><td>Gulasch, Paprikasch, Eintöpfe</td><td>innerhalb von 2 Tagen</td><td>2–3 Monate</td><td>höchstens 2 Stunden</td></tr><tr><td>Gekaufte Brühe (geöffnet)</td><td>1–2 Tage oder laut Packung</td><td>2–3 Monate</td><td>—</td></tr></table><h2>Wie kühlt man einen großen Topf schnell ab?</h2><p>Ein großer Topf Suppe oder Gulasch braucht Stunden zum Abkühlen, und genau dann vermehren sich Bakterien am stärksten. Verteilen Sie das Essen auf mehrere kleinere Behälter oder stellen Sie den Topf einige Minuten in ein Spülbecken mit kaltem Wasser und rühren Sie um. Stellen Sie das Essen in den Kühlschrank, sobald es nicht mehr dampft, spätestens innerhalb von 2 Stunden. Die finnische Lebensmittelbehörde (Ruokavirasto) warnt, dass Speisen, die länger als 2 Stunden warm stehen, Bakteriengifte enthalten können, die beim Aufwärmen nicht zerstört werden.</p><h2>Wie wärmt man Suppe und Gulasch auf?</h2><p>Wärmen Sie nur die Portion auf, die Sie essen, und lassen Sie sie aufkochen. Wiederholtes Aufwärmen und Abkühlen des ganzen Topfes verkürzt die Haltbarkeit. Gulasch und Krautsuppe schmecken am nächsten Tag besser, essen Sie sie aber innerhalb von 2 Tagen nach dem Kochen und frieren Sie den Rest ein.</p><h2>Wie friert man Suppe ein?</h2><p>Füllen Sie abgekühlte Suppe in Behälter oder Beutel und lassen Sie 2 cm Platz, denn Flüssigkeit dehnt sich beim Gefrieren aus. Suppen mit Sahne oder Kartoffeln können nach dem Auftauen ihre Konsistenz verändern; Sahne geben Sie daher besser erst beim Aufwärmen dazu. Tauen Sie die Suppe im Kühlschrank oder direkt im Topf auf.</p><h2>Krautsuppe zu Weihnachten</h2><p>Wenn Sie die slowakische Weihnachts-Krautsuppe (Kapustnica) im Voraus zubereiten, kochen Sie sie frühestens am 23. Dezember, damit Sie sie an Heiligabend und am 25. Dezember innerhalb von 2 Tagen nach dem Kochen essen. Möchten Sie sie früher fertig haben, kochen Sie sie und frieren Sie sie ein. Zu den Feiertagen tauen Sie sie im Kühlschrank auf und lassen sie aufkochen.</p>",
+      "faq": [
+        {
+          "q": "Wie lange hält Brühe im Kühlschrank?",
+          "a": "Selbst gekochte Brühe verbrauchen Sie innerhalb von 2 Tagen; im Gefrierschrank hält sie 2–3 Monate. Sie können sie auch in Eiswürfelformen einfrieren."
+        },
+        {
+          "q": "Kann man Suppe über Nacht auf dem Herd lassen?",
+          "a": "Das ist nicht empfehlenswert. Speisen sollten innerhalb von 2 Stunden nach dem Kochen im Kühlschrank sein; über Nacht in einer warmen Küche vermehren sich darin Bakterien."
+        },
+        {
+          "q": "Wie lange hält Gulasch im Kühlschrank?",
+          "a": "Essen Sie es innerhalb von 2 Tagen. Wenn Sie es nicht rechtzeitig schaffen, frieren Sie es ein; dann hält es 2–3 Monate."
+        }
+      ]
     }
   }
 }

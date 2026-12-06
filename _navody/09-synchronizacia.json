@@ -102,6 +102,38 @@
           "a": "Usually a few seconds, sometimes a little longer – for example on a weak connection."
         }
       ]
+    },
+    "de": {
+      "slug": "einkaufsliste-synchronisiert-nicht",
+      "title": "Einkaufsliste synchronisiert nicht? Das können Sie tun",
+      "description": "Ihre Einkaufsliste synchronisiert nicht? Was Sie prüfen sollten, wenn Sie Änderungen anderer Mitglieder des Haushalts in Shoppie nicht sehen.",
+      "keywords": [
+        "Einkaufsliste synchronisiert nicht",
+        "geteilte Liste aktualisiert nicht",
+        "iCloud Synchronisierung"
+      ],
+      "summary": "Änderungen laufen über iCloud und kommen meist in wenigen Sekunden an. Sehen Sie sie nicht, prüfen Sie, ob Sie beide iCloud eingeschaltet haben, im selben Haushalt sind und online sind. Ziehen Sie die Liste dann nach unten.",
+      "steps": [
+        {
+          "title": "iCloud prüfen",
+          "text": "<p>Öffnen Sie auf beiden iPhones <strong>Einstellungen → [Ihr Name] → iCloud</strong> und prüfen Sie, ob iCloud eingeschaltet ist.</p>"
+        },
+        {
+          "title": "Haushalt und Internet prüfen",
+          "text": "<p>Prüfen Sie, ob Sie beide im <strong>selben Haushalt</strong> sind und ob beide iPhones mit dem Internet verbunden sind.</p>"
+        },
+        {
+          "title": "Liste aktualisieren",
+          "text": "<p><strong>Ziehen Sie die Liste nach unten</strong>. Während Daten aus iCloud geladen werden, dreht sich oben links ein kleines Ladesymbol.</p>",
+          "img": "09-1"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Wie lange dauert die Synchronisierung?",
+          "a": "Meist ein paar Sekunden, manchmal etwas länger – zum Beispiel bei schwacher Verbindung. Hilft nichts davon, <a href=\"../support.html\">schreiben Sie uns</a>."
+        }
+      ]
     }
   },
   "updated": "2026-11-26"

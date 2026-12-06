@@ -12,7 +12,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 POSTS = ROOT / "_blog" / "posts"
-LANGS = ("sk", "cs", "en")
+LANGS = ("sk", "cs", "en", "de")
+REQUIRED = ("sk", "cs", "en")  # každý článok
+DE_REQUIRED_FROM = "2026-12-07"  # články s týmto alebo neskorším dátumom musia mať aj nemčinu (pokyn používateľa 6. 12. 2026)
 ALLOWED_TAGS = {"p", "h2", "h3", "ul", "ol", "li", "strong", "em", "a", "table", "tr", "th", "td", "blockquote", "br"}
 
 # Tykanie (2. osoba jednotného čísla) – časté tvary
@@ -21,21 +23,25 @@ TYKANIE = {
           r"skontroluj|napíš|pozri|vyskúšaj|stiahni|otvor|zapni|vypni|zisti|nakupuj|plánuj|zamraz)\b",
     "cs": r"\b(tvůj|tvoje|tvého|tvému|tvých|tebe|tebou|máš|můžeš|chceš|potřebuješ|víš|budeš|udělej|zkus|nezapomeň|"
           r"přidej|kup|ulož|zkontroluj|napiš|podívej|vyzkoušej|stáhni|otevři|zapni|vypni|zjisti|nakupuj|plánuj|zamraz)\b",
+    "de": r"\b(du|dich|dir|dein|deine|deinen|deinem|deiner|deines)\b",  # po nemecky vykáme („Sie“)
 }
 # Funkcie, ktoré Shoppie NEMÁ – nesmú sa spomínať v súvislosti s aplikáciou
 NOT_FEATURES = r"(widget|poznámk|poznámek|note[s]? to|item notes|rozpočet|rozpočt|budget|zamknut|zamčen|lock screen|" \
-               r"apple watch|android|export|mac\b|webov[áa] verzi|web version|prihlás|přihláš|sign in|log in|účet|account)"
-APP_WORDS = r"(shoppie|aplikáci|aplikaci|the app\b|in the app)"
+               r"apple watch|android|export|mac\b|webov[áa] verzi|web version|prihlás|přihláš|sign in|log in|účet|account|" \
+               r"notiz|sperrbildschirm|haushaltsbuch|webversion|einloggen|konto)"
+APP_WORDS = r"(shoppie|aplikáci|aplikaci|the app\b|in the app|die app\b|der app\b)"
 
 
 # Bezpečnosť potravín (pokyn používateľa 6. 12. 2026): čísla o skladovaní, teplotách a príprave len zo zdrojov EÚ.
-FOOD_WORDS = r"(°C|chladnič|chladnick|lednic|mrazni|mrazák|mrazak|mrazen|mrazit|zamraz|rozmraz|surov|syrov|trvanliv|baktéri|bakteri|salmonel|listéri|listeri|fridge|freez|thaw|raw |shelf life|bacteria)"
+FOOD_WORDS = r"(°C|chladnič|chladnick|lednic|mrazni|mrazák|mrazak|mrazen|mrazit|zamraz|rozmraz|surov|syrov|trvanliv|baktéri|bakteri|salmonel|listéri|listeri|fridge|freez|thaw|raw |shelf life|bacteria|kühlschrank|gefrier|einfrier|auftau|haltbarkeit|bakterien|salmonell)"
 # Oficiálne zdroje EÚ a členských štátov (úrady pre potraviny, zdravie, legislatíva)
 EU_SOURCES = ("efsa.europa.eu", "eur-lex.europa.eu", "food.ec.europa.eu", "ec.europa.eu", "europa.eu",
               "svps.sk", "uvzsr.sk", "mpsr.sk", "szpi.gov.cz", "szu.cz", "szu.gov.cz", "bezpecnostpotravin.cz", "mze.gov.cz",
               "bfr.bund.de", "bmel.de", "verbraucherzentrale.de", "ages.at", "baes.gv.at", "fsai.ie", "anses.fr",
               "livsmedelsverket.se", "foedevarestyrelsen.dk", "ruokavirasto.fi", "voedingscentrum.nl", "nvwa.nl",
-              "afsca.be", "aesan.gob.es", "salute.gov.it", "nebih.gov.hu", "gov.pl", "berlin.de")
+              "afsca.be", "aesan.gob.es", "salute.gov.it", "nebih.gov.hu", "gov.pl", "berlin.de",
+              "bzfe.de", "ble.de", "zugutfuerdietonne.de", "lgl.bayern.de", "lebensmittelklarheit.de",
+              "sozialministerium.at", "oesterreich.gv.at", "bmluk.gv.at", "bml.gv.at")
 # Úrady mimo EÚ – nesmú byť zdrojom čísel o bezpečnosti potravín
 NON_EU_FOOD = ("usda.gov", "fsis.usda.gov", "fda.gov", "foodsafety.gov", "cdc.gov", "food.gov.uk", "nhs.uk",
                "foodstandards.gov.scot", "inspection.canada.ca", "canada.ca", "foodstandards.gov.au",
@@ -59,17 +65,23 @@ def check_food(p):
         return errors
     durations = len(re.findall(r"\d+\s*(?:[–-]|až)?\s*\d*\s*(?:dní|dni|dňa|dňoch|týžd\w*|mesiac\w*|hodín|hodiny|hodinu)\b", text(blob)))
     strict = "°C" in blob or durations >= 3  # článok uvádza teploty alebo lehoty skladovania
-    for l in LANGS:
+    for l in langs_of(p):
         Lx = p["langs"].get(l, {})
         links = re.findall(r'href="(https?://[^"]+)"', Lx.get("body", "") + " ".join(q.get("a", "") for q in Lx.get("faq", [])))
         hosts = [_host(u) for u in links]
         eu = {h for h in hosts if any(h == d or h.endswith("." + d) for d in EU_SOURCES)}
         bad = sorted({h for h in hosts if any(h == d or h.endswith("." + d) for d in NON_EU_FOOD)})
         if strict and len(eu) < 2:
-            errors.append(f"[{l}] článok o potravinách potrebuje aspoň 2 odkazy na rôzne zdroje EÚ (EFSA, EUR-Lex, ŠVPS SR, ÚVZ SR, SZPI, SZÚ, BfR, AGES, FSAI…), má {len(eu)}")
+            errors.append(f"[{l}] článok o potravinách potrebuje aspoň 2 odkazy na rôzne zdroje EÚ (EFSA, EUR-Lex, ŠVPS SR, ÚVZ SR, SZPI, SZÚ, BfR, AGES, BZfE, FSAI…), má {len(eu)}")
         if bad:
             errors.append(f"[{l}] zdroj mimo EÚ pri článku o potravinách: {', '.join(bad)} – nahraďte zdrojom EÚ")
     return errors
+
+
+def langs_of(p):
+    """Jazyky, ktoré článok musí mať / má: sk, cs, en vždy; de pri nových článkoch povinne, pri starších ak ju majú."""
+    need_de = str(p.get("date", "")) >= DE_REQUIRED_FROM
+    return [l for l in LANGS if l in REQUIRED or need_de or l in p.get("langs", {})]
 
 
 def text(html):
@@ -98,7 +110,7 @@ def check(path):
         for k in ("file", "thumb", "share"):
             if not (ROOT / img.get(k, "")).is_file():
                 errors.append(f"obrázok '{img.get(k)}' neexistuje")
-        for l in LANGS:
+        for l in langs_of(p):
             alt = p["langs"].get(l, {}).get("image_alt", "")
             if not alt or len(alt) > 200:
                 errors.append(f"[{l}] image_alt chýba alebo je dlhší ako 200 znakov")
@@ -106,10 +118,10 @@ def check(path):
     comparison = p.get("type") == "comparison"
     if p["id"] in others:
         errors.append(f"id '{p['id']}' už existuje")
-    for l in LANGS:
+    for l in langs_of(p):
         L = p["langs"].get(l)
         if not L:
-            errors.append(f"[{l}] chýba jazyk")
+            errors.append(f"[{l}] chýba jazyk" + (" (nemčina je povinná pre články od " + DE_REQUIRED_FROM + ", pozri _blog/README.md)" if l == "de" else ""))
             continue
         missing = [k for k in ("slug", "title", "description", "keywords", "summary", "body", "faq") if not L.get(k)]
         if missing:
@@ -118,7 +130,7 @@ def check(path):
         if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", L["slug"]):
             errors.append(f"[{l}] slug: len malé písmená bez diakritiky, čísla a pomlčky")
         for o in others.values():
-            if o["langs"][l]["slug"] == L["slug"]:
+            if o["langs"].get(l, {}).get("slug") == L["slug"]:
                 errors.append(f"[{l}] slug '{L['slug']}' už používa článok '{o['id']}'")
         if len(L["title"]) > 65:
             errors.append(f"[{l}] nadpis má {len(L['title'])} znakov (max. 65)")
@@ -158,7 +170,7 @@ def check(path):
             if href.startswith(("http://", "https://", "mailto:", "#")):
                 continue
             target = (ROOT / l / "blog" / href).resolve()
-            slugs = {o["langs"][l]["slug"] + ".html" for o in others.values()}
+            slugs = {o["langs"][l]["slug"] + ".html" for o in others.values() if l in o["langs"]}
             if not target.exists() and Path(href).name not in slugs:
                 errors.append(f"[{l}] neplatný odkaz: {href}")
     errors += check_duplicates(p, others)
@@ -185,7 +197,7 @@ def check_duplicates(p, others):
     """Blokuje článok, ktorý je takmer rovnaký ako existujúci (rovnaké kľúčové slovo, podobný nadpis alebo text).
     Google trestá množstvo podobných stránok bez pridanej hodnoty."""
     errors = []
-    for l in LANGS:
+    for l in langs_of(p):
         L = p["langs"].get(l) or {}
         if not L.get("keywords") or not L.get("title"):
             continue

@@ -4,7 +4,7 @@
   if (!root) return;
   var lang = root.getAttribute('data-lang') || 'sk';
   var up = root.getAttribute('data-up') || '../../';
-  var LI = { sk: 0, cs: 1, en: 2 }[lang] || 0;
+  var LI = { sk: 0, cs: 1, en: 2, de: 7 }[lang] || 0;
 
   var T = {
     sk: {
@@ -30,11 +30,19 @@
       label_txt: 'as stated on the pack', months: 'several months', no: 'not recommended', ripe: 'until ripe', ripe7: 'about 7 days once ripe', none: '—',
       none_found: 'We don’t have that food in the table yet.', count: 'Foods:',
       u: { d: ['day', 'days', 'days'], w: ['week', 'weeks', 'weeks'], m: ['month', 'months', 'months'], y: ['year', 'years', 'years'] }
+    },
+    de: {
+      label: 'Lebensmittel suchen', ph: 'z. B. Schinken, Reis, Joghurt…', all: 'Alle',
+      cats: { dairy: 'Milchprodukte & Eier', meat: 'Fleisch & Fisch', cooked: 'Gekochtes', bakery: 'Brot & Backwaren', produce: 'Obst & Gemüse', pantry: 'Geöffnete Packungen' },
+      fridge: 'Kühlschrank', freezer: 'Gefrierfach', pantry: 'Zimmertemperatur', food: 'Lebensmittel',
+      label_txt: 'laut Angabe auf der Packung', months: 'mehrere Monate', no: 'nicht empfohlen', ripe: 'bis sie reif sind', ripe7: 'reif etwa 7 Tage', none: '—',
+      none_found: 'Dieses Lebensmittel haben wir noch nicht in der Tabelle.', count: 'Lebensmittel:',
+      u: { d: ['Tag', 'Tage', 'Tage'], w: ['Woche', 'Wochen', 'Wochen'], m: ['Monat', 'Monate', 'Monate'], y: ['Jahr', 'Jahre', 'Jahre'] }
     }
   }[lang];
   var CATS = ['dairy', 'meat', 'cooked', 'bakery', 'produce', 'pantry'];
 
-  function plural(n, f) { return n === 1 ? f[0] : (lang !== 'en' && n >= 5 ? f[2] : f[1]); }
+  function plural(n, f) { return n === 1 ? f[0] : ((lang === 'sk' || lang === 'cs') && n >= 5 ? f[2] : f[1]); }
   function dur(code) {
     if (!code) return T.none;
     if (code === 'label') return T.label_txt;
@@ -47,7 +55,9 @@
     var hi = +(m[2] || m[1]);
     return (m[2] ? m[1] + '–' + m[2] : m[1]) + ' ' + plural(hi, T.u[m[3]]);
   }
-  function norm(s) { return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
+  function norm(s) { return s.toLowerCase().replace(/ß/g, 'ss').normalize('NFD').replace(/[̀-ͯ]/g, ''); }
+  // Názov v jazyku stránky; ak chýba (napr. nový riadok bez nemčiny), anglický.
+  function name(r) { return r[LI] || r[2]; }
   function esc(s) { return s.replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
 
   var data = [], cat = '';
@@ -63,13 +73,13 @@
   function render() {
     var q = norm(document.getElementById('sl-q').value.trim());
     var rows = data.filter(function (r) {
-      return (!cat || r[3] === cat) && (!q || norm(r[0] + ' ' + r[1] + ' ' + r[2]).indexOf(q) !== -1);
+      return (!cat || r[3] === cat) && (!q || norm(r[0] + ' ' + r[1] + ' ' + r[2] + ' ' + (r[7] || '')).indexOf(q) !== -1);
     });
     var out = document.getElementById('sl-out');
     if (!rows.length) { out.innerHTML = '<p>' + T.none_found + '</p>'; return; }
     out.innerHTML = '<p class="meta">' + T.count + ' ' + rows.length + '</p><table><tr><th>' + T.food + '</th><th>' + T.fridge + '</th><th>' + T.freezer + '</th><th>' + T.pantry + '</th></tr>' +
       rows.map(function (r) {
-        return '<tr><td><strong>' + esc(r[LI]) + '</strong></td><td>' + dur(r[4]) + '</td><td>' + dur(r[5]) + '</td><td>' + dur(r[6]) + '</td></tr>';
+        return '<tr><td><strong>' + esc(name(r)) + '</strong></td><td>' + dur(r[4]) + '</td><td>' + dur(r[5]) + '</td><td>' + dur(r[6]) + '</td></tr>';
       }).join('') + '</table>';
   }
 
@@ -81,7 +91,7 @@
   var st = document.querySelector('.tool-how table');
   if (st) { if (st.previousElementSibling && st.previousElementSibling.tagName === 'H3') st.previousElementSibling.remove(); st.remove(); }
   fetch(up + 'assets/tools/shelf-life.json').then(function (r) { return r.json(); }).then(function (d) {
-    data = d.sort(function (a, b) { return CATS.indexOf(a[3]) - CATS.indexOf(b[3]) || a[LI].localeCompare(b[LI], lang); });
+    data = d.sort(function (a, b) { return CATS.indexOf(a[3]) - CATS.indexOf(b[3]) || name(a).localeCompare(name(b), lang); });
     render();
   });
 })();

@@ -105,6 +105,39 @@
           "a": "The wheel learns from your shopping, so it appears once there’s at least one finished trip in History."
         }
       ]
+    },
+    "de": {
+      "slug": "schnellauswahl-rad-favoriten",
+      "title": "Artikel schnell hinzufügen mit dem Schnellauswahl-Rad",
+      "description": "So fügen Sie Ihre häufigsten Artikel mit dem Schnellauswahl-Rad von Shoppie mit einem Fingertipp zur Einkaufsliste hinzu – und so stellen Sie das Rad ein.",
+      "keywords": [
+        "Artikel schnell hinzufügen",
+        "Schnellauswahl-Rad",
+        "Lieblingsartikel Einkaufsliste"
+      ],
+      "summary": "Halten Sie die grüne Taste + gedrückt, ziehen Sie den Finger auf eine Blase und lassen Sie los – schon ist der Artikel auf der Liste. Das Rad erscheint nach Ihrem ersten abgeschlossenen Einkauf, weil es aus Ihrem Verlauf lernt. Was es anbietet, wählen Sie in Settings → List → Quick add wheel.",
+      "steps": [
+        {
+          "title": "+ gedrückt halten",
+          "text": "<p>Tippen Sie nicht nur, sondern <strong>halten</strong> Sie die grüne Taste <strong>+</strong> gedrückt. Rundherum erscheint ein Rad mit Blasen.</p>",
+          "img": "02-1"
+        },
+        {
+          "title": "Ziehen und loslassen",
+          "text": "<p>Ziehen Sie den Finger, ohne ihn anzuheben, auf eine Blase, zum Beispiel Brötchen, und lassen Sie los. Der Artikel ist sofort auf der Liste.</p>"
+        },
+        {
+          "title": "Festlegen, was das Rad anbietet",
+          "text": "<p>In <strong>Settings → List → Quick add wheel</strong> (Einstellungen → Liste → Schnellauswahl-Rad) wählen Sie <strong>Suggested</strong> (Vorgeschlagen), <strong>Recently bought</strong> (Zuletzt gekauft) oder <strong>Most frequent</strong> (Am häufigsten).</p>",
+          "img": "02-2"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Warum sehe ich das Rad nicht?",
+          "a": "Das Rad lernt aus Ihren Einkäufen. Es erscheint, sobald im Verlauf mindestens ein abgeschlossener Einkauf steht. Mehr dazu: <a href=\"../funkcie/einkaufsvorschlaege-schnellauswahl-rad.html\">Einkaufsvorschläge und Schnellauswahl-Rad</a>."
+        }
+      ]
     }
   },
   "updated": "2026-11-26"

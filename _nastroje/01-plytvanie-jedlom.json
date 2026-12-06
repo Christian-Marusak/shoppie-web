@@ -84,6 +84,33 @@
           "a": "No. The calculator runs in your browser and nothing is sent or saved."
         }
       ]
+    },
+    "de": {
+      "slug": "lebensmittelverschwendung-rechner",
+      "name": "Wie viele Lebensmittel werfen Sie weg",
+      "title": "Rechner: Wie viel Geld Sie mit Lebensmitteln wegwerfen",
+      "description": "Finden Sie in einer Minute heraus, wie viel Geld Ihr Haushalt pro Jahr mit Lebensmitteln wegwirft und wo Sie am meisten sparen. Kostenlos, auf Basis von Eurostat-Daten.",
+      "h1": "Wie viele Lebensmittel werfen Sie weg",
+      "lead": "Beantworten Sie vier Fragen und Sie sehen, wie viel Geld Ihr Haushalt ungefähr pro Jahr mit Lebensmitteln wegwirft und wo Sie am meisten sparen können.",
+      "how": "<p>Der Rechner multipliziert Ihre Ausgaben für Lebensmittel mit dem Anteil, den Haushalte üblicherweise wegwerfen. Ausgangswert sind 11 %: Die britische Organisation WRAP hat ermittelt, dass Haushalte etwa 12 % der gekauften Lebensmittel wegwerfen. Je nach Ihren Antworten wird der Anteil auf 4 bis 25 % angepasst. Am stärksten zählen Obst und Gemüse, denn laut der Gemeinsamen Forschungsstelle der EU (JRC) machen sie fast die Hälfte der Lebensmittelabfälle in Haushalten der EU aus.</p><p>Als Vorgabe tragen wir rund 167 € pro Person und Monat ein: Laut Statistischem Bundesamt (Destatis) gaben Haushalte in Deutschland 2023 im Schnitt rund 335 € im Monat für Nahrungsmittel aus (Einkommens- und Verbrauchsstichprobe, ohne Getränke und ohne Restaurantbesuche). Geteilt durch 2,01 Personen je Haushalt (Mikrozensus 2025, Erstergebnisse) sind das rund 167 €. Tragen Sie gern Ihren eigenen Betrag ein.</p><p>Das Gewicht schätzen wir mit 2,50 € pro Kilogramm. Der Wert beruht auf der Schätzung des Projekts FUSIONS (etwa 2,10 € pro kg im Jahr 2012), angepasst an die Preissteigerung. Das Ergebnis ist eine Schätzung, keine Messung.</p><h3>Quellen</h3><ul><li><a href=\"https://ec.europa.eu/eurostat/statistics-explained/index.php/Food_waste_and_food_waste_prevention_-_estimates\">Eurostat: Lebensmittelabfälle 2024</a> (veröffentlicht am 28. 9. 2026)</li><li><a href=\"https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table\">Eurostat: Datensatz env_wasfw (Lebensmittelabfälle nach Sektoren, kg pro Kopf)</a></li><li><a href=\"https://wrap.ngo/resources/report/Household%20Food%20and%20Drink%20Waste%20in%20the%20United%20Kingdom%202021/22\">WRAP: Lebensmittelabfälle in Haushalten 2021/22</a></li><li><a href=\"https://publications.jrc.ec.europa.eu/repository/handle/JRC110433\">Gemeinsame Forschungsstelle der EU (JRC), 2018</a></li><li><a href=\"https://edepot.wur.nl/392296\">FUSIONS: Schätzung der Lebensmittelverschwendung in Europa, 2016</a></li><li><a href=\"https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/06/PD26_204_639.html\">Destatis: Ausgaben privater Haushalte für Nahrungsmittel, EVS 2023 (Pressemitteilung Nr. 204 vom 16. 6. 2026)</a></li><li><a href=\"https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Haushalte-Familien/Tabellen/1-2-privathaushalte-bundeslaender.html\">Destatis: Haushalte nach Haushaltsgröße, Mikrozensus 2025</a></li></ul>",
+      "faq": [
+        {
+          "q": "Wie viele Lebensmittel wirft ein durchschnittlicher Haushalt weg?",
+          "a": "Laut Eurostat warfen Haushalte in der EU 2024 im Schnitt 69 kg Lebensmittel pro Person weg, in Österreich ebenfalls 69 kg. Für Deutschland gibt es für 2024 noch keinen Wert, 2023 waren es 76 kg."
+        },
+        {
+          "q": "Wie viel Geld ist weggeworfenes Essen wert?",
+          "a": "Landen 10–12 % der Lebensmittelausgaben im Müll, sind das bei rund 167 € pro Person und Monat etwa 200–240 € pro Person und Jahr. Ihr eigener Betrag hängt davon ab, wie viel Sie ausgeben und was Sie am häufigsten wegwerfen."
+        },
+        {
+          "q": "Welche Lebensmittel werden zu Hause am häufigsten weggeworfen?",
+          "a": "Obst und Gemüse, die fast die Hälfte der Lebensmittelabfälle in Haushalten der EU ausmachen, gefolgt von Brot und gekochten Resten."
+        },
+        {
+          "q": "Speichern Sie meine Antworten?",
+          "a": "Nein. Der Rechner läuft in Ihrem Browser, es wird nichts gesendet oder gespeichert."
+        }
+      ]
     }
   }
 }

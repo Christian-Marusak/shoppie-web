@@ -6,7 +6,7 @@
   if (!root) return;
   var lang = root.getAttribute('data-lang') || 'sk';
   var up = root.getAttribute('data-up') || '../../';
-  var LI = { sk: 0, cs: 1, en: 2 }[lang] || 0;
+  var LI = { sk: 0, cs: 1, en: 2, de: 7 }[lang] || 0;
 
   var T = {
     sk: {
@@ -18,7 +18,7 @@
       cats: { produce: 'Ovocie a zelenina', bakery: 'Pečivo', meat: 'Mäso a ryby', dairy: 'Mliečne a vajcia',
         pantry: 'Trvanlivé potraviny', frozen: 'Mrazené', sweets: 'Sladkosti a snacky', drinks: 'Nápoje',
         household: 'Domácnosť', hygiene: 'Drogéria', other: 'Ostatné' },
-      units: { pcs: 'ks', tbsp: 'PL', tsp: 'ČL', cup: 'hrnček', pack: 'bal.', can: 'konzerva', clove: 'strúčik', pinch: 'štipka' },
+      units: { pcs: 'ks', tbsp: 'PL', tsp: 'ČL', cup: 'hrnček', pack: 'bal.', can: 'konzerva', clove: 'strúčik', pinch: 'štipka', tub: 'kelímok', bunch: 'zväzok' },
       example_text: '— Kurací paprikáš —\n600 g kuracích stehien\n2 cibule\n1 PL mletej červenej papriky\n200 ml kyslej smotany\n1 PL hladkej múky\n\n— Šalát —\n2 paradajky\n1 uhorka\n1 cibuľa\n\n— Palacinky —\n250 g hladkej múky\n500 ml mlieka\n2 vajcia\nštipka soli'
     },
     cs: {
@@ -30,7 +30,7 @@
       cats: { produce: 'Ovoce a zelenina', bakery: 'Pečivo', meat: 'Maso a ryby', dairy: 'Mléčné a vejce',
         pantry: 'Trvanlivé potraviny', frozen: 'Mražené', sweets: 'Sladkosti a snacky', drinks: 'Nápoje',
         household: 'Domácnost', hygiene: 'Drogerie', other: 'Ostatní' },
-      units: { pcs: 'ks', tbsp: 'lžíce', tsp: 'lžička', cup: 'hrnek', pack: 'bal.', can: 'konzerva', clove: 'stroužek', pinch: 'špetka' },
+      units: { pcs: 'ks', tbsp: 'lžíce', tsp: 'lžička', cup: 'hrnek', pack: 'bal.', can: 'konzerva', clove: 'stroužek', pinch: 'špetka', tub: 'kelímek', bunch: 'svazek' },
       example_text: '— Kuře na paprice —\n600 g kuřecích stehen\n2 cibule\n1 lžíce mleté sladké papriky\n200 ml zakysané smetany\n1 lžíce hladké mouky\n\n— Salát —\n2 rajčata\n1 okurka\n1 cibule\n\n— Palačinky —\n250 g hladké mouky\n500 ml mléka\n2 vejce\nšpetka soli'
     },
     en: {
@@ -42,8 +42,21 @@
       cats: { produce: 'Fruit & veg', bakery: 'Bakery', meat: 'Meat & fish', dairy: 'Dairy & eggs',
         pantry: 'Pantry', frozen: 'Frozen', sweets: 'Sweets & snacks', drinks: 'Drinks',
         household: 'Household', hygiene: 'Toiletries', other: 'Other' },
-      units: { pcs: 'pcs', tbsp: 'tbsp', tsp: 'tsp', cup: 'cup', pack: 'pack', can: 'can', clove: 'clove', pinch: 'pinch' },
+      units: { pcs: 'pcs', tbsp: 'tbsp', tsp: 'tsp', cup: 'cup', pack: 'pack', can: 'can', clove: 'clove', pinch: 'pinch', tub: 'tub', bunch: 'bunch' },
       example_text: '— Chicken paprikash —\n600 g chicken thighs\n2 onions\n1 tbsp sweet paprika\n200 ml sour cream\n1 tbsp plain flour\n\n— Salad —\n2 tomatoes\n1 cucumber\n1 onion\n\n— Pancakes —\n250 g plain flour\n500 ml milk\n2 eggs\na pinch of salt'
+    },
+    de: {
+      label: 'Zutaten aus Ihren Rezepten (eine pro Zeile, auch aus mehreren Rezepten auf einmal)',
+      ph: '500 g Hähnchenbrust\n2 Zwiebeln\n200 ml Kochsahne\n1 Zwiebel\n300 g Reis',
+      make: 'Einkaufsliste erstellen', example: 'Beispiel ausprobieren', clear: 'Löschen',
+      result: 'Ihre Einkaufsliste', items: 'Artikel', copy: 'Liste kopieren', copied: 'Kopiert ✓',
+      print: 'Drucken', empty: 'Fügen Sie zuerst mindestens eine Zutat ein.',
+      cats: { produce: 'Obst & Gemüse', bakery: 'Brot & Backwaren', meat: 'Fleisch & Fisch', dairy: 'Milchprodukte & Eier',
+        pantry: 'Haltbare Lebensmittel', frozen: 'Tiefkühlware', sweets: 'Süßes & Snacks', drinks: 'Getränke',
+        household: 'Haushalt', hygiene: 'Drogerie', other: 'Sonstiges' },
+      units: { pcs: 'Stück', tbsp: 'EL', tsp: 'TL', cup: 'Tasse', pack: 'Pck.', can: 'Dose', clove: 'Zehe', pinch: 'Prise', tub: 'Becher', bunch: 'Bund' },
+      unitsPl: { cup: 'Tassen', can: 'Dosen', clove: 'Zehen', pinch: 'Prisen' },
+      example_text: '— Paprikahähnchen —\n600 g Hähnchenschenkel\n2 Zwiebeln\n1 EL Paprikapulver, edelsüß\n200 ml saure Sahne\n1 EL Mehl\n\n— Salat —\n2 Tomaten\n1 Gurke\n1 Zwiebel\n\n— Pfannkuchen —\n250 g Mehl\n500 ml Milch\n2 Eier\n1 Prise Salz'
     }
   }[lang];
 
@@ -52,36 +65,45 @@
   // Jednotky: [regex, kód, násobok na základnú jednotku]
   var UNITS = [
     [/^(kg|kil[oa]|kilogram\w*)$/, 'g', 1000], [/^(dkg|dag|deka)$/, 'g', 10], [/^(g|gr|gram\w*)$/, 'g', 1],
-    [/^(l|lit\w*)$/, 'ml', 1000], [/^(dl|decilit\w*|deci)$/, 'ml', 100], [/^(cl)$/, 'ml', 10], [/^(ml|mililit\w*)$/, 'ml', 1],
-    [/^(ks|kus\w*|pcs|pc|piece\w*)$/, 'pcs', 1],
-    [/^(čl|cl\.|lyžičk\w*|lžičk\w*|tsp|teaspoon\w*)$/, 'tsp', 1],
-    [/^(pl|lyžic\w*|lžic\w*|lžíc\w*|tbsp|tablespoon\w*)$/, 'tbsp', 1],
-    [/^(hrn\w*|šálk\w*|salk\w*|cups?)$/, 'cup', 1],
-    [/^(bal\.?|balen\w*|balíč\w*|pack\w*|packet\w*)$/, 'pack', 1],
-    [/^(konzerv\w*|plechov\w*|cans?|tins?)$/, 'can', 1],
-    [/^(strúč\w*|struč\w*|strouž\w*|cloves?)$/, 'clove', 1],
-    [/^(štipk\w*|špetk\w*|pinch\w*)$/, 'pinch', 1]
+    [/^(l|lit\w*)$/, 'ml', 1000], [/^(dl|decilit\w*|deci|dezilit\w*)$/, 'ml', 100], [/^(cl)$/, 'ml', 10], [/^(ml|mililit\w*|millilit\w*)$/, 'ml', 1],
+    [/^(ks|kus\w*|pcs|pc|piece\w*|stück\w*|stk)$/, 'pcs', 1],
+    [/^(čl|cl\.|lyžičk\w*|lžičk\w*|tsp|teaspoon\w*|tl|teelöffel|teel)$/, 'tsp', 1],
+    [/^(pl|lyžic\w*|lžic\w*|lžíc\w*|tbsp|tablespoon\w*|el|esslöffel|eßlöffel|essl|eßl)$/, 'tbsp', 1],
+    [/^(hrn\w*|šálk\w*|salk\w*|cups?|tassen?)$/, 'cup', 1],
+    [/^(bal\.?|balen\w*|balíč\w*|pack\w*|packet\w*|pck|pkg|pkt|päckchen)$/, 'pack', 1],
+    [/^(konzerv\w*|plechov\w*|cans?|tins?|dosen?|konserven?)$/, 'can', 1],
+    [/^(strúč\w*|struč\w*|strouž\w*|cloves?|zehen?)$/, 'clove', 1],
+    [/^(štipk\w*|špetk\w*|pinch\w*|prisen?|msp)$/, 'pinch', 1],
+    [/^(becher)$/, 'tub', 1],
+    [/^(bund|bunches|bunch)$/, 'bunch', 1]
   ];
-  var SKIP = /^(voda|vody|vodu|water|soľ a korenie podľa chuti|salt and pepper to taste)$/;
+  var SKIP = /^(voda|vody|vodu|water|soľ a korenie podľa chuti|salt and pepper to taste|wasser|salz und pfeffer|salz und pfeffer nach geschmack)$/;
 
   function norm(s) {
-    return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim();
+    return s.toLowerCase().replace(/ß/g, 'ss').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim();
   }
-  function stem(w) { return w.length <= 4 ? w.slice(0, 3) : w.slice(0, Math.max(3, w.length - 2)); }
+  // Nemčina mení koniec slova menej (Zwiebel/Zwiebeln, Tomate/Tomaten): stačí odrezať jedno písmeno,
+  // inak by sa „Schmand“ zhodol so „Schmalz“.
+  function stem(w) { return w.length <= 4 ? w.slice(0, 3) : w.slice(0, Math.max(3, w.length - (lang === 'de' ? 1 : 2))); }
+
+  // Názov v jazyku stránky; ak v riadku katalógu chýba (napr. nemčina), anglický.
+  function name(r) { return r[LI] || r[2]; }
+  // Nemčina: „Ei“ je jednotné číslo od „Eier“ (kmeň „eie“ by ho nenašiel).
+  var ALIAS = lang === 'de' ? { ei: 'eier' } : {};
 
   var catalog = null, index = [];
   function loadCatalog() {
     return fetch(up + 'assets/tools/catalog.json').then(function (r) { return r.json(); }).then(function (rows) {
       catalog = rows;
       rows.forEach(function (r, i) {
-        var words = norm(r[LI]).split(' ').filter(Boolean);
+        var words = norm(name(r)).split(' ').filter(Boolean);
         index.push({ i: i, stems: words.map(stem), len: words.join('').length });
       });
     }).catch(function () { catalog = []; });
   }
 
   function match(name) {
-    var words = norm(name).split(' ').filter(Boolean);
+    var words = norm(name).split(' ').filter(Boolean).map(function (w) { return ALIAS[w] || w; });
     if (!words.length) return null;
     var best = null;
     index.forEach(function (it) {
@@ -102,12 +124,16 @@
   function parseLine(line) {
     var s = line.replace(/^[\s•\-–—*·]+/, '').replace(/\(.*?\)/g, ' ').trim();
     if (!s || /^[—–-]/.test(line.trim()) && /[—–-]\s*$/.test(line.trim())) return null; // nadpis receptu „— Šalát —“
+    s = s.replace(/(\d),(\d)/g, '$1.$2'); // desatinná čiarka „1,5 kg“ nie je oddeľovač
     s = s.split(/[,;]/)[0].trim();
+    s = s.replace(/^(\d+)(?:\s+(\d+)\/(\d+)|\s*([½¼¾⅓⅔]))/, function (all, a, b, c, f) { // „1 1/2“, „1½“
+      return String(+a + (f ? num(f) : +b / +c));
+    });
     var qty = null, unit = null, mult = 1;
     var m = s.match(/^(\d+\/\d+|\d+[.,]?\d*|[½¼¾⅓⅔])\s*(?:-\s*\d+[.,]?\d*\s*)?(.*)$/);
     if (m) {
       qty = num(m[1]); s = m[2];
-      var m2 = s.match(/^([^\s\d]+)\s+(.*)$/) || s.match(/^(g|kg|dkg|dag|ml|l|dl|cl)(.*)$/i);
+      var m2 = s.match(/^([^\s\d]+)\s+(.*)$/) || s.match(/^(g|kg|dkg|dag|ml|l|dl|cl)(?![a-zà-žß])(.*)$/i);
       if (m2) {
         var u = m2[1].toLowerCase().replace(/\.$/, '');
         for (var k = 0; k < UNITS.length; k++) {
@@ -115,7 +141,7 @@
         }
       }
     } else {
-      var p = s.match(/^(štipk\w*|špetk\w*|a pinch of|pinch of)\s+(.*)$/i);
+      var p = s.match(/^(štipk\w*|špetk\w*|a pinch of|pinch of|eine prise|prise)\s+(.*)$/i);
       if (p) { qty = 1; unit = 'pinch'; s = p[2]; }
     }
     s = s.replace(/^(of|z|zo)\s+/i, '').trim();
@@ -124,10 +150,10 @@
   }
 
   function fmtQty(q, unit) {
-    var r = function (x) { return (Math.round(x * 100) / 100).toLocaleString(lang === 'en' ? 'en-GB' : lang); };
+    var r = function (x) { return (Math.round(x * 100) / 100).toLocaleString({ en: 'en-GB', de: 'de-DE' }[lang] || lang); };
     if (unit === 'g') return q >= 1000 ? r(q / 1000) + ' kg' : r(q) + ' g';
     if (unit === 'ml') return q >= 1000 ? r(q / 1000) + ' l' : r(q) + ' ml';
-    return r(q) + ' ' + (T.units[unit] || unit);
+    return r(q) + ' ' + ((q !== 1 && T.unitsPl && T.unitsPl[unit]) || T.units[unit] || unit);
   }
 
   function build(text) {
@@ -137,13 +163,14 @@
       if (!p) return;
       var c = match(p.name);
       // „1 PL mletej papriky“ je korenie, nie zelenina: pri lyžiciach a štipkách hľadáme trvanlivú verziu.
-      var canned = p.unit === 'can' || /\b(konzerv|canned|plechov|steril)/.test(norm(p.name));
-      if (c && c[3] === 'produce' && (canned || /^(tbsp|tsp|pinch)$/.test(p.unit) || /\b(mlet|ground|susen|suse|dried)/.test(norm(p.name)))) {
-        var st = stem(norm(c[LI]).split(' ')[0]), alt = null;
+      var canned = p.unit === 'can' || /\b(konzerv|canned|plechov|steril|dose|konserv)/.test(norm(p.name));
+      if (c && c[3] === 'produce' && (canned || /^(tbsp|tsp|pinch)$/.test(p.unit) || /\b(mlet|ground|susen|suse|dried|gemahl|getrockn)/.test(norm(p.name)))) {
+        var st = stem(norm(name(c)).split(' ')[0]), alt = null;
         for (var j = 0; j < catalog.length; j++) {
-          var nm = norm(catalog[j][LI]);
-          if (catalog[j][3] !== 'pantry' || !nm.split(' ').some(function (w) { return w.indexOf(st) === 0; })) continue;
-          if (!canned || /konzerv|canned|tin/.test(nm)) { alt = catalog[j]; break; }
+          var nm = norm(name(catalog[j]));
+          // Nemčina skladá slová („Dosenmais“, „Paprikapulver“): stačí, že kmeň je kdekoľvek v slove.
+          if (catalog[j][3] !== 'pantry' || !nm.split(' ').some(function (w) { return lang === 'de' ? w.indexOf(st) !== -1 : w.indexOf(st) === 0; })) continue;
+          if (!canned || /konzerv|canned|tin|dose|konserv/.test(nm)) { alt = catalog[j]; break; }
         }
         if (alt) c = alt;
       }
@@ -154,10 +181,18 @@
         for (var g2 = 0; g2 < index.length && first.length > 3; g2++) {
           if (first.indexOf(index[g2].stems[0]) === 0) { guess = catalog[index[g2].i]; break; }
         }
+        // Nemčina: „Mehl“ → „Weizenmehl“, „Sahne“ → „Kochsahne“ (zložené slovo končí rovnako).
+        if (!guess && lang === 'de') {
+          var last = norm(p.name).split(' ').pop();
+          for (var g3 = 0; g3 < catalog.length && last.length > 3; g3++) {
+            var cn = norm(name(catalog[g3])).replace(/ /g, '');
+            if (cn.length > last.length && cn.slice(-last.length) === last) { guess = catalog[g3]; break; }
+          }
+        }
       }
       var key = c ? 'c:' + c[0] : 'n:' + norm(p.name);
       var cat = c ? c[3] : (guess ? guess[3] : 'other');
-      var label = c ? c[LI] : p.name.charAt(0).toUpperCase() + p.name.slice(1);
+      var label = c ? name(c) : p.name.charAt(0).toUpperCase() + p.name.slice(1);
       groups[cat] = groups[cat] || {};
       var it = groups[cat][key] = groups[cat][key] || { label: label, emoji: c ? c[4] : (guess ? guess[4] : ''), q: {} };
       if (p.qty !== null) it.q[p.unit] = (it.q[p.unit] || 0) + p.qty;

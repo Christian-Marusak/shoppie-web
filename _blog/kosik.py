@@ -1,4 +1,4 @@
-"""Index košíka Shoppie – generuje {sk,cs,en}/index-kosika/index.html z _kosik/data.json.
+"""Index košíka Shoppie – generuje {sk,cs,en,de}/index-kosika/index.html z _kosik/data.json.
 
 Údaje pripraví _blog/kosik_data.py (raz mesačne, po zverejnení cien ŠÚ SR okolo 26. dňa nasledujúceho mesiaca).
 Volá ho _blog/build.py.
@@ -6,6 +6,7 @@ Volá ho _blog/build.py.
 import json
 
 import build as b
+from kosik_data import NAMES_DE
 
 DATA = b.ROOT / "_kosik" / "data.json"
 e = b.e
@@ -13,12 +14,15 @@ MONTHS = {
     "sk": ["január", "február", "marec", "apríl", "máj", "jún", "júl", "august", "september", "október", "november", "december"],
     "cs": ["leden", "únor", "březen", "duben", "květen", "červen", "červenec", "srpen", "září", "říjen", "listopad", "prosinec"],
     "en": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
+    "de": ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"],
 }
 MONTHS_IN = {  # „v októbri 2026“
     "sk": ["januári", "februári", "marci", "apríli", "máji", "júni", "júli", "auguste", "septembri", "októbri", "novembri", "decembri"],
     "cs": ["lednu", "únoru", "březnu", "dubnu", "květnu", "červnu", "červenci", "srpnu", "září", "říjnu", "listopadu", "prosinci"],
     "en": MONTHS["en"],
+    "de": MONTHS["de"],
 }
+UNIT_DE = {"ks": "Stk.", "×10 ks": "×10 Stk."}
 
 T = {
     "sk": dict(
@@ -81,6 +85,26 @@ T = {
              ("Where do the prices come from?", "From official average consumer prices published monthly by the Statistical Office of the Slovak Republic and the Czech Statistical Office. They are averages from shops across each country, not promotional flyer prices."),
              ("Is the Basket Index the same as inflation?", "No. Inflation (the consumer price index) tracks hundreds of items weighted by household spending. Our index tracks one fixed basket of 25 foods to show what an ordinary weekly shop costs."),
              ("Why is the shop cheaper in Czechia?", "Converted at the ECB rate, the Czech basket comes out cheaper, mainly for meat, dairy and bread. The products in the two countries' statistics differ slightly, so the comparison is indicative.")]),
+    "de": dict(
+        title="Shoppie Warenkorb-Index – was ein Wocheneinkauf kostet", h1="Shoppie Warenkorb-Index",
+        desc="Was ein Wocheneinkauf mit 25 Grundnahrungsmitteln für vier Personen in der Slowakei und in Tschechien kostet. Monatlich aus amtlichen Preisen.",
+        lead="Was kostet ein Wocheneinkauf mit 25 Grundnahrungsmitteln für einen Vier-Personen-Haushalt? Jeden Monat berechnen wir es aus den amtlichen Durchschnittspreisen der Statistikämter der Slowakei und Tschechiens. Daten für Deutschland und Österreich enthält der Index nicht.",
+        big_sk="In der Slowakei kostete der Warenkorb im {m}", big_cz="In Tschechien kostete der Warenkorb im {m}",
+        mom="zum Vormonat", yoy="zum Vorjahresmonat",
+        chart="Preis des Warenkorbs im Zeitverlauf (in Euro)", chart_desc="Diagramm des monatlichen Warenkorbpreises in der Slowakei und in Tschechien seit Januar 2023.",
+        sk_l="Slowakei", cz_l="Tschechien (umgerechnet in €)",
+        items="Was im Warenkorb ist und wie sich die Preise verändert haben", item="Lebensmittel", qty="Menge pro Woche",
+        p_sk="Preis SK", p_cz="Preis CZ", yoy_h="zum Vorjahr",
+        up="Stärkste Preisanstiege in der Slowakei", down="Stärkste Preisrückgänge in der Slowakei",
+        method="So berechnen wir den Index",
+        method_html="<p>Der Warenkorb besteht aus 25 alltäglichen Lebensmitteln in Mengen, die ungefähr einem Wocheneinkauf eines Vier-Personen-Haushalts (zwei Erwachsene, zwei Kinder) entsprechen. Auswahl und Mengen haben wir selbst festgelegt, damit sich die Preise über die Zeit verfolgen lassen. Es handelt sich weder um eine amtliche Statistik noch um einen Verbraucherpreisindex.</p><p>Die Preise sind monatliche durchschnittliche Verbraucherpreise, die die Statistikämter in Geschäften im ganzen Land erheben. Wenn ein Amt einen Packungspreis angibt (zum Beispiel Butter je 250 g), rechnen wir ihn auf ein Kilogramm um. Slowakische und tschechische Produkte können sich leicht unterscheiden (zum Beispiel einfaches Brot und Kümmelbrot), der Ländervergleich ist daher nur ein Richtwert. Tschechische Preise rechnen wir mit dem monatlichen Durchschnittskurs der EZB in Euro um.</p><p>Wir aktualisieren den Index einmal im Monat, sobald das slowakische Statistikamt die Preise für den Vormonat veröffentlicht (meist Ende des Folgemonats).</p>",
+        sources="Datenquellen",
+        media="Für Medien", media_html="<p>Sie dürfen die Daten gern verwenden, wenn Sie die Quelle nennen: <strong>Shoppie Warenkorb-Index (shoppieapp.eu)</strong> sowie die Preisquellen (Statistisches Amt der Slowakischen Republik, Tschechisches Statistikamt). <a href=\"{csv}\">Die gesamte Zeitreihe als CSV herunterladen</a>. Fragen an <a href=\"mailto:{mail}\">{mail}</a>.</p>",
+        faq_h="Häufige Fragen", updated="Daten für", next="Nächste Aktualisierung Ende des Folgemonats.",
+        faq=[("Was kostet ein Wocheneinkauf für eine vierköpfige Familie in der Slowakei und in Tschechien?", "Laut Shoppie Warenkorb-Index kostete ein Wocheneinkauf mit 25 Grundnahrungsmitteln für einen Vier-Personen-Haushalt im {m} in der Slowakei {sk} und in Tschechien {cz}. Ihr eigener Einkauf hängt davon ab, was und wo Sie einkaufen."),
+             ("Woher stammen die Preise?", "Aus den amtlichen durchschnittlichen Verbraucherpreisen, die das Statistische Amt der Slowakischen Republik und das Tschechische Statistikamt jeden Monat veröffentlichen. Es sind Durchschnittswerte aus Geschäften im ganzen Land, keine Angebotspreise aus Prospekten."),
+             ("Ist der Warenkorb-Index dasselbe wie die Inflation?", "Nein. Die Inflation (der Verbraucherpreisindex) erfasst Hunderte von Waren und Dienstleistungen, gewichtet nach den Ausgaben der Haushalte. Unser Index verfolgt einen festen Warenkorb mit 25 Lebensmitteln, um zu zeigen, was ein gewöhnlicher Wocheneinkauf kostet."),
+             ("Gibt es den Index auch für Deutschland oder Österreich?", "Nein, derzeit nicht. Der Index beruht auf den Preisdaten der Statistikämter der Slowakei und Tschechiens.")]),
 }
 
 SOURCES = [
@@ -150,6 +174,10 @@ def chart(series, lang, t):
     </figure>"""
 
 
+def iname(i, lang):
+    return i["name"].get(lang) or (NAMES_DE.get(i["id"]) if lang == "de" else None) or i["name"]["en"]
+
+
 def build_page(d, lang):
     t = T[lang]
     canonical = f"{b.SITE}/{lang}/index-kosika/"
@@ -163,17 +191,17 @@ def build_page(d, lang):
         <p class="meta">= {eur(d['cz_eur'], lang)}</p><p>{pct(d['cz_mom'], lang)} {t['mom']}<br>{pct(d['cz_yoy'], lang)} {t['yoy']}</p></div>"""
     stats = cz_block + sk_block if lang == "cs" else sk_block + cz_block
     rows = "".join(
-        f"<tr><td>{e(i['name'][lang])}</td><td>{num(i['qty'], lang, 1).rstrip('0').rstrip(',').rstrip('.')} {i['unit']}</td>"
+        f"<tr><td>{e(iname(i, lang))}</td><td>{num(i['qty'], lang, 1).rstrip('0').rstrip(',').rstrip('.')} {UNIT_DE.get(i['unit'], i['unit']) if lang == 'de' else i['unit']}</td>"
         f"<td>{eur(i['sk'], lang)}</td><td>{pct(i['sk_yoy'], lang)}</td><td>{czk(i['cz'], lang)}</td><td>{pct(i['cz_yoy'], lang)}</td></tr>"
         for i in d["items"])
     table = (f"<table><tr><th>{t['item']}</th><th>{t['qty']}</th><th>{t['p_sk']}</th><th>{t['yoy_h']}</th>"
              f"<th>{t['p_cz']}</th><th>{t['yoy_h']}</th></tr>{rows}</table>")
     key = "cz_yoy" if lang == "cs" else "sk_yoy"
     movers = sorted([i for i in d["items"] if i[key] is not None], key=lambda i: i[key])
-    lst = lambda xs: "".join(f"<li>{e(i['name'][lang])}: {pct(i[key], lang)}</li>" for i in xs)
+    lst = lambda xs: "".join(f"<li>{e(iname(i, lang))}: {pct(i[key], lang)}</li>" for i in xs)
     movers_html = (f'<div class="tool-grid"><div><h3>{t["up"]}</h3><ul>{lst(movers[::-1][:5])}</ul></div>'
                    f'<div><h3>{t["down"]}</h3><ul>{lst(movers[:5])}</ul></div></div>')
-    fill = dict(m=m_in, sk=eur(d["sk"], lang), cz=czk(d["cz"], lang) if lang != "en" else czk(d["cz"], lang) + f" ({eur(d['cz_eur'], lang)})")
+    fill = dict(m=m_in, sk=eur(d["sk"], lang), cz=czk(d["cz"], lang) if lang not in ("en", "de") else czk(d["cz"], lang) + f" ({eur(d['cz_eur'], lang)})")
     faq = [(q, a.format(**fill)) for q, a in t["faq"]]
     faq_html = "".join(f'\n        <details><summary>{e(q)}</summary><div class="answer"><p>{a}</p></div></details>' for q, a in faq)
     src = "".join(f'<li><a href="{u}">{e(n)}</a></li>' for n, u in SOURCES)

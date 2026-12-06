@@ -5,9 +5,13 @@ https://shoppieapp.eu/sk/blog/. Pravidlá tu sú záväzné.
 
 ## Ako blog funguje
 
-- Každý článok je **jeden súbor** `_blog/posts/RRRR-MM-DD-<id>.json` so všetkými tromi jazykmi (sk, cs, en).
+- Každý článok je **jeden súbor** `_blog/posts/RRRR-MM-DD-<id>.json` so všetkými jazykmi: sk, cs, en a **de**.
+  Nemčina je **povinná pre každý článok s dátumom od 7. 12. 2026** (`check.py` ju vyžaduje); staršie články ju nemajú
+  a neprekladajú sa. Nemecká verzia je na `/de/blog/` (pozri sekciu „Nemecká verzia (DE)“ nižšie).
 - Stránky, zoznam článkov, RSS a `sitemap.xml` vytvára skript: `python3 _blog/build.py`.
-  HTML v `sk/blog/`, `cs/blog/`, `en/blog/` a `sitemap.xml` **nikdy neupravuj ručne**.
+  HTML v `sk/blog/`, `cs/blog/`, `en/blog/`, `de/blog/` a `sitemap.xml` **nikdy neupravuj ručne**.
+  Kým nie je žiadny nemecký článok, odkaz Blog sa na nemeckom webe nezobrazuje a `/de/blog/` má `noindex`;
+  po prvom nemeckom článku ich `build.py` zapne sám.
 - Pred zverejnením vždy spusti kontrolu: `python3 _blog/check.py _blog/posts/<súbor>.json`.
   Ak kontrola hlási chybu, oprav ju. Ak ju nevieš opraviť, článok nezverejňuj.
 
@@ -29,7 +33,8 @@ https://shoppieapp.eu/sk/blog/. Pravidlá tu sú záväzné.
       "faq": [{"q": "Otázka?", "a": "Krátka odpoveď."}]
     },
     "cs": { … },
-    "en": { … }
+    "en": { … },
+    "de": { … }
   }
 }
 ```
@@ -50,14 +55,15 @@ https://shoppieapp.eu/sk/blog/. Pravidlá tu sú záväzné.
 2. **Prieskum (webové vyhľadávanie):**
    - aktuálna sezóna a udalosti na Slovensku a v Česku (sviatky, ceny potravín, zľavové akcie, počasie),
    - **SEO kľúčové slová**: ako sa ľudia pýtajú v Google (návrhy pri písaní, „Ľudia sa tiež pýtajú“, súvisiace hľadania),
-     pre každý jazyk zvlášť (SK, CS, EN),
+     pre každý jazyk zvlášť (SK, CS, EN, DE – nemecké hľadania v Nemecku a Rakúsku),
    - **AIO kľúčové slová**: otázky, na ktoré odpovedajú AI prehľady v Google, ChatGPT a Perplexity.
    Vyber **jedno hlavné kľúčové slovo** na jazyk a 3–5 vedľajších.
-3. **Napíš článok** v slovenčine, potom v češtine a angličtine. Nie doslovný preklad:
-   každý jazyk má vlastné kľúčové slová a miestne reálie (SK: kapustnica, CS: rybí polévka, cukroví; EN: všeobecné).
+3. **Napíš článok** v slovenčine, potom v češtine, angličtine a nemčine. Nie doslovný preklad:
+   každý jazyk má vlastné kľúčové slová a miestne reálie (SK: kapustnica, CS: rybí polévka, cukroví; EN: všeobecné;
+   DE: Nemecko a Rakúsko – pozri sekciu „Nemecká verzia (DE)“).
 4. **Vytvor súbor** článku.
 5. **Fotka k článku** (ak je nastavená premenná `GEMINI_API_KEY`):
-   - do každého jazyka doplň `image_alt` – stručný popis toho, čo je na fotke (max. 200 znakov),
+   - do každého jazyka (aj `de`) doplň `image_alt` – stručný popis toho, čo je na fotke (max. 200 znakov),
    - spusti `python3 _blog/image.py _blog/posts/<súbor>.json "<popis scény po anglicky>"`.
      Popis opisuje fotku k téme článku (napr. potraviny, kuchyňa, nákup, špajza), stredoeurópske prostredie.
      Pravidlá „bez textu, log, ľudí a telefónov“ pridá skript sám.
@@ -82,6 +88,31 @@ https://shoppieapp.eu/sk/blog/. Pravidlá tu sú záväzné.
         - Vykanie, spolu najviac 700 znakov; funkcie Shoppie len zo zoznamu nižšie.
 7. Spusti `python3 _blog/check.py …` a `python3 _blog/build.py`.
 8. Ďalší postup (schválenie alebo zverejnenie) určuje zadanie úlohy.
+
+## Nemecká verzia (DE) – pokyn používateľa 6. 12. 2026
+
+Nemecký web (`/de/`) oslovuje ľudí v **Nemecku a Rakúsku**. Každý nový článok má aj `"de"` s rovnakými poľami
+ako ostatné jazyky (slug bez diakritiky: ä→ae, ö→oe, ü→ue, ß→ss; title max. 65 znakov; popis 110–160; 600–900 slov;
+3–5 FAQ; vlastné hlavné kľúčové slovo, ako ho ľudia píšu v Google.de / Google.at).
+
+- **Vykanie „Sie/Ihr/Ihnen“**, nikdy du/dich/dein (`check.py` to kontroluje). O nás „wir“. Úvodzovky „…“,
+  čísla po nemecky (2,5 kg; 1.000; 4 °C; 11 %), ceny v **eurách** („12 €“).
+- **Obsah prispôsob čitateľom v DE/AT**, nie doslovný preklad: nemecké a rakúske zvyklosti (napr. Plätzchen,
+  Stollen, Raclette, Adventskalender; Pfand na fľaše; Mindesthaltbarkeitsdatum vs. Verbrauchsdatum), obchody v DE/AT
+  len všeobecne alebo s overeným zdrojom (Aldi, Lidl, Rewe, Edeka, Billa, Spar…), sviatky a otváracie hodiny podľa DE/AT
+  (zákon o otváracích hodinách sa líši podľa spolkovej krajiny – nič nepaušalizuj).
+- **Slovenské a české údaje** (ceny v SK/CZ, ŠÚ SR, ČSÚ, slovenské zvyky, Index košíka) v nemčine buď vynechaj,
+  alebo ich **jasne označ** („in der Slowakei“, „Daten aus der Slowakei und Tschechien“). Nikdy ich nevydávaj za nemecké.
+  Ak máš nemecké/rakúske čísla, ber ich z Destatis, Statistik Austria, Eurostat, BMEL/BMLUK, Verbraucherzentrale a uveď odkaz.
+- **Jedlo:** platí sekcia „Bezpečnosť potravín“ – len zdroje EÚ. Pre nemčinu sú vhodné **BfR** (bfr.bund.de),
+  **BZfE** (bzfe.de), **AGES** (ages.at), BMEL/„Zu gut für die Tonne“ (zugutfuerdietonne.de), Verbraucherzentrale, EFSA.
+  Aj nemecká verzia musí mať aspoň 2 odkazy na rôzne zdroje EÚ, ak uvádza teploty alebo lehoty.
+- **Aplikácia je zatiaľ len po slovensky, česky a anglicky.** Nemecká verzia aplikácie príde **v januári 2027
+  s verziou 1.2**. V nemeckom texte nikdy netvrď, že Shoppie je po nemecky; ak spomínaš tlačidlá alebo menu
+  v aplikácii, píš ich po anglicky tak, ako sú v aplikácii (napr. **Finish Shopping**). Kartu s App Store
+  a vetou o januári 2027 pridá šablóna sama.
+- Odkazy v nemeckom texte: `../` (úvod), `../support.html`, `../funkcie/<de-slug>.html`, `../navody/<de-slug>.html`,
+  iný článok len ak má nemeckú verziu (`<de-slug>.html`).
 
 ## Témy (striedaj ich)
 
@@ -179,7 +210,7 @@ Veľkej Británie u nás nemusia platiť (napr. vajcia sa v USA umývajú, v EÚ
 - Pravidelné položky: v zvolený deň sa pridajú do zoznamu samy.
 - Záruky aj s fotkou bločku a pripomienkou pred koncom.
 - Spoločná domácnosť cez iCloud: členovia vidia zoznamy, históriu, Spotrebu a pravidelné položky, zmeny hneď.
-- Slovenčina, čeština, angličtina; tmavý režim; VoiceOver a veľké písmo; režim na šírku; iPhone Duo.
+- Slovenčina, čeština, angličtina (nemčina až od verzie 1.2 v januári 2027 – zatiaľ NEtvrdiť); tmavý režim; VoiceOver a veľké písmo; režim na šírku; iPhone Duo.
 - Súkromie: nič nezbiera, žiadne účty ani server, všetko je v iPhone a v súkromnom iCloude.
 
 **Nikdy netvrď**, že Shoppie má: widget, poznámky k položkám, prehľad/štatistiky výdavkov, rozpočet, ceny vopred,

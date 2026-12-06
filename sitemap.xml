@@ -5,6 +5,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/en/"/>
   </url>
   <url>
@@ -12,6 +13,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/en/"/>
   </url>
   <url>
@@ -19,6 +21,15 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/en/"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/</loc>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/en/"/>
   </url>
   <url>
@@ -26,6 +37,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/support.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/support.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/support.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/support.html"/>
   </url>
   <url>
@@ -33,6 +45,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/support.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/support.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/support.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/support.html"/>
   </url>
   <url>
@@ -40,6 +53,15 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/support.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/support.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/support.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/support.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/support.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/support.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/support.html"/>
   </url>
   <url>
@@ -47,6 +69,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/privacy.html"/>
   </url>
   <url>
@@ -54,6 +77,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/privacy.html"/>
   </url>
   <url>
@@ -61,6 +85,15 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/privacy.html"/>
   </url>
   <url>
@@ -68,6 +101,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/accessibility.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/accessibility.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/accessibility.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/accessibility.html"/>
   </url>
   <url>
@@ -75,6 +109,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/accessibility.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/accessibility.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/accessibility.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/accessibility.html"/>
   </url>
   <url>
@@ -82,6 +117,15 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/accessibility.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/accessibility.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/accessibility.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/accessibility.html</loc>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/accessibility.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/accessibility.html"/>
   </url>
   <url>
@@ -89,6 +133,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/about.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/about.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/about.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/about.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/about.html"/>
   </url>
   <url>
@@ -96,6 +141,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/about.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/about.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/about.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/about.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/about.html"/>
   </url>
   <url>
@@ -103,6 +149,15 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/about.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/about.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/about.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/about.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/about.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/about.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/about.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/about.html"/>
   </url>
   <url>
@@ -110,6 +165,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/legal.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/legal.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/legal.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/legal.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/legal.html"/>
   </url>
   <url>
@@ -117,6 +173,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/legal.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/legal.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/legal.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/legal.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/legal.html"/>
   </url>
   <url>
@@ -124,6 +181,15 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/legal.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/legal.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/legal.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/legal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/legal.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/legal.html</loc>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/legal.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/legal.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/legal.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/legal.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/legal.html"/>
   </url>
   <url>
@@ -131,6 +197,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/shoppie-1-2.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/shoppie-1-2.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/shoppie-1-2.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/shoppie-1-2.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/shoppie-1-2.html"/>
   </url>
   <url>
@@ -138,6 +205,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/shoppie-1-2.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/shoppie-1-2.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/shoppie-1-2.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/shoppie-1-2.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/shoppie-1-2.html"/>
   </url>
   <url>
@@ -145,6 +213,15 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/shoppie-1-2.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/shoppie-1-2.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/shoppie-1-2.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/shoppie-1-2.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/shoppie-1-2.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/shoppie-1-2.html</loc>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/shoppie-1-2.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/shoppie-1-2.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/shoppie-1-2.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/shoppie-1-2.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/shoppie-1-2.html"/>
   </url>
   <url>
@@ -173,6 +250,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/"/>
   </url>
   <url>
@@ -180,6 +258,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/"/>
   </url>
   <url>
@@ -187,6 +266,15 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/funkcie/</loc>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/"/>
   </url>
   <url>
@@ -195,6 +283,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/aplikacia-na-nakupny-zoznam.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/aplikace-na-nakupni-seznam.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/shopping-list-app-for-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/einkaufsliste-app-fuer-iphone.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/aplikacia-na-nakupny-zoznam.html"/>
   </url>
   <url>
@@ -203,6 +292,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/aplikacia-na-nakupny-zoznam.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/aplikace-na-nakupni-seznam.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/shopping-list-app-for-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/einkaufsliste-app-fuer-iphone.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/aplikacia-na-nakupny-zoznam.html"/>
   </url>
   <url>
@@ -211,6 +301,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/aplikacia-na-nakupny-zoznam.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/aplikace-na-nakupni-seznam.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/shopping-list-app-for-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/einkaufsliste-app-fuer-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/aplikacia-na-nakupny-zoznam.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/funkcie/einkaufsliste-app-fuer-iphone.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/aplikacia-na-nakupny-zoznam.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/aplikace-na-nakupni-seznam.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/shopping-list-app-for-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/einkaufsliste-app-fuer-iphone.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/aplikacia-na-nakupny-zoznam.html"/>
   </url>
   <url>
@@ -219,6 +319,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/zdielany-nakupny-zoznam.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/sdileny-nakupni-seznam.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/shared-shopping-list.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/geteilte-einkaufsliste.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/zdielany-nakupny-zoznam.html"/>
   </url>
   <url>
@@ -227,6 +328,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/zdielany-nakupny-zoznam.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/sdileny-nakupni-seznam.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/shared-shopping-list.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/geteilte-einkaufsliste.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/zdielany-nakupny-zoznam.html"/>
   </url>
   <url>
@@ -235,6 +337,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/zdielany-nakupny-zoznam.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/sdileny-nakupni-seznam.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/shared-shopping-list.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/geteilte-einkaufsliste.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/zdielany-nakupny-zoznam.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/funkcie/geteilte-einkaufsliste.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/zdielany-nakupny-zoznam.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/sdileny-nakupni-seznam.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/shared-shopping-list.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/geteilte-einkaufsliste.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/zdielany-nakupny-zoznam.html"/>
   </url>
   <url>
@@ -243,6 +355,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/sken-blocku.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/sken-uctenky.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/receipt-scanner.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/kassenbon-scanner.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/sken-blocku.html"/>
   </url>
   <url>
@@ -251,6 +364,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/sken-blocku.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/sken-uctenky.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/receipt-scanner.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/kassenbon-scanner.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/sken-blocku.html"/>
   </url>
   <url>
@@ -259,6 +373,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/sken-blocku.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/sken-uctenky.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/receipt-scanner.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/kassenbon-scanner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/sken-blocku.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/funkcie/kassenbon-scanner.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/sken-blocku.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/sken-uctenky.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/receipt-scanner.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/kassenbon-scanner.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/sken-blocku.html"/>
   </url>
   <url>
@@ -267,6 +391,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/spotreba.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/spotreba.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/food-expiry-tracker.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/vorrat-ablaufdatum.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/spotreba.html"/>
   </url>
   <url>
@@ -275,6 +400,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/spotreba.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/spotreba.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/food-expiry-tracker.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/vorrat-ablaufdatum.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/spotreba.html"/>
   </url>
   <url>
@@ -283,6 +409,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/spotreba.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/spotreba.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/food-expiry-tracker.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/vorrat-ablaufdatum.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/spotreba.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/funkcie/vorrat-ablaufdatum.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/spotreba.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/spotreba.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/food-expiry-tracker.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/vorrat-ablaufdatum.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/spotreba.html"/>
   </url>
   <url>
@@ -291,6 +427,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/zaruky.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/zaruky.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/warranty-tracker.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/garantien-verwalten.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/zaruky.html"/>
   </url>
   <url>
@@ -299,6 +436,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/zaruky.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/zaruky.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/warranty-tracker.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/garantien-verwalten.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/zaruky.html"/>
   </url>
   <url>
@@ -307,6 +445,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/zaruky.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/zaruky.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/warranty-tracker.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/garantien-verwalten.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/zaruky.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/funkcie/garantien-verwalten.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/zaruky.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/zaruky.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/warranty-tracker.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/garantien-verwalten.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/zaruky.html"/>
   </url>
   <url>
@@ -315,6 +463,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/navrhy-a-koliesko-oblubenych.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/navrhy-a-kolecko-oblibenych.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/shopping-suggestions-and-favourites-wheel.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/einkaufsvorschlaege-schnellauswahl-rad.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/navrhy-a-koliesko-oblubenych.html"/>
   </url>
   <url>
@@ -323,6 +472,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/navrhy-a-koliesko-oblubenych.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/navrhy-a-kolecko-oblibenych.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/shopping-suggestions-and-favourites-wheel.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/einkaufsvorschlaege-schnellauswahl-rad.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/navrhy-a-koliesko-oblubenych.html"/>
   </url>
   <url>
@@ -331,6 +481,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/navrhy-a-koliesko-oblubenych.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/navrhy-a-kolecko-oblibenych.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/shopping-suggestions-and-favourites-wheel.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/einkaufsvorschlaege-schnellauswahl-rad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/navrhy-a-koliesko-oblubenych.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/funkcie/einkaufsvorschlaege-schnellauswahl-rad.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/navrhy-a-koliesko-oblubenych.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/navrhy-a-kolecko-oblibenych.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/shopping-suggestions-and-favourites-wheel.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/einkaufsvorschlaege-schnellauswahl-rad.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/navrhy-a-koliesko-oblubenych.html"/>
   </url>
   <url>
@@ -339,6 +499,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/pravidelne-nakupy.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/pravidelne-nakupy.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/recurring-shopping-list.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/regelmaessige-einkaeufe.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/pravidelne-nakupy.html"/>
   </url>
   <url>
@@ -347,6 +508,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/pravidelne-nakupy.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/pravidelne-nakupy.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/recurring-shopping-list.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/regelmaessige-einkaeufe.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/pravidelne-nakupy.html"/>
   </url>
   <url>
@@ -355,6 +517,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/pravidelne-nakupy.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/pravidelne-nakupy.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/recurring-shopping-list.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/regelmaessige-einkaeufe.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/pravidelne-nakupy.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/funkcie/regelmaessige-einkaeufe.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/pravidelne-nakupy.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/pravidelne-nakupy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/recurring-shopping-list.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/regelmaessige-einkaeufe.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/pravidelne-nakupy.html"/>
   </url>
   <url>
@@ -363,6 +535,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/viac-nakupnych-zoznamov-historia.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/vice-nakupnich-seznamu-historie.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/multiple-shopping-lists-history.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/mehrere-einkaufslisten-verlauf.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/viac-nakupnych-zoznamov-historia.html"/>
   </url>
   <url>
@@ -371,6 +544,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/viac-nakupnych-zoznamov-historia.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/vice-nakupnich-seznamu-historie.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/multiple-shopping-lists-history.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/mehrere-einkaufslisten-verlauf.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/viac-nakupnych-zoznamov-historia.html"/>
   </url>
   <url>
@@ -379,6 +553,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/viac-nakupnych-zoznamov-historia.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/vice-nakupnich-seznamu-historie.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/multiple-shopping-lists-history.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/mehrere-einkaufslisten-verlauf.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/viac-nakupnych-zoznamov-historia.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/funkcie/mehrere-einkaufslisten-verlauf.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/viac-nakupnych-zoznamov-historia.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/vice-nakupnich-seznamu-historie.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/multiple-shopping-lists-history.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/mehrere-einkaufslisten-verlauf.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/viac-nakupnych-zoznamov-historia.html"/>
   </url>
   <url>
@@ -387,6 +571,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/nakupny-zoznam-bez-registracie.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/nakupni-seznam-bez-registrace.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/private-shopping-list-app.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/einkaufsliste-ohne-anmeldung.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/nakupny-zoznam-bez-registracie.html"/>
   </url>
   <url>
@@ -395,6 +580,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/nakupny-zoznam-bez-registracie.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/nakupni-seznam-bez-registrace.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/private-shopping-list-app.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/einkaufsliste-ohne-anmeldung.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/nakupny-zoznam-bez-registracie.html"/>
   </url>
   <url>
@@ -403,6 +589,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/nakupny-zoznam-bez-registracie.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/nakupni-seznam-bez-registrace.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/private-shopping-list-app.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/einkaufsliste-ohne-anmeldung.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/nakupny-zoznam-bez-registracie.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/funkcie/einkaufsliste-ohne-anmeldung.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/nakupny-zoznam-bez-registracie.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/nakupni-seznam-bez-registrace.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/private-shopping-list-app.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/einkaufsliste-ohne-anmeldung.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/nakupny-zoznam-bez-registracie.html"/>
   </url>
   <url>
@@ -411,6 +607,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/pristupny-nakupny-zoznam.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/pristupny-nakupni-seznam.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/accessible-shopping-list-app.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/barrierefreie-einkaufsliste.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/pristupny-nakupny-zoznam.html"/>
   </url>
   <url>
@@ -419,6 +616,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/pristupny-nakupny-zoznam.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/pristupny-nakupni-seznam.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/accessible-shopping-list-app.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/barrierefreie-einkaufsliste.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/pristupny-nakupny-zoznam.html"/>
   </url>
   <url>
@@ -427,6 +625,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/pristupny-nakupny-zoznam.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/pristupny-nakupni-seznam.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/accessible-shopping-list-app.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/barrierefreie-einkaufsliste.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/pristupny-nakupny-zoznam.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/funkcie/barrierefreie-einkaufsliste.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/funkcie/pristupny-nakupny-zoznam.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/funkcie/pristupny-nakupni-seznam.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/accessible-shopping-list-app.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/barrierefreie-einkaufsliste.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/pristupny-nakupny-zoznam.html"/>
   </url>
   <url>
@@ -434,6 +642,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/nastroje/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/nastroje/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/nastroje/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/nastroje/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/nastroje/"/>
   </url>
   <url>
@@ -441,6 +650,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/nastroje/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/nastroje/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/nastroje/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/nastroje/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/nastroje/"/>
   </url>
   <url>
@@ -448,6 +658,15 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/nastroje/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/nastroje/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/nastroje/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/nastroje/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/nastroje/"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/nastroje/</loc>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/nastroje/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/nastroje/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/nastroje/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/nastroje/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/nastroje/"/>
   </url>
   <url>
@@ -456,6 +675,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/nastroje/kalkulacka-plytvania-jedlom.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/nastroje/kalkulacka-plytvani-jidlem.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/nastroje/food-waste-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/nastroje/lebensmittelverschwendung-rechner.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/nastroje/kalkulacka-plytvania-jedlom.html"/>
   </url>
   <url>
@@ -464,6 +684,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/nastroje/kalkulacka-plytvania-jedlom.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/nastroje/kalkulacka-plytvani-jidlem.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/nastroje/food-waste-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/nastroje/lebensmittelverschwendung-rechner.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/nastroje/kalkulacka-plytvania-jedlom.html"/>
   </url>
   <url>
@@ -472,6 +693,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/nastroje/kalkulacka-plytvania-jedlom.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/nastroje/kalkulacka-plytvani-jidlem.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/nastroje/food-waste-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/nastroje/lebensmittelverschwendung-rechner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/nastroje/kalkulacka-plytvania-jedlom.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/nastroje/lebensmittelverschwendung-rechner.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/nastroje/kalkulacka-plytvania-jedlom.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/nastroje/kalkulacka-plytvani-jidlem.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/nastroje/food-waste-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/nastroje/lebensmittelverschwendung-rechner.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/nastroje/kalkulacka-plytvania-jedlom.html"/>
   </url>
   <url>
@@ -480,6 +711,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/nastroje/trvanlivost-potravin.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/nastroje/trvanlivost-potravin.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/nastroje/how-long-does-food-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/nastroje/wie-lange-halten-lebensmittel.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/nastroje/trvanlivost-potravin.html"/>
   </url>
   <url>
@@ -488,6 +720,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/nastroje/trvanlivost-potravin.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/nastroje/trvanlivost-potravin.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/nastroje/how-long-does-food-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/nastroje/wie-lange-halten-lebensmittel.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/nastroje/trvanlivost-potravin.html"/>
   </url>
   <url>
@@ -496,6 +729,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/nastroje/trvanlivost-potravin.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/nastroje/trvanlivost-potravin.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/nastroje/how-long-does-food-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/nastroje/wie-lange-halten-lebensmittel.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/nastroje/trvanlivost-potravin.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/nastroje/wie-lange-halten-lebensmittel.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/nastroje/trvanlivost-potravin.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/nastroje/trvanlivost-potravin.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/nastroje/how-long-does-food-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/nastroje/wie-lange-halten-lebensmittel.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/nastroje/trvanlivost-potravin.html"/>
   </url>
   <url>
@@ -504,6 +747,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/nastroje/nakupny-zoznam-z-receptov.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/nastroje/nakupni-seznam-z-receptu.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/nastroje/shopping-list-from-recipes.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/nastroje/einkaufsliste-aus-rezepten.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/nastroje/nakupny-zoznam-z-receptov.html"/>
   </url>
   <url>
@@ -512,6 +756,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/nastroje/nakupny-zoznam-z-receptov.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/nastroje/nakupni-seznam-z-receptu.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/nastroje/shopping-list-from-recipes.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/nastroje/einkaufsliste-aus-rezepten.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/nastroje/nakupny-zoznam-z-receptov.html"/>
   </url>
   <url>
@@ -520,6 +765,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/nastroje/nakupny-zoznam-z-receptov.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/nastroje/nakupni-seznam-z-receptu.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/nastroje/shopping-list-from-recipes.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/nastroje/einkaufsliste-aus-rezepten.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/nastroje/nakupny-zoznam-z-receptov.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/nastroje/einkaufsliste-aus-rezepten.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/nastroje/nakupny-zoznam-z-receptov.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/nastroje/nakupni-seznam-z-receptu.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/nastroje/shopping-list-from-recipes.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/nastroje/einkaufsliste-aus-rezepten.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/nastroje/nakupny-zoznam-z-receptov.html"/>
   </url>
   <url>
@@ -528,6 +783,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzia-vajcia.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/trvanlivost/jak-dlouho-vydrzi-vejce.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/trvanlivost/how-long-do-eggs-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/trvanlivost/wie-lange-halten-eier.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzia-vajcia.html"/>
   </url>
   <url>
@@ -536,6 +792,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzia-vajcia.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/trvanlivost/jak-dlouho-vydrzi-vejce.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/trvanlivost/how-long-do-eggs-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/trvanlivost/wie-lange-halten-eier.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzia-vajcia.html"/>
   </url>
   <url>
@@ -544,6 +801,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzia-vajcia.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/trvanlivost/jak-dlouho-vydrzi-vejce.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/trvanlivost/how-long-do-eggs-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/trvanlivost/wie-lange-halten-eier.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzia-vajcia.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/trvanlivost/wie-lange-halten-eier.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzia-vajcia.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/trvanlivost/jak-dlouho-vydrzi-vejce.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/trvanlivost/how-long-do-eggs-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/trvanlivost/wie-lange-halten-eier.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzia-vajcia.html"/>
   </url>
   <url>
@@ -552,6 +819,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-varena-ryza.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/trvanlivost/jak-dlouho-vydrzi-varena-ryze.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/trvanlivost/how-long-does-cooked-rice-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/trvanlivost/wie-lange-haelt-gekochter-reis.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-varena-ryza.html"/>
   </url>
   <url>
@@ -560,6 +828,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-varena-ryza.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/trvanlivost/jak-dlouho-vydrzi-varena-ryze.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/trvanlivost/how-long-does-cooked-rice-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/trvanlivost/wie-lange-haelt-gekochter-reis.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-varena-ryza.html"/>
   </url>
   <url>
@@ -568,6 +837,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-varena-ryza.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/trvanlivost/jak-dlouho-vydrzi-varena-ryze.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/trvanlivost/how-long-does-cooked-rice-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/trvanlivost/wie-lange-haelt-gekochter-reis.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-varena-ryza.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/trvanlivost/wie-lange-haelt-gekochter-reis.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-varena-ryza.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/trvanlivost/jak-dlouho-vydrzi-varena-ryze.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/trvanlivost/how-long-does-cooked-rice-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/trvanlivost/wie-lange-haelt-gekochter-reis.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-varena-ryza.html"/>
   </url>
   <url>
@@ -576,6 +855,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-kuracie-maso.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/trvanlivost/jak-dlouho-vydrzi-kureci-maso.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/trvanlivost/how-long-does-chicken-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/trvanlivost/wie-lange-haelt-haehnchen.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-kuracie-maso.html"/>
   </url>
   <url>
@@ -584,6 +864,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-kuracie-maso.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/trvanlivost/jak-dlouho-vydrzi-kureci-maso.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/trvanlivost/how-long-does-chicken-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/trvanlivost/wie-lange-haelt-haehnchen.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-kuracie-maso.html"/>
   </url>
   <url>
@@ -592,6 +873,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-kuracie-maso.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/trvanlivost/jak-dlouho-vydrzi-kureci-maso.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/trvanlivost/how-long-does-chicken-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/trvanlivost/wie-lange-haelt-haehnchen.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-kuracie-maso.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/trvanlivost/wie-lange-haelt-haehnchen.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-kuracie-maso.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/trvanlivost/jak-dlouho-vydrzi-kureci-maso.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/trvanlivost/how-long-does-chicken-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/trvanlivost/wie-lange-haelt-haehnchen.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-kuracie-maso.html"/>
   </url>
   <url>
@@ -600,6 +891,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-polievka-a-gulas.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/trvanlivost/jak-dlouho-vydrzi-polevka-a-gulas.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/trvanlivost/how-long-does-soup-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/trvanlivost/wie-lange-haelt-suppe.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-polievka-a-gulas.html"/>
   </url>
   <url>
@@ -608,6 +900,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-polievka-a-gulas.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/trvanlivost/jak-dlouho-vydrzi-polevka-a-gulas.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/trvanlivost/how-long-does-soup-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/trvanlivost/wie-lange-haelt-suppe.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-polievka-a-gulas.html"/>
   </url>
   <url>
@@ -616,6 +909,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-polievka-a-gulas.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/trvanlivost/jak-dlouho-vydrzi-polevka-a-gulas.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/trvanlivost/how-long-does-soup-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/trvanlivost/wie-lange-haelt-suppe.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-polievka-a-gulas.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/trvanlivost/wie-lange-haelt-suppe.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-polievka-a-gulas.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/trvanlivost/jak-dlouho-vydrzi-polevka-a-gulas.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/trvanlivost/how-long-does-soup-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/trvanlivost/wie-lange-haelt-suppe.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-polievka-a-gulas.html"/>
   </url>
   <url>
@@ -624,6 +927,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-maso.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/trvanlivost/jak-dlouho-vydrzi-maso.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/trvanlivost/how-long-does-meat-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/trvanlivost/wie-lange-haelt-fleisch.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-maso.html"/>
   </url>
   <url>
@@ -632,6 +936,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-maso.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/trvanlivost/jak-dlouho-vydrzi-maso.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/trvanlivost/how-long-does-meat-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/trvanlivost/wie-lange-haelt-fleisch.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-maso.html"/>
   </url>
   <url>
@@ -640,6 +945,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-maso.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/trvanlivost/jak-dlouho-vydrzi-maso.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/trvanlivost/how-long-does-meat-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/trvanlivost/wie-lange-haelt-fleisch.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-maso.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/trvanlivost/wie-lange-haelt-fleisch.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-maso.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/trvanlivost/jak-dlouho-vydrzi-maso.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/trvanlivost/how-long-does-meat-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/trvanlivost/wie-lange-haelt-fleisch.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-maso.html"/>
   </url>
   <url>
@@ -648,6 +963,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-ryba-a-kapor.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/trvanlivost/jak-dlouho-vydrzi-ryba-a-kapr.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/trvanlivost/how-long-does-fish-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/trvanlivost/wie-lange-haelt-fisch.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-ryba-a-kapor.html"/>
   </url>
   <url>
@@ -656,6 +972,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-ryba-a-kapor.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/trvanlivost/jak-dlouho-vydrzi-ryba-a-kapr.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/trvanlivost/how-long-does-fish-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/trvanlivost/wie-lange-haelt-fisch.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-ryba-a-kapor.html"/>
   </url>
   <url>
@@ -664,6 +981,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-ryba-a-kapor.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/trvanlivost/jak-dlouho-vydrzi-ryba-a-kapr.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/trvanlivost/how-long-does-fish-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/trvanlivost/wie-lange-haelt-fisch.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-ryba-a-kapor.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/trvanlivost/wie-lange-haelt-fisch.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-ryba-a-kapor.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/trvanlivost/jak-dlouho-vydrzi-ryba-a-kapr.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/trvanlivost/how-long-does-fish-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/trvanlivost/wie-lange-haelt-fisch.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-ryba-a-kapor.html"/>
   </url>
   <url>
@@ -672,6 +999,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzia-huby.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/trvanlivost/jak-dlouho-vydrzi-houby.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/trvanlivost/how-long-do-mushrooms-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/trvanlivost/wie-lange-halten-pilze.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzia-huby.html"/>
   </url>
   <url>
@@ -680,6 +1008,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzia-huby.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/trvanlivost/jak-dlouho-vydrzi-houby.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/trvanlivost/how-long-do-mushrooms-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/trvanlivost/wie-lange-halten-pilze.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzia-huby.html"/>
   </url>
   <url>
@@ -688,6 +1017,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzia-huby.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/trvanlivost/jak-dlouho-vydrzi-houby.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/trvanlivost/how-long-do-mushrooms-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/trvanlivost/wie-lange-halten-pilze.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzia-huby.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/trvanlivost/wie-lange-halten-pilze.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzia-huby.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/trvanlivost/jak-dlouho-vydrzi-houby.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/trvanlivost/how-long-do-mushrooms-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/trvanlivost/wie-lange-halten-pilze.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzia-huby.html"/>
   </url>
   <url>
@@ -696,6 +1035,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzia-varene-cestoviny.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/trvanlivost/jak-dlouho-vydrzi-varene-testoviny.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/trvanlivost/how-long-does-cooked-pasta-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/trvanlivost/wie-lange-halten-gekochte-nudeln.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzia-varene-cestoviny.html"/>
   </url>
   <url>
@@ -704,6 +1044,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzia-varene-cestoviny.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/trvanlivost/jak-dlouho-vydrzi-varene-testoviny.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/trvanlivost/how-long-does-cooked-pasta-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/trvanlivost/wie-lange-halten-gekochte-nudeln.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzia-varene-cestoviny.html"/>
   </url>
   <url>
@@ -712,6 +1053,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzia-varene-cestoviny.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/trvanlivost/jak-dlouho-vydrzi-varene-testoviny.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/trvanlivost/how-long-does-cooked-pasta-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/trvanlivost/wie-lange-halten-gekochte-nudeln.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzia-varene-cestoviny.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/trvanlivost/wie-lange-halten-gekochte-nudeln.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzia-varene-cestoviny.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/trvanlivost/jak-dlouho-vydrzi-varene-testoviny.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/trvanlivost/how-long-does-cooked-pasta-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/trvanlivost/wie-lange-halten-gekochte-nudeln.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzia-varene-cestoviny.html"/>
   </url>
   <url>
@@ -720,6 +1071,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-maslo.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/trvanlivost/jak-dlouho-vydrzi-maslo.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/trvanlivost/how-long-does-butter-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/trvanlivost/wie-lange-haelt-butter.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-maslo.html"/>
   </url>
   <url>
@@ -728,6 +1080,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-maslo.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/trvanlivost/jak-dlouho-vydrzi-maslo.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/trvanlivost/how-long-does-butter-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/trvanlivost/wie-lange-haelt-butter.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-maslo.html"/>
   </url>
   <url>
@@ -736,6 +1089,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-maslo.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/trvanlivost/jak-dlouho-vydrzi-maslo.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/trvanlivost/how-long-does-butter-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/trvanlivost/wie-lange-haelt-butter.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-maslo.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/trvanlivost/wie-lange-haelt-butter.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-maslo.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/trvanlivost/jak-dlouho-vydrzi-maslo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/trvanlivost/how-long-does-butter-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/trvanlivost/wie-lange-haelt-butter.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzi-maslo.html"/>
   </url>
   <url>
@@ -744,6 +1107,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzia-parky-a-klobasy.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/trvanlivost/jak-dlouho-vydrzi-parky-a-klobasy.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/trvanlivost/how-long-do-sausages-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/trvanlivost/wie-lange-halten-wuerstchen.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzia-parky-a-klobasy.html"/>
   </url>
   <url>
@@ -752,6 +1116,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzia-parky-a-klobasy.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/trvanlivost/jak-dlouho-vydrzi-parky-a-klobasy.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/trvanlivost/how-long-do-sausages-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/trvanlivost/wie-lange-halten-wuerstchen.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzia-parky-a-klobasy.html"/>
   </url>
   <url>
@@ -760,6 +1125,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzia-parky-a-klobasy.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/trvanlivost/jak-dlouho-vydrzi-parky-a-klobasy.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/trvanlivost/how-long-do-sausages-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/trvanlivost/wie-lange-halten-wuerstchen.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzia-parky-a-klobasy.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/trvanlivost/wie-lange-halten-wuerstchen.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzia-parky-a-klobasy.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/trvanlivost/jak-dlouho-vydrzi-parky-a-klobasy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/trvanlivost/how-long-do-sausages-last.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/trvanlivost/wie-lange-halten-wuerstchen.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/trvanlivost/ako-dlho-vydrzia-parky-a-klobasy.html"/>
   </url>
   <url>
@@ -768,6 +1143,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/index-kosika/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/index-kosika/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/index-kosika/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/index-kosika/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/index-kosika/"/>
   </url>
   <url>
@@ -776,6 +1152,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/index-kosika/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/index-kosika/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/index-kosika/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/index-kosika/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/index-kosika/"/>
   </url>
   <url>
@@ -784,6 +1161,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/index-kosika/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/index-kosika/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/index-kosika/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/index-kosika/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/index-kosika/"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/index-kosika/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/index-kosika/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/index-kosika/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/index-kosika/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/index-kosika/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/index-kosika/"/>
   </url>
   <url>
@@ -791,6 +1178,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/"/>
   </url>
   <url>
@@ -798,6 +1186,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/"/>
   </url>
   <url>
@@ -805,6 +1194,15 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/navody/</loc>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/"/>
   </url>
   <url>
@@ -813,6 +1211,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/ako-vytvorit-nakupny-zoznam-iphone.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/jak-vytvorit-nakupni-seznam-iphone.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/how-to-make-a-shopping-list-on-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/einkaufsliste-erstellen-iphone.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/ako-vytvorit-nakupny-zoznam-iphone.html"/>
   </url>
   <url>
@@ -821,6 +1220,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/ako-vytvorit-nakupny-zoznam-iphone.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/jak-vytvorit-nakupni-seznam-iphone.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/how-to-make-a-shopping-list-on-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/einkaufsliste-erstellen-iphone.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/ako-vytvorit-nakupny-zoznam-iphone.html"/>
   </url>
   <url>
@@ -829,6 +1229,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/ako-vytvorit-nakupny-zoznam-iphone.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/jak-vytvorit-nakupni-seznam-iphone.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/how-to-make-a-shopping-list-on-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/einkaufsliste-erstellen-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/ako-vytvorit-nakupny-zoznam-iphone.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/navody/einkaufsliste-erstellen-iphone.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/ako-vytvorit-nakupny-zoznam-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/jak-vytvorit-nakupni-seznam-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/how-to-make-a-shopping-list-on-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/einkaufsliste-erstellen-iphone.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/ako-vytvorit-nakupny-zoznam-iphone.html"/>
   </url>
   <url>
@@ -837,6 +1247,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/kolesko-oblubenych-rychle-pridavanie.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/kolecko-oblibenych-rychle-pridavani.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/quick-add-wheel-favourites.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/schnellauswahl-rad-favoriten.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/kolesko-oblubenych-rychle-pridavanie.html"/>
   </url>
   <url>
@@ -845,6 +1256,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/kolesko-oblubenych-rychle-pridavanie.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/kolecko-oblibenych-rychle-pridavani.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/quick-add-wheel-favourites.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/schnellauswahl-rad-favoriten.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/kolesko-oblubenych-rychle-pridavanie.html"/>
   </url>
   <url>
@@ -853,6 +1265,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/kolesko-oblubenych-rychle-pridavanie.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/kolecko-oblibenych-rychle-pridavani.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/quick-add-wheel-favourites.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/schnellauswahl-rad-favoriten.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/kolesko-oblubenych-rychle-pridavanie.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/navody/schnellauswahl-rad-favoriten.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/kolesko-oblubenych-rychle-pridavanie.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/kolecko-oblibenych-rychle-pridavani.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/quick-add-wheel-favourites.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/schnellauswahl-rad-favoriten.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/kolesko-oblubenych-rychle-pridavanie.html"/>
   </url>
   <url>
@@ -861,6 +1283,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/navrhy-co-dochadza.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/navrhy-co-dochazi.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/suggestions-what-you-are-running-out-of.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/vorschlaege-was-fehlt.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/navrhy-co-dochadza.html"/>
   </url>
   <url>
@@ -869,6 +1292,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/navrhy-co-dochadza.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/navrhy-co-dochazi.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/suggestions-what-you-are-running-out-of.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/vorschlaege-was-fehlt.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/navrhy-co-dochadza.html"/>
   </url>
   <url>
@@ -877,6 +1301,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/navrhy-co-dochadza.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/navrhy-co-dochazi.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/suggestions-what-you-are-running-out-of.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/vorschlaege-was-fehlt.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/navrhy-co-dochadza.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/navody/vorschlaege-was-fehlt.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/navrhy-co-dochadza.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/navrhy-co-dochazi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/suggestions-what-you-are-running-out-of.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/vorschlaege-was-fehlt.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/navrhy-co-dochadza.html"/>
   </url>
   <url>
@@ -885,6 +1319,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/viac-nakupnych-zoznamov.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/vice-nakupnich-seznamu.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/multiple-shopping-lists.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/mehrere-einkaufslisten.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/viac-nakupnych-zoznamov.html"/>
   </url>
   <url>
@@ -893,6 +1328,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/viac-nakupnych-zoznamov.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/vice-nakupnich-seznamu.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/multiple-shopping-lists.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/mehrere-einkaufslisten.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/viac-nakupnych-zoznamov.html"/>
   </url>
   <url>
@@ -901,6 +1337,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/viac-nakupnych-zoznamov.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/vice-nakupnich-seznamu.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/multiple-shopping-lists.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/mehrere-einkaufslisten.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/viac-nakupnych-zoznamov.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/navody/mehrere-einkaufslisten.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/viac-nakupnych-zoznamov.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/vice-nakupnich-seznamu.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/multiple-shopping-lists.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/mehrere-einkaufslisten.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/viac-nakupnych-zoznamov.html"/>
   </url>
   <url>
@@ -909,6 +1355,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/pravidelne-nakupy-opakovane-polozky.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/pravidelne-nakupy-opakovane-polozky.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/regular-items-repeat-purchases.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/regelmaessige-artikel.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/pravidelne-nakupy-opakovane-polozky.html"/>
   </url>
   <url>
@@ -917,6 +1364,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/pravidelne-nakupy-opakovane-polozky.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/pravidelne-nakupy-opakovane-polozky.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/regular-items-repeat-purchases.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/regelmaessige-artikel.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/pravidelne-nakupy-opakovane-polozky.html"/>
   </url>
   <url>
@@ -925,6 +1373,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/pravidelne-nakupy-opakovane-polozky.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/pravidelne-nakupy-opakovane-polozky.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/regular-items-repeat-purchases.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/regelmaessige-artikel.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/pravidelne-nakupy-opakovane-polozky.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/navody/regelmaessige-artikel.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/pravidelne-nakupy-opakovane-polozky.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/pravidelne-nakupy-opakovane-polozky.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/regular-items-repeat-purchases.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/regelmaessige-artikel.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/pravidelne-nakupy-opakovane-polozky.html"/>
   </url>
   <url>
@@ -933,6 +1391,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/dokoncit-nakup-historia-nakupov.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/dokoncit-nakup-historie-nakupu.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/finish-shopping-shopping-history.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/einkauf-abschliessen-verlauf.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/dokoncit-nakup-historia-nakupov.html"/>
   </url>
   <url>
@@ -941,6 +1400,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/dokoncit-nakup-historia-nakupov.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/dokoncit-nakup-historie-nakupu.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/finish-shopping-shopping-history.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/einkauf-abschliessen-verlauf.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/dokoncit-nakup-historia-nakupov.html"/>
   </url>
   <url>
@@ -949,6 +1409,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/dokoncit-nakup-historia-nakupov.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/dokoncit-nakup-historie-nakupu.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/finish-shopping-shopping-history.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/einkauf-abschliessen-verlauf.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/dokoncit-nakup-historia-nakupov.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/navody/einkauf-abschliessen-verlauf.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/dokoncit-nakup-historia-nakupov.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/dokoncit-nakup-historie-nakupu.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/finish-shopping-shopping-history.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/einkauf-abschliessen-verlauf.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/dokoncit-nakup-historia-nakupov.html"/>
   </url>
   <url>
@@ -957,6 +1427,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/zdielat-nakupny-zoznam-s-rodinou-iphone.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/sdilet-nakupni-seznam-s-rodinou-iphone.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/share-shopping-list-with-family-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/einkaufsliste-mit-familie-teilen-iphone.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/zdielat-nakupny-zoznam-s-rodinou-iphone.html"/>
   </url>
   <url>
@@ -965,6 +1436,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/zdielat-nakupny-zoznam-s-rodinou-iphone.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/sdilet-nakupni-seznam-s-rodinou-iphone.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/share-shopping-list-with-family-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/einkaufsliste-mit-familie-teilen-iphone.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/zdielat-nakupny-zoznam-s-rodinou-iphone.html"/>
   </url>
   <url>
@@ -973,6 +1445,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/zdielat-nakupny-zoznam-s-rodinou-iphone.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/sdilet-nakupni-seznam-s-rodinou-iphone.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/share-shopping-list-with-family-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/einkaufsliste-mit-familie-teilen-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/zdielat-nakupny-zoznam-s-rodinou-iphone.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/navody/einkaufsliste-mit-familie-teilen-iphone.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/zdielat-nakupny-zoznam-s-rodinou-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/sdilet-nakupni-seznam-s-rodinou-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/share-shopping-list-with-family-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/einkaufsliste-mit-familie-teilen-iphone.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/zdielat-nakupny-zoznam-s-rodinou-iphone.html"/>
   </url>
   <url>
@@ -981,6 +1463,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/odobrat-clena-opustit-domacnost.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/odebrat-clena-opustit-domacnost.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/remove-member-leave-household.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/mitglied-entfernen-haushalt-verlassen.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/odobrat-clena-opustit-domacnost.html"/>
   </url>
   <url>
@@ -989,6 +1472,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/odobrat-clena-opustit-domacnost.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/odebrat-clena-opustit-domacnost.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/remove-member-leave-household.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/mitglied-entfernen-haushalt-verlassen.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/odobrat-clena-opustit-domacnost.html"/>
   </url>
   <url>
@@ -997,6 +1481,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/odobrat-clena-opustit-domacnost.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/odebrat-clena-opustit-domacnost.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/remove-member-leave-household.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/mitglied-entfernen-haushalt-verlassen.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/odobrat-clena-opustit-domacnost.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/navody/mitglied-entfernen-haushalt-verlassen.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/odobrat-clena-opustit-domacnost.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/odebrat-clena-opustit-domacnost.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/remove-member-leave-household.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/mitglied-entfernen-haushalt-verlassen.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/odobrat-clena-opustit-domacnost.html"/>
   </url>
   <url>
@@ -1005,6 +1499,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/nakupny-zoznam-sa-nesynchronizuje.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/nakupni-seznam-se-nesynchronizuje.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/shopping-list-not-syncing.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/einkaufsliste-synchronisiert-nicht.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/nakupny-zoznam-sa-nesynchronizuje.html"/>
   </url>
   <url>
@@ -1013,6 +1508,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/nakupny-zoznam-sa-nesynchronizuje.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/nakupni-seznam-se-nesynchronizuje.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/shopping-list-not-syncing.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/einkaufsliste-synchronisiert-nicht.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/nakupny-zoznam-sa-nesynchronizuje.html"/>
   </url>
   <url>
@@ -1021,6 +1517,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/nakupny-zoznam-sa-nesynchronizuje.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/nakupni-seznam-se-nesynchronizuje.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/shopping-list-not-syncing.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/einkaufsliste-synchronisiert-nicht.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/nakupny-zoznam-sa-nesynchronizuje.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/navody/einkaufsliste-synchronisiert-nicht.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/nakupny-zoznam-sa-nesynchronizuje.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/nakupni-seznam-se-nesynchronizuje.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/shopping-list-not-syncing.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/einkaufsliste-synchronisiert-nicht.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/nakupny-zoznam-sa-nesynchronizuje.html"/>
   </url>
   <url>
@@ -1029,6 +1535,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/ako-naskenovat-blocek-iphone.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/jak-naskenovat-uctenku-iphone.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/how-to-scan-a-receipt-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/kassenbon-scannen-iphone.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/ako-naskenovat-blocek-iphone.html"/>
   </url>
   <url>
@@ -1037,6 +1544,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/ako-naskenovat-blocek-iphone.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/jak-naskenovat-uctenku-iphone.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/how-to-scan-a-receipt-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/kassenbon-scannen-iphone.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/ako-naskenovat-blocek-iphone.html"/>
   </url>
   <url>
@@ -1045,6 +1553,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/ako-naskenovat-blocek-iphone.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/jak-naskenovat-uctenku-iphone.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/how-to-scan-a-receipt-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/kassenbon-scannen-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/ako-naskenovat-blocek-iphone.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/navody/kassenbon-scannen-iphone.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/ako-naskenovat-blocek-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/jak-naskenovat-uctenku-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/how-to-scan-a-receipt-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/kassenbon-scannen-iphone.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/ako-naskenovat-blocek-iphone.html"/>
   </url>
   <url>
@@ -1053,6 +1571,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/sken-blocku-nefunguje.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/sken-uctenky-nefunguje.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/receipt-scan-not-working.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/kassenbon-scan-funktioniert-nicht.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/sken-blocku-nefunguje.html"/>
   </url>
   <url>
@@ -1061,6 +1580,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/sken-blocku-nefunguje.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/sken-uctenky-nefunguje.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/receipt-scan-not-working.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/kassenbon-scan-funktioniert-nicht.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/sken-blocku-nefunguje.html"/>
   </url>
   <url>
@@ -1069,6 +1589,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/sken-blocku-nefunguje.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/sken-uctenky-nefunguje.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/receipt-scan-not-working.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/kassenbon-scan-funktioniert-nicht.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/sken-blocku-nefunguje.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/navody/kassenbon-scan-funktioniert-nicht.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/sken-blocku-nefunguje.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/sken-uctenky-nefunguje.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/receipt-scan-not-working.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/kassenbon-scan-funktioniert-nicht.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/sken-blocku-nefunguje.html"/>
   </url>
   <url>
@@ -1077,6 +1607,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/datum-spotreby-potravin-aplikacia.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/datum-spotreby-potravin-aplikace.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/track-food-best-before-dates-app.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/ablaufdatum-lebensmittel-app.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/datum-spotreby-potravin-aplikacia.html"/>
   </url>
   <url>
@@ -1085,6 +1616,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/datum-spotreby-potravin-aplikacia.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/datum-spotreby-potravin-aplikace.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/track-food-best-before-dates-app.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/ablaufdatum-lebensmittel-app.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/datum-spotreby-potravin-aplikacia.html"/>
   </url>
   <url>
@@ -1093,6 +1625,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/datum-spotreby-potravin-aplikacia.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/datum-spotreby-potravin-aplikace.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/track-food-best-before-dates-app.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/ablaufdatum-lebensmittel-app.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/datum-spotreby-potravin-aplikacia.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/navody/ablaufdatum-lebensmittel-app.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/datum-spotreby-potravin-aplikacia.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/datum-spotreby-potravin-aplikace.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/track-food-best-before-dates-app.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/ablaufdatum-lebensmittel-app.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/datum-spotreby-potravin-aplikacia.html"/>
   </url>
   <url>
@@ -1101,6 +1643,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/pripomienka-datumu-spotreby.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/pripominka-data-spotreby.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/best-before-reminder.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/erinnerung-ablaufdatum.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/pripomienka-datumu-spotreby.html"/>
   </url>
   <url>
@@ -1109,6 +1652,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/pripomienka-datumu-spotreby.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/pripominka-data-spotreby.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/best-before-reminder.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/erinnerung-ablaufdatum.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/pripomienka-datumu-spotreby.html"/>
   </url>
   <url>
@@ -1117,6 +1661,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/pripomienka-datumu-spotreby.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/pripominka-data-spotreby.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/best-before-reminder.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/erinnerung-ablaufdatum.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/pripomienka-datumu-spotreby.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/navody/erinnerung-ablaufdatum.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/pripomienka-datumu-spotreby.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/pripominka-data-spotreby.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/best-before-reminder.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/erinnerung-ablaufdatum.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/pripomienka-datumu-spotreby.html"/>
   </url>
   <url>
@@ -1125,6 +1679,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/automaticke-odstranenie-potravin-po-datume.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/automaticke-odstraneni-potravin-po-datu.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/auto-remove-food-after-best-before.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/lebensmittel-nach-ablaufdatum-entfernen.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/automaticke-odstranenie-potravin-po-datume.html"/>
   </url>
   <url>
@@ -1133,6 +1688,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/automaticke-odstranenie-potravin-po-datume.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/automaticke-odstraneni-potravin-po-datu.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/auto-remove-food-after-best-before.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/lebensmittel-nach-ablaufdatum-entfernen.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/automaticke-odstranenie-potravin-po-datume.html"/>
   </url>
   <url>
@@ -1141,6 +1697,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/automaticke-odstranenie-potravin-po-datume.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/automaticke-odstraneni-potravin-po-datu.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/auto-remove-food-after-best-before.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/lebensmittel-nach-ablaufdatum-entfernen.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/automaticke-odstranenie-potravin-po-datume.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/navody/lebensmittel-nach-ablaufdatum-entfernen.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/automaticke-odstranenie-potravin-po-datume.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/automaticke-odstraneni-potravin-po-datu.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/auto-remove-food-after-best-before.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/lebensmittel-nach-ablaufdatum-entfernen.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/automaticke-odstranenie-potravin-po-datume.html"/>
   </url>
   <url>
@@ -1149,6 +1715,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/ulozit-zaruku-a-blocek-v-iphone.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/ulozit-zaruku-a-uctenku-v-iphonu.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/save-warranty-and-receipt-on-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/garantie-und-kassenbon-speichern.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/ulozit-zaruku-a-blocek-v-iphone.html"/>
   </url>
   <url>
@@ -1157,6 +1724,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/ulozit-zaruku-a-blocek-v-iphone.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/ulozit-zaruku-a-uctenku-v-iphonu.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/save-warranty-and-receipt-on-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/garantie-und-kassenbon-speichern.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/ulozit-zaruku-a-blocek-v-iphone.html"/>
   </url>
   <url>
@@ -1165,6 +1733,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/ulozit-zaruku-a-blocek-v-iphone.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/ulozit-zaruku-a-uctenku-v-iphonu.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/save-warranty-and-receipt-on-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/garantie-und-kassenbon-speichern.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/ulozit-zaruku-a-blocek-v-iphone.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/navody/garantie-und-kassenbon-speichern.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/ulozit-zaruku-a-blocek-v-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/ulozit-zaruku-a-uctenku-v-iphonu.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/save-warranty-and-receipt-on-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/garantie-und-kassenbon-speichern.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/ulozit-zaruku-a-blocek-v-iphone.html"/>
   </url>
   <url>
@@ -1173,6 +1751,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/skryt-zobrazit-kartu-zaruky.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/skryt-zobrazit-kartu-zaruky.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/show-hide-warranties-tab.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/tab-garantien-ein-ausblenden.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/skryt-zobrazit-kartu-zaruky.html"/>
   </url>
   <url>
@@ -1181,6 +1760,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/skryt-zobrazit-kartu-zaruky.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/skryt-zobrazit-kartu-zaruky.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/show-hide-warranties-tab.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/tab-garantien-ein-ausblenden.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/skryt-zobrazit-kartu-zaruky.html"/>
   </url>
   <url>
@@ -1189,6 +1769,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/skryt-zobrazit-kartu-zaruky.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/skryt-zobrazit-kartu-zaruky.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/show-hide-warranties-tab.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/tab-garantien-ein-ausblenden.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/skryt-zobrazit-kartu-zaruky.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/navody/tab-garantien-ein-ausblenden.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/skryt-zobrazit-kartu-zaruky.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/skryt-zobrazit-kartu-zaruky.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/show-hide-warranties-tab.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/tab-garantien-ein-ausblenden.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/skryt-zobrazit-kartu-zaruky.html"/>
   </url>
   <url>
@@ -1197,6 +1787,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/zmenit-jazyk-aplikacie-iphone.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/zmenit-jazyk-aplikace-iphone.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/change-app-language-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/sprache-der-app-aendern.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/zmenit-jazyk-aplikacie-iphone.html"/>
   </url>
   <url>
@@ -1205,6 +1796,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/zmenit-jazyk-aplikacie-iphone.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/zmenit-jazyk-aplikace-iphone.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/change-app-language-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/sprache-der-app-aendern.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/zmenit-jazyk-aplikacie-iphone.html"/>
   </url>
   <url>
@@ -1213,6 +1805,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/zmenit-jazyk-aplikacie-iphone.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/zmenit-jazyk-aplikace-iphone.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/change-app-language-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/sprache-der-app-aendern.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/zmenit-jazyk-aplikacie-iphone.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/navody/sprache-der-app-aendern.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/zmenit-jazyk-aplikacie-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/zmenit-jazyk-aplikace-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/change-app-language-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/sprache-der-app-aendern.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/zmenit-jazyk-aplikacie-iphone.html"/>
   </url>
   <url>
@@ -1221,6 +1823,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/pristupnost-voiceover-velke-pismo-tmavy-rezim.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/pristupnost-voiceover-velke-pismo-tmavy-rezim.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/accessibility-voiceover-larger-text-dark-mode.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/barrierefreiheit-voiceover-grosse-schrift.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/pristupnost-voiceover-velke-pismo-tmavy-rezim.html"/>
   </url>
   <url>
@@ -1229,6 +1832,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/pristupnost-voiceover-velke-pismo-tmavy-rezim.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/pristupnost-voiceover-velke-pismo-tmavy-rezim.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/accessibility-voiceover-larger-text-dark-mode.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/barrierefreiheit-voiceover-grosse-schrift.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/pristupnost-voiceover-velke-pismo-tmavy-rezim.html"/>
   </url>
   <url>
@@ -1237,6 +1841,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/pristupnost-voiceover-velke-pismo-tmavy-rezim.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/pristupnost-voiceover-velke-pismo-tmavy-rezim.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/accessibility-voiceover-larger-text-dark-mode.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/barrierefreiheit-voiceover-grosse-schrift.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/pristupnost-voiceover-velke-pismo-tmavy-rezim.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/navody/barrierefreiheit-voiceover-grosse-schrift.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/pristupnost-voiceover-velke-pismo-tmavy-rezim.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/pristupnost-voiceover-velke-pismo-tmavy-rezim.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/accessibility-voiceover-larger-text-dark-mode.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/barrierefreiheit-voiceover-grosse-schrift.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/pristupnost-voiceover-velke-pismo-tmavy-rezim.html"/>
   </url>
   <url>
@@ -1245,6 +1859,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/vymazat-udaje-shoppie-icloud.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/smazat-data-shoppie-icloud.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/delete-shoppie-data-icloud.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/shoppie-daten-loeschen-icloud.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/vymazat-udaje-shoppie-icloud.html"/>
   </url>
   <url>
@@ -1253,6 +1868,7 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/vymazat-udaje-shoppie-icloud.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/smazat-data-shoppie-icloud.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/delete-shoppie-data-icloud.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/shoppie-daten-loeschen-icloud.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/vymazat-udaje-shoppie-icloud.html"/>
   </url>
   <url>
@@ -1261,6 +1877,16 @@
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/vymazat-udaje-shoppie-icloud.html"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/smazat-data-shoppie-icloud.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/delete-shoppie-data-icloud.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/shoppie-daten-loeschen-icloud.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/vymazat-udaje-shoppie-icloud.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/navody/shoppie-daten-loeschen-icloud.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/navody/vymazat-udaje-shoppie-icloud.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/smazat-data-shoppie-icloud.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/delete-shoppie-data-icloud.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/shoppie-daten-loeschen-icloud.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/vymazat-udaje-shoppie-icloud.html"/>
   </url>
   <url>
