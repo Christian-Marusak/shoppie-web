@@ -2,7 +2,7 @@
   "id": "spolocna-domacnost",
   "order": 2,
   "icon": "users",
-  "updated": "2026-12-01",
+  "updated": "2026-12-07",
   "guides": [
     "zdielat-zoznam",
     "odobrat-clena",
@@ -53,6 +53,10 @@
         {
           "q": "Môžem zdieľanie ukončiť?",
           "a": "Áno. Vlastník môže člena odstrániť alebo zdieľanie zrušiť a člen môže domácnosť kedykoľvek opustiť."
+        },
+        {
+          "q": "Čo sa stane, keď prijmem pozvánku do inej domácnosti?",
+          "a": "Ak už ste v inej domácnosti alebo svoju zdieľate s ďalšími, Shoppie sa najprv opýta Prejsť do inej domácnosti? a bez potvrdenia sa nič nezmení. Z cudzej domácnosti odídete a jej zoznam z vášho iPhonu zmizne, ostatným ostane. Ak svoju domácnosť zdieľate, zdieľanie sa ukončí a váš zoznam sa presunie do novej domácnosti. Ak ju nezdieľate s nikým, Shoppie vás rovno pridá."
         }
       ]
     },
@@ -90,6 +94,10 @@
         {
           "q": "Můžu sdílení ukončit?",
           "a": "Ano. Vlastník může člena odebrat nebo sdílení zrušit a člen může domácnost kdykoli opustit."
+        },
+        {
+          "q": "Co se stane, když přijmu pozvánku do jiné domácnosti?",
+          "a": "Pokud už jste v jiné domácnosti nebo svou sdílíte s dalšími, Shoppie se nejdřív zeptá, jestli chcete přejít do jiné domácnosti, a bez potvrzení se nic nezmění. Z cizí domácnosti odejdete a její seznam z vašeho iPhonu zmizí, ostatním zůstane. Pokud svou domácnost sdílíte, sdílení se ukončí a váš seznam se přesune do nové domácnosti. Pokud ji nesdílíte s nikým, Shoppie vás rovnou přidá."
         }
       ]
     },
@@ -127,6 +135,10 @@
         {
           "q": "Can I stop sharing?",
           "a": "Yes. The owner can remove a member or stop sharing, and a member can leave the household at any time."
+        },
+        {
+          "q": "What happens when I accept an invitation to another household?",
+          "a": "If you are already in another household or share your own with others, Shoppie first asks whether you want to switch households, and nothing changes until you confirm. You leave someone else’s household and its list disappears from your iPhone; the others keep it. If you share your own household, sharing ends and your list moves to the new household. If you don’t share it with anyone, Shoppie adds you straight away."
         }
       ]
     },
@@ -168,6 +180,10 @@
         {
           "q": "Kann ich das Teilen beenden?",
           "a": "Ja. Der Eigentümer kann ein Mitglied entfernen oder das Teilen beenden, und ein Mitglied kann den Haushalt jederzeit verlassen."
+        },
+        {
+          "q": "Was passiert, wenn ich eine Einladung in einen anderen Haushalt annehme?",
+          "a": "Sind Sie bereits in einem anderen Haushalt oder teilen Sie Ihren mit anderen, fragt Shoppie zuerst, ob Sie den Haushalt wechseln möchten, und ohne Bestätigung ändert sich nichts. Einen fremden Haushalt verlassen Sie, seine Liste verschwindet von Ihrem iPhone, die anderen behalten sie. Teilen Sie Ihren eigenen Haushalt, endet das Teilen und Ihre Liste zieht in den neuen Haushalt um. Teilen Sie ihn mit niemandem, fügt Shoppie Sie direkt hinzu."
         }
       ]
     }

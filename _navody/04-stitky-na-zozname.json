@@ -44,7 +44,7 @@
         },
         {
           "title": "Spravujte štítky v nastaveniach",
-          "text": "<p>V <strong>Nastavenia → Zoznam a nákup → Štítky</strong> štítky pridáte, premenujete, zmeníte im emoji alebo farbu, upravíte poradie alebo ich vymažete. Po vymazaní štítku ostanú veci na zozname bez neho, u celej domácnosti. Ak tam rovnaká vec už je, ich množstvá sa sčítajú.</p>"
+          "text": "<p>V <strong>Nastavenia → Zoznam a nákup → Štítky</strong> štítky pridáte, premenujete, zmeníte im emoji alebo farbu, upravíte poradie alebo ich vymažete. Po vymazaní štítku ostanú veci na zozname bez neho, u celej domácnosti. Ak tam rovnaká vec už je, ich množstvá sa sčítajú. História, Spotreba a pravidelné položky ostanú tiež, len bez štítku. Rovnaká pravidelná položka (tá istá vec, množstvo, interval a deň) sa spojí s tou bez štítku a množstvá sa sčítajú.</p>"
         }
       ],
       "faq": [
@@ -62,7 +62,7 @@
         },
         {
           "q": "Čo sa stane s vecami, keď štítok vymažem?",
-          "a": "Ostanú na zozname bez štítku, u všetkých v domácnosti. Ak tam rovnaká vec už je, ich množstvá sa sčítajú."
+          "a": "Ostanú na zozname bez štítku, u všetkých v domácnosti. Ak tam rovnaká vec už je, ich množstvá sa sčítajú. História, Spotreba a pravidelné položky ostanú tiež, len bez štítku. Rovnaká pravidelná položka (tá istá vec, množstvo, interval a deň) sa spojí s tou bez štítku a množstvá sa sčítajú."
         }
       ]
     },
@@ -102,7 +102,7 @@
         },
         {
           "title": "Spravujte štítky v nastavení",
-          "text": "<p>V <strong>Nastavení → Seznam a nákup → Štítky</strong> štítky přidáte, přejmenujete, změníte jim emoji nebo barvu, upravíte pořadí nebo je smažete. Po smazání štítku zůstanou věci na seznamu bez něj, u celé domácnosti. Pokud tam stejná věc už je, jejich množství se sečtou.</p>"
+          "text": "<p>V <strong>Nastavení → Seznam a nákup → Štítky</strong> štítky přidáte, přejmenujete, změníte jim emoji nebo barvu, upravíte pořadí nebo je smažete. Po smazání štítku zůstanou věci na seznamu bez něj, u celé domácnosti. Pokud tam stejná věc už je, jejich množství se sečtou. Historie, Spotřeba a pravidelné položky zůstanou také, jen bez štítku. Stejná pravidelná položka (stejná věc, množství, interval a den) se spojí s tou bez štítku a množství se sečtou.</p>"
         }
       ],
       "faq": [
@@ -120,7 +120,7 @@
         },
         {
           "q": "Co se stane s věcmi, když štítek smažu?",
-          "a": "Zůstanou na seznamu bez štítku, u všech v domácnosti. Pokud tam stejná věc už je, jejich množství se sečtou."
+          "a": "Zůstanou na seznamu bez štítku, u všech v domácnosti. Pokud tam stejná věc už je, jejich množství se sečtou. Historie, Spotřeba a pravidelné položky zůstanou také, jen bez štítku. Stejná pravidelná položka (stejná věc, množství, interval a den) se spojí s tou bez štítku a množství se sečtou."
         }
       ]
     },
@@ -160,7 +160,7 @@
         },
         {
           "title": "Manage tags in Settings",
-          "text": "<p>In <strong>Settings → List &amp; Shopping → Tags</strong> you can add, rename, change the emoji or colour, reorder or delete tags. When you delete a tag, its items stay on the list without it, for the whole household. If the same item is already there, the quantities are added together.</p>"
+          "text": "<p>In <strong>Settings → List &amp; Shopping → Tags</strong> you can add, rename, change the emoji or colour, reorder or delete tags. When you delete a tag, its items stay on the list without it, for the whole household. If the same item is already there, the quantities are added together. Shopping history, Pantry and recurring items stay too, just without the tag. An identical recurring item (same item, quantity, interval and day) is merged with the untagged one and the quantities are added together.</p>"
         }
       ],
       "faq": [
@@ -178,7 +178,7 @@
         },
         {
           "q": "What happens to items when I delete a tag?",
-          "a": "They stay on the list without a tag, for everyone in the household. If the same item is already there, the quantities are added together."
+          "a": "They stay on the list without a tag, for everyone in the household. If the same item is already there, the quantities are added together. Shopping history, Pantry and recurring items stay too, just without the tag. An identical recurring item (same item, quantity, interval and day) is merged with the untagged one and the quantities are added together."
         }
       ]
     },
@@ -218,7 +218,7 @@
         },
         {
           "title": "Tags in den Einstellungen verwalten",
-          "text": "<p>Unter <strong>Einstellungen → Liste &amp; Einkauf → Tags</strong> können Sie Tags hinzufügen, umbenennen, Emoji oder Farbe ändern, die Reihenfolge anpassen oder Tags löschen. Löschen Sie einen Tag, bleiben seine Artikel ohne Tag auf der Liste – für den ganzen Haushalt. Steht derselbe Artikel dort schon, werden die Mengen addiert.</p>"
+          "text": "<p>Unter <strong>Einstellungen → Liste &amp; Einkauf → Tags</strong> können Sie Tags hinzufügen, umbenennen, Emoji oder Farbe ändern, die Reihenfolge anpassen oder Tags löschen. Löschen Sie einen Tag, bleiben seine Artikel ohne Tag auf der Liste – für den ganzen Haushalt. Steht derselbe Artikel dort schon, werden die Mengen addiert. Auch Verlauf, Vorrat und regelmäßige Artikel bleiben erhalten, nur ohne Tag. Ein gleicher regelmäßiger Artikel (derselbe Artikel, dieselbe Menge, derselbe Rhythmus und Tag) wird mit dem ohne Tag zusammengeführt, und die Mengen werden addiert.</p>"
         }
       ],
       "faq": [
@@ -236,7 +236,7 @@
         },
         {
           "q": "Was passiert mit den Artikeln, wenn ich einen Tag lösche?",
-          "a": "Sie bleiben ohne Tag auf der Liste, bei allen im Haushalt. Steht derselbe Artikel dort schon, werden die Mengen addiert."
+          "a": "Sie bleiben ohne Tag auf der Liste, bei allen im Haushalt. Steht derselbe Artikel dort schon, werden die Mengen addiert. Auch Verlauf, Vorrat und regelmäßige Artikel bleiben erhalten, nur ohne Tag. Ein gleicher regelmäßiger Artikel (derselbe Artikel, dieselbe Menge, derselbe Rhythmus und Tag) wird mit dem ohne Tag zusammengeführt, und die Mengen werden addiert."
         }
       ]
     }
