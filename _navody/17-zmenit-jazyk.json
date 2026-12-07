@@ -15,11 +15,11 @@
         "jazyk Shoppie",
         "aplikácia po slovensky"
       ],
-      "summary": "Shoppie je v slovenčine, češtine, angličtine a nemčine a jazyk sa riadi iPhonom. Ak ho chcete inak, otvorte Nastavenia iPhonu → Apky → Shoppie → Preferovaný jazyk a vyberte jazyk. Vo vlastných nastaveniach Shoppie výber jazyka nie je.",
+      "summary": "Shoppie je v slovenčine, češtine, angličtine a nemčine a jazyk sa riadi iPhonom. Ak ho chcete inak, ťuknite v Shoppie na Nastavenia → Jazyk, alebo otvorte Nastavenia iPhonu → Apky → Shoppie → Preferovaný jazyk a vyberte jazyk.",
       "steps": [
         {
-          "title": "Otvorte Nastavenia iPhonu",
-          "text": "<p>Otvorte <strong>Nastavenia iPhonu → Apky → Shoppie</strong> a ťuknite na <strong>Preferovaný jazyk → Jazyk</strong>.</p>",
+          "title": "Otvorte Jazyk v Shoppie",
+          "text": "<p>V Shoppie v karte <strong>Nastavenia</strong> ťuknite na <strong>Jazyk</strong>. Vedľa vidíte terajší jazyk aplikácie. Ťuknutím sa otvorí stránka Shoppie v Nastaveniach iPhonu. Dostanete sa tam aj priamo: <strong>Nastavenia iPhonu → Apky → Shoppie</strong>. Tam ťuknite na <strong>Preferovaný jazyk → Jazyk</strong>.</p>",
           "img": "17-1"
         },
         {
@@ -48,11 +48,11 @@
         "jazyk Shoppie",
         "aplikace česky"
       ],
-      "summary": "Shoppie je ve slovenštině, češtině, angličtině a němčině a jazyk se řídí iPhonem. Pokud ho chcete jinak, otevřete Nastavení iPhonu → Aplikace → Shoppie → Preferovaný jazyk a vyberte jazyk. Ve vlastním nastavení Shoppie výběr jazyka není.",
+      "summary": "Shoppie je ve slovenštině, češtině, angličtině a němčině a jazyk se řídí iPhonem. Pokud ho chcete jinak, klepněte v Shoppie na Nastavení → Jazyk, nebo otevřete Nastavení iPhonu → Aplikace → Shoppie → Preferovaný jazyk a vyberte jazyk.",
       "steps": [
         {
-          "title": "Otevřete Nastavení iPhonu",
-          "text": "<p>Otevřete <strong>Nastavení iPhonu → Aplikace → Shoppie</strong> a klepněte na <strong>Preferovaný jazyk → Jazyk</strong>.</p>",
+          "title": "Otevřete Jazyk v Shoppie",
+          "text": "<p>V Shoppie v kartě <strong>Nastavení</strong> klepněte na <strong>Jazyk</strong>. Vedle vidíte současný jazyk aplikace. Klepnutím se otevře stránka Shoppie v Nastavení iPhonu. Dostanete se tam i přímo: <strong>Nastavení iPhonu → Aplikace → Shoppie</strong>. Tam klepněte na <strong>Preferovaný jazyk → Jazyk</strong>.</p>",
           "img": "17-1"
         },
         {
@@ -81,11 +81,11 @@
         "Shoppie language",
         "app language settings"
       ],
-      "summary": "Shoppie is in Slovak, Czech, English and German and follows your iPhone’s language. To change it just for Shoppie, open iPhone Settings → Apps → Shoppie → Preferred Language. There’s no language option inside Shoppie’s own settings.",
+      "summary": "Shoppie is in Slovak, Czech, English and German and follows your iPhone’s language. To change it just for Shoppie, tap Settings → Language in Shoppie, or open iPhone Settings → Apps → Shoppie → Preferred Language. There’s no language option inside Shoppie’s own settings.",
       "steps": [
         {
-          "title": "Open iPhone Settings",
-          "text": "<p>Open <strong>iPhone Settings → Apps → Shoppie</strong> and tap <strong>Preferred Language → Language</strong>.</p>",
+          "title": "Open Language in Shoppie",
+          "text": "<p>In Shoppie, on the <strong>Settings</strong> tab, tap <strong>Language</strong>. Next to it you see the app’s current language. A tap opens Shoppie’s page in iPhone Settings. You can also go there directly: <strong>iPhone Settings → Apps → Shoppie</strong>. Then tap <strong>Preferred Language → Language</strong>.</p>",
           "img": "17-1"
         },
         {

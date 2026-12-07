@@ -17,11 +17,11 @@
         "kde uložiť bloček na záruku",
         "pripomienka konca záruky"
       ],
-      "summary": "Najprv zapnite kartu Záruky (Nastavenia → Funkcie → Záruky). Potom v nej ťuknite na +, vyplňte produkt, obchod, dátum nákupu a dĺžku záruky a pridajte fotku bločku. Shoppie vám mesiac pred koncom záruky pripomenie. Záruky sú súkromné a nezdieľajú sa.",
+      "summary": "Najprv zapnite kartu Záruky (Nastavenia → Záruky). Potom v nej ťuknite na +, vyplňte produkt, obchod, dátum nákupu a dĺžku záruky a pridajte fotku bločku. Shoppie vám mesiac pred koncom záruky pripomenie. Záruky sú súkromné a nezdieľajú sa.",
       "steps": [
         {
           "title": "Zapnite kartu Záruky",
-          "text": "<p>Karta je predvolene skrytá. Zapnete ju v <strong>Nastavenia → Funkcie → Záruky</strong> – dole pribudne karta <strong>Záruky</strong>.</p>",
+          "text": "<p>Karta je predvolene skrytá. Zapnete ju v <strong>Nastavenia → Záruky</strong> – dole pribudne karta <strong>Záruky</strong>.</p>",
           "img": "15-1"
         },
         {
@@ -38,7 +38,7 @@
       "faq": [
         {
           "q": "Kedy mi príde pripomienka?",
-          "a": "Približne mesiac (30 dní) pred koncom záruky, v čase nastavenom v Nastavenia → Notifikácie → Čas. Pripomienka funguje, keď máte povolené notifikácie a zapnuté Pripomienky spotreby."
+          "a": "Približne mesiac (30 dní) pred koncom záruky, v rovnakom čase ako pripomienky spotreby (Nastavenia → Spotreba → Čas, predvolene 9:00). Pripomienka funguje, keď máte povolené notifikácie a zapnuté Pripomienky spotreby."
         },
         {
           "q": "Vidí moje záruky aj rodina?",
@@ -55,11 +55,11 @@
         "kde uložit účtenku na záruku",
         "připomínka konce záruky"
       ],
-      "summary": "Nejdřív zapněte kartu Záruky (Nastavení → Funkce → Záruky). Pak v ní klepněte na +, vyplňte produkt, obchod, datum nákupu a délku záruky a přidejte fotku účtenky. Shoppie vám měsíc před koncem záruky připomene. Záruky jsou soukromé a nesdílí se.",
+      "summary": "Nejdřív zapněte kartu Záruky (Nastavení → Záruky). Pak v ní klepněte na +, vyplňte produkt, obchod, datum nákupu a délku záruky a přidejte fotku účtenky. Shoppie vám měsíc před koncem záruky připomene. Záruky jsou soukromé a nesdílí se.",
       "steps": [
         {
           "title": "Zapněte kartu Záruky",
-          "text": "<p>Karta je ve výchozím stavu skrytá. Zapnete ji v <strong>Nastavení → Funkce → Záruky</strong> – dole přibude karta <strong>Záruky</strong>.</p>",
+          "text": "<p>Karta je ve výchozím stavu skrytá. Zapnete ji v <strong>Nastavení → Záruky</strong> – dole přibude karta <strong>Záruky</strong>.</p>",
           "img": "15-1"
         },
         {
@@ -76,7 +76,7 @@
       "faq": [
         {
           "q": "Kdy mi přijde připomínka?",
-          "a": "Přibližně měsíc (30 dní) před koncem záruky, v čase nastaveném v Nastavení → Oznámení → Čas. Připomínka funguje, když máte povolená oznámení a zapnuté Připomínky spotřeby."
+          "a": "Přibližně měsíc (30 dní) před koncem záruky, ve stejném čase jako připomínky spotřeby (Nastavení → Spotřeba → Čas, výchozí 9:00). Připomínka funguje, když máte povolená oznámení a zapnuté Připomínky spotřeby."
         },
         {
           "q": "Vidí moje záruky i rodina?",
@@ -93,11 +93,11 @@
         "where to keep receipts for warranty",
         "warranty expiry reminder"
       ],
-      "summary": "First turn on the Warranties tab (Settings → Features → Warranties). Then tap +, fill in the product, store, purchase date and warranty length, and add a receipt photo. Shoppie reminds you a month before the warranty ends. Warranties are private and never shared.",
+      "summary": "First turn on the Warranties tab (Settings → Warranties). Then tap +, fill in the product, store, purchase date and warranty length, and add a receipt photo. Shoppie reminds you a month before the warranty ends. Warranties are private and never shared.",
       "steps": [
         {
           "title": "Turn on the Warranties tab",
-          "text": "<p>The tab is hidden by default. Turn it on in <strong>Settings → Features → Warranties</strong> – a <strong>Warranties</strong> tab appears at the bottom.</p>",
+          "text": "<p>The tab is hidden by default. Turn it on in <strong>Settings → Warranties</strong> – a <strong>Warranties</strong> tab appears at the bottom.</p>",
           "img": "15-1"
         },
         {
@@ -114,7 +114,7 @@
       "faq": [
         {
           "q": "When will I get a reminder?",
-          "a": "About a month (30 days) before the warranty ends, at the time set in Settings → Notifications → Time. It works when notifications are allowed and Use-by reminders are on."
+          "a": "About a month (30 days) before the warranty ends, at the same time as your use-by reminders (Settings → Pantry → Time, 9:00 by default). It works when notifications are allowed and Use-by reminders are on."
         },
         {
           "q": "Can my family see my warranties?",

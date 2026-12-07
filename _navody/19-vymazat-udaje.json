@@ -16,16 +16,16 @@
         "vymazať históriu nákupov",
         "spravovať úložisko iCloud"
       ],
-      "summary": "Históriu nákupov a Spotrebu vymažete v Nastavenia → Dáta. Všetky údaje Shoppie z iCloudu odstránite v Nastaveniach iPhonu → [vaše meno] → iCloud → Spravovať úložisko → Shoppie. Shoppie o vás nič nezbiera, takže všetky údaje máte pod kontrolou vy.",
+      "summary": "Históriu nákupov a Spotrebu vymažete v Nastavenia → História a Nastavenia → Spotreba. Všetky údaje Shoppie z iCloudu odstránite v Nastaveniach iPhonu → [vaše meno] → iCloud → Spravovať úložisko → Shoppie. Shoppie o vás nič nezbiera, takže všetky údaje máte pod kontrolou vy.",
       "steps": [
         {
           "title": "Vymažte históriu alebo Spotrebu",
-          "text": "<p>V karte <strong>Nastavenia</strong> v sekcii <strong>Dáta</strong> ťuknite na <strong>Vymazať históriu nákupov</strong> alebo <strong>Vymazať spotrebu</strong>.</p>",
+          "text": "<p>V karte <strong>Nastavenia</strong> ťuknite na <strong>História</strong> → <strong>Vymazať históriu nákupov</strong>, alebo na <strong>Spotreba</strong> → <strong>Vymazať spotrebu</strong>.</p>",
           "img": "19-1"
         },
         {
           "title": "Potvrďte",
-          "text": "<p>Potvrďte <strong>Vymazať</strong>. Pri histórii sa vymažú aj návrhy naučené z nej, pri Spotrebe aj pripomienky. Nedá sa to vrátiť späť. Zoznam, štítky, pravidelné položky a záruky sa tu nemažú – tie zmažete priamo v aplikácii.</p>",
+          "text": "<p>Potvrďte <strong>Vymazať</strong>. Pri histórii sa vymažú aj návrhy naučené z nej, pri Spotrebe aj pripomienky. Nedá sa to vrátiť späť. Zoznam, štítky, pravidelné položky a záruky sa tu nemažú – tie zmažete priamo v aplikácii. Vlastnú cenu odstránite v <strong>Odhade nákupu</strong>, vernostnú kartu v <strong>Nastavenia → Vernostné karty</strong> (potiahnite kartu doľava → <strong>Vymazať</strong>).</p>",
           "img": "19-2"
         },
         {
@@ -49,16 +49,16 @@
         "smazat historii nákupů",
         "spravovat úložiště iCloud"
       ],
-      "summary": "Historii nákupů a Spotřebu smažete v Nastavení → Data. Všechna data Shoppie z iCloudu odstraníte v Nastavení iPhonu → [vaše jméno] → iCloud → Spravovat úložiště → Shoppie. Shoppie o vás nic nesbírá, takže všechna data máte pod kontrolou vy.",
+      "summary": "Historii nákupů a Spotřebu smažete v Nastavení → Historie a Nastavení → Spotřeba. Všechna data Shoppie z iCloudu odstraníte v Nastavení iPhonu → [vaše jméno] → iCloud → Spravovat úložiště → Shoppie. Shoppie o vás nic nesbírá, takže všechna data máte pod kontrolou vy.",
       "steps": [
         {
           "title": "Smažte historii nebo Spotřebu",
-          "text": "<p>V kartě <strong>Nastavení</strong> v sekci <strong>Data</strong> klepněte na <strong>Smazat historii nákupů</strong> nebo <strong>Smazat spotřebu</strong>.</p>",
+          "text": "<p>V kartě <strong>Nastavení</strong> klepněte na <strong>Historie</strong> → <strong>Smazat historii nákupů</strong>, nebo na <strong>Spotřeba</strong> → <strong>Smazat spotřebu</strong>.</p>",
           "img": "19-1"
         },
         {
           "title": "Potvrďte",
-          "text": "<p>Potvrďte <strong>Smazat</strong>. U historie se smažou i návrhy naučené z ní, u Spotřeby i připomínky. Nelze to vrátit zpět. Seznam, štítky, pravidelné položky a záruky se tu nemažou – ty smažete přímo v aplikaci.</p>",
+          "text": "<p>Potvrďte <strong>Smazat</strong>. U historie se smažou i návrhy naučené z ní, u Spotřeby i připomínky. Nelze to vrátit zpět. Seznam, štítky, pravidelné položky a záruky se tu nemažou – ty smažete přímo v aplikaci. Vlastní cenu odstraníte v <strong>Odhadu nákupu</strong>, věrnostní kartu v <strong>Nastavení → Věrnostní karty</strong> (přetáhněte kartu doleva → <strong>Smazat</strong>).</p>",
           "img": "19-2"
         },
         {
@@ -82,16 +82,16 @@
         "clear shopping history",
         "manage iCloud storage"
       ],
-      "summary": "Clear your shopping history and Pantry in Settings → Data. Remove all Shoppie data from iCloud in iPhone Settings → [your name] → iCloud → Manage Storage → Shoppie. Shoppie collects nothing about you, so you’re in full control of your data.",
+      "summary": "Clear your shopping history and Pantry in Settings → History and Settings → Pantry. Remove all Shoppie data from iCloud in iPhone Settings → [your name] → iCloud → Manage Storage → Shoppie. Shoppie collects nothing about you, so you’re in full control of your data.",
       "steps": [
         {
           "title": "Clear history or Pantry",
-          "text": "<p>On the <strong>Settings</strong> tab, under <strong>Data</strong>, tap <strong>Clear Shopping History</strong> or <strong>Clear Pantry</strong>.</p>",
+          "text": "<p>On the <strong>Settings</strong> tab, tap <strong>History</strong> → <strong>Clear Shopping History</strong>, or <strong>Pantry</strong> → <strong>Clear Pantry</strong>.</p>",
           "img": "19-1"
         },
         {
           "title": "Confirm",
-          "text": "<p>Confirm with <strong>Delete</strong>. Clearing history also removes the suggestions learned from it; clearing Pantry also removes its reminders. This can’t be undone. The list, tags, regular items and warranties aren’t deleted here – delete those directly in the app.</p>",
+          "text": "<p>Confirm with <strong>Delete</strong>. Clearing history also removes the suggestions learned from it; clearing Pantry also removes its reminders. This can’t be undone. The list, tags, regular items and warranties aren’t deleted here – delete those directly in the app. Remove your own prices in the <strong>Shopping estimate</strong>, and a loyalty card in <strong>Settings → Loyalty Cards</strong> (swipe the card left → <strong>Delete</strong>).</p>",
           "img": "19-2"
         },
         {

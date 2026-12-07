@@ -40,7 +40,7 @@
         },
         {
           "q": "Dá sa funkcia vypnúť?",
-          "a": "Áno, v Nastavenia → Funkcie → Pravidelné položky."
+          "a": "Áno, v Nastavenia → Zoznam a nákup → Pravidelné položky."
         }
       ]
     },
@@ -77,7 +77,7 @@
         },
         {
           "q": "Dá se funkce vypnout?",
-          "a": "Ano, v Nastavení → Funkce → Pravidelné položky."
+          "a": "Ano, v Nastavení → Seznam a nákup → Pravidelné položky."
         }
       ]
     },
@@ -114,7 +114,7 @@
         },
         {
           "q": "Can I turn the feature off?",
-          "a": "Yes, in Settings → Features → Regular Items."
+          "a": "Yes, in Settings → List &amp; Shopping → Regular Items."
         }
       ]
     },

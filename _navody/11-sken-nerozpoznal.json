@@ -42,7 +42,7 @@
         },
         {
           "q": "Sken sa nespustí – čo s tým?",
-          "a": "Povoľte prístup k fotoaparátu v Nastaveniach iPhonu → Shoppie → Fotoaparát."
+          "a": "Povoľte prístup k fotoaparátu v Nastaveniach iPhonu → Apky → Shoppie → Fotoaparát."
         }
       ]
     },
@@ -82,7 +82,7 @@
         },
         {
           "q": "Sken se nespustí – co s tím?",
-          "a": "Povolte přístup k fotoaparátu v Nastavení iPhonu → Shoppie → Fotoaparát."
+          "a": "Povolte přístup k fotoaparátu v Nastavení iPhonu → Aplikace → Shoppie → Fotoaparát."
         }
       ]
     },
@@ -122,7 +122,7 @@
         },
         {
           "q": "The scan won’t start – what now?",
-          "a": "Allow camera access in iPhone Settings → Shoppie → Camera."
+          "a": "Allow camera access in iPhone Settings → Apps → Shoppie → Camera."
         }
       ]
     },

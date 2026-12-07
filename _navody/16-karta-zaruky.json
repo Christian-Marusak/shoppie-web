@@ -15,11 +15,11 @@
         "zobraziť záruky Shoppie",
         "nastavenia Shoppie"
       ],
-      "summary": "Kartu Záruky zapnete alebo skryjete v Nastavenia → Funkcie → Záruky. Predvolene je vypnutá. Vypnutím sa nič nezmaže – keď ju znova zapnete, záruky tam budú.",
+      "summary": "Kartu Záruky zapnete alebo skryjete v Nastavenia → Záruky. Predvolene je vypnutá. Vypnutím sa nič nezmaže – keď ju znova zapnete, záruky tam budú.",
       "steps": [
         {
-          "title": "Otvorte Funkcie",
-          "text": "<p>V karte <strong>Nastavenia</strong> nájdite sekciu <strong>Funkcie</strong>.</p>"
+          "title": "Otvorte Záruky v Nastaveniach",
+          "text": "<p>V karte <strong>Nastavenia</strong> ťuknite na <strong>Záruky</strong>.</p>"
         },
         {
           "title": "Prepnite Záruky",
@@ -43,11 +43,11 @@
         "zobrazit záruky Shoppie",
         "nastavení Shoppie"
       ],
-      "summary": "Kartu Záruky zapnete nebo skryjete v Nastavení → Funkce → Záruky. Ve výchozím stavu je vypnutá. Vypnutím se nic nesmaže – když ji znovu zapnete, záruky tam budou.",
+      "summary": "Kartu Záruky zapnete nebo skryjete v Nastavení → Záruky. Ve výchozím stavu je vypnutá. Vypnutím se nic nesmaže – když ji znovu zapnete, záruky tam budou.",
       "steps": [
         {
-          "title": "Otevřete Funkce",
-          "text": "<p>V kartě <strong>Nastavení</strong> najděte sekci <strong>Funkce</strong>.</p>"
+          "title": "Otevřete Záruky v Nastavení",
+          "text": "<p>V kartě <strong>Nastavení</strong> klepněte na <strong>Záruky</strong>.</p>"
         },
         {
           "title": "Přepněte Záruky",
@@ -71,11 +71,11 @@
         "show warranties Shoppie",
         "Shoppie settings"
       ],
-      "summary": "Show or hide the Warranties tab in Settings → Features → Warranties. It’s off by default. Turning it off deletes nothing – when you turn it back on, your warranties are still there.",
+      "summary": "Show or hide the Warranties tab in Settings → Warranties. It’s off by default. Turning it off deletes nothing – when you turn it back on, your warranties are still there.",
       "steps": [
         {
-          "title": "Open Features",
-          "text": "<p>On the <strong>Settings</strong> tab, find the <strong>Features</strong> section.</p>"
+          "title": "Open Warranties in Settings",
+          "text": "<p>On the <strong>Settings</strong> tab, tap <strong>Warranties</strong>.</p>"
         },
         {
           "title": "Toggle Warranties",
