@@ -105,6 +105,16 @@
 
   if (get() === 'granted') loadGA();
 
+  // Kliknutie na tlačidlo App Store (len aplikácia Shoppie) → udalosť app_store_click, v GA označená ako hlavná udalosť.
+  // Posiela sa len so súhlasom (gtag existuje až po loadGA). campaign = parameter ct z odkazu, napr. web-home-hero-de.
+  document.addEventListener('click', function (e) {
+    if (!loaded || !e.target.closest) return;
+    var a = e.target.closest('a[href*="apps.apple.com/"]');
+    if (!a || a.href.indexOf('id6832107172') === -1) return;
+    var ct = (a.href.match(/[?&]ct=([^&#]*)/) || [])[1] || '';
+    gtag('event', 'app_store_click', { campaign: decodeURIComponent(ct), page_language: lang, transport_type: 'beacon' });
+  }, true);
+
   document.addEventListener('DOMContentLoaded', function () {
     if (!get()) show();
     var nav = document.querySelector('.site-footer nav');
