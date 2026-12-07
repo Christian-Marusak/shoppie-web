@@ -1008,7 +1008,7 @@ h3, h4 { font-weight: 600; letter-spacing: -0.012em; }
 .teaser-cards li:nth-child(7) { --c: var(--lemon); --r: 1.4deg; }
 .teaser-cards li:nth-child(8) { --c: var(--mint); --r: -2deg; }
 .tz {
-  appearance: none; -webkit-appearance: none; display: block; flex: 1; width: 100%; min-height: 178px;
+  appearance: none; -webkit-appearance: none; display: block; flex: 1; width: 100%; min-width: 0; min-height: 178px;
   margin: 0; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left;
   cursor: pointer; perspective: 1000px; border-radius: 22px; -webkit-tap-highlight-color: transparent;
   transform: rotate(var(--r)); transition: transform .35s cubic-bezier(.3, 1.6, .5, 1);
@@ -1034,6 +1034,8 @@ h3, h4 { font-weight: 600; letter-spacing: -0.012em; }
   letter-spacing: .04em; text-transform: uppercase; background: var(--ink); color: var(--c); }
 .tz-back b { font-size: 20px; line-height: 1.2; color: var(--c); }
 .tz-back span { font-size: 15px; line-height: 1.45; color: rgba(255, 255, 255, .85); }
+/* dlhé slová (najmä nemecké, napr. „Lebensmittel“) sa delia, aby kartička nepretiekla do susednej */
+.tz-q, .tz-back b, .tz-back span { overflow-wrap: break-word; -webkit-hyphens: auto; hyphens: auto; }
 
 .teaser-foot { margin: 40px 0 0; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px 18px; font-size: 16px; }
 .teaser-free { padding: 8px 16px; border-radius: 999px; font-weight: 800; background: var(--coral); color: var(--ink); transform: rotate(-2deg); }
