@@ -120,8 +120,8 @@ Ak článok `"de"` má, platia preň všetky kontroly `check.py` ako pre ostatn�
 - **Jedlo:** platí sekcia „Bezpečnosť potravín“ – len zdroje EÚ. Pre nemčinu sú vhodné **BfR** (bfr.bund.de),
   **BZfE** (bzfe.de), **AGES** (ages.at), BMEL/„Zu gut für die Tonne“ (zugutfuerdietonne.de), Verbraucherzentrale, EFSA.
   Aj nemecká verzia musí mať aspoň 2 odkazy na rôzne zdroje EÚ, ak uvádza teploty alebo lehoty.
-- **Aplikácia je zatiaľ len po slovensky, česky a anglicky.** Nemecká verzia aplikácie príde **v januári 2027
-  s verziou 1.2**. V nemeckom texte nikdy netvrď, že Shoppie je po nemecky; ak spomínaš tlačidlá alebo menu
+- **Aplikácia je zatiaľ len po slovensky, česky a anglicky.** Nemecká verzia aplikácie príde **čoskoro
+  s verziou 1.2** (konkrétny mesiac nepíšeme). V nemeckom texte nikdy netvrď, že Shoppie je po nemecky; ak spomínaš tlačidlá alebo menu
   v aplikácii, píš ich po anglicky tak, ako sú v aplikácii (napr. **Finish Shopping**). Kartu s App Store
   a vetou o januári 2027 pridá šablóna sama.
 - Odkazy v nemeckom texte: `../` (úvod), `../support.html`, `../funkcie/<de-slug>.html`, `../navody/<de-slug>.html`,
@@ -223,7 +223,7 @@ Veľkej Británie u nás nemusia platiť (napr. vajcia sa v USA umývajú, v EÚ
 - Pravidelné položky: v zvolený deň sa pridajú do zoznamu samy.
 - Záruky aj s fotkou bločku a pripomienkou pred koncom.
 - Spoločná domácnosť cez iCloud: členovia vidia zoznamy, históriu, Spotrebu a pravidelné položky, zmeny hneď.
-- Slovenčina, čeština, angličtina (nemčina až od verzie 1.2 v januári 2027 – zatiaľ NEtvrdiť); tmavý režim; VoiceOver a veľké písmo; režim na šírku; iPhone Duo.
+- Slovenčina, čeština, angličtina (nemčina až od verzie 1.2, ktorá príde čoskoro – zatiaľ NEtvrdiť a mesiac vydania nepísať); tmavý režim; VoiceOver a veľké písmo; režim na šírku; iPhone Duo.
 - Súkromie: nič nezbiera, žiadne účty ani server, všetko je v iPhone a v súkromnom iCloude.
 
 **Nikdy netvrď**, že Shoppie má: widget, poznámky k položkám, prehľad/štatistiky výdavkov, rozpočet, ceny vopred,

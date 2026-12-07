@@ -108,13 +108,13 @@
     "de": {
       "slug": "sprache-der-app-aendern",
       "title": "Sprache von Shoppie auf dem iPhone ändern",
-      "description": "So stellen Sie die Sprache von Shoppie (Slowakisch, Tschechisch oder Englisch) unabhängig vom iPhone ein. Deutsch folgt im Januar 2027.",
+      "description": "So stellen Sie die Sprache von Shoppie (Slowakisch, Tschechisch oder Englisch) unabhängig vom iPhone ein. Deutsch folgt bald.",
       "keywords": [
         "App-Sprache ändern",
         "Sprache einer App iPhone",
         "Shoppie Sprache"
       ],
-      "summary": "Shoppie gibt es derzeit auf Slowakisch, Tschechisch und Englisch, und es folgt der Sprache Ihres iPhone. Deutsch kommt im Januar 2027 mit Version 1.2. Ist Ihr iPhone auf Deutsch eingestellt, zeigt iOS Shoppie bis dahin in einer unterstützten Sprache an, in der Regel auf Englisch. Die Sprache nur für Shoppie ändern Sie in den iPhone-Einstellungen → Apps → Shoppie → Sprache. In den Einstellungen von Shoppie selbst gibt es keine Sprachauswahl.",
+      "summary": "Shoppie gibt es derzeit auf Slowakisch, Tschechisch und Englisch, und es folgt der Sprache Ihres iPhone. Deutsch kommt bald mit Version 1.2. Ist Ihr iPhone auf Deutsch eingestellt, zeigt iOS Shoppie bis dahin in einer unterstützten Sprache an, in der Regel auf Englisch. Die Sprache nur für Shoppie ändern Sie in den iPhone-Einstellungen → Apps → Shoppie → Sprache. In den Einstellungen von Shoppie selbst gibt es keine Sprachauswahl.",
       "steps": [
         {
           "title": "iPhone-Einstellungen öffnen",
@@ -123,14 +123,14 @@
         },
         {
           "title": "Sprache wählen",
-          "text": "<p>Wählen Sie unter <strong>Vorgeschlagene Sprachen</strong> <strong>Slovenčina</strong>, <strong>Čeština</strong> oder <strong>English</strong>. Shoppie wechselt die Sprache, wenn Sie die App das nächste Mal öffnen. Deutsch steht hier ab Version 1.2 im Januar 2027 zur Wahl.</p>",
+          "text": "<p>Wählen Sie unter <strong>Vorgeschlagene Sprachen</strong> <strong>Slovenčina</strong>, <strong>Čeština</strong> oder <strong>English</strong>. Shoppie wechselt die Sprache, wenn Sie die App das nächste Mal öffnen. Deutsch steht hier ab Version 1.2 zur Wahl.</p>",
           "img": "17-2"
         }
       ],
       "faq": [
         {
           "q": "In welchen Sprachen gibt es Shoppie?",
-          "a": "Derzeit auf Slowakisch, Tschechisch und Englisch. Eine deutsche Version kommt im Januar 2027 mit Version 1.2."
+          "a": "Derzeit auf Slowakisch, Tschechisch und Englisch. Eine deutsche Version kommt bald mit Version 1.2."
         },
         {
           "q": "Warum sehe ich keine Sprachauswahl?",
