@@ -6,5 +6,12 @@
     <description>Tipps zum Einkaufen, Sparen und gegen Lebensmittelverschwendung von den Machern der App Shoppie.</description>
     <language>de</language>
     <atom:link href="https://shoppieapp.eu/de/blog/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Gans wie viel pro Person? Weihnachtsgans richtig planen</title>
+      <link>https://shoppieapp.eu/de/blog/gans-wie-viel-pro-person.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/de/blog/gans-wie-viel-pro-person.html</guid>
+      <pubDate>Mon, 07 Dec 2026 08:14:00 +0100</pubDate>
+      <description>Gans wie viel pro Person: 0,6 kg mit Beilagen, Tabelle für 2–10 Gäste, wann Sie die Weihnachtsgans auftauen und welche Kerntemperatur sie braucht.</description>
+    </item>
   </channel>
 </rss>
