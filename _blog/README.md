@@ -5,9 +5,13 @@ https://shoppieapp.eu/sk/blog/. Pravidlá tu sú záväzné.
 
 ## Ako blog funguje
 
-- Každý článok je **jeden súbor** `_blog/posts/RRRR-MM-DD-<id>.json` so všetkými tromi jazykmi (sk, cs, en).
+- Každý článok je **jeden súbor** `_blog/posts/RRRR-MM-DD-<id>.json` so slovenčinou, češtinou a angličtinou (povinné)
+  a **voliteľne nemčinou** (`de`) – len ak téma naozaj platí aj pre čitateľov v Nemecku a Rakúsku
+  (pozri sekciu „Nemecká verzia (DE)“ nižšie). Staršie články sa do nemčiny neprekladajú. Nemecké články sú na `/de/blog/`.
 - Stránky, zoznam článkov, RSS a `sitemap.xml` vytvára skript: `python3 _blog/build.py`.
-  HTML v `sk/blog/`, `cs/blog/`, `en/blog/` a `sitemap.xml` **nikdy neupravuj ručne**.
+  HTML v `sk/blog/`, `cs/blog/`, `en/blog/`, `de/blog/` a `sitemap.xml` **nikdy neupravuj ručne**.
+  Kým nie je žiadny nemecký článok, odkaz Blog sa na nemeckom webe nezobrazuje a `/de/blog/` má `noindex`;
+  po prvom nemeckom článku ich `build.py` zapne sám.
 - Pred zverejnením vždy spusti kontrolu: `python3 _blog/check.py _blog/posts/<súbor>.json`.
   Ak kontrola hlási chybu, oprav ju. Ak ju nevieš opraviť, článok nezverejňuj.
 
@@ -17,6 +21,7 @@ https://shoppieapp.eu/sk/blog/. Pravidlá tu sú záväzné.
 {
   "id": "kratky-identifikator",
   "date": "RRRR-MM-DD",
+  "time": "HH:MM",
   "langs": {
     "sk": {
       "slug": "url-adresa-clanku-bez-diakritiky",
@@ -28,11 +33,14 @@ https://shoppieapp.eu/sk/blog/. Pravidlá tu sú záväzné.
       "faq": [{"q": "Otázka?", "a": "Krátka odpoveď."}]
     },
     "cs": { … },
-    "en": { … }
+    "en": { … },
+    "de": { … }   ← len pri téme vhodnej pre DE/AT
   }
 }
 ```
 
+- `time` je čas zverejnenia (miestny čas, `TZ=Europe/Bratislava date +%H:%M`). Články z toho istého dňa
+  sa radia podľa neho, najnovší hore. Ak chýba, použije sa čas prvého commitu súboru.
 - Voliteľne `"image"` (vytvorí ho `_blog/image.py`) a v každom jazyku `"image_alt"` – popis fotky.
 - `body` je HTML. Povolené značky: `p, h2, h3, ul, ol, li, strong, em, a, table, tr, th, td, blockquote`.
   Žiadne `h1` (nadpis robí šablóna), žiadne obrázky, skripty ani štýly.
@@ -47,43 +55,138 @@ https://shoppieapp.eu/sk/blog/. Pravidlá tu sú záväzné.
 2. **Prieskum (webové vyhľadávanie):**
    - aktuálna sezóna a udalosti na Slovensku a v Česku (sviatky, ceny potravín, zľavové akcie, počasie),
    - **SEO kľúčové slová**: ako sa ľudia pýtajú v Google (návrhy pri písaní, „Ľudia sa tiež pýtajú“, súvisiace hľadania),
-     pre každý jazyk zvlášť (SK, CS, EN),
+     pre každý jazyk zvlášť (SK, CS, EN, DE – nemecké hľadania v Nemecku a Rakúsku),
    - **AIO kľúčové slová**: otázky, na ktoré odpovedajú AI prehľady v Google, ChatGPT a Perplexity.
    Vyber **jedno hlavné kľúčové slovo** na jazyk a 3–5 vedľajších.
-3. **Napíš článok** v slovenčine, potom v češtine a angličtine. Nie doslovný preklad:
-   každý jazyk má vlastné kľúčové slová a miestne reálie (SK: kapustnica, CS: rybí polévka, cukroví; EN: všeobecné).
+3. **Rozhodni, či bude aj nemecká verzia** (sekcia „Nemecká verzia (DE)“). **Napíš článok** v slovenčine, potom v češtine,
+   angličtine a prípadne v nemčine. Nie doslovný preklad:
+   každý jazyk má vlastné kľúčové slová a miestne reálie (SK: kapustnica, CS: rybí polévka, cukroví; EN: všeobecné;
+   DE: Nemecko a Rakúsko – pozri sekciu „Nemecká verzia (DE)“).
 4. **Vytvor súbor** článku.
 5. **Fotka k článku** (ak je nastavená premenná `GEMINI_API_KEY`):
-   - do každého jazyka doplň `image_alt` – stručný popis toho, čo je na fotke (max. 200 znakov),
+   - do každého jazyka (aj `de`) doplň `image_alt` – stručný popis toho, čo je na fotke (max. 200 znakov),
    - spusti `python3 _blog/image.py _blog/posts/<súbor>.json "<popis scény po anglicky>"`.
      Popis opisuje fotku k téme článku (napr. potraviny, kuchyňa, nákup, špajza), stredoeurópske prostredie.
      Pravidlá „bez textu, log, ľudí a telefónov“ pridá skript sám.
    - Pozri si vytvorenú fotku (`assets/blog/<id>.webp`). Ak je na nej text, logo, človek, telefón, alebo nesedí
      k téme či k `image_alt`, spusti skript znova (najviac 2-krát) alebo uprav `image_alt` podľa skutočnej fotky.
    - Ak kľúč chýba (kód 2) alebo Gemini zlyhá, pokračuj bez fotky a napíš to v záverečnej správe.
-6. **Príspevok na Facebook a Instagram** (len slovensky; plánuje ho do Meta Business Suite iná úloha na Macu):
-   - spusti `python3 _blog/social.py _blog/posts/<súbor>.json "<scéna po anglicky>" "<nadpis SK>" "<podnadpis SK>"`.
-     Nadpis má 3–6 slov (napr. „Upracte chladničku pred Vianocami“), podnadpis 3–7 slov (napr. „5 krokov k voľným policiam“).
-     Scéna: fotka k téme, stredoeurópske prostredie, bez ľudí, rúk, telefónov a značiek.
-   - Pozri si `assets/social/<id>.jpg` a nadpis aj podnadpis skontroluj **písmeno po písmene** vrátane diakritiky.
-     Ak je v nich chyba alebo je na obrázku iný text, spusti skript znova (spolu najviac 3 pokusy). Ak sa nepodarí,
-     odstráň pole `social` aj obrázok a napíš to v záverečnej správe.
-   - Do poľa `social` v JSON článku doplň `fb` a `ig` (obyčajný text s prázdnymi riadkami `\n\n`, nie HTML):
-     - 1. riadok: „Nový článok na blogu“ + emoji a háčik – otázka alebo situácia, ktorú čitateľ pozná,
-     - 3–5 krátkych bodov s emoji na začiatku (najdôležitejšie rady z článku, žiadne nové tvrdenia),
-     - veta „Celý postup nájdete v našom novom článku.“ (alebo podobná),
-     - `fb`: potom `👉 https://shoppieapp.eu/sk/blog/<slovenský slug>.html`, `ig`: `Odkaz nájdete v profile 🔗`,
-     - na koniec 5–8 hashtagov bez diakritiky, vždy `#shoppie #slovensko` (napr. `#vianoce #menejodpadu`).
-     - Vykanie, spolu najviac 700 znakov; funkcie Shoppie len zo zoznamu nižšie.
+6. **Príspevok na Facebook a Instagram sa teraz NErobí** (od 30. 11. 2026). Pole `social` ani `_blog/social.py`
+   nepoužívaj. Príspevky neskôr vyberieme ručne z článkov, ktoré majú najlepšie výsledky v Search Console.
+   Pôvodný postup (keď ho zadanie úlohy znova zapne):
+      - spusti `python3 _blog/social.py _blog/posts/<súbor>.json "<scéna po anglicky>" "<nadpis SK>" "<podnadpis SK>"`.
+        Nadpis má 3–6 slov (napr. „Upracte chladničku pred Vianocami“), podnadpis 3–7 slov (napr. „5 krokov k voľným policiam“).
+        Scéna: fotka k téme, stredoeurópske prostredie, bez ľudí, rúk, telefónov a značiek.
+      - Pozri si `assets/social/<id>.jpg` a nadpis aj podnadpis skontroluj **písmeno po písmene** vrátane diakritiky.
+        Ak je v nich chyba alebo je na obrázku iný text, spusti skript znova (spolu najviac 3 pokusy). Ak sa nepodarí,
+        odstráň pole `social` aj obrázok a napíš to v záverečnej správe.
+      - Do poľa `social` v JSON článku doplň `fb` a `ig` (obyčajný text s prázdnymi riadkami `\n\n`, nie HTML):
+        - 1. riadok: „Nový článok na blogu“ + emoji a háčik – otázka alebo situácia, ktorú čitateľ pozná,
+        - 3–5 krátkych bodov s emoji na začiatku (najdôležitejšie rady z článku, žiadne nové tvrdenia),
+        - veta „Celý postup nájdete v našom novom článku.“ (alebo podobná),
+        - `fb`: potom `👉 https://shoppieapp.eu/sk/blog/<slovenský slug>.html`, `ig`: `Odkaz nájdete v profile 🔗`,
+        - na koniec 5–8 hashtagov bez diakritiky, vždy `#shoppie #slovensko` (napr. `#vianoce #menejodpadu`).
+        - Vykanie, spolu najviac 700 znakov; funkcie Shoppie len zo zoznamu nižšie.
 7. Spusti `python3 _blog/check.py …` a `python3 _blog/build.py`.
 8. Ďalší postup (schválenie alebo zverejnenie) určuje zadanie úlohy.
 
+## Nemecká verzia (DE) – pokyn používateľa 6. 12. 2026
+
+Nemecký web (`/de/`) oslovuje ľudí v **Nemecku a Rakúsku**. Nemčina **nie je povinná**. Píš ju len vtedy, keď téma
+naozaj platí aj pre čitateľa v DE/AT:
+
+- **DE áno:** trvanlivosť a skladovanie potravín, mrazenie a rozmrazovanie, menej vyhadzovania jedla, šetrenie pri nákupe,
+  plánovanie nákupov a jedálnička, hotové nákupné zoznamy (s nemeckými/rakúskymi jedlami), všeobecné návody
+  (napr. „Mindesthaltbarkeitsdatum vs. Verbrauchsdatum“, „Wie lange hält gekochter Reis“, „Wocheneinkauf planen“),
+  návody na Shoppie.
+- **DE nie:** lokálne slovenské a české témy – ceny a výdavky v SK/CZ (ŠÚ SR, ČSÚ, Index košíka), slovenské/české sviatky,
+  zvyky a jedlá (kapustnica, kapor na Štedrý deň ako hlavná téma), otváracie hodiny a akcie slovenských/českých obchodov,
+  lehoty či pravidlá podľa slovenského alebo českého práva (napr. vrátenie tovaru, reklamácie).
+- Ak je téma len čiastočne vhodná, DE napíš, iba ak z nej vieš urobiť plnohodnotný článok pre DE/AT (vlastné reálie,
+  nemecké/rakúske zdroje). Inak DE vynechaj – radšej žiadna nemčina ako preklad slovenských reálií.
+
+Ak článok `"de"` má, platia preň všetky kontroly `check.py` ako pre ostatné jazyky a rovnaké polia (slug bez diakritiky: ä→ae, ö→oe, ü→ue, ß→ss; title max. 65 znakov; popis 110–160; 600–900 slov;
+3–5 FAQ; vlastné hlavné kľúčové slovo, ako ho ľudia píšu v Google.de / Google.at).
+
+- **Vykanie „Sie/Ihr/Ihnen“**, nikdy du/dich/dein (`check.py` to kontroluje). O nás „wir“. Úvodzovky „…“,
+  čísla po nemecky (2,5 kg; 1.000; 4 °C; 11 %), ceny v **eurách** („12 €“).
+- **Obsah prispôsob čitateľom v DE/AT**, nie doslovný preklad: nemecké a rakúske zvyklosti (napr. Plätzchen,
+  Stollen, Raclette, Adventskalender; Pfand na fľaše; Mindesthaltbarkeitsdatum vs. Verbrauchsdatum), obchody v DE/AT
+  len všeobecne alebo s overeným zdrojom (Aldi, Lidl, Rewe, Edeka, Billa, Spar…), sviatky a otváracie hodiny podľa DE/AT
+  (zákon o otváracích hodinách sa líši podľa spolkovej krajiny – nič nepaušalizuj).
+- **Slovenské a české údaje** (ceny v SK/CZ, ŠÚ SR, ČSÚ, slovenské zvyky, Index košíka) v nemčine buď vynechaj,
+  alebo ich **jasne označ** („in der Slowakei“, „Daten aus der Slowakei und Tschechien“). Nikdy ich nevydávaj za nemecké.
+  Ak máš nemecké/rakúske čísla, ber ich z Destatis, Statistik Austria, Eurostat, BMEL/BMLUK, Verbraucherzentrale a uveď odkaz.
+- **Jedlo:** platí sekcia „Bezpečnosť potravín“ – len zdroje EÚ. Pre nemčinu sú vhodné **BfR** (bfr.bund.de),
+  **BZfE** (bzfe.de), **AGES** (ages.at), BMEL/„Zu gut für die Tonne“ (zugutfuerdietonne.de), Verbraucherzentrale, EFSA.
+  Aj nemecká verzia musí mať aspoň 2 odkazy na rôzne zdroje EÚ, ak uvádza teploty alebo lehoty.
+- **Aplikácia je od verzie 1.2 aj po nemecky.** Tlačidlá a menu v nemeckom texte píš po nemecky tak, ako sú v aplikácii
+  (rovnaké názvy ako v nemeckých návodoch `_navody/*.json`, kľúč `de`). Kartu s App Store pridá šablóna sama.
+- Odkazy v nemeckom texte: `../` (úvod), `../support.html`, `../funkcie/<de-slug>.html`, `../navody/<de-slug>.html`,
+  iný článok len ak má nemeckú verziu (`<de-slug>.html`).
+
 ## Témy (striedaj ich)
 
-1. Tipy na nákup a šetrenie (plánovanie, zľavy, rozpočet domácnosti, porovnávanie cien).
-2. Spotreba a menej vyhadzovania jedla (skladovanie, dátumy spotreby, mrazenie, zvyšky).
-3. Sezónne zoznamy (sviatky, grilovanie, návrat do školy, Veľká noc, chata). Píš ich **2–3 týždne vopred**.
-4. Návody na Shoppie (ako využiť funkciu na konkrétnu situáciu). Najviac **1 z 3 článkov**.
+1. **Tipy na nákup a šetrenie:** plánovanie, porovnávanie cien, týždenný nákup, nákup pre rodinu, nakupovanie s deťmi.
+2. **Zľavy a akcie:** Black Friday, Cyber Monday, povianočné a januárové výpredaje, letáky, ako nakupovať v zľavách
+   bez zbytočných nákupov. Píš ich 1–3 týždne pred akciou (Black Friday budúceho roka v októbri).
+3. **Ekonomika domácnosti:** rodinný rozpočet na potraviny, koľko stojí jedlo pre domácnosť v SK a CZ, ako znížiť
+   výdavky, metóda obálok, koľko eur stojí vyhodené jedlo. Len praktické rady o domácnosti, **žiadne rady o investovaní,
+   úveroch ani finančných produktoch.** Shoppie nemá rozpočet ani štatistiky výdavkov – nespájaj ho s nimi.
+4. **Hotové nákupné zoznamy:** „Nákupný zoznam na [Vianoce / guláš / grilovačku / týždenný nákup pre 4-člennú rodinu /
+   chatu / sťahovanie …]“. Zoznam ako odrážky `ul` rozdelené podľa kategórií (`h2`/`h3`), s množstvami, ktoré
+   si čitateľ upraví. Pridaj aj tip, ako zoznam použiť v Shoppie, ale len funkciami zo zoznamu nižšie
+   (napr. samostatný zoznam, koliesko obľúbených, pravidelné položky). **Netvrď, že sa zoznam dá do Shoppie
+   naimportovať alebo zdieľať z webu** – to zatiaľ nejde.
+5. **Spotreba a menej vyhadzovania jedla:** skladovanie, dátumy spotreby, mrazenie, zvyšky.
+6. **Sezónne témy** (sviatky, grilovanie, návrat do školy, Veľká noc, chata). Píš ich **2–3 týždne vopred**.
+7. **Návody na Shoppie** (ako využiť funkciu na konkrétnu situáciu). Najviac **1 z 5 článkov**.
+
+Pri 1–2 článkoch denne je ľahké písať takmer to isté. Každý článok musí mať **vlastnú otázku a vlastné hlavné
+kľúčové slovo**; `check.py` zastaví článok s rovnakým kľúčovým slovom, podobným nadpisom alebo podobným textom.
+Ak téma už existuje, zvoľ iný uhol (iná cieľová skupina, iná situácia, iný zoznam) alebo inú tému.
+
+## Kvalita pred počtom (najdôležitejšie pravidlo)
+
+Článok vyjde, len ak je pre čitateľa naozaj hodnotný. Radšej žiadny článok ako priemerný. Google trestá veľa
+podobného obsahu bez pridanej hodnoty a slabé články ťahajú dole celý web.
+
+Každý článok musí mať **aspoň 3 z týchto vecí**:
+- konkrétny postup, ktorý čitateľ hneď použije (kroky, kontrolný zoznam, hotový zoznam s množstvami),
+- vlastnú tabuľku alebo výpočet (napr. koľko stojí, koľko ušetríte, ako dlho vydrží), s uvedeným postupom výpočtu,
+- aktuálne čísla pre SK a CZ zo spoľahlivých zdrojov s odkazom,
+- miestne reálie (slovenské a české obchody, sviatky, zvyky, ceny v eurách a korunách),
+- odpoveď na otázku, ktorú najlepšie články v Google vynechali alebo vysvetľujú zle.
+
+Pred `check.py` si článok prečítaj ako čitateľ a odpovedz si úprimne:
+1. Dozvie sa čitateľ niečo, čo v prvých 3 výsledkoch Google nenájde? Čo konkrétne?
+2. Je každý odsek užitočný? Vyhoď úvodné frázy, opakovanie a všeobecné rady („plánujte dopredu“) bez konkrétneho návodu.
+3. Sedí každé číslo a fakt so zdrojom? Žiadne odhady vydávané za fakty.
+4. Odporučil by si ten článok kamarátovi?
+
+Ak je odpoveď na 1 alebo 4 „nie“, článok prepracuj, alebo zvoľ inú tému. Ak ani potom nie je hodnotný,
+**nič nezverejňuj** a v správe napíš, prečo si článok vynechal a aké témy navrhuješ.
+
+## Bezpečnosť potravín (pokyn používateľa 6. 12. 2026)
+
+Píšeme pre ľudí na Slovensku a v Česku, preto pri jedle platia **pravidlá a odporúčania EÚ**. Rady z USA alebo
+Veľkej Británie u nás nemusia platiť (napr. vajcia sa v USA umývajú, v EÚ nie – iné skladovanie aj lehoty).
+
+- Článok o skladovaní, trvanlivosti, mrazení, rozmrazovaní, príprave alebo surových potravinách má v JSON
+  `"food": true`. Web pod ním automaticky zobrazí upozornenie a odkaz na Právne upozornenie (`legal.html`).
+- **Čísla o bezpečnosti** (dni v chladničke, teploty, doba v mrazničke, teplota vo vnútri mäsa, „po dátume ešte…“)
+  ber **len zo zdrojov EÚ**:
+  - EÚ: EFSA (efsa.europa.eu), legislatíva EUR-Lex, Európska komisia (food.ec.europa.eu),
+  - SK: ŠVPS SR (svps.sk), ÚVZ SR (uvzsr.sk), MPRV SR; CZ: SZPI (szpi.gov.cz), SZÚ (szu.cz), bezpecnostpotravin.cz,
+  - úrady iných štátov EÚ: BfR, AGES, FSAI, ANSES, Livsmedelsverket a pod.
+- **Nikdy** nepoužívaj ako zdroj úrady mimo EÚ (USDA/FSIS, FDA, foodsafety.gov, CDC, UK FSA, NHS, Food Standards
+  Scotland, Kanada, Austrália…). `check.py` článok s takým odkazom odmietne.
+- Článok, ktorý uvádza teploty alebo lehoty skladovania, musí mať v každom jazyku aspoň **2 odkazy na rôzne zdroje EÚ**.
+- Ak sa zdroje líšia, uveď **opatrnejšiu hodnotu** (kratšia lehota, vyššia teplota pri tepelnej úprave).
+  Ak číslo v zdroji EÚ nenájdeš, neuvádzaj ho – napíš všeobecnú radu a odkáž na pokyny výrobcu na obale.
+- Pri surovom mäse, rybách, vajciach, nepasterizovanom mlieku a klíčkoch vždy spomeň rizikové skupiny (tehotné ženy,
+  malé deti, starší ľudia, oslabená imunita) a že „spotrebujte do“ na obale má prednosť.
+- Nikdy nepíš, že niečo je „určite bezpečné“; píš „podľa odporúčania <úradu>“.
 
 ## Štýl
 
@@ -92,6 +195,13 @@ https://shoppieapp.eu/sk/blog/. Pravidlá tu sú záväzné.
   Nikdy tykanie. V angličtine prirodzené „you“.
 - Na začiatku `summary`: krátka, priama odpoveď (tú citujú AI prehľady). Potom úvodný odsek, 4–7 nadpisov `h2`,
   odrážky alebo tabuľka tam, kde pomôžu, a **3–5 otázok vo FAQ** (formulované tak, ako sa ľudia pýtajú).
+- **Štruktúra pre AI odpovede (ChatGPT, Perplexity, AI prehľady v Google):**
+  - nadpisy `h2` formuluj ako otázky alebo jasné témy, ako ich ľudia hľadajú,
+  - **prvý odsek pod každým `h2` je priama odpoveď na 40–60 slov**, ktorá dáva zmysel aj samostatne; detaily až potom,
+  - v článku aspoň **2–3 konkrétne čísla so zdrojom** (odkaz), ideálne aktuálne dáta pre SK a CZ
+    (Štatistický úrad SR, ČSÚ, Eurostat, ministerstvá, spotrebiteľské organizácie),
+  - porovnania a postupy daj do tabuľky alebo číslovaného zoznamu,
+  - dátum článku nikdy umelo neposúvaj.
 - Hlavné kľúčové slovo v nadpise, v popise, v zhrnutí a v prvom odseku. Prirodzene, žiadne „vypchávanie“.
 - Konkrétne a užitočné rady. Žiadne vymyslené štatistiky. Ak uvádzaš číslo alebo fakt, musí byť z dôveryhodného
   zdroja a pridaj naň odkaz.

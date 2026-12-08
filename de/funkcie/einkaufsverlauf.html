@@ -15,10 +15,10 @@
   <meta property="og:title" content="Einkaufsverlauf: was Sie zuletzt gekauft haben – Shoppie">
   <meta property="og:description" content="Der Einkaufsverlauf in Shoppie zeigt jeden abgeschlossenen Einkauf mit Datum, Geschäft und Artikelzahl. Frühere Einkäufe holen Sie samt Tags zurück.">
   <meta property="og:url" content="https://shoppieapp.eu/de/funkcie/einkaufsverlauf.html">
-  <meta property="og:image" content="https://shoppieapp.eu/assets/og-en.png">
+  <meta property="og:image" content="https://shoppieapp.eu/assets/og-de.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Shoppie – Einkaufsliste für das iPhone, Bildschirmfotos der App">
+  <meta property="og:image:alt" content="Shoppie – Einkaufsliste fürs iPhone, Bildschirmfotos der App">
   <meta name="twitter:card" content="summary_large_image">
   <meta property="og:locale" content="de_DE">
   <meta name="apple-itunes-app" content="app-id=6832107172">
@@ -30,8 +30,10 @@
   <link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/shopping-history.html">
   <link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/einkaufsverlauf.html">
   <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/historia-nakupov.html">
+  <link rel="alternate" type="application/rss+xml" title="RSS-Feed des Shoppie-Blogs" href="https://shoppieapp.eu/de/blog/feed.xml">
   <link rel="stylesheet" href="../../assets/style.css">
   <script src="../../assets/xmas.js"></script>
+  <script src="../../assets/consent.js"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -61,7 +63,11 @@
       "priceCurrency": "EUR"
     }
   },
-  "dateModified": "2026-12-01"
+  "dateModified": "2026-12-01",
+  "image": [
+    "https://shoppieapp.eu/assets/navody/04-1-en.webp",
+    "https://shoppieapp.eu/assets/navody/06-2-en.webp"
+  ]
 }
   </script>
   <script type="application/ld+json">
@@ -136,7 +142,7 @@
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="../"><img src="../../assets/logo.svg" data-xmas="../../assets/img/xmas/icon-christmas.png" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
-    <nav class="main-nav" aria-label="Hauptmenü"><a href="../">Startseite</a><a href="../funkcie/" aria-current="page">Funktionen</a><a href="../#roadmap">Was kommt</a><a href="../navody/">Anleitungen</a><a href="../support.html">Hilfe</a><a href="../privacy.html">Datenschutz</a></nav>
+    <nav class="main-nav" aria-label="Hauptmenü"><a href="../">Startseite</a><a href="../funkcie/" aria-current="page">Funktionen</a><a href="../#roadmap">Was kommt</a><a href="../navody/">Anleitungen</a><a href="../blog/">Blog</a><a href="../support.html">Hilfe</a><a href="../privacy.html">Datenschutz</a></nav>
     <div class="header-end">
       <nav aria-label="Sprache">
         <ul class="lang">
@@ -145,7 +151,7 @@
       </nav>
       <details class="menu-toggle">
         <summary aria-label="Menu"><span class="burger" aria-hidden="true"></span></summary>
-        <nav class="menu-panel" aria-label="Hauptmenü" onclick="this.parentNode.open = false"><a href="../">Startseite</a><a href="../funkcie/" aria-current="page">Funktionen</a><a href="../#roadmap">Was kommt</a><a href="../navody/">Anleitungen</a><a href="../support.html">Hilfe</a><a href="../privacy.html">Datenschutz</a></nav>
+        <nav class="menu-panel" aria-label="Hauptmenü" onclick="this.parentNode.open = false"><a href="../">Startseite</a><a href="../funkcie/" aria-current="page">Funktionen</a><a href="../#roadmap">Was kommt</a><a href="../navody/">Anleitungen</a><a href="../blog/">Blog</a><a href="../support.html">Hilfe</a><a href="../privacy.html">Datenschutz</a></nav>
       </details>
     </div>
   </div>
@@ -155,9 +161,10 @@
     <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Startseite</a> › <a href="./">Funktionen</a> › Einkaufsverlauf</nav>
     <article>
       <h1>Einkaufsverlauf: was Sie zuletzt gekauft haben</h1>
-      <p class="meta">Aktualisiert <time datetime="2026-12-01">1. Dezember 2026</time></p>
+      <p class="meta">Aktualisiert am <time datetime="2026-12-01">1. Dezember 2026</time></p>
       <aside class="post-summary" aria-label="Kurz gesagt"><h2>Kurz gesagt</h2><p>Der Einkaufsverlauf in Shoppie zeigt jeden abgeschlossenen Einkauf mit Datum, Geschäft und Anzahl der Artikel. Ein Wisch nach rechts setzt einen Artikel wieder auf die Liste, und mit Alle zur Liste hinzufügen holen Sie den ganzen Einkauf zurück – samt Tags. Aus dem Verlauf lernt Shoppie außerdem, was Ihnen wahrscheinlich bald ausgeht.</p></aside>
-      <div class="post-body"><p>Schließen Sie einen Einkauf ab, speichert Shoppie ihn im Verlauf. So wissen Sie immer, was Sie zuletzt gekauft haben, und wiederholen den Wocheneinkauf mit einem Tipp.</p><h2 id="so-funktioniert-es">So funktioniert es</h2><ol><li>Haken Sie im Geschäft die Artikel ab.</li><li>Tippen Sie zum Schluss auf <strong>Abschließen</strong> → <strong>Einkauf abschließen</strong>.</li><li>Die abgehakten Artikel werden im Verlauf gespeichert und von der Liste entfernt.</li></ol><p>Eine Anleitung Schritt für Schritt mit Bildschirmfotos finden Sie unter <a href="../navody/einkauf-abschliessen-verlauf.html">Einkauf abschließen und im Verlauf finden</a>.</p><h2 id="einkaufsverlauf-was-sie-zuletzt-gekauft-haben">Einkaufsverlauf: was Sie zuletzt gekauft haben</h2><p>Der Tab <strong>Verlauf</strong> zeigt jeden Einkauf mit Datum, Geschäft und Anzahl der Artikel. Öffnen Sie einen Einkauf und <strong>wischen Sie einen Artikel nach rechts</strong> → <strong>Zur Liste hinzufügen</strong>. Den ganzen Einkauf holen Sie mit <strong>Alle zur Liste hinzufügen</strong> zurück – praktisch, wenn der Wocheneinkauf meist gleich aussieht. Der Verlauf merkt sich auch den <a href="tags-in-der-einkaufsliste.html">Tag</a> jedes Artikels, die Artikel kommen also mitsamt Tag zurück.</p><h2 id="statistik-was-sie-im-monat-ausgeben">Statistik: was Sie im Monat ausgeben</h2><p>Über das Diagramm-Symbol im Tab Verlauf öffnen Sie die <strong>Statistik</strong>: Einkäufe, Artikel, ausgegebenes Geld und Geschäfte für einen Monat, 3 Monate oder ein Jahr. Einkäufe ohne Kassenbon schätzt Shoppie, dann steht „ca.“ beim Betrag. Was gezählt wird, wählen Sie unter <strong>Einstellungen → Verlauf → Ausgaben in der Statistik</strong>. Mehr unter <a href="ausgaben-statistik-einkauf.html">Ausgaben-Statistik</a>.</p><h2 id="warum-sich-das-abschlie-en-lohnt">Warum sich das Abschließen lohnt</h2><p>Ein abgeschlossener Einkauf ist mehr als ein Eintrag. Shoppie lernt daraus, was Sie wie oft kaufen, und schlägt vor, was Ihnen wahrscheinlich bald ausgeht. Scannen Sie den <a href="kassenbon-scanner.html">Kassenbon</a>, wird der Einkauf mit Preisen gespeichert, und Lebensmittel erscheinen im Vorrat mit einem geschätzten Ablaufdatum.</p><h2 id="verlauf-f-r-den-ganzen-haushalt">Verlauf für den ganzen Haushalt</h2><p>Teilen Sie einen <a href="geteilte-einkaufsliste.html">Haushalt über iCloud</a>, sehen die Mitglieder die Liste und den Einkaufsverlauf, und Änderungen erscheinen sofort. Eine Person ergänzt Dinge mit dem Tag 🎄 Weihnachten, während die andere Lebensmittel einkauft – und beide sehen, was schon gekauft ist.</p><h2 id="tipps">Tipps</h2><ul><li>Schließen Sie den Einkauf gleich nach dem Bezahlen ab, dann stimmt Ihr Verlauf.</li><li>Öffnen Sie vor einem großen Einkauf den Verlauf und holen Sie den letzten Einkauf mit Alle zur Liste hinzufügen zurück.</li></ul></div>
+      <div class="feature-shots"><figure class="howto-shot"><img src="../../assets/navody/04-1-en.webp" alt="Das Menü der Listen in Shoppie mit Lebensmittel und Drogerie sowie Neue Liste und Listen verwalten" width="600" height="1304" loading="eager"></figure><figure class="howto-shot"><img src="../../assets/navody/06-2-en.webp" alt="Der Tab Verlauf mit früheren Einkäufen nach Datum, mit Geschäft, Anzahl der Artikel und Summe" width="600" height="1304" loading="lazy"></figure></div>
+      <div class="post-body"><p>Schließen Sie einen Einkauf ab, speichert Shoppie ihn im Verlauf. So wissen Sie immer, was Sie zuletzt gekauft haben, und wiederholen den Wocheneinkauf mit einem Tipp.</p><h2 id="so-funktioniert-es">So funktioniert es</h2><ol><li>Haken Sie im Geschäft die Artikel ab.</li><li>Tippen Sie zum Schluss auf <strong>Abschließen</strong> → <strong>Einkauf abschließen</strong>.</li><li>Die abgehakten Artikel werden im Verlauf gespeichert und von der Liste entfernt.</li></ol><p>Eine Anleitung Schritt für Schritt mit Bildschirmfotos finden Sie unter <a href="../navody/einkauf-abschliessen-verlauf.html">Einkauf abschließen und im Verlauf finden</a>.</p><h2 id="einkaufsverlauf-was-sie-zuletzt-gekauft-haben">Einkaufsverlauf: was Sie zuletzt gekauft haben</h2><p>Der Tab <strong>Verlauf</strong> zeigt jeden Einkauf mit Datum, Geschäft und Anzahl der Artikel. Öffnen Sie einen Einkauf und <strong>wischen Sie einen Artikel nach rechts</strong> → <strong>Zur Liste hinzufügen</strong>. Den ganzen Einkauf holen Sie mit <strong>Alle zur Liste hinzufügen</strong> zurück – praktisch, wenn der Wocheneinkauf meist gleich aussieht. Der Verlauf merkt sich auch den <a href="tags-in-der-einkaufsliste.html">Tag</a> jedes Artikels, die Artikel kommen also mitsamt Tag zurück.</p><h2 id="statistik-was-sie-im-monat-ausgeben">Statistik: was Sie im Monat ausgeben</h2><p>Über das Diagramm-Symbol im Tab Verlauf öffnen Sie die <strong>Statistik</strong>: Einkäufe, Artikel, ausgegebenes Geld und Geschäfte für einen Monat, 3 Monate oder ein Jahr. Einkäufe ohne Kassenbon schätzt Shoppie, dann steht „ca.“ beim Betrag. Was gezählt wird, wählen Sie unter <strong>Einstellungen → Verlauf → Ausgaben in der Statistik</strong>. Mehr unter <a href="ausgaben-statistik-einkauf.html">Ausgaben-Statistik</a>.</p><h2 id="warum-sich-das-abschliessen-lohnt">Warum sich das Abschließen lohnt</h2><p>Ein abgeschlossener Einkauf ist mehr als ein Eintrag. Shoppie lernt daraus, was Sie wie oft kaufen, und schlägt vor, was Ihnen wahrscheinlich bald ausgeht. Scannen Sie den <a href="kassenbon-scanner.html">Kassenbon</a>, wird der Einkauf mit Preisen gespeichert, und Lebensmittel erscheinen im Vorrat mit einem geschätzten Ablaufdatum.</p><h2 id="verlauf-fur-den-ganzen-haushalt">Verlauf für den ganzen Haushalt</h2><p>Teilen Sie einen <a href="geteilte-einkaufsliste.html">Haushalt über iCloud</a>, sehen die Mitglieder die Liste und den Einkaufsverlauf, und Änderungen erscheinen sofort. Eine Person ergänzt Dinge mit dem Tag 🎄 Weihnachten, während die andere Lebensmittel einkauft – und beide sehen, was schon gekauft ist.</p><h2 id="tipps">Tipps</h2><ul><li>Schließen Sie den Einkauf gleich nach dem Bezahlen ab, dann stimmt Ihr Verlauf.</li><li>Öffnen Sie vor einem großen Einkauf den Verlauf und holen Sie den letzten Einkauf mit Alle zur Liste hinzufügen zurück.</li></ul></div>
       <section class="post-faq" aria-labelledby="faq-h">
         <h2 id="faq-h">Häufige Fragen</h2>
         <div class="card faq">
@@ -171,8 +178,8 @@
       <nav class="howto-related" aria-labelledby="rel-h"><h2 id="rel-h">Ähnliche Funktionen</h2><ul><li><a href="tags-in-der-einkaufsliste.html">Tags</a></li><li><a href="ausgaben-statistik-einkauf.html">Statistik</a></li><li><a href="geteilte-einkaufsliste.html">Gemeinsamer Haushalt</a></li><li><a href="einkaufsvorschlaege-schnellauswahl-rad.html">Vorschläge und Rad</a></li><li><a href="kassenbon-scanner.html">Kassenbon scannen</a></li></ul></nav>
       <aside class="post-cta">
         <img src="../../assets/logo.svg" data-xmas="../../assets/img/xmas/icon-christmas.png" alt="Logo der App Shoppie" width="64" height="64">
-        <div><h2>Shoppie ausprobieren</h2><p>Die Einkaufsliste für das iPhone, die mitlernt. Kostenlos, ohne Werbung und ohne Anmeldung.</p></div>
-        <a class="store-badge" href="https://apps.apple.com/de/app/id6832107172?l=de"><img src="../../assets/badges/app-store-de.svg" alt="Laden im App Store" width="162" height="54"></a>
+        <div><h2>Shoppie ausprobieren</h2><p>Die Einkaufsliste fürs iPhone, die dazulernt. Kostenlos, ohne Werbung und ohne Anmeldung.</p></div>
+        <a class="store-badge" href="https://apps.apple.com/de/app/id6832107172?l=de&amp;pt=129726386&amp;ct=funkcia-zoznamy-historia-de&amp;mt=8"><img src="../../assets/badges/app-store-en.svg" alt="Laden im App Store" width="162" height="54"></a>
       </aside>
     </article>
     <p class="post-back"><a href="./">← Alle Funktionen</a></p>
@@ -183,11 +190,16 @@
     <nav aria-label="Shoppie">
       <a href="../funkcie/">Funktionen</a> ·
       <a href="../navody/">Anleitungen</a> ·
+      <a href="../blog/">Blog</a> ·
+      <a href="../nastroje/">Tools</a> ·
       <a href="../support.html">Hilfe</a> ·
       <a href="../privacy.html">Datenschutz</a> ·
       <a href="../accessibility.html">Barrierefreiheit</a> ·
+      <a href="../about.html">Über Shoppie</a> ·
+      <a href="../legal.html">Rechtliche Hinweise</a> ·
       <a href="mailto:christianm@outlook.sk">christianm@outlook.sk</a>
     </nav>
+    <p class="footer-social">Folgen Sie uns: <a href="https://www.facebook.com/profile.php?id=61597168731425" rel="me noopener">Facebook</a> · <a href="https://www.instagram.com/theshoppieapp/" rel="me noopener">Instagram</a> · <a href="https://www.pinterest.com/shoppieapp/" rel="me noopener">Pinterest</a></p>
     <p>© 2026 Christián Marušák</p>
   </div>
 </footer>

@@ -1,0 +1,117 @@
+{
+  "id": "ryba-kapor",
+  "order": 6,
+  "updated": "2026-12-06",
+  "sources": [
+    {
+      "name": "Ruokavirasto (Evira, FI): Tips och råd om trygg matlagning",
+      "url": "https://www.ruokavirasto.fi/globalassets/tietoa-meista/julkaisut/esitteet/elintarvikkeet/tips_och_rad_om_trygg_matlagning.pdf"
+    },
+    {
+      "name": "EFSA: Food date labelling (Safe2Eat)",
+      "url": "https://www.efsa.europa.eu/en/safe2eat/food-date-labelling"
+    },
+    {
+      "name": "BfR (DE): Lebensmittelinfektionen im Privathaushalt",
+      "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
+    },
+    {
+      "name": "FSAI (IE): Food storage",
+      "url": "https://www.fsai.ie/consumer-advice/food-safety-and-hygiene/storage"
+    },
+    {
+      "name": "Livsmedelsverket (SE): Store food correctly",
+      "url": "https://www.livsmedelsverket.se/en/food-habits-health-and-environment/food-loss-and-waste/plan-wisely-and-use-leftovers/forvara-maten-ratt/"
+    }
+  ],
+  "langs": {
+    "sk": {
+      "slug": "ako-dlho-vydrzi-ryba-a-kapor",
+      "name": "Ryba a kapor",
+      "title": "Ako dlho vydrží ryba a kapor v chladničke a mrazničke",
+      "description": "Surovú rybu pripravte v deň nákupu, najneskôr na druhý deň. V mrazničke vydrží 2–3 mesiace. Ako skladovať a rozmraziť vianočného kapra.",
+      "summary": "Surovú rybu pripravte v deň nákupu, najneskôr na druhý deň. V mrazničke si chudé aj tučné ryby (treska, losos, makrela) udržia kvalitu 2–3 mesiace, rovnako aj vianočný kapor. Uvarenú rybu zjedzte do 2 dní. Údeného lososa vo vákuu skladujte podľa obalu.",
+      "body": "<table><tr><th>Potravina</th><th>Chladnička</th><th>Mraznička</th><th>Izbová teplota</th></tr><tr><td>Chudá ryba (treska, pstruh, filé)</td><td>v deň nákupu, najneskôr do 1 dňa</td><td>2–3 mesiace</td><td>—</td></tr><tr><td>Tučná ryba (losos, makrela, tuniak)</td><td>v deň nákupu, najneskôr do 1 dňa</td><td>2–3 mesiace</td><td>—</td></tr><tr><td>Kapor (porciovaný)</td><td>v deň nákupu, najneskôr do 1 dňa</td><td>2–3 mesiace*</td><td>—</td></tr><tr><td>Uvarená alebo vyprážaná ryba</td><td>do 2 dní</td><td>1–2 mesiace</td><td>max. 2 hodiny</td></tr><tr><td>Studeno údená ryba vo vákuu, napr. losos (neotvorená)</td><td>podľa dátumu „spotrebujte do“, pri teplote do 3 °C</td><td>podľa pokynov výrobcu</td><td>—</td></tr></table><p>* Fínsky úrad Ruokavirasto uvádza pre rybie filé v mrazničke 2–3 mesiace. Rovnaký čas odporúčame aj pre porciovaného kapra.</p><h2>Ako skladovať čerstvú rybu</h2><p>Rybu dajte do chladničky hneď po nákupe, do najchladnejšej časti, zabalenú v nádobe alebo vo fólii. Fínsky úrad Ruokavirasto radí pripraviť rybu v deň nákupu, najneskôr ju pripravte na druhý deň. Ak to nestihnete, zamrazte ju ešte v deň nákupu. Čerstvá ryba vonia jemne po vode, má lesklú kožu, jasné oči a pevné mäso, ktoré sa po stlačení vráti.</p><h2>Vianočný kapor</h2><p>Ak si kapra kupujete pár dní pred Vianocami už porciovaného, dajte ho hneď do mrazničky alebo ho pripravte v deň nákupu, najneskôr na druhý deň. Rybu z mrazničky rozmrazte v chladničke cez noc pred Štedrým dňom, najlepšie na tanieri prikrytú fóliou. Rozmrazeného kapra pripravte hneď v deň rozmrazenia a znova ho nezmrazujte. Írsky úrad FSAI odporúča rozmrazené jedlo pripraviť čo najskôr.</p><h2>Ako rybu zamraziť</h2><p>Rybu očistite, osušte a zabaľte po porciách do vreciek bez vzduchu. Tučné ryby pri dlhom mrazení žltnú a zvetrajú, preto ich spotrebujte do 2–3 mesiacov. Vrecká označte dátumom.</p><h2>Údený losos</h2><p>Studeno údeného lososa vo vákuu skladujte v chladničke pri teplote do 3 °C, ako odporúča fínsky úrad Ruokavirasto, a zjedzte ho najneskôr do dátumu „spotrebujte do“. Po otvorení ho zjedzte čo najskôr. Nemecký úrad BfR upozorňuje na riziko listérie: tehotné ženy, malé deti, starší ľudia a ľudia s oslabenou imunitou by mali jesť údeného alebo marinovaného lososa len tepelne upraveného.</p><h2>Ako spoznať pokazenú rybu</h2><p>Pokazená ryba výrazne zapácha po amoniaku alebo kyslo, má mliečne zakalené oči a mäkké, rozpadávajúce sa mäso. Takú rybu nejedzte ani po tepelnej úprave.</p>",
+      "faq": [
+        {
+          "q": "Ako dlho vydrží kapor v mrazničke?",
+          "a": "Odporúčame do 2–3 mesiacov, ako pri rybom filé. Pri −18 °C sa baktérie nemnožia, kvalita však časom klesá a tuk žltne."
+        },
+        {
+          "q": "Ako dlho vydrží surová ryba v chladničke?",
+          "a": "Pripravte ju v deň nákupu, najneskôr na druhý deň. Ak to nestihnete, zamrazte ju ešte v deň nákupu."
+        },
+        {
+          "q": "Ako dlho vydrží losos v mrazničke?",
+          "a": "Surový losos 2–3 mesiace. Pri údenom lososovi vo vákuu sa riaďte pokynmi výrobcu a dátumom „spotrebujte do“ na obale."
+        }
+      ]
+    },
+    "cs": {
+      "slug": "jak-dlouho-vydrzi-ryba-a-kapr",
+      "name": "Ryba a kapr",
+      "title": "Jak dlouho vydrží ryba a kapr v lednici a mrazáku",
+      "description": "Syrovou rybu připravte v den nákupu, nejpozději druhý den. V mrazáku vydrží 2–3 měsíce. Jak skladovat a rozmrazit vánočního kapra.",
+      "summary": "Syrovou rybu připravte v den nákupu, nejpozději druhý den. V mrazáku si libové i tučné ryby (treska, losos, makrela) udrží kvalitu 2–3 měsíce, stejně jako vánoční kapr. Uvařenou rybu snězte do 2 dnů. Uzeného lososa ve vakuu skladujte podle obalu.",
+      "body": "<table><tr><th>Potravina</th><th>Lednice</th><th>Mrazák</th><th>Pokojová teplota</th></tr><tr><td>Libová ryba (treska, pstruh, filé)</td><td>v den nákupu, nejpozději do 1 dne</td><td>2–3 měsíce</td><td>—</td></tr><tr><td>Tučná ryba (losos, makrela, tuňák)</td><td>v den nákupu, nejpozději do 1 dne</td><td>2–3 měsíce</td><td>—</td></tr><tr><td>Kapr (porcovaný)</td><td>v den nákupu, nejpozději do 1 dne</td><td>2–3 měsíce*</td><td>—</td></tr><tr><td>Uvařená nebo smažená ryba</td><td>do 2 dnů</td><td>1–2 měsíce</td><td>max. 2 hodiny</td></tr><tr><td>Studeně uzená ryba ve vakuu, např. losos (neotevřená)</td><td>podle data „spotřebujte do“, při teplotě do 3 °C</td><td>podle pokynů výrobce</td><td>—</td></tr></table><p>* Finský úřad Ruokavirasto uvádí pro rybí filé v mrazáku 2–3 měsíce. Stejnou dobu doporučujeme i pro porcovaného kapra.</p><h2>Jak skladovat čerstvou rybu</h2><p>Rybu dejte do lednice hned po nákupu, do nejchladnější části, zabalenou v nádobě nebo ve fólii. Finský úřad Ruokavirasto radí připravit rybu v den nákupu, nejpozději ji připravte druhý den. Pokud to nestihnete, zamrazte ji ještě v den nákupu. Čerstvá ryba voní jemně po vodě, má lesklou kůži, jasné oči a pevné maso, které se po stisknutí vrátí.</p><h2>Vánoční kapr</h2><p>Pokud kapra kupujete pár dní před Vánocemi už porcovaného, dejte ho hned do mrazáku nebo ho připravte v den nákupu, nejpozději druhý den. Rybu z mrazáku rozmrazte v lednici přes noc před Štědrým dnem, nejlépe na talíři přikrytou fólií. Rozmrazeného kapra připravte hned v den rozmrazení a znovu ho nezmrazujte. Irský úřad FSAI doporučuje rozmrazené jídlo připravit co nejdříve.</p><h2>Jak rybu zamrazit</h2><p>Rybu očistěte, osušte a zabalte po porcích do sáčků bez vzduchu. Tučné ryby při dlouhém mražení žloutnou a žluknou, proto je spotřebujte do 2–3 měsíců. Sáčky označte datem.</p><h2>Uzený losos</h2><p>Studeně uzeného lososa ve vakuu skladujte v lednici při teplotě do 3 °C, jak doporučuje finský úřad Ruokavirasto, a snězte ho nejpozději do data „spotřebujte do“. Po otevření ho snězte co nejdříve. Německý úřad BfR upozorňuje na riziko listerie: těhotné ženy, malé děti, starší lidé a lidé s oslabenou imunitou by měli jíst uzeného nebo marinovaného lososa jen tepelně upraveného.</p><h2>Jak poznat zkaženou rybu</h2><p>Zkažená ryba výrazně páchne po čpavku nebo kysele, má mléčně zakalené oči a měkké, rozpadající se maso. Takovou rybu nejezte ani po tepelné úpravě.</p>",
+      "faq": [
+        {
+          "q": "Jak dlouho vydrží kapr v mrazáku?",
+          "a": "Doporučujeme do 2–3 měsíců, jako u rybího filé. Při −18 °C se bakterie nemnoží, kvalita však časem klesá a tuk žlukne."
+        },
+        {
+          "q": "Jak dlouho vydrží syrová ryba v lednici?",
+          "a": "Připravte ji v den nákupu, nejpozději druhý den. Pokud to nestihnete, zamrazte ji ještě v den nákupu."
+        },
+        {
+          "q": "Jak dlouho vydrží losos v mrazáku?",
+          "a": "Syrový losos 2–3 měsíce. U uzeného lososa ve vakuu se řiďte pokyny výrobce a datem „spotřebujte do“ na obalu."
+        }
+      ]
+    },
+    "en": {
+      "slug": "how-long-does-fish-last",
+      "name": "Fish and carp",
+      "title": "How long does fish (and carp) last in the fridge and freezer",
+      "description": "Cook raw fish on the day you buy it, the next day at the latest. It keeps 2–3 months in the freezer. How to store and thaw your Christmas carp.",
+      "summary": "Cook raw fish on the day you buy it, the next day at the latest. In the freezer both lean and oily fish (cod, salmon, mackerel) keep their quality for 2–3 months, and so does Christmas carp. Eat cooked fish within 2 days. Store vacuum-packed smoked salmon as the pack says.",
+      "body": "<table><tr><th>Food</th><th>Fridge</th><th>Freezer</th><th>Room temperature</th></tr><tr><td>Lean fish (cod, trout, fillets)</td><td>on the day of purchase, within 1 day at the latest</td><td>2–3 months</td><td>—</td></tr><tr><td>Oily fish (salmon, mackerel, tuna)</td><td>on the day of purchase, within 1 day at the latest</td><td>2–3 months</td><td>—</td></tr><tr><td>Carp (cut into portions)</td><td>on the day of purchase, within 1 day at the latest</td><td>2–3 months*</td><td>—</td></tr><tr><td>Cooked or fried fish</td><td>within 2 days</td><td>1–2 months</td><td>2 hours max.</td></tr><tr><td>Vacuum-packed cold-smoked fish, e.g. salmon (unopened)</td><td>by the “use by” date, at 3 °C or below</td><td>follow the manufacturer’s instructions</td><td>—</td></tr></table><p>* The Finnish Food Authority (Ruokavirasto) gives 2–3 months in the freezer for fish fillets. We recommend the same time for carp cut into portions.</p><h2>How to store fresh fish</h2><p>Put fish in the fridge straight after shopping, in the coldest part, wrapped or in a container. The Finnish Food Authority (Ruokavirasto) advises cooking fish on the day you buy it; cook it the next day at the latest. If you cannot, freeze it on the day you buy it. Fresh fish smells mildly of water, has shiny skin, clear eyes and firm flesh that springs back when pressed.</p><h2>Christmas carp</h2><p>If you buy carp already cut into portions a few days before Christmas, put it in the freezer straight away or cook it on the day you buy it, the next day at the latest. Thaw fish from the freezer in the fridge overnight before Christmas Eve, ideally on a plate covered with film. Cook thawed carp on the day it has thawed and do not refreeze it. The Food Safety Authority of Ireland (FSAI) advises cooking thawed food as soon as possible.</p><h2>How to freeze fish</h2><p>Clean the fish, pat it dry and wrap it in portions in bags with the air squeezed out. Oily fish turn yellow and rancid during long freezing, so use them within 2–3 months. Label the bags with the date.</p><h2>Smoked salmon</h2><p>Keep vacuum-packed cold-smoked salmon in the fridge at 3 °C or below, as the Finnish Food Authority (Ruokavirasto) advises, and eat it by the “use by” date at the latest. Once opened, eat it as soon as possible. The German institute BfR warns of the risk of listeria: pregnant women, young children, older people and people with weakened immunity should eat smoked or cured salmon only when cooked.</p><h2>How to tell if fish has gone off</h2><p>Spoiled fish smells strongly of ammonia or sour, has milky, cloudy eyes and soft flesh that falls apart. Do not eat such fish, even after cooking.</p>",
+      "faq": [
+        {
+          "q": "How long does carp last in the freezer?",
+          "a": "We recommend up to 2–3 months, as for fish fillets. Bacteria do not multiply at −18 °C, but quality drops over time and the fat turns rancid."
+        },
+        {
+          "q": "How long does raw fish last in the fridge?",
+          "a": "Cook it on the day you buy it, the next day at the latest. If you cannot, freeze it on the day you buy it."
+        },
+        {
+          "q": "How long does salmon last in the freezer?",
+          "a": "Raw salmon 2–3 months. For vacuum-packed smoked salmon, follow the manufacturer’s instructions and the “use by” date on the pack."
+        }
+      ]
+    },
+    "de": {
+      "slug": "wie-lange-haelt-fisch",
+      "name": "Fisch und Karpfen",
+      "title": "Wie lange hält Fisch (und Karpfen) frisch und eingefroren?",
+      "description": "Rohen Fisch am Tag des Einkaufs garen, spätestens am nächsten Tag. Eingefroren hält er 2–3 Monate. So lagern und tauen Sie den Weihnachtskarpfen richtig auf.",
+      "summary": "Rohen Fisch garen Sie am Tag des Einkaufs, spätestens am nächsten Tag. Eingefroren behalten magerer und fetter Fisch (Kabeljau, Lachs, Makrele) 2–3 Monate ihre Qualität, ebenso der Weihnachtskarpfen. Gegarten Fisch essen Sie innerhalb von 2 Tagen. Vakuumverpackten Räucherlachs lagern Sie so, wie es auf der Packung steht.",
+      "body": "<table><tr><th>Lebensmittel</th><th>Kühlschrank</th><th>Gefrierschrank</th><th>Raumtemperatur</th></tr><tr><td>Magerer Fisch (Kabeljau, Forelle, Filets)</td><td>am Tag des Einkaufs, spätestens innerhalb von 1 Tag</td><td>2–3 Monate</td><td>—</td></tr><tr><td>Fetter Fisch (Lachs, Makrele, Thunfisch)</td><td>am Tag des Einkaufs, spätestens innerhalb von 1 Tag</td><td>2–3 Monate</td><td>—</td></tr><tr><td>Karpfen (in Portionen zerteilt)</td><td>am Tag des Einkaufs, spätestens innerhalb von 1 Tag</td><td>2–3 Monate*</td><td>—</td></tr><tr><td>Gegarter oder gebratener Fisch</td><td>innerhalb von 2 Tagen</td><td>1–2 Monate</td><td>höchstens 2 Stunden</td></tr><tr><td>Vakuumverpackter kalt geräucherter Fisch, z. B. Lachs (ungeöffnet)</td><td>bis zum Verbrauchsdatum („zu verbrauchen bis“), bei höchstens 3 °C</td><td>nach den Angaben des Herstellers</td><td>—</td></tr></table><p>* Die finnische Lebensmittelbehörde (Ruokavirasto) nennt für Fischfilets 2–3 Monate im Gefrierschrank. Dieselbe Zeit empfehlen wir für in Portionen zerteilten Karpfen.</p><h2>Wie lagert man frischen Fisch?</h2><p>Legen Sie Fisch gleich nach dem Einkauf in den Kühlschrank, in den kältesten Bereich, verpackt oder in einem Behälter. Die finnische Lebensmittelbehörde (Ruokavirasto) rät, Fisch am Tag des Einkaufs zuzubereiten; garen Sie ihn spätestens am nächsten Tag. Wenn das nicht geht, frieren Sie ihn am Tag des Einkaufs ein. Frischer Fisch riecht mild nach Wasser, hat eine glänzende Haut, klare Augen und festes Fleisch, das auf Druck zurückfedert.</p><h2>Der Weihnachtskarpfen</h2><p>Wenn Sie Karpfen schon einige Tage vor Weihnachten in Portionen zerteilt kaufen, legen Sie ihn sofort in den Gefrierschrank oder garen Sie ihn am Tag des Einkaufs, spätestens am nächsten Tag. Tauen Sie Fisch aus dem Gefrierschrank in der Nacht vor Heiligabend im Kühlschrank auf, am besten auf einem Teller, mit Frischhaltefolie abgedeckt. Garen Sie aufgetauten Karpfen noch am Tag des Auftauens und frieren Sie ihn nicht wieder ein. Die irische Lebensmittelbehörde (FSAI) rät, aufgetaute Lebensmittel so bald wie möglich zuzubereiten.</p><h2>Wie friert man Fisch ein?</h2><p>Säubern Sie den Fisch, tupfen Sie ihn trocken und verpacken Sie ihn portionsweise in Beutel, aus denen Sie die Luft herausdrücken. Fetter Fisch wird bei langem Einfrieren gelb und ranzig; verbrauchen Sie ihn daher innerhalb von 2–3 Monaten. Beschriften Sie die Beutel mit dem Datum.</p><h2>Räucherlachs</h2><p>Vakuumverpackten kalt geräucherten Lachs bewahren Sie im Kühlschrank bei höchstens 3 °C auf, wie die finnische Lebensmittelbehörde (Ruokavirasto) rät, und essen ihn spätestens bis zum Verbrauchsdatum. Nach dem Öffnen essen Sie ihn so bald wie möglich. Das deutsche Bundesinstitut für Risikobewertung (BfR) warnt vor Listerien: Schwangere, Kleinkinder, ältere Menschen und Menschen mit geschwächter Immunabwehr sollten geräucherten oder gebeizten Lachs nur gegart essen.</p><h2>Woran erkennt man verdorbenen Fisch?</h2><p>Verdorbener Fisch riecht stark nach Ammoniak oder sauer, hat milchig trübe Augen und weiches Fleisch, das zerfällt. Essen Sie solchen Fisch nicht, auch nicht nach dem Garen.</p>",
+      "faq": [
+        {
+          "q": "Wie lange hält Karpfen im Gefrierschrank?",
+          "a": "Wir empfehlen bis zu 2–3 Monate, wie bei Fischfilets. Bei −18 °C vermehren sich Bakterien nicht, die Qualität lässt aber mit der Zeit nach und das Fett wird ranzig."
+        },
+        {
+          "q": "Wie lange hält roher Fisch im Kühlschrank?",
+          "a": "Garen Sie ihn am Tag des Einkaufs, spätestens am nächsten Tag. Wenn das nicht geht, frieren Sie ihn am Tag des Einkaufs ein."
+        },
+        {
+          "q": "Wie lange hält Lachs im Gefrierschrank?",
+          "a": "Roher Lachs 2–3 Monate. Bei vakuumverpacktem Räucherlachs richten Sie sich nach den Angaben des Herstellers und dem Verbrauchsdatum („zu verbrauchen bis“) auf der Packung."
+        }
+      ]
+    }
+  }
+}

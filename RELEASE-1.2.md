@@ -2,7 +2,9 @@
 
 Vetva `release-1.2` obsahuje pripravené zmeny. Zverejniť **až v deň, keď 1.2 vyjde v App Store**, a až na Christianov pokyn.
 
-## Zapracované (stav 29. 11. 2026)
+## Zapracované (stav 8. 12. 2026)
+
+- **8. 12. 2026: `main` znova zlúčený do vetvy** (nástroje, trvanlivosť, Index košíka, cookie lišta a GA4, päta „Sledujte nás“, x-default `/en/`, O Shoppie, Právne upozornenie, nemčina z `main` vrátane blogu DE, `og-de.png`, odkazy do App Store s kampaňou). Nemčina: rámec stránok (hlavička, menu s blogom, päta, cookie lišta) z `main`, obsah 1.2 z tejto vetvy; jazykové opravy z kontroly 6. 12. (Einkaufslisten-App, Garantie-App, Haltbarkeitsdatum, Gewährleistung 2 Jahre …) prenesené aj do textov 1.2. Odstránené vety „App ist derzeit auf Englisch“ (karta pod článkami, nástroje, návody, úvod). `_blog/check.py`: pravidlá z `main` (DE voliteľná, zdroje EÚ), z `NOT_FEATURES` vyradené widget, poznámky a zamknutá obrazovka, pridané porovnávanie cien. Roadmapa: 1.2 + 1.1 v „Dostupné teraz“, „Pripravujeme“ s tajnými položkami.
 
 - Brief z chatu aplikácie: `/Users/christian/Desktop/ClaudeiOS app/Shoppie/AppStore/web-zmeny-1.2.md` (pôvodná správa z 26. 11. aj „Doplnenie z 28. 11. 2026“).
 - `main` zlúčený do vetvy 29. 11. (nový dizajn, ikony, stránky funkcií, stránka prístupnosti, odkaz Prístupnosť v päte). Dlaždice 1.2 na úvode majú ikony nového dizajnu a odkazy na stránky funkcií.
@@ -23,7 +25,6 @@ Vetva `release-1.2` obsahuje pripravené zmeny. Zverejniť **až v deň, keď 1.
 - [ ] **Christian skontroluje nemecké texty** (`de/*.html`, `"de"` v `_funkcie/*.json` a `_navody/*.json`).
 - [ ] Dátum „Účinné od“ v `sk/cs/en/de/privacy.html` (zástupný text `DÁTUM_VYDANIA_1_2`).
 - [ ] Galéria na úvode: nové obrázky z App Store 1.2 pre SK/CS/EN/DE (iPhone aj Duo) z `/Users/christian/Desktop/ClaudeiOS app/Shoppie/AppStore/obrazky-1.2-nahlad/<jazyk>-iphone/` a `<jazyk>-duo/`, hlavička a obrázok do vyhľadávania z `…/hlavicka-a-vyhladavanie/`. Nemecký úvod zatiaľ ukazuje anglické obrázky.
-- [ ] Nemecký obrázok na zdieľanie `assets/og-de.png` (zatiaľ sa používa `og-en.png`, pozri `OG_LANG` v `_blog/build.py`).
 - [ ] Oficiálny nemecký odznak „Laden im App Store“ z Apple Marketing Tools uložiť ako `assets/badges/app-store-de.svg` (teraz je to kópia anglického odznaku).
 - [ ] Pred zverejnením znova overiť, že `https://apps.apple.com/de/app/id6832107172?l=de` funguje (inak použiť `/at/`).
 - [ ] Nové návody pre 1.2 (snímky dodá chat aplikácie): režim v obchode, pridanie vernostnej karty a import zo snímok obrazovky, recept zo Safari, nákup na zamknutej obrazovke, widget, odhad nákupu a vlastná cena, štatistiky (aj predpoklad útraty, detail produktu a časť Spotreba), vymazanie viacerých položiek, oprava položky na bločku, zmena jazyka aplikácie. Potom ich doplniť do `"guides"` nových stránok funkcií a k nim snímky (`"shots"`).
@@ -34,8 +35,12 @@ Vetva `release-1.2` obsahuje pripravené zmeny. Zverejniť **až v deň, keď 1.
 - [ ] Mac v „Na akých zariadeniach“ len ak je Shoppie na Macu potvrdene dostupný.
 - [ ] Potvrdiť, že štítok „Data Not Collected“ v App Store Connect ostáva.
 - [ ] Pred zverejnením overiť v chate aplikácie, či sa niečo v 1.2 nezmenilo (počet obchodov s kartami, ceny, prístupnosť – napr. kontrast).
-- [ ] Znova zlúčiť `main` do `release-1.2` a zachovať všetko nové z `main` (od 29. 11.: nástroje, trvanlivosť, Index košíka, cookie lišta a GA4, päta „Sledujte nás“, x-default `/en/`, nové články blogu). Nemčinu potom doplniť aj do nových častí z `main` (cookie lišta, päta, nástroje), ak sú na stránkach, ktoré má DE.
+- [ ] Tesne pred zverejnením znova zlúčiť `main` (všetko nové od 8. 12. – najmä nové články blogu a ich stránky; generované HTML pri konflikte vziať z `main` a spustiť `python3 _blog/build.py`).
 - [ ] Interné odkazy len na čisté adresy (`…/`, nie `…/index.html`).
+- [ ] **Upútavka Shoppie 1.2** z `main`: pilulka „Shoppie 1.2 prichádza čoskoro“ na úvode (SK/CS/EN/DE) a stránky `shoppie-1-2.html` – v deň vydania prepísať na „Novinky v Shoppie 1.2“ (alebo pilulku odstrániť). V `de/shoppie-1-2.html` je ešte veta „derzeit auf Englisch“.
+- [ ] **Články blogu** písané pred vydaním opisujú 1.1: nemecké články („derzeit auf Slowakisch, Tschechisch und Englisch“, anglické názvy tlačidiel **Finish Shopping**, **Pantry**), a vo všetkých jazykoch „nový zoznam / viac zoznamov“ (v 1.2 štítky). Pri vydaní prejsť `_blog/posts/*.json` (`grep -l "Englisch\|Pantry\|Finish Shopping\|nový zoznam\|nový seznam\|new list" _blog/posts/*.json`).
+- [ ] Veta „Die Bildschirmfotos zeigen die englische Version der App.“ v `de/index.html` a `SHOT_LANG`/`BADGE_LANG` v `_blog/build.py` – odstrániť, keď budú nemecké snímky a odznak.
+- [ ] Nemecké texty 1.2 (nové funkcie, návody, otázky v `de/support.html`) ešte neprešli jazykovou kontrolou ako texty 1.1 zo 6. 12.
 
 ## Kontrola pred pushom
 

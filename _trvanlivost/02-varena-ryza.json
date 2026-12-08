@@ -1,0 +1,117 @@
+{
+  "id": "varena-ryza",
+  "order": 2,
+  "updated": "2026-12-06",
+  "sources": [
+    {
+      "name": "EFSA: Food date labelling (Safe2Eat)",
+      "url": "https://www.efsa.europa.eu/en/safe2eat/food-date-labelling"
+    },
+    {
+      "name": "AGES (AT): Bacillus cereus",
+      "url": "https://www.ages.at/mensch/krankheit/krankheitserreger-von-a-bis-z/bacillus-cereus"
+    },
+    {
+      "name": "Ruokavirasto (Evira, FI): Tips och råd om trygg matlagning",
+      "url": "https://www.ruokavirasto.fi/globalassets/tietoa-meista/julkaisut/esitteet/elintarvikkeet/tips_och_rad_om_trygg_matlagning.pdf"
+    },
+    {
+      "name": "BfR (DE): Vorkochen für mehrere Tage",
+      "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/vorkochen-fuer-mehrere-tage/"
+    },
+    {
+      "name": "FSAI (IE): Food storage",
+      "url": "https://www.fsai.ie/consumer-advice/food-safety-and-hygiene/storage"
+    }
+  ],
+  "langs": {
+    "sk": {
+      "slug": "ako-dlho-vydrzi-varena-ryza",
+      "name": "Varená ryža",
+      "title": "Ako dlho vydrží varená ryža v chladničke a mrazničke",
+      "description": "Varenú ryžu zjedzte do 2 dní, v mrazničke vydrží 2–3 mesiace. Prečo ju treba rýchlo schladiť, ako ju ohriať a ako skladovať surovú ryžu.",
+      "summary": "Varenú ryžu zjedzte do 2 dní, európsky úrad EFSA odporúča zjesť uvarené jedlo do 48 hodín. V mrazničke vydrží 2–3 mesiace. Po uvarení ju čo najskôr schlaďte a do 2 hodín dajte do chladničky. Surovú ryžu skladujte v suchu a spotrebujte podľa dátumu minimálnej trvanlivosti na obale.",
+      "body": "<table><tr><th>Potravina</th><th>Chladnička</th><th>Mraznička</th><th>Izbová teplota</th></tr><tr><td>Varená ryža</td><td>do 2 dní</td><td>2–3 mesiace</td><td>max. 2 hodiny</td></tr><tr><td>Surová biela ryža</td><td>—</td><td>—</td><td>podľa dátumu na obale</td></tr><tr><td>Surová hnedá ryža</td><td>—</td><td>—</td><td>podľa dátumu na obale</td></tr></table><h2>Prečo ryžu rýchlo schladiť</h2><p>V ryži môžu prežiť spóry baktérie Bacillus cereus, ktoré varenie nezničí. Keď uvarená ryža dlho stojí v teple, baktérie sa množia a tvoria toxín, ktorý ohrev neodstráni. Preto ryžu nenechávajte na sporáku do večera. Rozložte ju do plytkej nádoby a väčšie množstvo rozdeľte do viacerých nádob, ako radí rakúsky úrad AGES. Nechajte ju krátko vychladnúť a do 2 hodín ju dajte do chladničky s teplotou do 5 °C.</p><h2>Ako ryžu ohriať</h2><p>Ohrievajte len toľko, koľko zjete, a ohrejte ju dôkladne, aby bola horúca aj v strede. Nemecký úrad BfR odporúča aspoň 70 °C počas 2 minút v celom jedle. Pridajte lyžicu vody a prikryte ju, nevysuší sa. Tú istú ryžu ohrievajte najviac raz.</p><h2>Ako ryžu zamraziť</h2><p>Vychladnutú ryžu dajte do vrecka na mrazenie po porciách, vytlačte vzduch a vrecko vyrovnajte na plocho. Takto zmrazí aj rozmrazí rýchlo. Rozmrazujte ju v chladničke alebo ju ohrejte priamo z mrazničky. Pri −18 °C sa baktérie nemnožia, kvalita však časom klesá. Fínsky úrad Ruokavirasto pripúšťa pre hotové jedlo v mrazničke 3–4 mesiace, my odporúčame 2–3 mesiace ako pri iných uvarených jedlách.</p><h2>Ako spoznať pokazenú ryžu</h2><p>Pokazená ryža je slizká, má kyslý alebo nepríjemný zápach, prípadne pleseň. Toxín z Bacillus cereus však nemusí byť cítiť, preto sa pri ryži riaďte hlavne časom a tým, ako rýchlo ste ju schladili.</p>",
+      "faq": [
+        {
+          "q": "Ako dlho vydrží varená ryža v chladničke?",
+          "a": "Zjedzte ju do 2 dní, ak ste ju po uvarení rýchlo schladili a dali do chladničky do 2 hodín. Európsky úrad EFSA odporúča zjesť uvarené jedlo do 48 hodín."
+        },
+        {
+          "q": "Môžem nechať uvarenú ryžu cez noc na sporáku?",
+          "a": "Nie. Pri izbovej teplote sa v nej môžu množiť baktérie, ktorých toxín ohrev nezničí. Ryžu dajte do chladničky do 2 hodín."
+        },
+        {
+          "q": "Dá sa varená ryža zamraziť?",
+          "a": "Áno, po porciách vo vrecku na mrazenie. V mrazničke vydrží 2–3 mesiace."
+        }
+      ]
+    },
+    "cs": {
+      "slug": "jak-dlouho-vydrzi-varena-ryze",
+      "name": "Vařená rýže",
+      "title": "Jak dlouho vydrží vařená rýže v lednici a mrazáku",
+      "description": "Vařenou rýži snězte do 2 dnů, v mrazáku vydrží 2–3 měsíce. Proč ji rychle zchladit, jak ji ohřát a jak skladovat syrovou rýži.",
+      "summary": "Vařenou rýži snězte do 2 dnů, evropský úřad EFSA doporučuje sníst uvařené jídlo do 48 hodin. V mrazáku vydrží 2–3 měsíce. Po uvaření ji co nejdříve zchlaďte a do 2 hodin dejte do lednice. Syrovou rýži skladujte v suchu a spotřebujte podle data minimální trvanlivosti na obalu.",
+      "body": "<table><tr><th>Potravina</th><th>Lednice</th><th>Mrazák</th><th>Pokojová teplota</th></tr><tr><td>Vařená rýže</td><td>do 2 dnů</td><td>2–3 měsíce</td><td>max. 2 hodiny</td></tr><tr><td>Syrová bílá rýže</td><td>—</td><td>—</td><td>podle data na obalu</td></tr><tr><td>Syrová hnědá rýže</td><td>—</td><td>—</td><td>podle data na obalu</td></tr></table><h2>Proč rýži rychle zchladit</h2><p>V rýži mohou přežít spory bakterie Bacillus cereus, které vaření nezničí. Když uvařená rýže dlouho stojí v teple, bakterie se množí a tvoří toxin, který ohřev neodstraní. Proto rýži nenechávejte na sporáku do večera. Rozprostřete ji do mělké nádoby a větší množství rozdělte do více nádob, jak radí rakouský úřad AGES. Nechte ji krátce vychladnout a do 2 hodin ji dejte do lednice s teplotou do 5 °C.</p><h2>Jak rýži ohřát</h2><p>Ohřívejte jen tolik, kolik sníte, a ohřejte ji důkladně, aby byla horká i uprostřed. Německý úřad BfR doporučuje alespoň 70 °C po dobu 2 minut v celém jídle. Přidejte lžíci vody a přikryjte ji, nevysuší se. Tutéž rýži ohřívejte nejvýš jednou.</p><h2>Jak rýži zamrazit</h2><p>Vychladlou rýži dejte po porcích do sáčku na mražení, vytlačte vzduch a sáček rozložte naplocho. Tak rychle zmrzne i rozmrzne. Rozmrazujte ji v lednici nebo ji ohřejte přímo z mrazáku. Při −18 °C se bakterie nemnoží, kvalita však časem klesá. Finský úřad Ruokavirasto připouští pro hotová jídla v mrazáku 3–4 měsíce, my doporučujeme 2–3 měsíce jako u jiných uvařených jídel.</p><h2>Jak poznat zkaženou rýži</h2><p>Zkažená rýže je slizká, má kyselý nebo nepříjemný zápach, případně plíseň. Toxin z Bacillus cereus však nemusí být cítit, proto se u rýže řiďte hlavně časem a tím, jak rychle jste ji zchladili.</p>",
+      "faq": [
+        {
+          "q": "Jak dlouho vydrží vařená rýže v lednici?",
+          "a": "Snězte ji do 2 dnů, pokud jste ji po uvaření rychle zchladili a dali do lednice do 2 hodin. Evropský úřad EFSA doporučuje sníst uvařené jídlo do 48 hodin."
+        },
+        {
+          "q": "Mohu nechat uvařenou rýži přes noc na sporáku?",
+          "a": "Ne. Při pokojové teplotě se v ní mohou množit bakterie, jejichž toxin ohřev nezničí. Rýži dejte do lednice do 2 hodin."
+        },
+        {
+          "q": "Dá se vařená rýže zamrazit?",
+          "a": "Ano, po porcích v sáčku na mražení. V mrazáku vydrží 2–3 měsíce."
+        }
+      ]
+    },
+    "en": {
+      "slug": "how-long-does-cooked-rice-last",
+      "name": "Cooked rice",
+      "title": "How long does cooked rice last in the fridge and freezer",
+      "description": "Eat cooked rice within 2 days; it keeps 2–3 months in the freezer. Why it must be cooled quickly, how to reheat it and how to store raw rice.",
+      "summary": "Eat cooked rice within 2 days; the European Food Safety Authority (EFSA) advises eating cooked food within 48 hours. It keeps 2–3 months in the freezer. Cool it as soon as possible after cooking and put it in the fridge within 2 hours. Keep uncooked rice dry and use it by the best-before date on the pack.",
+      "body": "<table><tr><th>Food</th><th>Fridge</th><th>Freezer</th><th>Room temperature</th></tr><tr><td>Cooked rice</td><td>within 2 days</td><td>2–3 months</td><td>2 hours max.</td></tr><tr><td>Uncooked white rice</td><td>—</td><td>—</td><td>follow the date on the pack</td></tr><tr><td>Uncooked brown rice</td><td>—</td><td>—</td><td>follow the date on the pack</td></tr></table><h2>Why rice must be cooled quickly</h2><p>Rice can contain spores of the bacterium Bacillus cereus, which survive cooking. When cooked rice sits somewhere warm for a long time, the bacteria multiply and produce a toxin that reheating does not remove. So do not leave rice on the hob until the evening. Spread it out in a shallow container and split larger amounts between several containers, as the Austrian agency AGES advises. Let it cool briefly and put it in the fridge at 5 °C or below within 2 hours.</p><h2>How to reheat rice</h2><p>Reheat only as much as you will eat, and heat it thoroughly so that it is piping hot in the middle. The German institute BfR advises at least 70 °C for 2 minutes throughout the food. Add a spoonful of water and cover it so it does not dry out. Reheat the same rice no more than once.</p><h2>How to freeze rice</h2><p>Put cooled rice into freezer bags in portions, squeeze out the air and flatten the bag. This way it freezes and thaws quickly. Thaw it in the fridge or reheat it straight from the freezer. Bacteria do not multiply at −18 °C, but quality drops over time. The Finnish Food Authority (Ruokavirasto) allows 3–4 months for ready meals in the freezer; we recommend 2–3 months, as for other cooked food.</p><h2>How to tell if rice has gone bad</h2><p>Spoiled rice is slimy, smells sour or unpleasant, or shows mould. However, the Bacillus cereus toxin may have no smell, so with rice go mainly by time and by how quickly you cooled it.</p>",
+      "faq": [
+        {
+          "q": "How long does cooked rice last in the fridge?",
+          "a": "Eat it within 2 days, provided you cooled it quickly after cooking and put it in the fridge within 2 hours. EFSA advises eating cooked food within 48 hours."
+        },
+        {
+          "q": "Can I leave cooked rice on the hob overnight?",
+          "a": "No. At room temperature bacteria can multiply in it, and reheating does not destroy their toxin. Put rice in the fridge within 2 hours."
+        },
+        {
+          "q": "Can you freeze cooked rice?",
+          "a": "Yes, in portions in freezer bags. It keeps for 2–3 months in the freezer."
+        }
+      ]
+    },
+    "de": {
+      "slug": "wie-lange-haelt-gekochter-reis",
+      "name": "Gekochter Reis",
+      "title": "Wie lange hält gekochter Reis im Kühlschrank und eingefroren?",
+      "description": "Gekochten Reis innerhalb von 2 Tagen essen, eingefroren hält er 2–3 Monate. Warum er schnell abkühlen muss, wie man ihn aufwärmt und rohen Reis lagert.",
+      "summary": "Essen Sie gekochten Reis innerhalb von 2 Tagen; die Europäische Behörde für Lebensmittelsicherheit (EFSA) rät, gekochte Speisen innerhalb von 48 Stunden zu essen. Eingefroren hält er 2–3 Monate. Kühlen Sie ihn nach dem Kochen rasch ab und stellen Sie ihn innerhalb von 2 Stunden in den Kühlschrank. Ungekochten Reis lagern Sie trocken und verbrauchen ihn bis zum Mindesthaltbarkeitsdatum.",
+      "body": "<table><tr><th>Lebensmittel</th><th>Kühlschrank</th><th>Gefrierschrank</th><th>Raumtemperatur</th></tr><tr><td>Gekochter Reis</td><td>innerhalb von 2 Tagen</td><td>2–3 Monate</td><td>höchstens 2 Stunden</td></tr><tr><td>Ungekochter weißer Reis</td><td>—</td><td>—</td><td>nach dem Datum auf der Packung</td></tr><tr><td>Ungekochter Naturreis</td><td>—</td><td>—</td><td>nach dem Datum auf der Packung</td></tr></table><h2>Warum muss Reis schnell abkühlen?</h2><p>Reis kann Sporen des Bakteriums Bacillus cereus enthalten, die das Kochen überstehen. Steht gekochter Reis lange im Warmen, vermehren sich die Bakterien und bilden ein Gift, das auch beim Aufwärmen nicht verschwindet. Lassen Sie Reis daher nicht bis zum Abend auf dem Herd stehen. Verteilen Sie ihn in einem flachen Gefäß und größere Mengen auf mehrere Behälter, wie die österreichische Agentur AGES rät. Lassen Sie ihn kurz abkühlen und stellen Sie ihn innerhalb von 2 Stunden in den Kühlschrank bei höchstens 5 °C.</p><h2>Wie wärmt man Reis richtig auf?</h2><p>Wärmen Sie nur so viel auf, wie Sie essen, und erhitzen Sie den Reis gründlich, bis er auch in der Mitte richtig heiß ist. Das deutsche Bundesinstitut für Risikobewertung (BfR) rät zu mindestens 70 °C für 2 Minuten im gesamten Lebensmittel. Geben Sie einen Löffel Wasser dazu und decken Sie ihn ab, damit er nicht austrocknet. Wärmen Sie denselben Reis höchstens einmal auf.</p><h2>Wie friert man Reis ein?</h2><p>Füllen Sie abgekühlten Reis portionsweise in Gefrierbeutel, drücken Sie die Luft heraus und streichen Sie den Beutel flach. So friert er schnell ein und taut schnell auf. Tauen Sie ihn im Kühlschrank auf oder erwärmen Sie ihn direkt aus dem Gefrierschrank. Bei −18 °C vermehren sich Bakterien nicht, die Qualität lässt aber mit der Zeit nach. Die finnische Lebensmittelbehörde (Ruokavirasto) nennt für Fertiggerichte im Gefrierschrank 3–4 Monate; wir empfehlen wie bei anderen gekochten Speisen 2–3 Monate.</p><h2>Woran erkennt man verdorbenen Reis?</h2><p>Verdorbener Reis ist schleimig, riecht sauer oder unangenehm oder zeigt Schimmel. Das Gift von Bacillus cereus kann aber geruchlos sein. Richten Sie sich bei Reis daher vor allem nach der Zeit und danach, wie schnell Sie ihn abgekühlt haben.</p>",
+      "faq": [
+        {
+          "q": "Wie lange hält gekochter Reis im Kühlschrank?",
+          "a": "Essen Sie ihn innerhalb von 2 Tagen, sofern Sie ihn nach dem Kochen schnell abgekühlt und innerhalb von 2 Stunden in den Kühlschrank gestellt haben. Die EFSA rät, gekochte Speisen innerhalb von 48 Stunden zu essen."
+        },
+        {
+          "q": "Kann man gekochten Reis über Nacht auf dem Herd lassen?",
+          "a": "Nein. Bei Raumtemperatur können sich darin Bakterien vermehren, und ihr Gift wird beim Aufwärmen nicht zerstört. Stellen Sie Reis innerhalb von 2 Stunden in den Kühlschrank."
+        },
+        {
+          "q": "Kann man gekochten Reis einfrieren?",
+          "a": "Ja, portionsweise in Gefrierbeuteln. Im Gefrierschrank hält er 2–3 Monate."
+        }
+      ]
+    }
+  }
+}

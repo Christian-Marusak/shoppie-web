@@ -1,0 +1,109 @@
+{
+  "id": "huby",
+  "order": 7,
+  "updated": "2026-12-06",
+  "sources": [
+    {
+      "name": "Ruokavirasto (Evira, FI): Tips och råd om trygg matlagning",
+      "url": "https://www.ruokavirasto.fi/globalassets/tietoa-meista/julkaisut/esitteet/elintarvikkeet/tips_och_rad_om_trygg_matlagning.pdf"
+    },
+    {
+      "name": "EFSA: Food date labelling (Safe2Eat)",
+      "url": "https://www.efsa.europa.eu/en/safe2eat/food-date-labelling"
+    },
+    {
+      "name": "BfR (DE): Schimmelpilze in Lebensmitteln",
+      "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/schimmelpilze-in-lebensmitteln-gesundheitliche-risiken-und-wie-sie-sich-vermeiden-lassen/"
+    }
+  ],
+  "langs": {
+    "sk": {
+      "slug": "ako-dlho-vydrzia-huby",
+      "name": "Huby a šampiňóny",
+      "title": "Ako dlho vydržia huby a šampiňóny v chladničke",
+      "description": "Čerstvé huby a šampiňóny spotrebujte do pár dní, podusené vydržia v mrazničke do 8 mesiacov. Ako ich skladovať, aby neslizli, a ako ich zamraziť.",
+      "summary": "Čerstvé huby a šampiňóny skladujte v chladničke a spotrebujte do pár dní, kupované najneskôr do dátumu na obale. Lesné huby spracujte v deň zberu. Podusené a zamrazené vydržia do 8 mesiacov, uvarené jedlo z húb zjedzte do 2 dní. Skladujte ich v papierovom vrecku a umyte až pred varením.",
+      "body": "<table><tr><th>Potravina</th><th>Chladnička</th><th>Mraznička</th><th>Izbová teplota</th></tr><tr><td>Čerstvé huby a šampiňóny</td><td>pár dní, najneskôr do dátumu na obale</td><td>do 8 mesiacov (podusené)</td><td>—</td></tr><tr><td>Sušené huby</td><td>—</td><td>—</td><td>podľa dátumu na obale</td></tr><tr><td>Uvarené jedlo z húb</td><td>do 2 dní</td><td>1–2 mesiace</td><td>max. 2 hodiny</td></tr></table><h2>Ako skladovať čerstvé huby</h2><p>Huby potrebujú dýchať. V igelitovom vrecku sa na nich zráža vlhkosť a rýchlo zoslizia. Dajte ich do papierového vrecka alebo do misky prikrytej utierkou a uložte do chladničky. Šampiňóny z vaničky môžete nechať v nej, fóliu však prepichnite. Huby pred uskladnením neumývajte, očistite ich až tesne pred varením.</p><h2>Ako huby zamraziť</h2><p>Surové huby po rozmrazení zmäknú a pustia vodu. Lepšie je ich nakrájať, krátko podusiť alebo opražiť na troške tuku, nechať vychladnúť a zamraziť po porciách. Takto vydržia do 8 mesiacov, ako uvádza fínsky úrad Ruokavirasto pre zeleninu, a do omáčky či rizota ich dáte priamo z mrazničky.</p><h2>Ako spoznať pokazené huby</h2><p>Pokazené huby sú slizké, majú tmavé mokré škvrny a nepríjemný zápach. Zvráskavené alebo mierne tmavšie šampiňóny bez slizu môžete ešte použiť do vareného jedla. Pri lesných hubách platí, že ich treba spracovať v deň zberu.</p><h2>Sušené huby</h2><p>Sušené huby skladujte v uzavretom pohári v suchu a tme. Riaďte sa dátumom minimálnej trvanlivosti na obale a po otvorení ich spotrebujte čo najskôr. Ak sa na nich objaví pleseň, vyhoďte ich, ako radí nemecký úrad BfR.</p>",
+      "faq": [
+        {
+          "q": "Ako dlho vydržia šampiňóny v chladničke?",
+          "a": "Pár dní, kupované najneskôr do dátumu na obale. Skladujte ich v papierovom vrecku alebo v prepichnutej vaničke."
+        },
+        {
+          "q": "Dajú sa huby zamraziť surové?",
+          "a": "Dajú, ale po rozmrazení zmäknú. Lepšie je ich pred mrazením krátko podusiť, potom vydržia do 8 mesiacov."
+        },
+        {
+          "q": "Ako dlho vydržia sušené huby?",
+          "a": "Podľa dátumu minimálnej trvanlivosti na obale. Po otvorení ich uchovávajte v uzavretom pohári v suchu a spotrebujte čo najskôr."
+        }
+      ]
+    },
+    "cs": {
+      "slug": "jak-dlouho-vydrzi-houby",
+      "name": "Houby a žampiony",
+      "title": "Jak dlouho vydrží houby a žampiony v lednici",
+      "description": "Čerstvé houby a žampiony spotřebujte do pár dní, podušené vydrží v mrazáku do 8 měsíců. Jak je skladovat, aby neslizly, a jak je zamrazit.",
+      "summary": "Čerstvé houby a žampiony skladujte v lednici a spotřebujte do pár dní, kupované nejpozději do data na obalu. Lesní houby zpracujte v den sběru. Podušené a zamrazené vydrží do 8 měsíců, uvařené jídlo z hub snězte do 2 dnů. Skladujte je v papírovém sáčku a umyjte až před vařením.",
+      "body": "<table><tr><th>Potravina</th><th>Lednice</th><th>Mrazák</th><th>Pokojová teplota</th></tr><tr><td>Čerstvé houby a žampiony</td><td>pár dní, nejpozději do data na obalu</td><td>do 8 měsíců (podušené)</td><td>—</td></tr><tr><td>Sušené houby</td><td>—</td><td>—</td><td>podle data na obalu</td></tr><tr><td>Uvařené jídlo z hub</td><td>do 2 dnů</td><td>1–2 měsíce</td><td>max. 2 hodiny</td></tr></table><h2>Jak skladovat čerstvé houby</h2><p>Houby potřebují dýchat. V igelitovém sáčku se na nich sráží vlhkost a rychle oslizí. Dejte je do papírového sáčku nebo do misky přikryté utěrkou a uložte do lednice. Žampiony z vaničky můžete nechat v ní, fólii však propíchněte. Houby před uskladněním neumývejte, očistěte je až těsně před vařením.</p><h2>Jak houby zamrazit</h2><p>Syrové houby po rozmrazení změknou a pustí vodu. Lepší je nakrájet je, krátce podusit nebo opéct na troše tuku, nechat vychladnout a zamrazit po porcích. Tak vydrží do 8 měsíců, jak uvádí finský úřad Ruokavirasto pro zeleninu, a do omáčky či rizota je dáte přímo z mrazáku.</p><h2>Jak poznat zkažené houby</h2><p>Zkažené houby jsou slizké, mají tmavé mokré skvrny a nepříjemný zápach. Svraštělé nebo mírně tmavší žampiony bez slizu můžete ještě použít do vařeného jídla. U lesních hub platí, že je třeba je zpracovat v den sběru.</p><h2>Sušené houby</h2><p>Sušené houby skladujte v uzavřené sklenici v suchu a temnu. Řiďte se datem minimální trvanlivosti na obalu a po otevření je spotřebujte co nejdříve. Pokud se na nich objeví plíseň, vyhoďte je, jak radí německý úřad BfR.</p>",
+      "faq": [
+        {
+          "q": "Jak dlouho vydrží žampiony v lednici?",
+          "a": "Pár dní, kupované nejpozději do data na obalu. Skladujte je v papírovém sáčku nebo v propíchnuté vaničce."
+        },
+        {
+          "q": "Dají se houby zamrazit syrové?",
+          "a": "Dají, ale po rozmrazení změknou. Lepší je před mražením je krátce podusit, pak vydrží do 8 měsíců."
+        },
+        {
+          "q": "Jak dlouho vydrží sušené houby?",
+          "a": "Podle data minimální trvanlivosti na obalu. Po otevření je uchovávejte v uzavřené sklenici v suchu a spotřebujte co nejdříve."
+        }
+      ]
+    },
+    "en": {
+      "slug": "how-long-do-mushrooms-last",
+      "name": "Mushrooms",
+      "title": "How long do mushrooms last in the fridge",
+      "description": "Use fresh mushrooms within a few days; sautéed, they keep up to 8 months in the freezer. How to store them so they do not turn slimy and how to freeze them.",
+      "summary": "Keep fresh mushrooms in the fridge and use them within a few days, shop-bought ones by the date on the pack. Prepare wild mushrooms on the day they are picked. Sautéed and frozen they keep up to 8 months; eat cooked mushroom dishes within 2 days. Store them in a paper bag and wash them only before cooking.",
+      "body": "<table><tr><th>Food</th><th>Fridge</th><th>Freezer</th><th>Room temperature</th></tr><tr><td>Fresh mushrooms and button mushrooms</td><td>a few days, by the date on the pack at the latest</td><td>up to 8 months (sautéed)</td><td>—</td></tr><tr><td>Dried mushrooms</td><td>—</td><td>—</td><td>follow the date on the pack</td></tr><tr><td>Cooked mushroom dishes</td><td>within 2 days</td><td>1–2 months</td><td>2 hours max.</td></tr></table><h2>How to store fresh mushrooms</h2><p>Mushrooms need to breathe. In a plastic bag, moisture condenses on them and they quickly turn slimy. Put them in a paper bag or in a bowl covered with a tea towel and keep them in the fridge. Button mushrooms can stay in their punnet, but pierce the film. Do not wash mushrooms before storing; clean them just before cooking.</p><h2>How to freeze mushrooms</h2><p>Raw mushrooms go soft and release water after thawing. It is better to slice them, briefly sauté or fry them in a little fat, let them cool and freeze them in portions. This way they keep for up to 8 months, the time the Finnish Food Authority (Ruokavirasto) gives for vegetables, and you can add them to a sauce or risotto straight from the freezer.</p><h2>How to tell if mushrooms have gone bad</h2><p>Spoiled mushrooms are slimy, have dark wet spots and an unpleasant smell. Wrinkled or slightly darker button mushrooms without slime can still be used in a cooked dish. Wild mushrooms should be prepared on the day they are picked.</p><h2>Dried mushrooms</h2><p>Store dried mushrooms in a sealed jar in a dry, dark place. Follow the best-before date on the pack and use them as soon as possible once opened. If mould appears, throw them away, as the German institute BfR advises.</p>",
+      "faq": [
+        {
+          "q": "How long do button mushrooms last in the fridge?",
+          "a": "A few days, and shop-bought ones by the date on the pack at the latest. Keep them in a paper bag or in a punnet with pierced film."
+        },
+        {
+          "q": "Can you freeze mushrooms raw?",
+          "a": "You can, but they go soft after thawing. It is better to sauté them briefly before freezing; then they keep for up to 8 months."
+        },
+        {
+          "q": "How long do dried mushrooms last?",
+          "a": "Follow the best-before date on the pack. Once opened, keep them in a sealed jar in a dry place and use them as soon as possible."
+        }
+      ]
+    },
+    "de": {
+      "slug": "wie-lange-halten-pilze",
+      "name": "Pilze",
+      "title": "Wie lange halten Pilze im Kühlschrank?",
+      "description": "Frische Pilze innerhalb weniger Tage verbrauchen, angebraten halten sie eingefroren bis zu 8 Monate. So werden sie nicht schmierig und so frieren Sie sie ein.",
+      "summary": "Bewahren Sie frische Pilze im Kühlschrank auf und verbrauchen Sie sie innerhalb weniger Tage, gekaufte bis zum Datum auf der Packung. Wildpilze bereiten Sie am Tag des Sammelns zu. Angebraten und eingefroren halten sie bis zu 8 Monate; gegarte Pilzgerichte essen Sie innerhalb von 2 Tagen. Lagern Sie Pilze in einer Papiertüte und waschen Sie sie erst vor dem Zubereiten.",
+      "body": "<table><tr><th>Lebensmittel</th><th>Kühlschrank</th><th>Gefrierschrank</th><th>Raumtemperatur</th></tr><tr><td>Frische Pilze und Champignons</td><td>einige Tage, spätestens bis zum Datum auf der Packung</td><td>bis zu 8 Monate (angebraten)</td><td>—</td></tr><tr><td>Getrocknete Pilze</td><td>—</td><td>—</td><td>nach dem Datum auf der Packung</td></tr><tr><td>Gegarte Pilzgerichte</td><td>innerhalb von 2 Tagen</td><td>1–2 Monate</td><td>höchstens 2 Stunden</td></tr></table><h2>Wie lagert man frische Pilze?</h2><p>Pilze müssen atmen. In einer Plastiktüte schlägt sich Feuchtigkeit auf ihnen nieder und sie werden schnell schmierig. Legen Sie sie in eine Papiertüte oder in eine Schüssel, die Sie mit einem Geschirrtuch abdecken, und bewahren Sie sie im Kühlschrank auf. Champignons können in ihrer Schale bleiben, stechen Sie aber die Folie ein. Waschen Sie Pilze nicht vor dem Lagern; putzen Sie sie erst kurz vor dem Zubereiten.</p><h2>Wie friert man Pilze ein?</h2><p>Rohe Pilze werden nach dem Auftauen weich und verlieren Wasser. Besser schneiden Sie sie in Scheiben, braten sie kurz in wenig Fett an, lassen sie abkühlen und frieren sie portionsweise ein. So halten sie bis zu 8 Monate – diese Zeit nennt die finnische Lebensmittelbehörde (Ruokavirasto) für Gemüse – und Sie können sie direkt aus dem Gefrierschrank in eine Soße oder ein Risotto geben.</p><h2>Woran erkennt man verdorbene Pilze?</h2><p>Verdorbene Pilze sind schmierig, haben dunkle, nasse Flecken und riechen unangenehm. Schrumpelige oder etwas dunklere Champignons ohne Schmierschicht können Sie in einem gegarten Gericht noch verwenden. Wildpilze sollten am Tag des Sammelns zubereitet werden.</p><h2>Getrocknete Pilze</h2><p>Bewahren Sie getrocknete Pilze in einem verschlossenen Glas an einem trockenen, dunklen Ort auf. Richten Sie sich nach dem Mindesthaltbarkeitsdatum auf der Packung und verbrauchen Sie sie nach dem Öffnen so bald wie möglich. Zeigt sich Schimmel, werfen Sie sie weg, wie das deutsche Bundesinstitut für Risikobewertung (BfR) rät.</p>",
+      "faq": [
+        {
+          "q": "Wie lange halten Champignons im Kühlschrank?",
+          "a": "Einige Tage, gekaufte spätestens bis zum Datum auf der Packung. Bewahren Sie sie in einer Papiertüte oder in der Schale mit eingestochener Folie auf."
+        },
+        {
+          "q": "Kann man Pilze roh einfrieren?",
+          "a": "Das geht, aber nach dem Auftauen werden sie weich. Besser braten Sie sie vor dem Einfrieren kurz an; dann halten sie bis zu 8 Monate."
+        },
+        {
+          "q": "Wie lange halten getrocknete Pilze?",
+          "a": "Richten Sie sich nach dem Mindesthaltbarkeitsdatum auf der Packung. Nach dem Öffnen bewahren Sie sie in einem verschlossenen Glas an einem trockenen Ort auf und verbrauchen sie so bald wie möglich."
+        }
+      ]
+    }
+  }
+}

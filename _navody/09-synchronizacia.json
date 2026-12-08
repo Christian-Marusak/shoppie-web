@@ -105,14 +105,14 @@
     },
     "de": {
       "slug": "einkaufsliste-synchronisiert-nicht",
-      "title": "Einkaufsliste synchronisiert nicht? Das können Sie tun",
-      "description": "Ihre Einkaufsliste synchronisiert nicht? Was Sie prüfen sollten, wenn Sie Änderungen anderer Mitglieder des Haushalts in Shoppie nicht sehen.",
+      "title": "Einkaufsliste synchronisiert sich nicht? Das können Sie tun",
+      "description": "Ihre Einkaufsliste synchronisiert sich nicht? Was Sie prüfen sollten, wenn Sie Änderungen anderer Mitglieder des Haushalts in Shoppie nicht sehen.",
       "keywords": [
-        "Einkaufsliste synchronisiert nicht",
+        "Einkaufsliste synchronisiert sich nicht",
         "geteilte Liste aktualisiert nicht",
         "iCloud Synchronisierung"
       ],
-      "summary": "Einkaufsliste synchronisiert nicht? Änderungen laufen über iCloud und kommen meist in wenigen Sekunden an. Prüfen Sie, ob Sie beide iCloud eingeschaltet haben, im selben Haushalt sind und online sind. Ziehen Sie die Liste dann nach unten.",
+      "summary": "Einkaufsliste synchronisiert sich nicht? Änderungen laufen über iCloud und kommen meist in wenigen Sekunden an. Prüfen Sie, ob Sie beide iCloud eingeschaltet haben, im selben Haushalt sind und online sind. Ziehen Sie die Liste dann nach unten.",
       "steps": [
         {
           "title": "iCloud prüfen",

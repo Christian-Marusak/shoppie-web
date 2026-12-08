@@ -1,0 +1,97 @@
+/* Ako dlho vydrží potravina – vyhľadávanie v tabuľke. Údaje: odporúčania úradov EÚ (EFSA, Ruokavirasto, BfR, FSAI, AGES), kde číslo z EÚ nie je, „podľa údajov na obale“ (kód label: neotvorené balenie podľa dátumu, otvorené podľa údaja „po otvorení spotrebujte do…“). Hodnoty pri ovocí, zelenine a v mrazničke sú odporúčania pre kvalitu. Beží v prehliadači. */
+(function () {
+  var root = document.getElementById('tool');
+  if (!root) return;
+  var lang = root.getAttribute('data-lang') || 'sk';
+  var up = root.getAttribute('data-up') || '../../';
+  var LI = { sk: 0, cs: 1, en: 2, de: 7 }[lang] || 0;
+
+  var T = {
+    sk: {
+      label: 'Hľadať potravinu', ph: 'napr. šunka, ryža, jogurt…', all: 'Všetko',
+      cats: { dairy: 'Mliečne a vajcia', meat: 'Mäso a ryby', cooked: 'Uvarené jedlo', bakery: 'Pečivo', produce: 'Ovocie a zelenina', pantry: 'Otvorené balenia' },
+      fridge: 'Chladnička', freezer: 'Mraznička', pantry: 'Pri izbovej teplote', food: 'Potravina',
+      label_txt: 'podľa údajov na obale', months: 'niekoľko mesiacov', no: 'neodporúča sa', ripe: 'kým nedozrejú', ripe7: 'po dozretí asi 7 dní', none: '—',
+      none_found: 'Takú potravinu v tabuľke zatiaľ nemáme.', count: 'Počet potravín:',
+      u: { d: ['deň', 'dni', 'dní'], w: ['týždeň', 'týždne', 'týždňov'], m: ['mesiac', 'mesiace', 'mesiacov'], y: ['rok', 'roky', 'rokov'] }
+    },
+    cs: {
+      label: 'Hledat potravinu', ph: 'např. šunka, rýže, jogurt…', all: 'Vše',
+      cats: { dairy: 'Mléčné a vejce', meat: 'Maso a ryby', cooked: 'Uvařené jídlo', bakery: 'Pečivo', produce: 'Ovoce a zelenina', pantry: 'Otevřená balení' },
+      fridge: 'Lednice', freezer: 'Mrazák', pantry: 'Při pokojové teplotě', food: 'Potravina',
+      label_txt: 'podle údajů na obalu', months: 'několik měsíců', no: 'nedoporučuje se', ripe: 'dokud nedozrají', ripe7: 'po dozrání asi 7 dní', none: '—',
+      none_found: 'Takovou potravinu v tabulce zatím nemáme.', count: 'Počet potravin:',
+      u: { d: ['den', 'dny', 'dní'], w: ['týden', 'týdny', 'týdnů'], m: ['měsíc', 'měsíce', 'měsíců'], y: ['rok', 'roky', 'let'] }
+    },
+    en: {
+      label: 'Search for a food', ph: 'e.g. ham, rice, yogurt…', all: 'All',
+      cats: { dairy: 'Dairy & eggs', meat: 'Meat & fish', cooked: 'Cooked food', bakery: 'Bakery', produce: 'Fruit & veg', pantry: 'Opened packs' },
+      fridge: 'Fridge', freezer: 'Freezer', pantry: 'Room temperature', food: 'Food',
+      label_txt: 'as stated on the pack', months: 'several months', no: 'not recommended', ripe: 'until ripe', ripe7: 'about 7 days once ripe', none: '—',
+      none_found: 'We don’t have that food in the table yet.', count: 'Foods:',
+      u: { d: ['day', 'days', 'days'], w: ['week', 'weeks', 'weeks'], m: ['month', 'months', 'months'], y: ['year', 'years', 'years'] }
+    },
+    de: {
+      label: 'Lebensmittel suchen', ph: 'z. B. Schinken, Reis, Joghurt…', all: 'Alle',
+      cats: { dairy: 'Milchprodukte & Eier', meat: 'Fleisch & Fisch', cooked: 'Gekochtes', bakery: 'Brot & Backwaren', produce: 'Obst & Gemüse', pantry: 'Geöffnete Packungen' },
+      fridge: 'Kühlschrank', freezer: 'Gefrierschrank', pantry: 'Raumtemperatur', food: 'Lebensmittel',
+      label_txt: 'laut Angabe auf der Packung', months: 'mehrere Monate', no: 'nicht empfohlen', ripe: 'bis sie reif sind', ripe7: 'reif etwa 7 Tage', none: '—',
+      none_found: 'Dieses Lebensmittel haben wir noch nicht in der Tabelle.', count: 'Lebensmittel:',
+      u: { d: ['Tag', 'Tage', 'Tage'], w: ['Woche', 'Wochen', 'Wochen'], m: ['Monat', 'Monate', 'Monate'], y: ['Jahr', 'Jahre', 'Jahre'] }
+    }
+  }[lang];
+  var CATS = ['dairy', 'meat', 'cooked', 'bakery', 'produce', 'pantry'];
+
+  function plural(n, f) { return n === 1 ? f[0] : ((lang === 'sk' || lang === 'cs') && n >= 5 ? f[2] : f[1]); }
+  function dur(code) {
+    if (!code) return T.none;
+    if (code === 'label') return T.label_txt;
+    if (code === 'months') return T.months;
+    if (code === 'no') return T.no;
+    if (code === 'ripe') return T.ripe;
+    if (code === 'ripe7') return T.ripe7;
+    var m = code.match(/^(\d+)(?:-(\d+))?([dwmy])$/);
+    if (!m) return code;
+    var hi = +(m[2] || m[1]);
+    return (m[2] ? m[1] + '–' + m[2] : m[1]) + ' ' + plural(hi, T.u[m[3]]);
+  }
+  function norm(s) { return s.toLowerCase().replace(/ß/g, 'ss').normalize('NFD').replace(/[̀-ͯ]/g, ''); }
+  // Názov v jazyku stránky; ak chýba (napr. nový riadok bez nemčiny), anglický.
+  function name(r) { return r[LI] || r[2]; }
+  function esc(s) { return s.replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+
+  var data = [], cat = '';
+  root.innerHTML =
+    '<label for="sl-q" class="tool-label">' + T.label + '</label>' +
+    '<input type="search" id="sl-q" placeholder="' + T.ph + '" autocomplete="off">' +
+    '<div class="choice" role="group" aria-label="' + T.food + '" style="margin-top:12px">' +
+    ['', ].concat(CATS).map(function (c, i) {
+      return '<label><input type="radio" name="sl-cat" value="' + c + '"' + (i === 0 ? ' checked' : '') + '><span>' + (c ? T.cats[c] : T.all) + '</span></label>';
+    }).join('') + '</div>' +
+    '<div id="sl-out" class="tool-out post-body" aria-live="polite"></div>';
+
+  function render() {
+    var q = norm(document.getElementById('sl-q').value.trim());
+    var rows = data.filter(function (r) {
+      return (!cat || r[3] === cat) && (!q || norm(r[0] + ' ' + r[1] + ' ' + r[2] + ' ' + (r[7] || '')).indexOf(q) !== -1);
+    });
+    var out = document.getElementById('sl-out');
+    if (!rows.length) { out.innerHTML = '<p>' + T.none_found + '</p>'; return; }
+    out.innerHTML = '<p class="meta">' + T.count + ' ' + rows.length + '</p><table><tr><th>' + T.food + '</th><th>' + T.fridge + '</th><th>' + T.freezer + '</th><th>' + T.pantry + '</th></tr>' +
+      rows.map(function (r) {
+        return '<tr><td><strong>' + esc(name(r)) + '</strong></td><td>' + dur(r[4]) + '</td><td>' + dur(r[5]) + '</td><td>' + dur(r[6]) + '</td></tr>';
+      }).join('') + '</table>';
+  }
+
+  document.getElementById('sl-q').addEventListener('input', render);
+  Array.prototype.forEach.call(root.querySelectorAll('input[name="sl-cat"]'), function (r) {
+    r.addEventListener('change', function () { cat = this.value; render(); });
+  });
+  // Statická tabuľka pod nástrojom (pre vyhľadávače a bez JavaScriptu) je pri fungujúcom nástroji zbytočná.
+  var st = document.querySelector('.tool-how table');
+  if (st) { if (st.previousElementSibling && st.previousElementSibling.tagName === 'H3') st.previousElementSibling.remove(); st.remove(); }
+  fetch(up + 'assets/tools/shelf-life.json').then(function (r) { return r.json(); }).then(function (d) {
+    data = d.sort(function (a, b) { return CATS.indexOf(a[3]) - CATS.indexOf(b[3]) || name(a).localeCompare(name(b), lang); });
+    render();
+  });
+})();

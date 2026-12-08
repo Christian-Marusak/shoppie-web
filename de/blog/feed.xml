@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Blog – Shoppie</title>
+    <link>https://shoppieapp.eu/de/blog/</link>
+    <description>Tipps zum Einkaufen, Sparen und gegen Lebensmittelverschwendung von den Machern der App Shoppie.</description>
+    <language>de</language>
+    <atom:link href="https://shoppieapp.eu/de/blog/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Shrinkflation erkennen: So hilft der Grundpreis</title>
+      <link>https://shoppieapp.eu/de/blog/shrinkflation-erkennen.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/de/blog/shrinkflation-erkennen.html</guid>
+      <pubDate>Tue, 08 Dec 2026 15:15:00 +0100</pubDate>
+      <description>Shrinkflation heißt: weniger Inhalt zum gleichen Preis. So erkennen Sie sie am Grundpreis, rechnen den Aufschlag aus und was in DE und AT gilt.</description>
+    </item>
+    <item>
+      <title>Essensreste: Wie lange haltbar im Kühlschrank? Weihnachten 2026</title>
+      <link>https://shoppieapp.eu/de/blog/essensreste-wie-lange-haltbar.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/de/blog/essensreste-wie-lange-haltbar.html</guid>
+      <pubDate>Tue, 08 Dec 2026 08:13:00 +0100</pubDate>
+      <description>Essensreste wie lange haltbar im Kühlschrank? EU-Behörden raten zu 2 Tagen. Tabelle für Weihnachten 2026, 2-Stunden-Regel, Aufwärmen, Einfrieren.</description>
+    </item>
+    <item>
+      <title>Notvorrat-Liste: Was Sie für 3 und 10 Tage brauchen</title>
+      <link>https://shoppieapp.eu/de/blog/notvorrat-liste.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/de/blog/notvorrat-liste.html</guid>
+      <pubDate>Mon, 07 Dec 2026 15:14:00 +0100</pubDate>
+      <description>Notvorrat-Liste mit Mengen: wie viel Wasser pro Person, Lebensmittel ohne Kochen für den Stromausfall und wie Sie den Vorrat ohne Verschwendung umwälzen.</description>
+    </item>
+    <item>
+      <title>Gans wie viel pro Person? Weihnachtsgans richtig planen</title>
+      <link>https://shoppieapp.eu/de/blog/gans-wie-viel-pro-person.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/de/blog/gans-wie-viel-pro-person.html</guid>
+      <pubDate>Mon, 07 Dec 2026 08:14:00 +0100</pubDate>
+      <description>Gans wie viel pro Person: 0,6 kg mit Beilagen, Tabelle für 2–10 Gäste, wann Sie die Weihnachtsgans auftauen und welche Kerntemperatur sie braucht.</description>
+    </item>
+  </channel>
+</rss>

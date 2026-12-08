@@ -7,31 +7,164 @@
     <language>cs</language>
     <atom:link href="https://shoppieapp.eu/cs/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Smrskflace: jak ji poznat podle měrné ceny na cenovce</title>
+      <link>https://shoppieapp.eu/cs/blog/smrskflace-merna-cena.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/smrskflace-merna-cena.html</guid>
+      <pubDate>Tue, 08 Dec 2026 15:15:00 +0100</pubDate>
+      <description>Smrskflace je menší balení za stejnou cenu. Ukážeme, jak ji odhalit podle měrné ceny, spočítat skutečné zdražení a jak ji řeší jiné země.</description>
+    </item>
+    <item>
+      <title>Jak dlouho vydrží jídlo v lednici: zbytky po Vánocích 2026</title>
+      <link>https://shoppieapp.eu/cs/blog/jak-dlouho-vydrzi-jidlo-v-lednici.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/jak-dlouho-vydrzi-jidlo-v-lednici.html</guid>
+      <pubDate>Tue, 08 Dec 2026 08:13:00 +0100</pubDate>
+      <description>Jak dlouho vydrží jídlo v lednici podle úřadů EU: tabulka vánočních zbytků s daty 2026, pravidlo 2 hodin, ohřívání a mražení.</description>
+    </item>
+    <item>
+      <title>Nouzové zásoby potravin: nákupní seznam na 72 hodin</title>
+      <link>https://shoppieapp.eu/cs/blog/nouzove-zasoby-potravin.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/nouzove-zasoby-potravin.html</guid>
+      <pubDate>Mon, 07 Dec 2026 15:14:00 +0100</pubDate>
+      <description>Nouzové zásoby potravin na 72 hodin: kolik vody na osobu, nákupní seznam s množstvím bez vaření a jak zásoby obměňovat, abyste nic nevyhodili.</description>
+    </item>
+    <item>
+      <title>Kachna na Vánoce: kolik kg na osobu, cena a bezpečné pečení</title>
+      <link>https://shoppieapp.eu/cs/blog/kachna-na-vanoce.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/kachna-na-vanoce.html</guid>
+      <pubDate>Mon, 07 Dec 2026 08:14:00 +0100</pubDate>
+      <description>Kachna na Vánoce bez hádání: 0,6 kg na osobu, tabulka pro 2–10 lidí, letošní ceny kachny a husy, kdy ji rozmrazit a na kolik °C péct.</description>
+    </item>
+    <item>
+      <title>Obálková metoda na jídlo: kolik dát do obálky na týden</title>
+      <link>https://shoppieapp.eu/cs/blog/obalkova-metoda-na-jidlo.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/obalkova-metoda-na-jidlo.html</guid>
+      <pubDate>Sun, 06 Dec 2026 15:12:00 +0100</pubDate>
+      <description>Obálková metoda na potraviny krok za krokem: kolik korun dát do obálky na týden podle počtu členů, proč ne měsíčně a jak na to při platbě kartou.</description>
+    </item>
+    <item>
+      <title>Jak rozmrazit maso: časy podle váhy a co je bezpečné</title>
+      <link>https://shoppieapp.eu/cs/blog/jak-rozmrazit-maso.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/jak-rozmrazit-maso.html</guid>
+      <pubDate>Sun, 06 Dec 2026 08:14:00 +0100</pubDate>
+      <description>Jak rozmrazit maso bezpečně: tabulka časů v lednici a ve studené vodě podle váhy, opětovné zmrazení a plán na Vánoce 2026.</description>
+    </item>
+    <item>
+      <title>Jak dlouho vydrží vejce: datum na obalu a pravidlo 28 dní</title>
+      <link>https://shoppieapp.eu/cs/blog/jak-dlouho-vydrzi-vejce.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/jak-dlouho-vydrzi-vejce.html</guid>
+      <pubDate>Sat, 05 Dec 2026 15:40:00 +0100</pubDate>
+      <description>Jak dlouho vydrží vejce: jak z data na obalu spočítat stáří vejce, kdy si dát pozor na syrové vejce, co znamená kód a jak skladovat bílky.</description>
+    </item>
+    <item>
+      <title>Kolik chlebíčků na osobu? Nákup na Silvestra v tabulce</title>
+      <link>https://shoppieapp.eu/cs/blog/kolik-chlebicku-na-osobu-silvestr.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/kolik-chlebicku-na-osobu-silvestr.html</guid>
+      <pubDate>Sat, 05 Dec 2026 08:14:00 +0100</pubDate>
+      <description>Kolik chlebíčků na osobu, kolik jednohubek a sektu: tabulka pro oslavu, nákupní seznam pro 10 hostů a plán nákupu před zavřenými obchody 1. ledna.</description>
+    </item>
+    <item>
+      <title>Vrácení dárku po Vánocích: lhůty a pravidla 2026</title>
+      <link>https://shoppieapp.eu/cs/blog/vraceni-darku-po-vanocich.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/vraceni-darku-po-vanocich.html</guid>
+      <pubDate>Fri, 04 Dec 2026 15:12:00 +0100</pubDate>
+      <description>Vrácení dárku: kdy platí 14 dní, proč lhůta z e-shopu často skončí před Vánoci a co dělat v kamenné prodejně nebo při reklamaci.</description>
+    </item>
+    <item>
+      <title>Jídelníček na týden pro rodinu: 7 jídel z jednoho nákupu</title>
+      <link>https://shoppieapp.eu/cs/blog/jidelnicek-na-tyden-pro-rodinu.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/jidelnicek-na-tyden-pro-rodinu.html</guid>
+      <pubDate>Fri, 04 Dec 2026 08:13:00 +0100</pubDate>
+      <description>Jídelníček na týden pro čtyřčlennou rodinu: 7 teplých jídel, nákupní seznam s množstvím a cena z oficiálních cen ČSÚ – asi 584 Kč.</description>
+    </item>
+    <item>
+      <title>Jak poznat falešnou slevu: pravidlo 30 dní a rychlý výpočet</title>
+      <link>https://shoppieapp.eu/cs/blog/jak-poznat-falesnou-slevu.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/jak-poznat-falesnou-slevu.html</guid>
+      <pubDate>Thu, 03 Dec 2026 15:14:00 +0100</pubDate>
+      <description>Jak poznat falešnou slevu v obchodě i na e-shopu: co musí být na cenovce, jak přepočítat skutečnou slevu a co zjistila ČOI při kontrolách.</description>
+    </item>
+    <item>
+      <title>Co se dá zamrazit předem na Vánoce: tabulka a časový plán</title>
+      <link>https://shoppieapp.eu/cs/blog/co-se-da-zamrazit-predem-na-vanoce.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/co-se-da-zamrazit-predem-na-vanoce.html</guid>
+      <pubDate>Thu, 03 Dec 2026 08:09:00 +0100</pubDate>
+      <description>Co se dá zamrazit předem na Vánoce: rybí polévka, řízky, vánočka. Tabulka s dobou v mrazáku, plán na dva víkendy a jak bezpečně rozmrazovat.</description>
+    </item>
+    <item>
+      <title>Datum minimální trvanlivosti vs. spotřebujte do: co ještě sníst</title>
+      <link>https://shoppieapp.eu/cs/blog/datum-minimalni-trvanlivosti-spotrebujte-do.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/datum-minimalni-trvanlivosti-spotrebujte-do.html</guid>
+      <pubDate>Wed, 02 Dec 2026 15:16:00 +0100</pubDate>
+      <description>Datum minimální trvanlivosti a „spotřebujte do“: co lze sníst po datu, kdy potravinu vyhodit, proč jsou výjimkou vejce a pravidla prodeje po datu v ČR.</description>
+    </item>
+    <item>
+      <title>Bramborový salát na Vánoce: kolik surovin a jak dlouho vydrží</title>
+      <link>https://shoppieapp.eu/cs/blog/bramborovy-salat-na-vanoce-kolik-surovin.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/bramborovy-salat-na-vanoce-kolik-surovin.html</guid>
+      <pubDate>Wed, 02 Dec 2026 08:16:00 +0100</pubDate>
+      <description>Bramborový salát na Vánoce: tabulka surovin na 4 až 12 porcí, plán na Vánoce 2026 a jak dlouho vydrží v lednici a na stole.</description>
+    </item>
+    <item>
+      <title>Suroviny na cukroví: nákupní seznam s množstvím na 5 druhů</title>
+      <link>https://shoppieapp.eu/cs/blog/suroviny-na-cukrovi.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/suroviny-na-cukrovi.html</guid>
+      <pubDate>Tue, 01 Dec 2026 15:17:00 +0100</pubDate>
+      <description>Suroviny na cukroví s přesným množstvím pro 5 klasických druhů, kontrola zásob doma a letošní ceny másla a ořechů v Česku.</description>
+    </item>
+    <item>
+      <title>Vánoční kapr: kdy ho koupit a jak ho skladovat do Štědrého dne</title>
+      <link>https://shoppieapp.eu/cs/blog/vanocni-kapr-kdy-koupit-jak-skladovat.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/vanocni-kapr-kdy-koupit-jak-skladovat.html</guid>
+      <pubDate>Tue, 01 Dec 2026 08:15:00 +0100</pubDate>
+      <description>Vánoční kapr: kdy ho koupit, jak dlouho vydrží v lednici a mrazáku, proč ne do vany a kolik stojí v roce 2026. S tabulkou a plánem.</description>
+    </item>
+    <item>
+      <title>Kolik utratí rodina za jídlo měsíčně? Čísla pro ČR 2026</title>
+      <link>https://shoppieapp.eu/cs/blog/kolik-utrati-rodina-za-jidlo-mesicne.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/kolik-utrati-rodina-za-jidlo-mesicne.html</guid>
+      <pubDate>Mon, 30 Nov 2026 15:09:00 +0100</pubDate>
+      <description>Kolik utratí rodina za jídlo měsíčně v Česku: oficiální průměr ČSÚ, tabulka pro 1 až 5 členů a postup, jak si zjistit vlastní číslo.</description>
+    </item>
+    <item>
+      <title>Aplikace na nákupní seznam: srovnání 9 aplikací 2026</title>
+      <link>https://shoppieapp.eu/cs/blog/nejlepsi-aplikace-na-nakupni-seznam.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/nejlepsi-aplikace-na-nakupni-seznam.html</guid>
+      <pubDate>Mon, 30 Nov 2026 10:28:00 +0100</pubDate>
+      <description>Která aplikace na nákupní seznam je nejlepší? Srovnání 9 aplikací: cena, reklamy, čeština, sdílení s rodinou a soukromí.</description>
+    </item>
+    <item>
+      <title>Otevírací doba o Vánocích 2026: kdy nakoupit jídlo</title>
+      <link>https://shoppieapp.eu/cs/blog/oteviraci-doba-o-vanocich-2026.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/oteviraci-doba-o-vanocich-2026.html</guid>
+      <pubDate>Mon, 30 Nov 2026 08:16:00 +0100</pubDate>
+      <description>Otevírací doba o Vánocích 2026: kdy budou obchody zavřené, kde nakoupíte i o svátcích a jak si rozvrhnout nákup jídla, aby nic nechybělo.</description>
+    </item>
+    <item>
       <title>Jak uklidit lednici před Vánoci a udělat místo na jídlo</title>
       <link>https://shoppieapp.eu/cs/blog/jak-uklidit-lednici-pred-vanoci.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/jak-uklidit-lednici-pred-vanoci.html</guid>
-      <pubDate>Fri, 27 Nov 2026 08:00:00 +0000</pubDate>
+      <pubDate>Fri, 27 Nov 2026 08:14:00 +0100</pubDate>
       <description>Jak uklidit lednici před Vánoci: co sníst a co vyhodit, jak uvolnit místo, co dát do mrazáku a na balkon a jak vše bezpečně uložit.</description>
     </item>
     <item>
       <title>Jak ušetřit na Vánocích při nákupu jídla: praktické tipy</title>
       <link>https://shoppieapp.eu/cs/blog/jak-usetrit-na-vanocich-pri-nakupu-jidla.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/jak-usetrit-na-vanocich-pri-nakupu-jidla.html</guid>
-      <pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+      <pubDate>Wed, 25 Nov 2026 19:57:00 +0100</pubDate>
       <description>Jak ušetřit na Vánocích při nákupu jídla: rozpočet, menu, inventura doma, akce v letácích a nákup ve správný čas. Bez stresu a bez zbytečných zbytků.</description>
     </item>
     <item>
       <title>Jak skladovat cukroví, aby vydrželo až do Vánoc</title>
       <link>https://shoppieapp.eu/cs/blog/jak-skladovat-cukrovi.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/jak-skladovat-cukrovi.html</guid>
-      <pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+      <pubDate>Wed, 25 Nov 2026 08:03:00 +0100</pubDate>
       <description>Jak skladovat cukroví: které druhy péct dříve, kam je uložit, které jde zamrazit a co s cukrovím s krémem, aby žádné neskončilo v koši.</description>
     </item>
     <item>
       <title>Vánoční nákupní seznam: jak nakoupit na svátky a nevyhodit jídlo</title>
       <link>https://shoppieapp.eu/cs/blog/vanocni-nakupni-seznam.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/vanocni-nakupni-seznam.html</guid>
-      <pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
+      <pubDate>Mon, 23 Nov 2026 22:28:00 +0100</pubDate>
       <description>Jak sestavit vánoční nákupní seznam, kdy co koupit a jak o svátcích neplýtvat jídlem. Postup v 6 krocích s časovým plánem nákupu.</description>
     </item>
   </channel>

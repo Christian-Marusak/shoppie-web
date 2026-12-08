@@ -49,7 +49,7 @@ G = {
     "de": dict(nav="Anleitungen", title="Anleitungen – Shoppie", h1="Anleitungen", eyebrow="Schritt für Schritt",
                desc="Kurze Anleitungen Schritt für Schritt: So nutzen Sie die Einkaufsliste Shoppie auf dem iPhone – Teilen mit der Familie, Kassenbon-Scan, Vorrat, Garantien und mehr.",
                lead="Kurze Anleitungen Schritt für Schritt, damit Sie das Beste aus Shoppie herausholen.",
-               step="Schritt", steps="Schritte", steps_few="Schritte", updated="Aktualisiert", summary="Kurz gesagt",
+               step="Schritt", steps="Schritte", steps_few="Schritte", updated="Aktualisiert am", summary="Kurz gesagt",
                faq="Häufige Fragen", related="Ähnliche Anleitungen", back="Alle Anleitungen",
                shot="Bildschirmfoto", more="Weitere Fragen beantworten wir auf der Seite", support="Hilfe",
                groups={"list": "Einkaufsliste", "family": "Familie und Haushalt", "receipts": "Kassenbons",
@@ -83,6 +83,8 @@ def shot(img, lang):
     if not img:
         return None
     f = IMG / f"{img}-{lang}.webp"
+    if not f.is_file() and lang in b.SHOT_LANG:
+        f = IMG / f"{img}-{b.SHOT_LANG[lang]}.webp"
     if not f.is_file():
         return None
     from PIL import Image
@@ -92,9 +94,15 @@ def shot(img, lang):
 
 def n_steps(n, lang):
     t = G[lang]
-    if lang == "en":
-        return f"{n} {t['steps']}"
+    if lang in ("en", "de"):
+        return f"{n} {t['steps'] if n != 1 else t['step']}"
     return f"{n} {t['steps_few'] if 2 <= n <= 4 else t['steps']}"
+
+
+def note_html(lang):
+    """Upozornenie, že aplikácia zatiaľ nie je v jazyku stránky (DE do vydania 1.2)."""
+    n = G[lang].get("app_note")
+    return f'\n      <p class="app-lang-note" role="note">{n}</p>' if n else ""
 
 
 def build_guide(g, lang, by_id):
@@ -154,14 +162,14 @@ def build_guide(g, lang, by_id):
     <article>
       <h1>{e(L['title'])}</h1>
       <p class="meta">{meta}{n_steps(len(L['steps']), lang)}</p>
-      <aside class="post-summary" aria-label="{t['summary']}"><h2>{t['summary']}</h2><p>{L['summary']}</p></aside>
+      <aside class="post-summary" aria-label="{t['summary']}"><h2>{t['summary']}</h2><p>{L['summary']}</p></aside>{note_html(lang)}
       <ol class="howto-steps">{''.join(steps_html)}
       </ol>{faq_html}{rel_html}
       <p class="howto-more">{t['more']} <a href="../support.html">{t['support']}</a>.</p>
       <aside class="post-cta">
         <img src="../../assets/logo.svg" data-xmas="../../assets/img/xmas/icon-christmas.png" alt="{b.T[lang]['logo_alt']}" width="64" height="64">
         <div><h2>{b.T[lang]['cta_h']}</h2><p>{b.T[lang]['cta_p']}</p></div>
-        {b.badge(lang, '../../')}
+        {b.badge(lang, '../../', 'navod-' + g['id'] + '-' + lang)}
       </aside>
     </article>
     <p class="post-back"><a href="./">← {t['back']}</a></p>
@@ -197,7 +205,7 @@ def build_hub(guides, lang):
   <div class="wrap">
     <p class="eyebrow">{t['eyebrow']}</p>
     <h1>{t['h1']}</h1>
-    <p class="lead">{t['lead']}</p>{''.join(sections)}
+    <p class="lead">{t['lead']}</p>{note_html(lang)}{''.join(sections)}
   </div>
 </main>
 """ + b.footer(lang, "../") + "\n</body>\n</html>\n"

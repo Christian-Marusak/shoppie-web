@@ -45,12 +45,12 @@ F = {
                summary="In short", faq="Frequently asked questions", guides="Step-by-step guides",
                related="Related features", back="All features", more="Learn more", updated="Updated",
                shot="Screenshot"),
-    "de": dict(eyebrow="Die Einkaufsliste für das iPhone", h1="Funktionen", title="Funktionen von Shoppie – Einkaufsliste für das iPhone",
-               desc="Was Shoppie alles kann: schnelle Einkaufsliste, gemeinsamer Haushalt über iCloud, Kassenbon-Scan, "
-                    "Vorrat mit Ablaufdaten, Garantien und mehr. Kostenlos und ohne Anmeldung.",
-               lead="Alles, was Shoppie kann, übersichtlich an einem Ort. Zu jeder Funktion finden Sie auch Anleitungen Schritt für Schritt.",
+    "de": dict(eyebrow="Die Einkaufsliste fürs iPhone", h1="Funktionen", title="Funktionen von Shoppie – Einkaufsliste fürs iPhone",
+               desc="Was Shoppie kann: schnelle Einkaufsliste, gemeinsamer Haushalt über iCloud, Kassenbon-Scan, "
+                    "Vorrat mit Haltbarkeitsdaten, Garantien und mehr. Kostenlos und ohne Anmeldung.",
+               lead="Alles, was Shoppie kann, übersichtlich an einem Ort. Zu jeder Funktion finden Sie Anleitungen Schritt für Schritt.",
                summary="Kurz gesagt", faq="Häufige Fragen", guides="Anleitungen Schritt für Schritt",
-               related="Ähnliche Funktionen", back="Alle Funktionen", more="Mehr erfahren", updated="Aktualisiert",
+               related="Ähnliche Funktionen", back="Alle Funktionen", more="Mehr erfahren", updated="Aktualisiert am",
                shot="Bildschirmfoto"),
 }
 
@@ -109,11 +109,19 @@ def url(p, lang):
     return f"{b.SITE}/{lang}/funkcie/{p['langs'][lang]['slug']}.html"
 
 
+def shot_file(img, lang):
+    """Snímka v jazyku stránky; ak chýba, v jazyku z b.SHOT_LANG (DE → EN, aplikácia zatiaľ nie je po nemecky)."""
+    f = IMG / f"{img}-{lang}.webp"
+    if not f.is_file() and lang in b.SHOT_LANG:
+        f = IMG / f"{img}-{b.SHOT_LANG[lang]}.webp"
+    return f
+
+
 def shots_html(p, lang):
     L, out = p["langs"][lang], []
     alts = L.get("shots_alt") or []
     for i, img in enumerate(p.get("shots", [])[:2]):
-        f = IMG / f"{img}-{lang}.webp"
+        f = shot_file(img, lang)
         if not f.is_file():
             continue
         from PIL import Image
@@ -122,8 +130,8 @@ def shots_html(p, lang):
         out.append(f'<figure class="howto-shot"><img src="../../assets/navody/{f.name}" alt="{e(alt)}" '
                    f'width="{w}" height="{h}" loading="{"eager" if i == 0 else "lazy"}"></figure>')
     return (f'\n      <div class="feature-shots">{"".join(out)}</div>' if out else ""), \
-        [f"{b.SITE}/assets/navody/{img}-{lang}.webp" for img in p.get("shots", [])[:2]
-         if (IMG / f"{img}-{lang}.webp").is_file()]
+        [f"{b.SITE}/assets/navody/{shot_file(img, lang).name}" for img in p.get("shots", [])[:2]
+         if shot_file(img, lang).is_file()]
 
 
 def build_page(p, lang, by_id, guides_by_id):
@@ -184,7 +192,7 @@ def build_page(p, lang, by_id, guides_by_id):
       <aside class="post-cta">
         <img src="../../assets/logo.svg" data-xmas="../../assets/img/xmas/icon-christmas.png" alt="{b.T[lang]['logo_alt']}" width="64" height="64">
         <div><h2>{b.T[lang]['cta_h']}</h2><p>{b.T[lang]['cta_p']}</p></div>
-        {b.badge(lang, '../../')}
+        {b.badge(lang, '../../', 'funkcia-' + p['id'] + '-' + lang)}
       </aside>
     </article>
     <p class="post-back"><a href="./">← {t['back']}</a></p>

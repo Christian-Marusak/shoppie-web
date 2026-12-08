@@ -15,7 +15,7 @@
   <meta property="og:title" content="Shoppie – die Einkaufsliste fürs iPhone, die dazulernt">
   <meta property="og:description" content="Die Einkaufsliste fürs iPhone, die aus Ihren Einkäufen lernt. Kassenbon-Scan, Vorrat, Garantien und Teilen mit der Familie über iCloud. Kostenlos, ohne Werbung.">
   <meta property="og:url" content="https://shoppieapp.eu/de/">
-  <meta property="og:image" content="https://shoppieapp.eu/assets/og-en.png">
+  <meta property="og:image" content="https://shoppieapp.eu/assets/og-de.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Shoppie – Einkaufsliste fürs iPhone, Bildschirmfotos der App">
@@ -29,16 +29,51 @@
   <link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/">
   <link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/">
   <link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/">
-  <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/">
+  <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/en/">
   <link rel="stylesheet" href="../assets/style.css">
   <script src="../assets/xmas.js"></script>
+  <script src="../assets/consent.js"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "Shoppie",
-  "url": "https://shoppieapp.eu/",
-  "inLanguage": "de"
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://shoppieapp.eu/#organization",
+      "name": "Shoppie",
+      "alternateName": [
+        "Shoppie – Einkaufsliste",
+        "shoppieapp.eu"
+      ],
+      "url": "https://shoppieapp.eu/",
+      "logo": "https://shoppieapp.eu/assets/icon-512.png",
+      "description": "Shoppie ist eine slowakische Einkaufslisten-App für das iPhone, seit dem 20. November 2026 im App Store. Nicht verbunden mit dem früheren Elektronikgeschäft Shoppie.sk.",
+      "founder": {
+        "@type": "Person",
+        "name": "Christián Marušák"
+      },
+      "sameAs": [
+        "https://apps.apple.com/sk/app/id6832107172",
+        "https://www.pinterest.com/shoppieapp/",
+        "https://www.facebook.com/profile.php?id=61597168731425",
+        "https://www.instagram.com/theshoppieapp/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://shoppieapp.eu/#website",
+      "name": "Shoppie",
+      "alternateName": [
+        "Shoppie – Einkaufsliste",
+        "shoppieapp.eu"
+      ],
+      "url": "https://shoppieapp.eu/",
+      "inLanguage": "de",
+      "publisher": {
+        "@id": "https://shoppieapp.eu/#organization"
+      }
+    }
+  ]
 }
   </script>
   <script type="application/ld+json">
@@ -59,7 +94,7 @@
   "downloadUrl": "https://apps.apple.com/de/app/id6832107172?l=de",
   "installUrl": "https://apps.apple.com/de/app/id6832107172?l=de",
   "image": "https://shoppieapp.eu/assets/icon-512.png",
-  "screenshot": "https://shoppieapp.eu/assets/og-en.png",
+  "screenshot": "https://shoppieapp.eu/assets/og-de.png",
   "offers": {
     "@type": "Offer",
     "price": "0",
@@ -68,6 +103,10 @@
   "author": {
     "@type": "Person",
     "name": "Christián Marušák"
+  },
+  "datePublished": "2026-11-20",
+  "publisher": {
+    "@id": "https://shoppieapp.eu/#organization"
   }
 }
   </script>
@@ -77,7 +116,7 @@
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="./"><img src="../assets/logo.svg" data-xmas="../assets/img/xmas/icon-christmas.png" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
-    <nav class="main-nav" aria-label="Hauptmenü"><a href="./" aria-current="page">Startseite</a><a href="funkcie/">Funktionen</a><a href="./#roadmap">Was kommt</a><a href="navody/">Anleitungen</a><a href="support.html">Hilfe</a><a href="privacy.html">Datenschutz</a></nav>
+    <nav class="main-nav" aria-label="Hauptmenü"><a href="./" aria-current="page">Startseite</a><a href="funkcie/">Funktionen</a><a href="./#roadmap">Was kommt</a><a href="navody/">Anleitungen</a><!--blog--><a href="blog/">Blog</a><!--/blog--><a href="support.html">Hilfe</a><a href="privacy.html">Datenschutz</a></nav>
     <div class="header-end">
       <nav aria-label="Sprache">
         <ul class="lang">
@@ -86,7 +125,7 @@
       </nav>
       <details class="menu-toggle">
         <summary aria-label="Menü"><span class="burger" aria-hidden="true"></span></summary>
-        <nav class="menu-panel" aria-label="Hauptmenü" onclick="this.parentNode.open = false"><a href="./" aria-current="page">Startseite</a><a href="funkcie/">Funktionen</a><a href="./#roadmap">Was kommt</a><a href="navody/">Anleitungen</a><a href="support.html">Hilfe</a><a href="privacy.html">Datenschutz</a></nav>
+        <nav class="menu-panel" aria-label="Hauptmenü" onclick="this.parentNode.open = false"><a href="./" aria-current="page">Startseite</a><a href="funkcie/">Funktionen</a><a href="./#roadmap">Was kommt</a><a href="navody/">Anleitungen</a><!--blog--><a href="blog/">Blog</a><!--/blog--><a href="support.html">Hilfe</a><a href="privacy.html">Datenschutz</a></nav>
       </details>
     </div>
   </div>
@@ -96,28 +135,31 @@
     <div class="wrap hero-grid">
       <div class="hero-copy">
         <p class="hero-brand"><img class="app-icon" src="../assets/logo.svg" data-xmas="../assets/img/xmas/icon-christmas.png" alt="Shoppie" width="52" height="52"><span aria-hidden="true">Shoppie</span></p>
+        <p class="teaser-pill-wrap"><a class="teaser-pill" href="shoppie-1-2.html"><span class="teaser-dot" aria-hidden="true"></span>Shoppie 1.2 kommt bald – auch auf Deutsch <span aria-hidden="true">→</span></a></p>
         <h1>Die Einkaufsliste, die <em>dazulernt</em>.</h1>
         <p class="lede">Eine schnelle Liste, Vorschläge aus Ihren Einkäufen, Kassenbon-Scan und ein klarer Überblick, was zuerst gegessen werden sollte. Für den ganzen Haushalt.</p>
         <ul class="hero-chips"><li>Kostenlos</li><li>Ohne Werbung</li><li>Ohne Anmeldung</li><li>Für iPhone mit iOS 26 oder neuer</li></ul>
         <div class="hero-cta">
-          <a class="store-badge" href="https://apps.apple.com/de/app/id6832107172?l=de"><img src="../assets/badges/app-store-de.svg" alt="Laden im App Store" width="162" height="54"></a>
+          <a class="store-badge" href="https://apps.apple.com/de/app/id6832107172?l=de&amp;pt=129726386&amp;ct=web-home-hero-de&amp;mt=8"><img src="../assets/badges/app-store-en.svg" alt="Laden im App Store" width="162" height="54"></a>
           <p class="hero-links"><a href="support.html">Hilfe</a> <a href="privacy.html">Datenschutz</a></p>
         </div>
       </div>
       <div class="hero-visual" aria-hidden="true">
-        <img class="phone phone-back" src="../assets/navody/12-1-en.webp" alt="Vorrat in Shoppie mit Lebensmitteln und den verbleibenden Tagen bis zum Ablaufdatum" width="600" height="1304">
+        <img class="phone phone-back" src="../assets/navody/12-1-en.webp" alt="Vorrat in Shoppie mit Lebensmitteln und den verbleibenden Tagen bis zum Ablauf" width="600" height="1304">
         <img class="phone phone-front" src="../assets/navody/01-1-en.webp" alt="Einkaufsliste in Shoppie mit Artikeln nach Kategorien" width="600" height="1304" fetchpriority="high">
       </div>
     </div>
   </section>
 
+
   <section aria-labelledby="shots-h">
     <div class="section-head"><p class="eyebrow">Vorschau</p><h2 id="shots-h">Ein Blick in die App</h2></div>
+    <p class="rm-sub">Die Bildschirmfotos zeigen die englische Version der App.</p>
     <ul class="shots" aria-label="Bildschirmfotos – auf dem Handy seitlich wischen" tabindex="0">
     <li><img src="../assets/img/en/en_1.webp" width="600" height="1304" alt="Lebensmittelliste mit Vorschlägen, was bald ausgeht" loading="lazy"></li>
     <li><img src="../assets/img/en/en_2.webp" width="600" height="1304" alt="Schnellauswahl-Rad mit Lieblingsartikeln, nachdem die Taste + gedrückt gehalten wurde" loading="lazy"></li>
     <li><img src="../assets/img/en/en_3.webp" width="600" height="1304" alt="Gescannter Kassenbon mit erkannten Artikeln und Preisen" loading="lazy"></li>
-    <li><img src="../assets/img/en/en_4.webp" width="600" height="1304" alt="Vorrat mit den Mindesthaltbarkeitsdaten der Lebensmittel" loading="lazy"></li>
+    <li><img src="../assets/img/en/en_4.webp" width="600" height="1304" alt="Vorrat mit den Haltbarkeitsdaten der Lebensmittel" loading="lazy"></li>
     <li><img src="../assets/img/en/en_5.webp" width="600" height="1304" alt="Regelmäßige Artikel: Kaffee, Toilettenpapier und Spülmaschinentabs" loading="lazy"></li>
     <li><img src="../assets/img/en/en_6.webp" width="600" height="1304" alt="Einkaufsverlauf mit Geschäften, Anzahl der Artikel und Beträgen" loading="lazy"></li>
     </ul>
@@ -131,7 +173,7 @@
         <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#wheel"/></svg></span><h3><a href="funkcie/einkaufsvorschlaege-schnellauswahl-rad.html">Schnellauswahl-Rad</a></h3><p>Halten Sie + gedrückt und wählen Sie auf dem Rad, was Sie am häufigsten kaufen. Was das Rad anbietet, bestimmen Sie selbst.</p></li>
         <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#sparkles"/></svg></span><h3><a href="funkcie/einkaufsvorschlaege-schnellauswahl-rad.html">Weiß, was bald ausgeht</a></h3><p>Shoppie lernt aus Ihren Einkäufen und schlägt vor, was Sie wahrscheinlich brauchen.</p></li>
         <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#receipt"/></svg></span><h3><a href="funkcie/kassenbon-scanner.html">Kassenbon-Scan</a></h3><p>Fotografieren Sie einen Kassenbon, und Shoppie erkennt Produkte und Preise, auch Rabatte. Direkt auf Ihrem iPhone, sogar offline.</p></li>
-        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#pantry"/></svg></span><h3><a href="funkcie/vorrat-ablaufdatum.html">Vorrat</a></h3><p>Gekaufte Lebensmittel erscheinen von selbst mit einem Mindesthaltbarkeitsdatum. Jeden Morgen erinnert Shoppie Sie, was bald gegessen werden sollte, und kann abgelaufene Lebensmittel für Sie entfernen.</p></li>
+        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#pantry"/></svg></span><h3><a href="funkcie/vorrat-ablaufdatum.html">Vorrat</a></h3><p>Gekaufte Lebensmittel erscheinen von selbst mit einem Haltbarkeitsdatum. Jeden Morgen erinnert Shoppie Sie, was bald gegessen werden sollte, und kann abgelaufene Lebensmittel für Sie entfernen.</p></li>
         <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#repeat"/></svg></span><h3><a href="funkcie/regelmaessige-einkaeufe.html">Regelmäßige Artikel</a></h3><p>Kaffee alle 2 Wochen, Toilettenpapier jeden Monat. Sie kommen an dem Tag auf Ihre Liste, den Sie wählen.</p></li>
         <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#shield"/></svg></span><h3><a href="funkcie/garantien-verwalten.html">Garantien</a></h3><p>Alle Ihre Garantien an einem Ort, mit einem Foto des Kassenbons. Bevor eine Garantie endet, bekommen Sie eine Erinnerung.</p></li>
         <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#users"/></svg></span><h3><a href="funkcie/geteilte-einkaufsliste.html">Gemeinsamer Haushalt</a></h3><p>Laden Sie Ihre Familie über iCloud ein. Alle sehen Änderungen an der Liste und den Tags sofort.</p></li>
@@ -159,7 +201,7 @@
       <h2 id="duo-h">Auch für das iPhone Duo gemacht</h2>
       <p class="hint-scroll">Scrollen Sie weiter, um es aufzuklappen. Shoppie wechselt vom äußeren Display auf das große innere Display.</p>
       <p class="hint-static">Auf einem aufgeklappten iPhone Duo nutzt Shoppie das gesamte große innere Display.</p>
-      <div class="duo-scene" role="img" aria-label="3D-Modell des iPhone Duo: Zugeklappt zeigt es Shoppie auf dem äußeren Display, und beim Scrollen öffnet es sich wie ein Buch zum großen inneren Display mit der Einkaufsliste">
+      <div class="duo-scene" role="img" aria-label="3D-Modell des iPhone Duo: Zugeklappt zeigt es Shoppie auf dem äußeren Display, beim Scrollen öffnet es sich wie ein Buch zum großen inneren Display mit der Einkaufsliste">
         <div class="duo-floor"></div>
         <div class="duo" style="--inner: url('../assets/img/en/duo_inner.jpg'); --outer: url('../assets/img/en/duo_outer.jpg')">
           <div class="duo-half duo-base"><i class="duo-slice" style="--k:0.042;--c:hsl(38 10% 96%)"></i><i class="duo-slice" style="--k:0.125;--c:hsl(38 10% 90%)"></i><i class="duo-slice" style="--k:0.208;--c:hsl(38 10% 70%)"></i><i class="duo-slice" style="--k:0.292;--c:hsl(38 10% 48%)"></i><i class="duo-slice" style="--k:0.375;--c:hsl(38 10% 62%)"></i><i class="duo-slice" style="--k:0.458;--c:hsl(38 10% 88%)"></i><i class="duo-slice" style="--k:0.542;--c:hsl(38 10% 88%)"></i><i class="duo-slice" style="--k:0.625;--c:hsl(38 10% 62%)"></i><i class="duo-slice" style="--k:0.708;--c:hsl(38 10% 48%)"></i><i class="duo-slice" style="--k:0.792;--c:hsl(38 10% 70%)"></i><i class="duo-slice" style="--k:0.875;--c:hsl(38 10% 90%)"></i><i class="duo-slice" style="--k:0.958;--c:hsl(38 10% 96%)"></i><div class="duo-back"></div><div class="duo-front"></div><i class="duo-btn"></i><i class="duo-btn"></i></div>
@@ -189,7 +231,7 @@
   <section aria-labelledby="priv-h">
     <div class="wrap privacy-note">
       <p class="eyebrow">Datenschutz</p>
-      <h2 id="priv-h">Ihre Daten bleiben Ihre</h2>
+      <h2 id="priv-h">Ihre Daten gehören Ihnen</h2>
       <p>Shoppie erfasst keine Daten. Kein Konto, keine Werbung, kein Tracking. Alles bleibt auf Ihrem iPhone und in Ihrer iCloud.</p>
       <a href="privacy.html">Datenschutzerklärung</a>
     </div>
@@ -204,7 +246,7 @@
           <h3>Jetzt verfügbar</h3>
           <ul>
           <li class="rm-item"><span class="rm-emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#sparkles"/></svg></span><div><h4>Version 1.2</h4><p>Tags statt mehrerer Listen, Einkaufsmodus, Einkaufen vom Sperrbildschirm, Kundenkarten, Widget für den Home-Bildschirm, Notizen zu Artikeln, Rezept auf die Liste (auch vom Foto), Einkaufsschätzung, Ausgaben-Statistik und ein helles oder dunkles Erscheinungsbild.</p></div></li>
-          <li class="rm-item"><span class="rm-emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#check"/></svg></span><div><h4>Version 1.0</h4><p>Eine gemeinsame Einkaufsliste für den ganzen Haushalt mit schnellem Hinzufügen, Vorschlägen aus Ihren Einkäufen, Kassenbon-Scan, Vorrat und Garantien.</p></div></li>
+          <li class="rm-item"><span class="rm-emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#check"/></svg></span><div><h4>Version 1.1</h4><p>Eine gemeinsame Einkaufsliste für den ganzen Haushalt mit schnellem Hinzufügen, Vorschlägen aus Ihren Einkäufen, Kassenbon-Scan, Vorrat und Garantien. Die App gibt es auf Slowakisch, Tschechisch und Englisch.</p></div></li>
           </ul>
         </li>
         <li class="rm-stage rm-next">
@@ -238,7 +280,7 @@
       <p class="eyebrow">Kostenlos</p>
       <h2 id="get-h">Shoppie laden</h2>
       <p>Shoppie gibt es im App Store für das iPhone. Kostenlos, ohne Werbung und ohne Anmeldung.</p>
-      <a class="store-badge" href="https://apps.apple.com/de/app/id6832107172?l=de"><img src="../assets/badges/app-store-de.svg" alt="Laden im App Store" width="162" height="54"></a>
+      <a class="store-badge" href="https://apps.apple.com/de/app/id6832107172?l=de&amp;pt=129726386&amp;ct=web-home-end-de&amp;mt=8"><img src="../assets/badges/app-store-en.svg" alt="Laden im App Store" width="162" height="54"></a>
     </div>
   </section>
 </main>
@@ -246,12 +288,17 @@
   <div class="wrap">
     <nav aria-label="Shoppie">
       <a href="funkcie/">Funktionen</a> ·
-      <a href="navody/">Anleitungen</a> ·
+      <a href="navody/">Anleitungen</a> ·<!--blogf-->
+      <a href="blog/">Blog</a> ·<!--/blogf-->
+      <a href="nastroje/">Tools</a> ·
       <a href="support.html">Hilfe</a> ·
       <a href="privacy.html">Datenschutz</a> ·
       <a href="accessibility.html">Barrierefreiheit</a> ·
+      <a href="about.html">Über Shoppie</a> ·
+      <a href="legal.html">Rechtliche Hinweise</a> ·
       <a href="mailto:christianm@outlook.sk">christianm@outlook.sk</a>
     </nav>
+    <p class="footer-social">Folgen Sie uns: <a href="https://www.facebook.com/profile.php?id=61597168731425" rel="me noopener">Facebook</a> · <a href="https://www.instagram.com/theshoppieapp/" rel="me noopener">Instagram</a> · <a href="https://www.pinterest.com/shoppieapp/" rel="me noopener">Pinterest</a></p>
     <p>© 2026 Christián Marušák</p>
   </div>
 </footer>

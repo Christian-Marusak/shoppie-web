@@ -1,0 +1,116 @@
+{
+  "id": "plytvanie-jedlom",
+  "order": 1,
+  "script": "food-waste",
+  "updated": "2026-11-30",
+  "langs": {
+    "sk": {
+      "slug": "kalkulacka-plytvania-jedlom",
+      "name": "Koľko jedla vyhadzujete",
+      "title": "Kalkulačka: koľko eur ročne vyhodíte za jedlo",
+      "description": "Zistite za minútu, koľko eur ročne vaša domácnosť vyhodí za jedlo, a kde ušetríte najviac. Bezplatná kalkulačka podľa údajov Eurostatu.",
+      "h1": "Koľko jedla vyhadzujete",
+      "lead": "Odpovedzte na štyri otázky a zistíte, koľko eur ročne vaša domácnosť pravdepodobne vyhodí za jedlo a kde môžete ušetriť najviac.",
+      "how": "<p>Kalkulačka vynásobí vaše výdavky na potraviny podielom jedla, ktorý domácnosti bežne vyhodia. Východisko je 11 %: britská organizácia WRAP zistila, že domácnosti vyhodia asi 12 % kúpeného jedla. Podľa vašich odpovedí sa podiel upraví na 4 až 25 %. Najviac pridávajú ovocie a zelenina, ktoré podľa JRC tvoria takmer polovicu odpadu z jedla v domácnostiach EÚ.</p><p>Hmotnosť prepočítavame cenou 2,5 € za kilogram. Vychádza z odhadu projektu FUSIONS (asi 2,1 € za kg v roku 2012) upraveného o rast cien. Výsledok je odhad, nie meranie.</p><h3>Zdroje</h3><ul><li><a href=\"https://ec.europa.eu/eurostat/statistics-explained/index.php/Food_waste_and_food_waste_prevention_-_estimates\">Eurostat: potravinový odpad 2024</a> (zverejnené 28. 9. 2026)</li><li><a href=\"https://wrap.ngo/resources/report/Household%20Food%20and%20Drink%20Waste%20in%20the%20United%20Kingdom%202021/22\">WRAP: odpad z jedla v domácnostiach 2021/22</a></li><li><a href=\"https://publications.jrc.ec.europa.eu/repository/handle/JRC110433\">Spoločné výskumné centrum EÚ (JRC), 2018</a></li><li><a href=\"https://edepot.wur.nl/392296\">FUSIONS: odhad nákladov na plytvanie jedlom v EÚ, 2016</a></li><li><a href=\"https://www.financnykompas.sk/clanok/kolko-slovaci-mesacne-minaju-na-zivot-potraviny-a-byvanie-tvoria-takmer-polovicu-vydavkov\">Výdavky na potraviny podľa Štatistického úradu SR, 2025</a></li></ul>",
+      "faq": [
+        {
+          "q": "Koľko jedla vyhodí priemerná domácnosť na Slovensku?",
+          "a": "Podľa Eurostatu vyhodili domácnosti na Slovensku v roku 2024 priemerne 49 kg jedla na osobu, v predošlých rokoch okolo 65 kg. Priemer EÚ je 69 kg."
+        },
+        {
+          "q": "Koľko peňazí stojí vyhodené jedlo?",
+          "a": "Pri 10–12 % výdavkov na potraviny je to na Slovensku približne 135–160 € na osobu ročne. Presná suma závisí od toho, koľko minete a čo najčastejšie vyhadzujete."
+        },
+        {
+          "q": "Čo sa v domácnostiach vyhadzuje najčastejšie?",
+          "a": "Ovocie a zelenina, ktoré tvoria takmer polovicu odpadu z jedla v domácnostiach EÚ. Nasleduje pečivo a zvyšky uvareného jedla."
+        },
+        {
+          "q": "Ukladáte niekde moje odpovede?",
+          "a": "Nie. Kalkulačka počíta priamo vo vašom prehliadači a nič neodosiela ani neukladá."
+        }
+      ]
+    },
+    "cs": {
+      "slug": "kalkulacka-plytvani-jidlem",
+      "name": "Kolik jídla vyhazujete",
+      "title": "Kalkulačka: kolik korun ročně vyhodíte za jídlo",
+      "description": "Zjistěte za minutu, kolik korun ročně vaše domácnost vyhodí za jídlo a kde ušetříte nejvíc. Kalkulačka zdarma podle údajů Eurostatu.",
+      "h1": "Kolik jídla vyhazujete",
+      "lead": "Odpovězte na čtyři otázky a zjistíte, kolik korun ročně vaše domácnost pravděpodobně vyhodí za jídlo a kde můžete ušetřit nejvíc.",
+      "how": "<p>Kalkulačka vynásobí vaše výdaje za potraviny podílem jídla, který domácnosti běžně vyhodí. Výchozí hodnota je 11 %: britská organizace WRAP zjistila, že domácnosti vyhodí asi 12 % koupeného jídla. Podle vašich odpovědí se podíl upraví na 4 až 25 %. Nejvíc přidává ovoce a zelenina, které podle JRC tvoří téměř polovinu odpadu z jídla v domácnostech EU.</p><p>Hmotnost přepočítáváme cenou asi 62 Kč za kilogram (2,5 €). Vychází z odhadu projektu FUSIONS (asi 2,1 € za kg v roce 2012) upraveného o růst cen. Výsledek je odhad, ne měření.</p><h3>Zdroje</h3><ul><li><a href=\"https://ec.europa.eu/eurostat/statistics-explained/index.php/Food_waste_and_food_waste_prevention_-_estimates\">Eurostat: potravinový odpad 2024</a> (zveřejněno 28. 9. 2026)</li><li><a href=\"https://wrap.ngo/resources/report/Household%20Food%20and%20Drink%20Waste%20in%20the%20United%20Kingdom%202021/22\">WRAP: odpad z jídla v domácnostech 2021/22</a></li><li><a href=\"https://publications.jrc.ec.europa.eu/repository/handle/JRC110433\">Společné výzkumné středisko EU (JRC), 2018</a></li><li><a href=\"https://edepot.wur.nl/392296\">FUSIONS: odhad nákladů na plýtvání jídlem v EU, 2016</a></li><li><a href=\"https://csu.gov.cz/statistika-rodinnych-uctu\">ČSÚ: statistika rodinných účtů 2025</a></li></ul>",
+      "faq": [
+        {
+          "q": "Kolik jídla vyhodí průměrná domácnost v Česku?",
+          "a": "Podle Eurostatu vyhodily domácnosti v Česku v roce 2024 průměrně 60 kg jídla na osobu. Průměr EU je 69 kg."
+        },
+        {
+          "q": "Kolik peněz stojí vyhozené jídlo?",
+          "a": "Při 10–12 % výdajů za potraviny je to v Česku přibližně 4 000–4 800 Kč na osobu ročně. Přesná částka záleží na tom, kolik utratíte a co nejčastěji vyhazujete."
+        },
+        {
+          "q": "Co se v domácnostech vyhazuje nejčastěji?",
+          "a": "Ovoce a zelenina, které tvoří téměř polovinu odpadu z jídla v domácnostech EU. Následuje pečivo a zbytky uvařeného jídla."
+        },
+        {
+          "q": "Ukládáte někde moje odpovědi?",
+          "a": "Ne. Kalkulačka počítá přímo ve vašem prohlížeči a nic neodesílá ani neukládá."
+        }
+      ]
+    },
+    "en": {
+      "slug": "food-waste-calculator",
+      "name": "How much food do you waste",
+      "title": "Food waste calculator: how much money you throw away",
+      "description": "Find out in a minute how much money your household throws away in food each year and where you can save the most. Free, based on Eurostat data.",
+      "h1": "How much food do you waste",
+      "lead": "Answer four questions to see roughly how much money your household throws away in food each year and where you can save the most.",
+      "how": "<p>The calculator multiplies your food spending by the share of food households typically throw away. It starts at 11%: the UK charity WRAP found households waste about 12% of the food they buy. Your answers adjust the share between 4% and 25%. Fruit and veg weigh most, as the EU Joint Research Centre found they make up almost half of household food waste in the EU.</p><p>Weight is estimated at €2.50 per kilogram, based on the FUSIONS project estimate (about €2.10 per kg in 2012) adjusted for price rises. The result is an estimate, not a measurement.</p><h3>Sources</h3><ul><li><a href=\"https://ec.europa.eu/eurostat/statistics-explained/index.php/Food_waste_and_food_waste_prevention_-_estimates\">Eurostat: food waste 2024</a> (published 28 Sep 2026)</li><li><a href=\"https://wrap.ngo/resources/report/Household%20Food%20and%20Drink%20Waste%20in%20the%20United%20Kingdom%202021/22\">WRAP: household food and drink waste 2021/22</a></li><li><a href=\"https://publications.jrc.ec.europa.eu/repository/handle/JRC110433\">EU Joint Research Centre (JRC), 2018</a></li><li><a href=\"https://edepot.wur.nl/392296\">FUSIONS: estimates of European food waste, 2016</a></li><li><a href=\"https://www.financnykompas.sk/clanok/kolko-slovaci-mesacne-minaju-na-zivot-potraviny-a-byvanie-tvoria-takmer-polovicu-vydavkov\">Food spending, Statistical Office of the Slovak Republic, 2025</a></li></ul>",
+      "faq": [
+        {
+          "q": "How much food does an average household waste?",
+          "a": "Eurostat puts household food waste in 2024 at 69 kg per person in the EU, 60 kg in Czechia and 49 kg in Slovakia."
+        },
+        {
+          "q": "How much money is wasted food worth?",
+          "a": "If 10–12% of food spending ends up in the bin, that is roughly €135–160 per person a year in Slovakia. Your own figure depends on what you spend and what you throw away most."
+        },
+        {
+          "q": "What food is wasted most at home?",
+          "a": "Fruit and vegetables, which make up almost half of household food waste in the EU, followed by bread and cooked leftovers."
+        },
+        {
+          "q": "Do you store my answers?",
+          "a": "No. The calculator runs in your browser and nothing is sent or saved."
+        }
+      ]
+    },
+    "de": {
+      "slug": "lebensmittelverschwendung-rechner",
+      "name": "Wie viele Lebensmittel werfen Sie weg?",
+      "title": "Rechner: Wie viel Geld werfen Sie mit Lebensmitteln weg?",
+      "description": "Finden Sie in einer Minute heraus, wie viel Geld Ihr Haushalt pro Jahr mit Lebensmitteln wegwirft und wo Sie am meisten sparen. Kostenlos, auf Basis von Eurostat-Daten.",
+      "h1": "Wie viele Lebensmittel werfen Sie weg?",
+      "lead": "Beantworten Sie vier Fragen und Sie sehen, wie viel Geld Ihr Haushalt ungefähr pro Jahr mit Lebensmitteln wegwirft und wo Sie am meisten sparen können.",
+      "how": "<p>Der Rechner multipliziert Ihre Ausgaben für Lebensmittel mit dem Anteil, den Haushalte üblicherweise wegwerfen. Ausgangswert sind 11 %: Die britische Organisation WRAP hat ermittelt, dass Haushalte etwa 12 % der gekauften Lebensmittel wegwerfen. Je nach Ihren Antworten wird der Anteil auf 4 bis 25 % angepasst. Am stärksten fallen Obst und Gemüse ins Gewicht, denn laut der Gemeinsamen Forschungsstelle der EU (JRC) machen sie fast die Hälfte der Lebensmittelabfälle in Haushalten der EU aus.</p><p>Als Vorgabe tragen wir rund 167 € pro Person und Monat ein: Laut Statistischem Bundesamt (Destatis) gaben Haushalte in Deutschland 2023 im Schnitt rund 335 € im Monat für Nahrungsmittel aus (Einkommens- und Verbrauchsstichprobe, ohne Getränke und ohne Restaurantbesuche). Geteilt durch 2,01 Personen je Haushalt (Mikrozensus 2025, Erstergebnisse) sind das rund 167 €. Tragen Sie gern Ihren eigenen Betrag ein.</p><p>Das Gewicht schätzen wir mit 2,50 € pro Kilogramm. Der Wert beruht auf der Schätzung des Projekts FUSIONS (etwa 2,10 € pro kg im Jahr 2012), angepasst an die Preissteigerung. Das Ergebnis ist eine Schätzung, keine Messung.</p><h3>Quellen</h3><ul><li><a href=\"https://ec.europa.eu/eurostat/statistics-explained/index.php/Food_waste_and_food_waste_prevention_-_estimates\">Eurostat: Lebensmittelabfälle 2024</a> (veröffentlicht am 28. September 2026)</li><li><a href=\"https://ec.europa.eu/eurostat/databrowser/view/env_wasfw/default/table\">Eurostat: Datensatz env_wasfw (Lebensmittelabfälle nach Sektoren, kg pro Kopf)</a></li><li><a href=\"https://wrap.ngo/resources/report/Household%20Food%20and%20Drink%20Waste%20in%20the%20United%20Kingdom%202021/22\">WRAP: Lebensmittelabfälle in Haushalten 2021/22</a></li><li><a href=\"https://publications.jrc.ec.europa.eu/repository/handle/JRC110433\">Gemeinsame Forschungsstelle der EU (JRC), 2018</a></li><li><a href=\"https://edepot.wur.nl/392296\">FUSIONS: Schätzung der Lebensmittelverschwendung in Europa, 2016</a></li><li><a href=\"https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/06/PD26_204_639.html\">Destatis: Ausgaben privater Haushalte für Nahrungsmittel, EVS 2023 (Pressemitteilung Nr. 204 vom 16. Juni 2026)</a></li><li><a href=\"https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Haushalte-Familien/Tabellen/1-2-privathaushalte-bundeslaender.html\">Destatis: Haushalte nach Haushaltsgröße, Mikrozensus 2025</a></li></ul>",
+      "faq": [
+        {
+          "q": "Wie viele Lebensmittel wirft ein durchschnittlicher Haushalt weg?",
+          "a": "Laut Eurostat warfen Haushalte in der EU 2024 im Schnitt 69 kg Lebensmittel pro Person weg, in Österreich ebenfalls 69 kg. Für Deutschland gibt es für 2024 noch keinen Wert, 2023 waren es 76 kg."
+        },
+        {
+          "q": "Wie viel Geld ist weggeworfenes Essen wert?",
+          "a": "Landen 10–12 % der Lebensmittelausgaben im Müll, sind das bei rund 167 € pro Person und Monat etwa 200–240 € pro Person und Jahr. Ihr eigener Betrag hängt davon ab, wie viel Sie ausgeben und was Sie am häufigsten wegwerfen."
+        },
+        {
+          "q": "Welche Lebensmittel werden zu Hause am häufigsten weggeworfen?",
+          "a": "Obst und Gemüse, die fast die Hälfte der Lebensmittelabfälle in Haushalten der EU ausmachen, gefolgt von Brot und gekochten Resten."
+        },
+        {
+          "q": "Speichern Sie meine Antworten?",
+          "a": "Nein. Der Rechner läuft in Ihrem Browser, es wird nichts gesendet oder gespeichert."
+        }
+      ]
+    }
+  }
+}

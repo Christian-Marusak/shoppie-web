@@ -1,0 +1,126 @@
+{
+  "id": "kuracie-maso",
+  "order": 3,
+  "updated": "2026-12-06",
+  "sources": [
+    {
+      "name": "Ruokavirasto (Evira, FI): Tips och råd om trygg matlagning",
+      "url": "https://www.ruokavirasto.fi/globalassets/tietoa-meista/julkaisut/esitteet/elintarvikkeet/tips_och_rad_om_trygg_matlagning.pdf"
+    },
+    {
+      "name": "BfR (DE): Lebensmittelinfektionen im Privathaushalt",
+      "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
+    },
+    {
+      "name": "BfR (DE): Vorkochen für mehrere Tage",
+      "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/vorkochen-fuer-mehrere-tage/"
+    },
+    {
+      "name": "EFSA: Food date labelling (Safe2Eat)",
+      "url": "https://www.efsa.europa.eu/en/safe2eat/food-date-labelling"
+    },
+    {
+      "name": "FSAI (IE): Food storage",
+      "url": "https://www.fsai.ie/consumer-advice/food-safety-and-hygiene/storage"
+    },
+    {
+      "name": "bezpecnostpotravin.cz (MZe ČR): Rozmrazování potravin",
+      "url": "https://bezpecnostpotravin.cz/termin/rozmrazovani-potravin/",
+      "name_de": "bezpecnostpotravin.cz (Landwirtschaftsministerium CZ): Auftauen von Lebensmitteln"
+    },
+    {
+      "name": "Livsmedelsverket (SE): Store food correctly",
+      "url": "https://www.livsmedelsverket.se/en/food-habits-health-and-environment/food-loss-and-waste/plan-wisely-and-use-leftovers/forvara-maten-ratt/"
+    }
+  ],
+  "langs": {
+    "sk": {
+      "slug": "ako-dlho-vydrzi-kuracie-maso",
+      "name": "Kuracie mäso",
+      "title": "Ako dlho vydrží kuracie mäso v chladničke a mrazničke",
+      "description": "Surové kuracie mäso vydrží v chladničke 1–2 dni, v mrazničke 3 mesiace. Uvarené kura zjedzte do 2 dní. Ako ho skladovať a bezpečne rozmraziť.",
+      "summary": "Surové kuracie mäso vydrží v chladničke len 1–2 dni, nie dlhšie ako dátum „spotrebujte do“ na obale. Mleté kuracie pripravte v deň nákupu, najneskôr do 1 dňa. V mrazničke si kura aj mleté kuracie mäso udržia kvalitu 3 mesiace. Uvarené alebo upečené kura zjedzte do 2 dní, zamrazené vydrží 2–3 mesiace.",
+      "body": "<table><tr><th>Potravina</th><th>Chladnička</th><th>Mraznička</th><th>Izbová teplota</th></tr><tr><td>Celé kura (surové)</td><td>1–2 dni</td><td>3 mesiace</td><td>—</td></tr><tr><td>Prsia, stehná, krídla (surové)</td><td>1–2 dni</td><td>3 mesiace</td><td>—</td></tr><tr><td>Mleté kuracie mäso</td><td>v deň nákupu, najneskôr do 1 dňa</td><td>3 mesiace</td><td>—</td></tr><tr><td>Uvarené alebo upečené kura</td><td>do 2 dní</td><td>2–3 mesiace</td><td>max. 2 hodiny</td></tr><tr><td>Kuracia šunka (otvorená)</td><td>3–5 dní</td><td>1–2 mesiace</td><td>—</td></tr></table><h2>Ako skladovať surové kuracie mäso</h2><p>Kura dajte do chladničky hneď po nákupe, na najnižšiu policu v miske alebo uzavretej nádobe. Šťava z mäsa tak nekvapne na iné potraviny. Ak ho nestihnete pripraviť do 2 dní, zamrazte ho v deň nákupu, nie až v posledný deň.</p><h2>Ako bezpečne rozmraziť kura</h2><p>Najbezpečnejšie je rozmrazovať kura v chladničke, menšie kúsky cez noc, celé kura približne deň. Írsky úrad FSAI ráta 24 hodín na každé 2 kg. Rýchlejšie to ide v uzavretom vrecku v studenej vode, ktorú meníte každých 30 minút. Takto rozmrazené kura podľa portálu bezpecnostpotravin.cz hneď tepelne upravte. Kura nerozmrazujte na linke pri izbovej teplote. Kura rozmrazené v chladničke pripravte najlepšie hneď, najneskôr na druhý deň.</p><h2>Ako spoznať pokazené kuracie mäso</h2><p>Pokazené kura má kyslý alebo nepríjemný zápach, lepkavý či slizký povrch a sivastú farbu. Ak si nie ste istí, mäso vyhoďte. Surové kura neumývajte pod tečúcou vodou, baktérie sa tak rozstriekajú po kuchyni, tepelná úprava ich zničí spoľahlivo.</p><h2>Zvyšky z pečeného kurčaťa</h2><p>Mäso z kostí oberte ešte teplé, dajte ho do nádoby a do 2 hodín do chladničky. Hodí sa do šalátu, polievky alebo na sendviče počas nasledujúcich 2 dní.</p>",
+      "faq": [
+        {
+          "q": "Ako dlho vydrží surové kura v chladničke?",
+          "a": "1–2 dni. Ak ho dovtedy nepripravíte, zamrazte ho."
+        },
+        {
+          "q": "Ako dlho vydrží kura v mrazničke?",
+          "a": "Celé kura, prsia, stehná, krídla aj mleté kuracie mäso 3 mesiace, ako uvádza nemecký úrad BfR. Fínsky úrad Ruokavirasto pripúšťa pri porciovanom kurati až 9 mesiacov, my uvádzame kratšiu dobu. Pri −18 °C sa baktérie nemnožia, kvalita však časom klesá."
+        },
+        {
+          "q": "Môžem rozmrazené kura znova zamraziť?",
+          "a": "Surové rozmrazené kura znova nezmrazujte. Írsky úrad FSAI odporúča rozmrazené jedlo znova zamraziť až po uvarení na viac ako 75 °C. Uvarené alebo upečené kura môžete po vychladnutí zamraziť."
+        }
+      ]
+    },
+    "cs": {
+      "slug": "jak-dlouho-vydrzi-kureci-maso",
+      "name": "Kuřecí maso",
+      "title": "Jak dlouho vydrží kuřecí maso v lednici a mrazáku",
+      "description": "Syrové kuřecí maso vydrží v lednici 1–2 dny, v mrazáku 3 měsíce. Uvařené kuře snězte do 2 dnů. Jak ho skladovat a bezpečně rozmrazit.",
+      "summary": "Syrové kuřecí maso vydrží v lednici jen 1–2 dny, ne déle než datum „spotřebujte do“ na obalu. Mleté kuřecí připravte v den nákupu, nejpozději do 1 dne. V mrazáku si kuře i mleté kuřecí maso udrží kvalitu 3 měsíce. Uvařené nebo upečené kuře snězte do 2 dnů, zamrazené vydrží 2–3 měsíce.",
+      "body": "<table><tr><th>Potravina</th><th>Lednice</th><th>Mrazák</th><th>Pokojová teplota</th></tr><tr><td>Celé kuře (syrové)</td><td>1–2 dny</td><td>3 měsíce</td><td>—</td></tr><tr><td>Prsa, stehna, křídla (syrová)</td><td>1–2 dny</td><td>3 měsíce</td><td>—</td></tr><tr><td>Mleté kuřecí maso</td><td>v den nákupu, nejpozději do 1 dne</td><td>3 měsíce</td><td>—</td></tr><tr><td>Uvařené nebo upečené kuře</td><td>do 2 dnů</td><td>2–3 měsíce</td><td>max. 2 hodiny</td></tr><tr><td>Kuřecí šunka (otevřená)</td><td>3–5 dní</td><td>1–2 měsíce</td><td>—</td></tr></table><h2>Jak skladovat syrové kuřecí maso</h2><p>Kuře dejte do lednice hned po nákupu, na nejnižší polici do misky nebo uzavřené nádoby. Šťáva z masa tak neukápne na jiné potraviny. Pokud ho nestihnete připravit do 2 dnů, zamrazte ho v den nákupu, ne až poslední den.</p><h2>Jak bezpečně rozmrazit kuře</h2><p>Nejbezpečnější je rozmrazovat kuře v lednici, menší kousky přes noc, celé kuře přibližně den. Irský úřad FSAI počítá 24 hodin na každé 2 kg. Rychleji to jde v uzavřeném sáčku ve studené vodě, kterou měníte každých 30 minut. Takto rozmrazené kuře podle portálu bezpecnostpotravin.cz ihned tepelně upravte. Kuře nerozmrazujte na lince při pokojové teplotě. Kuře rozmrazené v lednici připravte nejlépe hned, nejpozději druhý den.</p><h2>Jak poznat zkažené kuřecí maso</h2><p>Zkažené kuře má kyselý nebo nepříjemný zápach, lepkavý či slizký povrch a našedlou barvu. Pokud si nejste jisti, maso vyhoďte. Syrové kuře neomývejte pod tekoucí vodou, bakterie se tak rozstříkají po kuchyni, tepelná úprava je spolehlivě zničí.</p><h2>Zbytky z pečeného kuřete</h2><p>Maso z kostí oberte ještě teplé, dejte ho do nádoby a do 2 hodin do lednice. Hodí se do salátu, polévky nebo na sendviče během následujících 2 dnů.</p>",
+      "faq": [
+        {
+          "q": "Jak dlouho vydrží syrové kuře v lednici?",
+          "a": "1–2 dny. Pokud ho do té doby nepřipravíte, zamrazte ho."
+        },
+        {
+          "q": "Jak dlouho vydrží kuře v mrazáku?",
+          "a": "Celé kuře, prsa, stehna, křídla i mleté kuřecí maso 3 měsíce, jak uvádí německý úřad BfR. Finský úřad Ruokavirasto připouští u porcovaného kuřete až 9 měsíců, my uvádíme kratší dobu. Při −18 °C se bakterie nemnoží, kvalita však časem klesá."
+        },
+        {
+          "q": "Mohu rozmrazené kuře znovu zamrazit?",
+          "a": "Syrové rozmrazené kuře znovu nezmrazujte. Irský úřad FSAI doporučuje rozmrazené jídlo znovu zamrazit až po uvaření na více než 75 °C. Uvařené nebo upečené kuře můžete po vychladnutí zamrazit."
+        }
+      ]
+    },
+    "en": {
+      "slug": "how-long-does-chicken-last",
+      "name": "Chicken",
+      "title": "How long does chicken last in the fridge and freezer",
+      "description": "Raw chicken lasts 1–2 days in the fridge and 3 months in the freezer. Eat cooked chicken within 2 days. How to store it and thaw it safely.",
+      "summary": "Raw chicken lasts only 1–2 days in the fridge, never beyond the “use by” date. Cook chicken mince on the day you buy it, within 1 day at the latest. In the freezer chicken and chicken mince keep their quality for 3 months. Eat cooked or roast chicken within 2 days; frozen, it keeps for 2–3 months.",
+      "body": "<table><tr><th>Food</th><th>Fridge</th><th>Freezer</th><th>Room temperature</th></tr><tr><td>Whole chicken (raw)</td><td>1–2 days</td><td>3 months</td><td>—</td></tr><tr><td>Breasts, thighs, wings (raw)</td><td>1–2 days</td><td>3 months</td><td>—</td></tr><tr><td>Chicken mince</td><td>on the day of purchase, within 1 day at the latest</td><td>3 months</td><td>—</td></tr><tr><td>Cooked or roast chicken</td><td>within 2 days</td><td>2–3 months</td><td>2 hours max.</td></tr><tr><td>Chicken ham (opened)</td><td>3–5 days</td><td>1–2 months</td><td>—</td></tr></table><h2>How to store raw chicken</h2><p>Put chicken in the fridge straight after shopping, on the bottom shelf in a bowl or sealed container. That way juices from the meat cannot drip onto other food. If you will not cook it within 2 days, freeze it on the day you buy it, not on the last day.</p><h2>How to thaw chicken safely</h2><p>The safest way to thaw chicken is in the fridge: smaller pieces overnight, a whole chicken about a day. The Food Safety Authority of Ireland (FSAI) allows 24 hours for every 2 kg. It is quicker in a sealed bag in cold water, changed every 30 minutes. According to the Czech portal bezpecnostpotravin.cz, cook chicken thawed this way straight away. Do not thaw chicken on the worktop at room temperature. Cook chicken thawed in the fridge ideally straight away, at the latest the next day.</p><h2>How to tell if chicken has gone off</h2><p>Spoiled chicken has a sour or unpleasant smell, a sticky or slimy surface and a greyish colour. If you are not sure, throw the meat away. Do not rinse raw chicken under the tap, as this splashes bacteria around the kitchen; cooking destroys them reliably.</p><h2>Leftovers from roast chicken</h2><p>Strip the meat from the bones while it is still warm, put it in a container and into the fridge within 2 hours. It is good in salads, soups or sandwiches over the next 2 days.</p>",
+      "faq": [
+        {
+          "q": "How long does raw chicken last in the fridge?",
+          "a": "1–2 days. If you do not cook it by then, freeze it."
+        },
+        {
+          "q": "How long does chicken last in the freezer?",
+          "a": "Whole chicken, breasts, thighs, wings and chicken mince 3 months, as the German BfR advises. The Finnish Food Authority (Ruokavirasto) allows up to 9 months for chicken pieces; we give the shorter time. Bacteria do not multiply at −18 °C, but quality drops over time."
+        },
+        {
+          "q": "Can I refreeze thawed chicken?",
+          "a": "Do not refreeze raw thawed chicken. The FSAI advises refreezing thawed food only after it has been cooked to over 75 °C. You can freeze cooked or roast chicken once it has cooled."
+        }
+      ]
+    },
+    "de": {
+      "slug": "wie-lange-haelt-haehnchen",
+      "name": "Hähnchen",
+      "title": "Wie lange hält Hähnchen im Kühlschrank und eingefroren?",
+      "description": "Rohes Hähnchen hält 1–2 Tage im Kühlschrank und 3 Monate eingefroren. Gegartes innerhalb von 2 Tagen essen. So lagern und tauen Sie es sicher auf.",
+      "summary": "Rohes Hähnchen hält sich im Kühlschrank nur 1–2 Tage, nie über das Verbrauchsdatum („zu verbrauchen bis“) hinaus. Hähnchenhackfleisch garen Sie am Tag des Einkaufs, spätestens innerhalb von 1 Tag. Eingefroren behalten Hähnchen und Hähnchenhack 3 Monate ihre Qualität. Gegartes oder gebratenes Hähnchen essen Sie innerhalb von 2 Tagen; eingefroren hält es 2–3 Monate.",
+      "body": "<table><tr><th>Lebensmittel</th><th>Kühlschrank</th><th>Gefrierschrank</th><th>Raumtemperatur</th></tr><tr><td>Ganzes Hähnchen (roh)</td><td>1–2 Tage</td><td>3 Monate</td><td>—</td></tr><tr><td>Brust, Schenkel, Flügel (roh)</td><td>1–2 Tage</td><td>3 Monate</td><td>—</td></tr><tr><td>Hähnchenhackfleisch</td><td>am Tag des Einkaufs, spätestens innerhalb von 1 Tag</td><td>3 Monate</td><td>—</td></tr><tr><td>Gegartes oder gebratenes Hähnchen</td><td>innerhalb von 2 Tagen</td><td>2–3 Monate</td><td>höchstens 2 Stunden</td></tr><tr><td>Geflügelschinken (geöffnet)</td><td>3–5 Tage</td><td>1–2 Monate</td><td>—</td></tr></table><h2>Wie lagert man rohes Hähnchen?</h2><p>Legen Sie Hähnchen gleich nach dem Einkauf in den Kühlschrank, ins unterste Fach in eine Schüssel oder einen geschlossenen Behälter. So kann kein Fleischsaft auf andere Lebensmittel tropfen. Wenn Sie es nicht innerhalb von 2 Tagen zubereiten, frieren Sie es am Tag des Einkaufs ein, nicht erst am letzten Tag.</p><h2>Wie taut man Hähnchen sicher auf?</h2><p>Am sichersten tauen Sie Hähnchen im Kühlschrank auf: kleinere Stücke über Nacht, ein ganzes Hähnchen etwa einen Tag. Die irische Lebensmittelbehörde (FSAI) rechnet mit 24 Stunden pro 2 kg. Schneller geht es in einem dichten Beutel in kaltem Wasser, das Sie alle 30 Minuten wechseln. Laut dem tschechischen Portal bezpecnostpotravin.cz sollten Sie so aufgetautes Hähnchen sofort garen. Tauen Sie Hähnchen nicht bei Raumtemperatur auf der Arbeitsfläche auf. Im Kühlschrank aufgetautes Hähnchen garen Sie am besten sofort, spätestens am nächsten Tag.</p><h2>Woran erkennt man verdorbenes Hähnchen?</h2><p>Verdorbenes Hähnchen riecht sauer oder unangenehm, hat eine klebrige oder schmierige Oberfläche und eine gräuliche Farbe. Wenn Sie unsicher sind, werfen Sie das Fleisch weg. Spülen Sie rohes Hähnchen nicht unter dem Wasserhahn ab, denn dabei verspritzen Sie Bakterien in der ganzen Küche; beim Garen werden sie zuverlässig abgetötet.</p><h2>Reste vom Brathähnchen</h2><p>Lösen Sie das Fleisch noch warm von den Knochen, füllen Sie es in einen Behälter und stellen Sie es innerhalb von 2 Stunden in den Kühlschrank. In den nächsten 2 Tagen passt es gut in Salate, Suppen oder Sandwiches.</p>",
+      "faq": [
+        {
+          "q": "Wie lange hält rohes Hähnchen im Kühlschrank?",
+          "a": "1–2 Tage. Wenn Sie es bis dahin nicht zubereiten, frieren Sie es ein."
+        },
+        {
+          "q": "Wie lange hält Hähnchen im Gefrierschrank?",
+          "a": "Ganzes Hähnchen, Brust, Schenkel, Flügel und Hähnchenhackfleisch 3 Monate, wie das deutsche Bundesinstitut für Risikobewertung (BfR) rät. Die finnische Lebensmittelbehörde (Ruokavirasto) nennt für Hähnchenteile bis zu 9 Monate; wir geben die kürzere Zeit an. Bei −18 °C vermehren sich Bakterien nicht, die Qualität lässt aber mit der Zeit nach."
+        },
+        {
+          "q": "Kann man aufgetautes Hähnchen wieder einfrieren?",
+          "a": "Rohes aufgetautes Hähnchen frieren Sie nicht wieder ein. Die FSAI rät, aufgetaute Lebensmittel erst wieder einzufrieren, nachdem sie auf über 75 °C erhitzt wurden. Gegartes oder gebratenes Hähnchen können Sie nach dem Abkühlen einfrieren."
+        }
+      ]
+    }
+  }
+}

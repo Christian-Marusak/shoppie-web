@@ -1,0 +1,113 @@
+{
+  "id": "ako-spoznat-falosnu-zlavu",
+  "date": "2026-12-03",
+  "time": "15:14",
+  "langs": {
+    "sk": {
+      "slug": "ako-spoznat-falosnu-zlavu",
+      "title": "Ako spoznať falošnú zľavu: pravidlo 30 dní a rýchly výpočet",
+      "description": "Ako spoznať falošnú zľavu v obchode aj na e-shope: čo musí byť na cenovke, ako prepočítať skutočnú zľavu a čo zistila SOI pri kontrolách.",
+      "keywords": [
+        "ako spoznať falošnú zľavu",
+        "najnižšia cena za posledných 30 dní",
+        "skutočná zľava",
+        "predchádzajúca cena",
+        "falošné zľavy SOI"
+      ],
+      "summary": "Falošnú zľavu spoznáte podľa cenovky: musí na nej byť najnižšia cena za posledných 30 dní a percento zľavy sa smie počítať len z nej. Ak chýba alebo percento nesedí, zľava je podozrivá. Pri kontrole SOI v zime 2025/2026 mala chyby takmer každá šiesta prevádzka.",
+      "body": "<p>Ako spoznať falošnú zľavu? Na cenovke musí byť okrem akciovej ceny aj <strong>najnižšia cena za posledných 30 dní</strong> a percento zľavy sa smie počítať len z nej. Ak táto cena chýba alebo percento nesedí, zľava je podozrivá. Pred Vianocami a januárovými výpredajmi sa to oplatí vedieť: pripravili sme výpočet na 10 sekúnd, príklady a kontrolný zoznam do obchodu.</p>\n<h2>Čo hovorí zákon o zľavách na Slovensku?</h2>\n<p>Podľa § 7 <a href=\"https://static.slov-lex.sk/pdf/SK/ZZ/2024/108/ZZ_2024_108_20260731.pdf\">zákona č. 108/2024 Z. z. o ochrane spotrebiteľa</a> musí obchodník v každom oznámení o znížení ceny uviesť predchádzajúcu cenu. Je to najnižšia cena, za ktorú tovar predával 30 dní pred zľavou (pri novom tovare od začiatku predaja). Z nej sa počíta aj percento zľavy.</p>\n<p>Súdny dvor EÚ v septembri 2024 v spore s reťazcom Aldi Süd potvrdil, že aj inzerované percento či nápis „najlepšia cena“ musia vychádzať z tejto 30-dňovej ceny (<a href=\"https://curia.europa.eu/jcms/upload/docs/application/pdf/2024-09/cp240152sk.pdf\">tlačová správa Súdneho dvora, vec C-330/23</a>). Rovnaké pravidlo platí v celej EÚ vrátane Česka.</p>\n<h2>Ako často sú zľavy zle uvedené?</h2>\n<p>Často. Slovenská obchodná inšpekcia od 24. novembra 2025 do 23. januára 2026 skontrolovala 180 prevádzok a 6 022 druhov tovaru. Porušenie zákona našla v 32 prevádzkach, teda takmer v každej šiestej (<a href=\"https://www.bystricak.sk/clanky/12236/soi-odhalila-pochybenia-pri-dodrziavani-zliav-medzi-obchodmi-figuruju-aj-zname-prevadzky-v-bystrickom-kraji\">správa o výsledkoch kontroly SOI</a>).</p>\n<ul>\n<li>Pravidlá o znížení ceny porušilo 23 prevádzok pri 81 z 2 464 kontrolovaných tovarov v zľave.</li>\n<li>V 8 prevádzkach počítali percento z inej než predchádzajúcej ceny.</li>\n<li>Pri akcii „SALE až do 50 %“ bola u 6 z 12 tovarov prečiarknutá cena, ktorá nebola najnižšou za 30 dní.</li>\n</ul>\n<p>Na internete je to podobné: pri celoeurópskej kontrole Black Friday a Cyber Monday 2025 zobrazovala zľavy nesprávne asi tretina z 314 e-shopov (<a href=\"https://www.eubusiness.com/consumer/online-traders-in-europe-incorrectly-displayed-discounts-on-black-friday-and-cyber-monday/\">EUbusiness o kontrole Európskej komisie</a>).</p>\n<h2>Ako si zľavu prepočítať priamo v obchode?</h2>\n<p>Skutočná zľava = (najnižšia cena za 30 dní − akciová cena) ÷ najnižšia cena za 30 dní × 100. Rýchly odhad: ak akciová cena tvorí 80 % tej 30-dňovej, zľava je 20 %. Ak na cenovke najnižšia cena za 30 dní chýba, nemáte z čoho rátať.</p>\n<table><tr><th>Príklad (ilustračné ceny)</th><th>Prečiarknutá cena</th><th>Najnižšia za 30 dní</th><th>Akcia</th><th>Skutočná zľava</th></tr>\n<tr><td>Káva 1 kg, nápis „−27 %“</td><td>14,99 €</td><td>10,99 €</td><td>10,99 €</td><td>0 %</td></tr>\n<tr><td>Pracie gély, nápis „−40 %“</td><td>24,90 €</td><td>17,90 €</td><td>14,90 €</td><td>17 %</td></tr>\n<tr><td>Čokoládový kalendár, „−20 %“</td><td>5,49 €</td><td>5,49 €</td><td>4,39 €</td><td>20 %</td></tr></table>\n<p>V prvých dvoch riadkoch je zľava vypočítaná zo staršej, vyššej ceny, čo zákon nedovoľuje. Iba tretí príklad je v poriadku.</p>\n<h2>Kedy pravidlo 30 dní neplatí?</h2>\n<p>Zákon pozná dve výnimky. Netýka sa tovaru, ktorý sa rýchlo kazí, napríklad pečiva, mäsa či zrelého ovocia so zníženou cenou pred koncom trvanlivosti. Pri postupnom znižovaní ceny (−20 %, potom −40 %) smie obchodník uvádzať cenu spred prvého zníženia, aj keď je staršia ako 30 dní.</p>\n<p>Pozor aj na formulácie, ktoré zľavu len naznačujú: „akcia“, „super cena“, „výhodné balenie“ či „2 + 1 zadarmo“. Pri nich porovnajte <strong>jednotkovú cenu</strong> za kilogram alebo liter uvedenú na cenovke. Veľké balenie býva niekedy drahšie na kilogram ako bežné.</p>\n<h2>Kontrolný zoznam: 6 otázok pred kúpou tovaru v zľave</h2>\n<ol>\n<li>Je na cenovke uvedená najnižšia cena za posledných 30 dní?</li>\n<li>Sedí percento zľavy s touto cenou, nie s prečiarknutou?</li>\n<li>Je jednotková cena (€/kg, €/l) nižšia ako pri bežnom balení?</li>\n<li>Pri e-shope: ukazuje porovnávač cien (napr. vývoj ceny na Heureke) pred akciou nižšiu cenu?</li>\n<li>Bol tovar na vašom nákupnom zozname, alebo ho kupujete len pre červenú cenovku?</li>\n<li>Zjete alebo spotrebujete väčšie balenie skôr, než sa pokazí?</li>\n</ol>\n<h2>Čo robiť, keď narazíte na falošnú zľavu?</h2>\n<p>Odfoťte cenovku aj regál a uschovajte si bloček. Ak pokladnica účtuje viac než cenovka, upozornite pokladníka hneď. Klamlivú zľavu môžete nahlásiť ako podnet <a href=\"https://www.soi.sk/\">Slovenskej obchodnej inšpekcii</a>, ktorá za porušenie zákona ukladá pokuty.</p>\n<h2>Ako nakupovať v akciách so Shoppie</h2>\n<p>Najlacnejšia zľava je tá, ktorú nekúpite zbytočne. V <a href=\"../\">Shoppie</a> si pred cestou do obchodu zapíšete, čo naozaj potrebujete, a návrhy vám pripomenú, čo doma asi dochádza. Akciu tak využijete na veci zo zoznamu. Sken bločku po nákupe rozpozná produkty aj ceny vrátane zliav, takže hneď vidíte, či pokladnica zľavu naozaj odpočítala.</p>",
+      "faq": [
+        {
+          "q": "Musí byť na cenovke najnižšia cena za 30 dní?",
+          "a": "Áno. Pri každom oznámení o zľave musí obchodník uviesť predchádzajúcu cenu, teda najnižšiu cenu za 30 dní pred zľavou. Výnimkou je tovar, ktorý sa rýchlo kazí."
+        },
+        {
+          "q": "Z akej ceny sa počíta percento zľavy?",
+          "a": "Z najnižšej ceny za posledných 30 dní, nie z vyššej „bežnej“ ceny. Potvrdil to aj Súdny dvor EÚ vo veci C-330/23."
+        },
+        {
+          "q": "Platí pravidlo 30 dní aj pri zlacnenom pečive alebo mäse?",
+          "a": "Nie. Zákon ho nevyžaduje pri tovare, ktorý podlieha rýchlej skaze, napríklad pri potravinách zlacnených pred koncom trvanlivosti."
+        },
+        {
+          "q": "Kde nahlásiť falošnú zľavu?",
+          "a": "Podnet podáte Slovenskej obchodnej inšpekcii. Priložte fotku cenovky a ak máte, aj bloček."
+        }
+      ],
+      "image_alt": "Regál v obchode s potravinami a prázdnymi cenovkami pri kávach, čokoládových kalendároch a pracích prostriedkoch."
+    },
+    "cs": {
+      "slug": "jak-poznat-falesnou-slevu",
+      "title": "Jak poznat falešnou slevu: pravidlo 30 dní a rychlý výpočet",
+      "description": "Jak poznat falešnou slevu v obchodě i na e-shopu: co musí být na cenovce, jak přepočítat skutečnou slevu a co zjistila ČOI při kontrolách.",
+      "keywords": [
+        "jak poznat falešnou slevu",
+        "nejnižší cena za 30 dní",
+        "skutečná sleva",
+        "falešné slevy ČOI",
+        "výpočet slevy"
+      ],
+      "summary": "Falešnou slevu poznáte podle cenovky: musí na ní být nejnižší cena za posledních 30 dní a procento slevy se smí počítat jen z ní. Pokud chybí nebo procento nesedí, je sleva podezřelá. ČOI v roce 2025 našla porušení zhruba v každé druhé kontrole slev.",
+      "body": "<p>Jak poznat falešnou slevu? Na cenovce musí být kromě akční ceny také <strong>nejnižší cena za posledních 30 dní</strong> a procento slevy se smí počítat jen z ní. Pokud tato cena chybí nebo procento nesedí, je sleva podezřelá. Před Vánoci a lednovými výprodeji se to hodí: připravili jsme výpočet na 10 sekund, příklady a kontrolní seznam do obchodu.</p>\n<h2>Co říká zákon o slevách v Česku?</h2>\n<p>Podle § 12a zákona o ochraně spotřebitele (platí od ledna 2023) musí obchodník u každé slevy uvést nejnižší cenu, za kterou zboží nabízel a prodával 30 dní před slevou, a výši slevy počítat z ní. Pravidla shrnuje <a href=\"https://coi.gov.cz/slevy/\">Česká obchodní inspekce</a>.</p>\n<p>Soudní dvůr EU v září 2024 ve sporu s řetězcem Aldi Süd potvrdil, že i inzerované procento nebo nápis „nejlepší cena“ musí vycházet z této třicetidenní ceny (<a href=\"https://curia.europa.eu/jcms/jcms/p1_4575175/cs\">tisková zpráva Soudního dvora, věc C-330/23</a>).</p>\n<h2>Jak často jsou slevy uvedeny špatně?</h2>\n<p>Často. ČOI v roce 2025 provedla 1 432 kontrol zaměřených na slevy a porušení zjistila v 734 z nich, tedy zhruba v každé druhé. Chybějící nebo špatně použitá nejnižší cena za 30 dní se objevila ve 324 případech (<a href=\"https://coi.gov.cz/wp-content/uploads/2026/04/COI_Vyrocni_zprava_2025.pdf\">výroční zpráva ČOI 2025</a>).</p>\n<p>Na internetu je to podobné: při celoevropské kontrole Black Friday a Cyber Monday 2025 zobrazovala slevy nesprávně asi třetina z 314 e-shopů (<a href=\"https://www.eubusiness.com/consumer/online-traders-in-europe-incorrectly-displayed-discounts-on-black-friday-and-cyber-monday/\">EUbusiness o kontrole Evropské komise</a>).</p>\n<h2>Jak si slevu přepočítat přímo v obchodě?</h2>\n<p>Skutečná sleva = (nejnižší cena za 30 dní − akční cena) ÷ nejnižší cena za 30 dní × 100. Rychlý odhad: pokud akční cena tvoří 80 % té třicetidenní, sleva je 20 %. Pokud nejnižší cena za 30 dní na cenovce chybí, nemáte z čeho počítat.</p>\n<table><tr><th>Příklad (ilustrační ceny)</th><th>Přeškrtnutá cena</th><th>Nejnižší za 30 dní</th><th>Akce</th><th>Skutečná sleva</th></tr>\n<tr><td>Káva 1 kg, nápis „−27 %“</td><td>379 Kč</td><td>279 Kč</td><td>279 Kč</td><td>0 %</td></tr>\n<tr><td>Prací gel, nápis „−40 %“</td><td>599 Kč</td><td>449 Kč</td><td>359 Kč</td><td>20 %</td></tr>\n<tr><td>Čokoládový kalendář, „−20 %“</td><td>139 Kč</td><td>139 Kč</td><td>111 Kč</td><td>20 %</td></tr></table>\n<p>V prvních dvou řádcích je sleva počítána ze starší, vyšší ceny, což zákon nedovoluje. V pořádku je jen třetí příklad.</p>\n<h2>Kdy pravidlo 30 dní neplatí?</h2>\n<p>Podle ČOI se netýká zboží, které se rychle kazí nebo má krátkou trvanlivost, například pečiva či masa zlevněného před koncem data. U postupně se zvyšující slevy (−20 %, pak −40 %) smí obchodník uvádět cenu z doby před první slevou, pokud kroky na sebe navazují bez přerušení.</p>\n<p>Výjimkou jsou i cílené výhody: personalizované kupóny, body nebo narozeninové slevy z věrnostního programu. A pozor na slova jako „akce“ či „super cena“. ČOI upozorňuje, že <a href=\"https://coi.gov.cz/ne-kazde-zbozi-v-akci-ma-nizsi-cenu/\">ne každé zboží v akci má nižší cenu</a>. U „výhodných balení“ a „2 + 1 zdarma“ porovnejte <strong>jednotkovou cenu</strong> za kilogram nebo litr.</p>\n<h2>Kontrolní seznam: 6 otázek před koupí zboží ve slevě</h2>\n<ol>\n<li>Je na cenovce uvedena nejnižší cena za posledních 30 dní?</li>\n<li>Sedí procento slevy s touto cenou, ne s přeškrtnutou?</li>\n<li>Je jednotková cena (Kč/kg, Kč/l) nižší než u běžného balení?</li>\n<li>U e-shopu: ukazuje srovnávač (např. vývoj ceny na Heurece) před akcí nižší cenu?</li>\n<li>Bylo zboží na vašem nákupním seznamu, nebo ho kupujete jen kvůli červené cenovce?</li>\n<li>Spotřebujete větší balení dřív, než se zkazí?</li>\n</ol>\n<h2>Co dělat, když narazíte na falešnou slevu?</h2>\n<p>Vyfoťte cenovku i regál a schovejte si účtenku. Pokud pokladna účtuje víc než cenovka, upozorněte na to hned. Klamavou slevu můžete nahlásit <a href=\"https://coi.gov.cz/pro-spotrebitele/spotrebitelsky-pruvodce/podani-stiznosti-podnetu-dotazu/\">České obchodní inspekci přes e-podatelnu</a>.</p>\n<h2>Jak nakupovat v akcích se Shoppie</h2>\n<p>Nejlevnější sleva je ta, kterou nekoupíte zbytečně. V <a href=\"../\">Shoppie</a> si před cestou do obchodu zapíšete, co opravdu potřebujete, a návrhy vám připomenou, co doma asi dochází. Akci tak využijete na věci ze seznamu. Sken účtenky po nákupu rozpozná produkty i ceny včetně slev, takže hned vidíte, jestli pokladna slevu opravdu odečetla.</p>",
+      "faq": [
+        {
+          "q": "Musí být na cenovce nejnižší cena za 30 dní?",
+          "a": "Ano. U každé slevy musí obchodník uvést nejnižší cenu za 30 dní před slevou. Výjimkou je zboží, které se rychle kazí, a cílené výhody z věrnostních programů."
+        },
+        {
+          "q": "Z jaké ceny se počítá procento slevy?",
+          "a": "Z nejnižší ceny za posledních 30 dní, ne z vyšší „běžné“ ceny. Potvrdil to i Soudní dvůr EU ve věci C-330/23."
+        },
+        {
+          "q": "Je akce totéž co sleva?",
+          "a": "Ne vždy. Nápis „akce“ nebo „super cena“ nemusí znamenat nižší cenu. Porovnejte jednotkovou cenu a nejnižší cenu za 30 dní, pokud je uvedena."
+        },
+        {
+          "q": "Kam nahlásit falešnou slevu?",
+          "a": "České obchodní inspekci přes e-podatelnu. Přiložte fotku cenovky a případně účtenku."
+        }
+      ],
+      "image_alt": "Regál v obchodě s potravinami a prázdnými cenovkami u káv, čokoládových kalendářů a pracích prostředků."
+    },
+    "en": {
+      "slug": "how-to-spot-fake-discounts",
+      "title": "How to Spot Fake Discounts: the EU 30-Day Price Rule",
+      "description": "How to spot fake discounts in EU shops and online: what the price label must show, how to work out the real discount, and what inspectors found.",
+      "keywords": [
+        "how to spot fake discounts",
+        "lowest price in the last 30 days",
+        "EU 30-day price rule",
+        "real discount calculation",
+        "Omnibus directive discounts"
+      ],
+      "summary": "To spot a fake discount in the EU, check the label: it must show the lowest price from the last 30 days, and the percentage off may only be calculated from that price. If it's missing or the maths doesn't add up, be suspicious. In a 2025 EU check, about one in three online shops got discounts wrong.",
+      "body": "<p>How do you spot a fake discount in the EU? Next to the sale price, the label must show the <strong>lowest price from the last 30 days</strong>, and the percentage off may only be calculated from that price. If it is missing or the maths doesn't add up, be suspicious. Below you'll find a 10-second calculation, worked examples and an in-store checklist for the Christmas and January sales.</p>\n<h2>What is the EU 30-day lowest price rule?</h2>\n<p>Since the Omnibus Directive, every announced price reduction in the EU must state the prior price: the lowest price the trader charged in the 30 days before the reduction (or since launch for new products). In September 2024 the EU Court of Justice ruled in a case against Aldi Süd that the advertised percentage and claims such as “best price” must also be based on that 30-day price (<a href=\"https://curia.europa.eu/jcms/upload/docs/application/pdf/2024-09/cp240152en.pdf\">Court of Justice press release, case C-330/23</a>).</p>\n<h2>How common are misleading discounts?</h2>\n<p>Very common. In a coordinated check of Black Friday and Cyber Monday 2025, consumer authorities from 23 EU countries plus Iceland and Norway screened 314 online traders and found that about one in three displayed discounts incorrectly (<a href=\"https://www.eubusiness.com/consumer/online-traders-in-europe-incorrectly-displayed-discounts-on-black-friday-and-cyber-monday/\">EUbusiness on the Commission sweep</a>; background on <a href=\"https://commission.europa.eu/topics/consumers/consumer-rights-and-complaints/enforcement-consumer-protection/sweeps_en\">EU sweeps</a>).</p>\n<p>Physical shops are not much better. Slovakia's trade inspectorate checked 180 stores between November 2025 and January 2026 and found breaches in 32 of them; at a “SALE up to 50%” event, 6 of 12 checked products showed a crossed-out price that wasn't the 30-day low (<a href=\"https://www.bystricak.sk/clanky/12236/soi-odhalila-pochybenia-pri-dodrziavani-zliav-medzi-obchodmi-figuruju-aj-zname-prevadzky-v-bystrickom-kraji\">report on the SOI inspection, in Slovak</a>). In Czechia, inspectors found breaches in 734 of 1,432 checks in 2025 (<a href=\"https://coi.gov.cz/wp-content/uploads/2026/04/COI_Vyrocni_zprava_2025.pdf\">ČOI annual report 2025, in Czech</a>).</p>\n<h2>How do you calculate the real discount in the shop?</h2>\n<p>Real discount = (30-day lowest price − sale price) ÷ 30-day lowest price × 100. Quick check: if the sale price is 80% of the 30-day low, the discount is 20%. If the label doesn't show the 30-day low at all, you have nothing to calculate from.</p>\n<table><tr><th>Example (illustrative prices)</th><th>Crossed-out price</th><th>30-day low</th><th>Sale price</th><th>Real discount</th></tr>\n<tr><td>Coffee 1 kg, “−27%”</td><td>€14.99</td><td>€10.99</td><td>€10.99</td><td>0%</td></tr>\n<tr><td>Laundry gel, “−40%”</td><td>€24.90</td><td>€17.90</td><td>€14.90</td><td>17%</td></tr>\n<tr><td>Chocolate advent calendar, “−20%”</td><td>€5.49</td><td>€5.49</td><td>€4.39</td><td>20%</td></tr></table>\n<p>The first two discounts are calculated from an older, higher price, which the rules don't allow. Only the third is genuine.</p>\n<h2>When does the 30-day rule not apply?</h2>\n<p>There are two main exceptions. Goods that spoil quickly, such as bread, meat or produce reduced near its date, can be exempt. And with progressive reductions (−20%, then −40%), the trader may keep showing the price from before the first cut, as long as the steps follow each other without a break.</p>\n<p>Wording that only hints at a deal, like “special offer”, “value pack” or “3 for 2”, isn't always a price reduction in the legal sense. Compare the <strong>unit price</strong> per kilo or litre on the shelf label: a big pack is sometimes dearer per kilo than the regular one.</p>\n<h2>Checklist: 6 questions before you buy on sale</h2>\n<ol>\n<li>Does the label show the lowest price from the last 30 days?</li>\n<li>Does the percentage match that price, not the crossed-out one?</li>\n<li>Is the unit price lower than for the regular pack?</li>\n<li>Online: does a price-history tool show a lower price before the sale?</li>\n<li>Was it on your shopping list, or are you buying it because of the red tag?</li>\n<li>Will you use the bigger pack before it goes off?</li>\n</ol>\n<h2>What can you do about a fake discount?</h2>\n<p>Photograph the label and the shelf and keep the receipt. If the till charges more than the label, say so straight away. You can report a misleading discount to your national consumer authority (for example SOI in Slovakia or ČOI in Czechia).</p>\n<h2>Shopping the sales with Shoppie</h2>\n<p>The cheapest deal is the one you don't buy by accident. In <a href=\"../\">Shoppie</a> you write down what you really need before you go, and suggestions remind you what is probably running low, so sales work for your list. After shopping, receipt scanning recognises products and prices including discounts, so you can see straight away whether the till actually applied the discount.</p>",
+      "faq": [
+        {
+          "q": "Do shops have to show the lowest price from the last 30 days?",
+          "a": "Yes, in the EU every announced price reduction must state the lowest price applied in the 30 days before it. Quickly perishable goods can be exempt."
+        },
+        {
+          "q": "What price should the discount percentage be based on?",
+          "a": "On the 30-day lowest price, not on an older, higher regular price. The EU Court of Justice confirmed this in case C-330/23."
+        },
+        {
+          "q": "Is a 'special offer' the same as a discount?",
+          "a": "Not always. Labels like 'special offer' or 'value pack' may not mean a lower price, so compare the unit price per kilo or litre."
+        },
+        {
+          "q": "Where can I report a fake discount?",
+          "a": "To your national consumer authority, such as SOI in Slovakia or ČOI in Czechia. Include a photo of the label and the receipt if you have it."
+        }
+      ],
+      "image_alt": "Supermarket shelf with blank price labels next to coffee, chocolate advent calendars and laundry detergent."
+    }
+  },
+  "image": {
+    "file": "assets/blog/ako-spoznat-falosnu-zlavu.webp",
+    "thumb": "assets/blog/ako-spoznat-falosnu-zlavu-640.webp",
+    "share": "assets/blog/ako-spoznat-falosnu-zlavu.jpg",
+    "width": 1376,
+    "height": 768
+  }
+}

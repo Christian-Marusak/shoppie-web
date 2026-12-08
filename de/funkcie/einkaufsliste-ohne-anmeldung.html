@@ -15,10 +15,10 @@
   <meta property="og:title" content="Einkaufsliste ohne Anmeldung, ohne Werbung, ohne Tracking – Shoppie">
   <meta property="og:description" content="Shoppie ist eine Einkaufsliste ohne Anmeldung, Werbung und Tracking. Kein Server, keine erfassten Daten – alles bleibt auf Ihrem iPhone und in iCloud.">
   <meta property="og:url" content="https://shoppieapp.eu/de/funkcie/einkaufsliste-ohne-anmeldung.html">
-  <meta property="og:image" content="https://shoppieapp.eu/assets/og-en.png">
+  <meta property="og:image" content="https://shoppieapp.eu/assets/og-de.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Shoppie – Einkaufsliste für das iPhone, Bildschirmfotos der App">
+  <meta property="og:image:alt" content="Shoppie – Einkaufsliste fürs iPhone, Bildschirmfotos der App">
   <meta name="twitter:card" content="summary_large_image">
   <meta property="og:locale" content="de_DE">
   <meta name="apple-itunes-app" content="app-id=6832107172">
@@ -30,8 +30,10 @@
   <link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/private-shopping-list-app.html">
   <link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/einkaufsliste-ohne-anmeldung.html">
   <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/nakupny-zoznam-bez-registracie.html">
+  <link rel="alternate" type="application/rss+xml" title="RSS-Feed des Shoppie-Blogs" href="https://shoppieapp.eu/de/blog/feed.xml">
   <link rel="stylesheet" href="../../assets/style.css">
   <script src="../../assets/xmas.js"></script>
+  <script src="../../assets/consent.js"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -61,7 +63,11 @@
       "priceCurrency": "EUR"
     }
   },
-  "dateModified": "2026-12-01"
+  "dateModified": "2026-12-01",
+  "image": [
+    "https://shoppieapp.eu/assets/navody/19-1-en.webp",
+    "https://shoppieapp.eu/assets/navody/19-2-en.webp"
+  ]
 }
   </script>
   <script type="application/ld+json">
@@ -144,7 +150,7 @@
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="../"><img src="../../assets/logo.svg" data-xmas="../../assets/img/xmas/icon-christmas.png" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
-    <nav class="main-nav" aria-label="Hauptmenü"><a href="../">Startseite</a><a href="../funkcie/" aria-current="page">Funktionen</a><a href="../#roadmap">Was kommt</a><a href="../navody/">Anleitungen</a><a href="../support.html">Hilfe</a><a href="../privacy.html">Datenschutz</a></nav>
+    <nav class="main-nav" aria-label="Hauptmenü"><a href="../">Startseite</a><a href="../funkcie/" aria-current="page">Funktionen</a><a href="../#roadmap">Was kommt</a><a href="../navody/">Anleitungen</a><a href="../blog/">Blog</a><a href="../support.html">Hilfe</a><a href="../privacy.html">Datenschutz</a></nav>
     <div class="header-end">
       <nav aria-label="Sprache">
         <ul class="lang">
@@ -153,7 +159,7 @@
       </nav>
       <details class="menu-toggle">
         <summary aria-label="Menu"><span class="burger" aria-hidden="true"></span></summary>
-        <nav class="menu-panel" aria-label="Hauptmenü" onclick="this.parentNode.open = false"><a href="../">Startseite</a><a href="../funkcie/" aria-current="page">Funktionen</a><a href="../#roadmap">Was kommt</a><a href="../navody/">Anleitungen</a><a href="../support.html">Hilfe</a><a href="../privacy.html">Datenschutz</a></nav>
+        <nav class="menu-panel" aria-label="Hauptmenü" onclick="this.parentNode.open = false"><a href="../">Startseite</a><a href="../funkcie/" aria-current="page">Funktionen</a><a href="../#roadmap">Was kommt</a><a href="../navody/">Anleitungen</a><a href="../blog/">Blog</a><a href="../support.html">Hilfe</a><a href="../privacy.html">Datenschutz</a></nav>
       </details>
     </div>
   </div>
@@ -163,9 +169,10 @@
     <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Startseite</a> › <a href="./">Funktionen</a> › Datenschutz</nav>
     <article>
       <h1>Einkaufsliste ohne Anmeldung, ohne Werbung, ohne Tracking</h1>
-      <p class="meta">Aktualisiert <time datetime="2026-12-01">1. Dezember 2026</time></p>
+      <p class="meta">Aktualisiert am <time datetime="2026-12-01">1. Dezember 2026</time></p>
       <aside class="post-summary" aria-label="Kurz gesagt"><h2>Kurz gesagt</h2><p>Shoppie ist eine Einkaufsliste ohne Anmeldung, ohne Werbung und ohne Tracking. Es hat keinen Server und erfasst nichts über Sie. Ihre Liste mit ihren Tags, der Verlauf und Ihre Garantien liegen nur auf Ihrem iPhone und in Ihrer privaten iCloud, und Sie können sie jederzeit löschen.</p></aside>
-      <div class="post-body"><p>Eine Einkaufsliste verrät mehr über Ihren Haushalt, als man denkt: was Sie essen, wo Sie einkaufen, sogar wann Sie feiern. Darum haben wir Shoppie so gebaut, dass es nichts über Sie erfasst. App öffnen und die Liste schreiben – ohne Anmeldung, ohne E-Mail-Adresse, ohne Passwort.</p><h2 id="was-shoppie-nicht-tut">Was Shoppie nicht tut</h2><ul><li><strong>Keine Anmeldung</strong>, nichts zu registrieren.</li><li><strong>Keine Analyse, kein Tracking, keine Werbung.</strong></li><li><strong>Keine SDKs oder Dienste von Dritten.</strong></li><li><strong>Kein Server</strong> – die App schickt uns überhaupt keine Daten, und wir haben keinen Zugriff auf Ihre.</li></ul><p>Darum trägt Shoppie im App Store die Angabe <em>Keine Daten erfasst</em>.</p><h2 id="wo-ihre-daten-liegen">Wo Ihre Daten liegen</h2><p>Ihre Einkaufsliste samt Notizen, Tags (Name, Emoji und Farbe), der Einkaufsverlauf, der Vorrat, regelmäßige Artikel, Geschäfte mit der gelernten Reihenfolge der Gänge, eigene Preise, Kundenkarten, Garantien, Fotos von Kassenbons und Einstellungen sind auf Ihrem iPhone gespeichert. Zwischen Ihren Geräten werden sie über Ihre private iCloud (Apple CloudKit) synchronisiert, für die die Datenschutzrichtlinie von Apple gilt. Korrekturen von Produkten auf Kassenbons merkt sich Shoppie nur auf diesem iPhone – nicht in iCloud und nicht im Haushalt.</p><h2 id="geteilter-haushalt-und-privatsphare">Geteilter Haushalt und Privatsphäre</h2><p>Laden Sie jemanden über iCloud in Ihren <a href="geteilte-einkaufsliste.html">Haushalt</a> ein, kann er die Liste mit ihren Tags, Einkaufsverlauf, Vorrat, regelmäßige Artikel, Geschäfte, eigene Preise und Kundenkarten sehen und bearbeiten. Garantien samt Fotos der Kassenbons und Ihre Einstellungen bleiben privat. Der Eigentümer kann das Teilen jederzeit beenden oder ein Mitglied entfernen, und ein Mitglied kann den Haushalt jederzeit verlassen.</p><h2 id="kamera-standort-und-mitteilungen">Kamera, Standort und Mitteilungen</h2><p>Kamera und Fotos nutzt Shoppie nur für vier Dinge: Kassenbons scannen, ein Foto des Kassenbons zu einer Garantie hinzufügen, ein <a href="rezept-zur-einkaufsliste.html">Rezept vom Foto</a> oder ein geteiltes Rezeptbild lesen und eine Kundenkarte scannen oder aus einem Foto oder Bildschirmfoto lesen. Gelesen wird direkt auf Ihrem iPhone mit Apple Vision, nichts geht ins Internet. Bei Rezepten hilft auf iPhones mit Apple Intelligence das Apple-Modell auf dem Gerät; Fotos und Rezepte werden nicht gespeichert.</p><p>Den Standort nutzt Shoppie nur für den <a href="einkaufsmodus.html">Einkaufsmodus</a> und nur bei geöffneter App („Beim Verwenden der App“). Ihr Standort wird weder gespeichert noch irgendwohin gesendet, gespeichert wird nur das Geschäft. Erinnerungen an Ablaufdaten und Garantien plant Ihr iPhone selbst – wir schicken keine Push-Mitteilungen.</p><h2 id="warum-wir-shoppie-so-gebaut-haben">Warum wir Shoppie so gebaut haben</h2><p>Daten, die wir nicht haben, können weder verloren gehen noch missbraucht werden. Wir müssen nicht wissen, wer Sie sind, damit Ihre Einkaufsliste funktioniert. Shoppie ist kostenlos und ohne Werbung, wir haben also keinen Grund, Sie zu verfolgen. Das Synchronisieren zwischen Ihren Geräten und mit dem Haushalt übernimmt iCloud, das Ihr iPhone ohnehin hat.</p><h2 id="so-l-schen-sie-ihre-daten">So löschen Sie Ihre Daten</h2><ol><li>Den Einkaufsverlauf löschen Sie unter <strong>Einstellungen → Verlauf → Einkaufsverlauf löschen</strong>, den Vorrat unter <strong>Einstellungen → Vorrat → Vorrat leeren</strong>.</li><li>Bestätigen Sie mit <strong>Löschen</strong>. Das kann nicht rückgängig gemacht werden.</li><li>Artikel der Liste, Tags, regelmäßige Artikel und Garantien löschen Sie direkt in der App, eigene Preise in der <strong>Einkaufsschätzung</strong> und eine Kundenkarte unter <strong>Einstellungen → Kundenkarten</strong> (Karte nach links wischen → <strong>Löschen</strong>).</li><li>Die Kopie in iCloud entfernen Sie unter <strong>iPhone-Einstellungen → [Ihr Name] → iCloud → Speicher verwalten → Shoppie</strong>.</li></ol><p>Eine Anleitung Schritt für Schritt mit Bildschirmfotos finden Sie unter <a href="../navody/shoppie-daten-loeschen-icloud.html">Shoppie-Daten in der App und in iCloud löschen</a>. Die vollständige Erklärung steht in unserer <a href="../privacy.html">Datenschutzerklärung</a>.</p></div>
+      <div class="feature-shots"><figure class="howto-shot"><img src="../../assets/navody/19-1-en.webp" alt="Die Einstellungen in Shoppie mit Einkaufsverlauf löschen" width="600" height="1304" loading="eager"></figure><figure class="howto-shot"><img src="../../assets/navody/19-2-en.webp" alt="Die Rückfrage vor dem Löschen des Einkaufsverlaufs mit dem Hinweis, dass es nicht rückgängig gemacht werden kann" width="600" height="1304" loading="lazy"></figure></div>
+      <div class="post-body"><p>Eine Einkaufsliste verrät mehr über Ihren Haushalt, als man denkt: was Sie essen, wo Sie einkaufen, sogar wann Sie feiern. Darum haben wir Shoppie so gebaut, dass es nichts über Sie erfasst. App öffnen und die Liste schreiben – ohne Anmeldung, ohne E-Mail-Adresse, ohne Passwort.</p><h2 id="was-shoppie-nicht-tut">Was Shoppie nicht tut</h2><ul><li><strong>Keine Anmeldung</strong>, nichts zu registrieren.</li><li><strong>Keine Analyse, kein Tracking, keine Werbung.</strong></li><li><strong>Keine SDKs oder Dienste von Dritten.</strong></li><li><strong>Kein Server</strong> – die App schickt uns überhaupt keine Daten, und wir haben keinen Zugriff auf Ihre.</li></ul><p>Darum trägt Shoppie im App Store die Angabe <em>Keine Daten erfasst</em>.</p><h2 id="wo-ihre-daten-liegen">Wo Ihre Daten liegen</h2><p>Ihre Einkaufsliste samt Notizen, Tags (Name, Emoji und Farbe), der Einkaufsverlauf, der Vorrat, regelmäßige Artikel, Geschäfte mit der gelernten Reihenfolge der Gänge, eigene Preise, Kundenkarten, Garantien, Fotos von Kassenbons und Einstellungen sind auf Ihrem iPhone gespeichert. Zwischen Ihren Geräten werden sie über Ihre private iCloud (Apple CloudKit) synchronisiert, für die die Datenschutzrichtlinie von Apple gilt. Korrekturen von Produkten auf Kassenbons merkt sich Shoppie nur auf diesem iPhone – nicht in iCloud und nicht im Haushalt.</p><h2 id="geteilter-haushalt-und-privatsphare">Geteilter Haushalt und Privatsphäre</h2><p>Laden Sie jemanden über iCloud in Ihren <a href="geteilte-einkaufsliste.html">Haushalt</a> ein, kann er die Liste mit ihren Tags, Einkaufsverlauf, Vorrat, regelmäßige Artikel, Geschäfte, eigene Preise und Kundenkarten sehen und bearbeiten. Garantien samt Fotos der Kassenbons und Ihre Einstellungen bleiben privat. Der Eigentümer kann das Teilen jederzeit beenden oder ein Mitglied entfernen, und ein Mitglied kann den Haushalt jederzeit verlassen.</p><h2 id="kamera-standort-und-mitteilungen">Kamera, Standort und Mitteilungen</h2><p>Kamera und Fotos nutzt Shoppie nur für vier Dinge: Kassenbons scannen, ein Foto des Kassenbons zu einer Garantie hinzufügen, ein <a href="rezept-zur-einkaufsliste.html">Rezept vom Foto</a> oder ein geteiltes Rezeptbild lesen und eine Kundenkarte scannen oder aus einem Foto oder Bildschirmfoto lesen. Gelesen wird direkt auf Ihrem iPhone mit Apple Vision, nichts geht ins Internet. Bei Rezepten hilft auf iPhones mit Apple Intelligence das Apple-Modell auf dem Gerät; Fotos und Rezepte werden nicht gespeichert.</p><p>Den Standort nutzt Shoppie nur für den <a href="einkaufsmodus.html">Einkaufsmodus</a> und nur bei geöffneter App („Beim Verwenden der App“). Ihr Standort wird weder gespeichert noch irgendwohin gesendet, gespeichert wird nur das Geschäft. Erinnerungen an Ablaufdaten und Garantien plant Ihr iPhone selbst – wir schicken keine Push-Mitteilungen.</p><h2 id="warum-wir-shoppie-so-gebaut-haben">Warum wir Shoppie so gebaut haben</h2><p>Daten, die wir nicht haben, können weder verloren gehen noch missbraucht werden. Wir müssen nicht wissen, wer Sie sind, damit Ihre Einkaufsliste funktioniert. Shoppie ist kostenlos und ohne Werbung, wir haben also keinen Grund, Sie zu verfolgen. Das Synchronisieren zwischen Ihren Geräten und mit dem Haushalt übernimmt iCloud, das Ihr iPhone ohnehin hat.</p><h2 id="so-loschen-sie-ihre-daten">So löschen Sie Ihre Daten</h2><ol><li>Den Einkaufsverlauf löschen Sie unter <strong>Einstellungen → Verlauf → Einkaufsverlauf löschen</strong>, den Vorrat unter <strong>Einstellungen → Vorrat → Vorrat leeren</strong>.</li><li>Bestätigen Sie mit <strong>Löschen</strong>. Das kann nicht rückgängig gemacht werden.</li><li>Artikel der Liste, Tags, regelmäßige Artikel und Garantien löschen Sie direkt in der App, eigene Preise in der <strong>Einkaufsschätzung</strong> und eine Kundenkarte unter <strong>Einstellungen → Kundenkarten</strong> (Karte nach links wischen → <strong>Löschen</strong>).</li><li>Die Kopie in iCloud entfernen Sie unter <strong>iPhone-Einstellungen → [Ihr Name] → iCloud → Speicher verwalten → Shoppie</strong>.</li></ol><p>Eine Anleitung Schritt für Schritt mit Bildschirmfotos finden Sie unter <a href="../navody/shoppie-daten-loeschen-icloud.html">Shoppie-Daten in der App und in iCloud löschen</a>. Die vollständige Erklärung steht in unserer <a href="../privacy.html">Datenschutzerklärung</a>.</p></div>
       <section class="post-faq" aria-labelledby="faq-h">
         <h2 id="faq-h">Häufige Fragen</h2>
         <div class="card faq">
@@ -180,8 +187,8 @@
       <nav class="howto-related" aria-labelledby="rel-h"><h2 id="rel-h">Ähnliche Funktionen</h2><ul><li><a href="geteilte-einkaufsliste.html">Gemeinsamer Haushalt</a></li><li><a href="kassenbon-scanner.html">Kassenbon scannen</a></li><li><a href="garantien-verwalten.html">Garantien</a></li></ul></nav>
       <aside class="post-cta">
         <img src="../../assets/logo.svg" data-xmas="../../assets/img/xmas/icon-christmas.png" alt="Logo der App Shoppie" width="64" height="64">
-        <div><h2>Shoppie ausprobieren</h2><p>Die Einkaufsliste für das iPhone, die mitlernt. Kostenlos, ohne Werbung und ohne Anmeldung.</p></div>
-        <a class="store-badge" href="https://apps.apple.com/de/app/id6832107172?l=de"><img src="../../assets/badges/app-store-de.svg" alt="Laden im App Store" width="162" height="54"></a>
+        <div><h2>Shoppie ausprobieren</h2><p>Die Einkaufsliste fürs iPhone, die dazulernt. Kostenlos, ohne Werbung und ohne Anmeldung.</p></div>
+        <a class="store-badge" href="https://apps.apple.com/de/app/id6832107172?l=de&amp;pt=129726386&amp;ct=funkcia-sukromie-de&amp;mt=8"><img src="../../assets/badges/app-store-en.svg" alt="Laden im App Store" width="162" height="54"></a>
       </aside>
     </article>
     <p class="post-back"><a href="./">← Alle Funktionen</a></p>
@@ -192,11 +199,16 @@
     <nav aria-label="Shoppie">
       <a href="../funkcie/">Funktionen</a> ·
       <a href="../navody/">Anleitungen</a> ·
+      <a href="../blog/">Blog</a> ·
+      <a href="../nastroje/">Tools</a> ·
       <a href="../support.html">Hilfe</a> ·
       <a href="../privacy.html">Datenschutz</a> ·
       <a href="../accessibility.html">Barrierefreiheit</a> ·
+      <a href="../about.html">Über Shoppie</a> ·
+      <a href="../legal.html">Rechtliche Hinweise</a> ·
       <a href="mailto:christianm@outlook.sk">christianm@outlook.sk</a>
     </nav>
+    <p class="footer-social">Folgen Sie uns: <a href="https://www.facebook.com/profile.php?id=61597168731425" rel="me noopener">Facebook</a> · <a href="https://www.instagram.com/theshoppieapp/" rel="me noopener">Instagram</a> · <a href="https://www.pinterest.com/shoppieapp/" rel="me noopener">Pinterest</a></p>
     <p>© 2026 Christián Marušák</p>
   </div>
 </footer>

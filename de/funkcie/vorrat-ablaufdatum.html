@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ablaufdatum App für iPhone: der Vorrat in Shoppie – Shoppie</title>
+  <title>App für Haltbarkeitsdaten: der Vorrat in Shoppie fürs iPhone – Shoppie</title>
   <meta name="description" content="Shoppie trägt gekaufte Lebensmittel mit geschätztem Ablaufdatum ein und erinnert Sie morgens, was zuerst weg muss. Weniger Lebensmittel im Müll.">
   <meta name="author" content="Christián Marušák">
   <meta name="color-scheme" content="light dark">
@@ -12,13 +12,13 @@
   <link rel="canonical" href="https://shoppieapp.eu/de/funkcie/vorrat-ablaufdatum.html">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Shoppie">
-  <meta property="og:title" content="Ablaufdatum App für iPhone: der Vorrat in Shoppie – Shoppie">
+  <meta property="og:title" content="App für Haltbarkeitsdaten: der Vorrat in Shoppie fürs iPhone – Shoppie">
   <meta property="og:description" content="Shoppie trägt gekaufte Lebensmittel mit geschätztem Ablaufdatum ein und erinnert Sie morgens, was zuerst weg muss. Weniger Lebensmittel im Müll.">
   <meta property="og:url" content="https://shoppieapp.eu/de/funkcie/vorrat-ablaufdatum.html">
-  <meta property="og:image" content="https://shoppieapp.eu/assets/og-en.png">
+  <meta property="og:image" content="https://shoppieapp.eu/assets/og-de.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Shoppie – Einkaufsliste für das iPhone, Bildschirmfotos der App">
+  <meta property="og:image:alt" content="Shoppie – Einkaufsliste fürs iPhone, Bildschirmfotos der App">
   <meta name="twitter:card" content="summary_large_image">
   <meta property="og:locale" content="de_DE">
   <meta name="apple-itunes-app" content="app-id=6832107172">
@@ -30,13 +30,15 @@
   <link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/funkcie/food-expiry-tracker.html">
   <link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/funkcie/vorrat-ablaufdatum.html">
   <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/spotreba.html">
+  <link rel="alternate" type="application/rss+xml" title="RSS-Feed des Shoppie-Blogs" href="https://shoppieapp.eu/de/blog/feed.xml">
   <link rel="stylesheet" href="../../assets/style.css">
   <script src="../../assets/xmas.js"></script>
+  <script src="../../assets/consent.js"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Ablaufdatum App für iPhone: der Vorrat in Shoppie",
+  "headline": "App für Haltbarkeitsdaten: der Vorrat in Shoppie fürs iPhone",
   "description": "Shoppie trägt gekaufte Lebensmittel mit geschätztem Ablaufdatum ein und erinnert Sie morgens, was zuerst weg muss. Weniger Lebensmittel im Müll.",
   "inLanguage": "de",
   "url": "https://shoppieapp.eu/de/funkcie/vorrat-ablaufdatum.html",
@@ -61,7 +63,11 @@
       "priceCurrency": "EUR"
     }
   },
-  "dateModified": "2026-11-27"
+  "dateModified": "2026-11-27",
+  "image": [
+    "https://shoppieapp.eu/assets/navody/12-1-en.webp",
+    "https://shoppieapp.eu/assets/navody/12-3-en.webp"
+  ]
 }
   </script>
   <script type="application/ld+json">
@@ -144,7 +150,7 @@
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="../"><img src="../../assets/logo.svg" data-xmas="../../assets/img/xmas/icon-christmas.png" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
-    <nav class="main-nav" aria-label="Hauptmenü"><a href="../">Startseite</a><a href="../funkcie/" aria-current="page">Funktionen</a><a href="../#roadmap">Was kommt</a><a href="../navody/">Anleitungen</a><a href="../support.html">Hilfe</a><a href="../privacy.html">Datenschutz</a></nav>
+    <nav class="main-nav" aria-label="Hauptmenü"><a href="../">Startseite</a><a href="../funkcie/" aria-current="page">Funktionen</a><a href="../#roadmap">Was kommt</a><a href="../navody/">Anleitungen</a><a href="../blog/">Blog</a><a href="../support.html">Hilfe</a><a href="../privacy.html">Datenschutz</a></nav>
     <div class="header-end">
       <nav aria-label="Sprache">
         <ul class="lang">
@@ -153,7 +159,7 @@
       </nav>
       <details class="menu-toggle">
         <summary aria-label="Menu"><span class="burger" aria-hidden="true"></span></summary>
-        <nav class="menu-panel" aria-label="Hauptmenü" onclick="this.parentNode.open = false"><a href="../">Startseite</a><a href="../funkcie/" aria-current="page">Funktionen</a><a href="../#roadmap">Was kommt</a><a href="../navody/">Anleitungen</a><a href="../support.html">Hilfe</a><a href="../privacy.html">Datenschutz</a></nav>
+        <nav class="menu-panel" aria-label="Hauptmenü" onclick="this.parentNode.open = false"><a href="../">Startseite</a><a href="../funkcie/" aria-current="page">Funktionen</a><a href="../#roadmap">Was kommt</a><a href="../navody/">Anleitungen</a><a href="../blog/">Blog</a><a href="../support.html">Hilfe</a><a href="../privacy.html">Datenschutz</a></nav>
       </details>
     </div>
   </div>
@@ -162,10 +168,11 @@
   <div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Startseite</a> › <a href="./">Funktionen</a> › Vorrat</nav>
     <article>
-      <h1>Ablaufdatum App für iPhone: der Vorrat in Shoppie</h1>
-      <p class="meta">Aktualisiert <time datetime="2026-11-27">27. November 2026</time></p>
-      <aside class="post-summary" aria-label="Kurz gesagt"><h2>Kurz gesagt</h2><p>Der Vorrat in Shoppie ist eine Ablaufdatum App, die sich selbst füllt: Gekaufte Lebensmittel erscheinen mit einem geschätzten Ablaufdatum, das Sie ändern können. Jeden Morgen erinnert Shoppie Sie, was zuerst gegessen werden sollte, und auf Wunsch entfernt es Abgelaufenes von selbst.</p></aside>
-      <div class="post-body"><p>Der Joghurt ganz hinten im Kühlschrank, der vergessene Käse, das trocken gewordene Brot. Der Vorrat in Shoppie zeigt Ihnen, was Sie zu Hause haben und was zuerst weg muss – ohne alles abzutippen oder eine Tabelle zu führen.</p><h2 id="was-der-vorrat-kann">Was der Vorrat kann</h2><ul><li><strong>Lebensmittel erscheinen von selbst</strong>, wenn Sie einen Einkauf abschließen oder einen Kassenbon scannen.</li><li><strong>Schätzt das Ablaufdatum</strong>, das Sie jederzeit an die Verpackung anpassen können.</li><li><strong>Die Kacheln Alle / Bald / Abgelaufen / Frisch</strong> zeigen, was ansteht, und dienen zugleich als Filter.</li><li><strong>Erinnert Sie morgens</strong>, was Sie bald verbrauchen sollten.</li><li>Auf Wunsch <strong>entfernt er Abgelaufenes</strong> automatisch – ab Werk ist das aus.</li><li><strong>Mehrere Lebensmittel auf einmal löschen</strong> – über <strong>•••</strong> → <strong>Auswählen</strong>.</li></ul><h2 id="so-funktioniert-es">So funktioniert es</h2><ol><li>Tippen Sie auf den Tab <strong>Vorrat</strong>.</li><li>Tippen Sie auf ein Lebensmittel. In den Details sehen Sie das Datum <strong>Verbrauchen bis</strong>. Ein Datum mit dem Hinweis „geschätzt“ passen Sie an die Verpackung an.</li><li>Ist etwas aufgebraucht, <strong>wischen Sie nach rechts</strong> → <strong>Verbraucht</strong>. Muss es weg, <strong>wischen Sie nach links</strong> → <strong>Weggeworfen</strong>.</li><li>Unter <strong>Einstellungen → Vorrat</strong> schalten Sie <strong>Erinnerungen vor Ablauf</strong> ein.</li></ol><p>Eine Anleitung Schritt für Schritt mit Bildschirmfotos finden Sie unter <a href="../navody/ablaufdatum-lebensmittel-app.html">Ablaufdatum von Lebensmitteln auf dem iPhone im Blick behalten</a>.</p><h2 id="morgens-erinnert-was-gegessen-werden-sollte">Morgens erinnert, was gegessen werden sollte</h2><p>Shoppie schickt morgens eine einzige Mitteilung mit den Lebensmitteln, die zuerst dran sind. Unter <strong>Einstellungen → Vorrat</strong> wählen Sie bei <strong>Erinnern</strong> <strong>Am Ablauftag</strong> oder 1, 2, 3 oder 7 Tage vorher, und bei <strong>Uhrzeit</strong> eine Stunde zwischen 6:00 und 21:00 Uhr. Die Erinnerungen plant Ihr iPhone selbst – wir schicken keine Push-Mitteilungen von einem Server. Mehr unter <a href="../navody/erinnerung-ablaufdatum.html">Morgendliche Erinnerung einstellen</a>.</p><h2 id="abgelaufenes-automatisch-entfernen">Abgelaufenes automatisch entfernen</h2><p>Sie möchten Abgelaufenes nicht von Hand aufräumen? Stellen Sie unter <strong>Einstellungen → Vorrat → Aus dem Vorrat entfernen</strong> statt <strong>Nie</strong> 1, 2, 3 oder 7 Tage ein und wählen Sie bei <strong>Zählen als</strong> Verbraucht oder Weggeworfen. Die Einstellung gilt für den ganzen Haushalt und auch für geschätzte Daten. Siehe <a href="../navody/lebensmittel-nach-ablaufdatum-entfernen.html">Lebensmittel nach dem Ablaufdatum automatisch entfernen</a>.</p><h2 id="ein-vorrat-f-r-den-ganzen-haushalt">Ein Vorrat für den ganzen Haushalt</h2><p>Teilen Sie einen <a href="geteilte-einkaufsliste.html">Haushalt über iCloud</a>, sehen alle Mitglieder denselben Vorrat. Markiert Ihr Partner die Milch als verbraucht, sehen Sie es sofort. Alles bleibt auf Ihren iPhones und in Ihrer privaten iCloud. Damit der Vorrat sich füllt, lohnt sich ein <a href="kassenbon-scanner.html">gescannter Kassenbon</a>.</p><h2 id="tipps-gegen-lebensmittelverschwendung">Tipps gegen Lebensmittelverschwendung</h2><ul><li>Vergleichen Sie nach dem Einkauf das geschätzte Datum mit der Verpackung – es zählt das Datum auf der Verpackung.</li><li>Lassen Sie sich ein bis zwei Tage vorher erinnern, dann bleibt Zeit, ein Essen zu planen.</li><li>Werfen Sie vor dem Einkauf einen Blick auf die Kachel <strong>Bald</strong>, damit Sie nichts kaufen, was Sie schon haben.</li></ul></div>
+      <h1>App für Haltbarkeitsdaten: der Vorrat in Shoppie fürs iPhone</h1>
+      <p class="meta">Aktualisiert am <time datetime="2026-11-27">27. November 2026</time></p>
+      <aside class="post-summary" aria-label="Kurz gesagt"><h2>Kurz gesagt</h2><p>Der Vorrat in Shoppie ist eine App für Haltbarkeitsdaten, die sich selbst füllt: Gekaufte Lebensmittel erscheinen mit einem geschätzten Ablaufdatum, das Sie ändern können. Jeden Morgen erinnert Shoppie Sie, was zuerst gegessen werden sollte, und auf Wunsch entfernt es Abgelaufenes von selbst.</p></aside>
+      <div class="feature-shots"><figure class="howto-shot"><img src="../../assets/navody/12-1-en.webp" alt="Der Tab Vorrat mit den Kacheln Alle, Bald, Abgelaufen und Frisch über der Liste der Lebensmittel" width="600" height="1304" loading="eager"></figure><figure class="howto-shot"><img src="../../assets/navody/12-3-en.webp" alt="Details eines Lebensmittels mit dem Datum Verbrauchen bis und den Tasten Verbraucht und Weggeworfen" width="600" height="1304" loading="lazy"></figure></div>
+      <div class="post-body"><p>Der Joghurt ganz hinten im Kühlschrank, der vergessene Käse, das trocken gewordene Brot. Der Vorrat in Shoppie zeigt Ihnen, was Sie zu Hause haben und was zuerst weg muss – ohne alles abzutippen oder eine Tabelle zu führen.</p><h2 id="was-der-vorrat-kann">Was der Vorrat kann</h2><ul><li><strong>Lebensmittel erscheinen von selbst</strong>, wenn Sie einen Einkauf abschließen oder einen Kassenbon scannen.</li><li><strong>Schätzt das Ablaufdatum</strong>, das Sie jederzeit an die Verpackung anpassen können.</li><li><strong>Die Kacheln Alle / Bald / Abgelaufen / Frisch</strong> zeigen, was ansteht, und dienen zugleich als Filter.</li><li><strong>Erinnert Sie morgens</strong>, was Sie bald verbrauchen sollten.</li><li>Auf Wunsch <strong>entfernt er Abgelaufenes</strong> automatisch – ab Werk ist das aus.</li><li><strong>Mehrere Lebensmittel auf einmal löschen</strong> – über <strong>•••</strong> → <strong>Auswählen</strong>.</li></ul><h2 id="so-funktioniert-es">So funktioniert es</h2><ol><li>Tippen Sie auf den Tab <strong>Vorrat</strong>.</li><li>Tippen Sie auf ein Lebensmittel. In den Details sehen Sie das Datum <strong>Verbrauchen bis</strong>. Ein Datum mit dem Hinweis „geschätzt“ passen Sie an die Verpackung an.</li><li>Ist etwas aufgebraucht, <strong>wischen Sie nach rechts</strong> → <strong>Verbraucht</strong>. Muss es weg, <strong>wischen Sie nach links</strong> → <strong>Weggeworfen</strong>.</li><li>Unter <strong>Einstellungen → Vorrat</strong> schalten Sie <strong>Erinnerungen vor Ablauf</strong> ein.</li></ol><p>Eine Anleitung Schritt für Schritt mit Bildschirmfotos finden Sie unter <a href="../navody/ablaufdatum-lebensmittel-app.html">Ablaufdatum von Lebensmitteln auf dem iPhone im Blick behalten</a>.</p><h2 id="morgens-erinnert-was-gegessen-werden-sollte">Morgens erinnert, was gegessen werden sollte</h2><p>Shoppie schickt morgens eine einzige Mitteilung mit den Lebensmitteln, die zuerst dran sind. Unter <strong>Einstellungen → Vorrat</strong> wählen Sie bei <strong>Erinnern</strong> <strong>Am Ablauftag</strong> oder 1, 2, 3 oder 7 Tage vorher, und bei <strong>Uhrzeit</strong> eine Stunde zwischen 6:00 und 21:00 Uhr. Die Erinnerungen plant Ihr iPhone selbst – wir schicken keine Push-Mitteilungen von einem Server. Mehr unter <a href="../navody/erinnerung-ablaufdatum.html">Morgendliche Erinnerung einstellen</a>.</p><h2 id="abgelaufenes-automatisch-entfernen">Abgelaufenes automatisch entfernen</h2><p>Sie möchten Abgelaufenes nicht von Hand aufräumen? Stellen Sie unter <strong>Einstellungen → Vorrat → Aus dem Vorrat entfernen</strong> statt <strong>Nie</strong> 1, 2, 3 oder 7 Tage ein und wählen Sie bei <strong>Zählen als</strong> Verbraucht oder Weggeworfen. Die Einstellung gilt für den ganzen Haushalt und auch für geschätzte Daten. Siehe <a href="../navody/lebensmittel-nach-ablaufdatum-entfernen.html">Lebensmittel nach dem Ablaufdatum automatisch entfernen</a>.</p><h2 id="ein-vorrat-fur-den-ganzen-haushalt">Ein Vorrat für den ganzen Haushalt</h2><p>Teilen Sie einen <a href="geteilte-einkaufsliste.html">Haushalt über iCloud</a>, sehen alle Mitglieder denselben Vorrat. Markiert Ihr Partner die Milch als verbraucht, sehen Sie es sofort. Alles bleibt auf Ihren iPhones und in Ihrer privaten iCloud. Damit der Vorrat sich füllt, lohnt sich ein <a href="kassenbon-scanner.html">gescannter Kassenbon</a>.</p><h2 id="tipps-gegen-lebensmittelverschwendung">Tipps gegen Lebensmittelverschwendung</h2><ul><li>Vergleichen Sie nach dem Einkauf das geschätzte Datum mit der Verpackung – es zählt das Datum auf der Verpackung.</li><li>Lassen Sie sich ein bis zwei Tage vorher erinnern, dann bleibt Zeit, ein Essen zu planen.</li><li>Werfen Sie vor dem Einkauf einen Blick auf die Kachel <strong>Bald</strong>, damit Sie nichts kaufen, was Sie schon haben.</li></ul></div>
       <section class="post-faq" aria-labelledby="faq-h">
         <h2 id="faq-h">Häufige Fragen</h2>
         <div class="card faq">
@@ -180,8 +187,8 @@
       <nav class="howto-related" aria-labelledby="rel-h"><h2 id="rel-h">Ähnliche Funktionen</h2><ul><li><a href="kassenbon-scanner.html">Kassenbon scannen</a></li><li><a href="geteilte-einkaufsliste.html">Gemeinsamer Haushalt</a></li><li><a href="einkaufsverlauf.html">Einkaufsverlauf</a></li></ul></nav>
       <aside class="post-cta">
         <img src="../../assets/logo.svg" data-xmas="../../assets/img/xmas/icon-christmas.png" alt="Logo der App Shoppie" width="64" height="64">
-        <div><h2>Shoppie ausprobieren</h2><p>Die Einkaufsliste für das iPhone, die mitlernt. Kostenlos, ohne Werbung und ohne Anmeldung.</p></div>
-        <a class="store-badge" href="https://apps.apple.com/de/app/id6832107172?l=de"><img src="../../assets/badges/app-store-de.svg" alt="Laden im App Store" width="162" height="54"></a>
+        <div><h2>Shoppie ausprobieren</h2><p>Die Einkaufsliste fürs iPhone, die dazulernt. Kostenlos, ohne Werbung und ohne Anmeldung.</p></div>
+        <a class="store-badge" href="https://apps.apple.com/de/app/id6832107172?l=de&amp;pt=129726386&amp;ct=funkcia-spotreba-de&amp;mt=8"><img src="../../assets/badges/app-store-en.svg" alt="Laden im App Store" width="162" height="54"></a>
       </aside>
     </article>
     <p class="post-back"><a href="./">← Alle Funktionen</a></p>
@@ -192,11 +199,16 @@
     <nav aria-label="Shoppie">
       <a href="../funkcie/">Funktionen</a> ·
       <a href="../navody/">Anleitungen</a> ·
+      <a href="../blog/">Blog</a> ·
+      <a href="../nastroje/">Tools</a> ·
       <a href="../support.html">Hilfe</a> ·
       <a href="../privacy.html">Datenschutz</a> ·
       <a href="../accessibility.html">Barrierefreiheit</a> ·
+      <a href="../about.html">Über Shoppie</a> ·
+      <a href="../legal.html">Rechtliche Hinweise</a> ·
       <a href="mailto:christianm@outlook.sk">christianm@outlook.sk</a>
     </nav>
+    <p class="footer-social">Folgen Sie uns: <a href="https://www.facebook.com/profile.php?id=61597168731425" rel="me noopener">Facebook</a> · <a href="https://www.instagram.com/theshoppieapp/" rel="me noopener">Instagram</a> · <a href="https://www.pinterest.com/shoppieapp/" rel="me noopener">Pinterest</a></p>
     <p>© 2026 Christián Marušák</p>
   </div>
 </footer>

@@ -1,0 +1,113 @@
+{
+  "id": "parky-klobasy",
+  "order": 10,
+  "updated": "2026-12-06",
+  "sources": [
+    {
+      "name": "Ruokavirasto (Evira, FI): Tips och råd om trygg matlagning",
+      "url": "https://www.ruokavirasto.fi/globalassets/tietoa-meista/julkaisut/esitteet/elintarvikkeet/tips_och_rad_om_trygg_matlagning.pdf"
+    },
+    {
+      "name": "BfR (DE): Lebensmittelinfektionen im Privathaushalt",
+      "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden/"
+    },
+    {
+      "name": "BfR (DE): Schimmelpilze in Lebensmitteln",
+      "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/schimmelpilze-in-lebensmitteln-gesundheitliche-risiken-und-wie-sie-sich-vermeiden-lassen/"
+    },
+    {
+      "name": "EFSA: Food date labelling (Safe2Eat)",
+      "url": "https://www.efsa.europa.eu/en/safe2eat/food-date-labelling"
+    }
+  ],
+  "langs": {
+    "sk": {
+      "slug": "ako-dlho-vydrzia-parky-a-klobasy",
+      "name": "Párky, klobásy a saláma",
+      "title": "Ako dlho vydržia párky a klobásy v chladničke a mrazničke",
+      "description": "Otvorené párky zjedzte do 5 dní, údené klobásy do 5–7 dní, neotvorené balenia podľa dátumu. V mrazničke 1–2 mesiace. Prehľad aj tipy.",
+      "summary": "Otvorené párky zjedzte do 5 dní, údené klobásy do 5–7 dní, neotvorené balenia podľa dátumu „spotrebujte do“ na obale. Surové klobásy pripravte do 1 dňa. Nakrájanú trvanlivú salámu skladujte podľa obalu. V mrazničke vydržia 1–2 mesiace. Tehotným ženám a malým deťom párky dôkladne prehrejte.",
+      "body": "<table><tr><th>Potravina</th><th>Chladnička</th><th>Mraznička</th><th>Izbová teplota</th></tr><tr><td>Párky (neotvorené)</td><td>podľa dátumu „spotrebujte do“</td><td>1–2 mesiace</td><td>—</td></tr><tr><td>Párky (otvorené)</td><td>do 5 dní</td><td>1–2 mesiace</td><td>—</td></tr><tr><td>Údená klobása (tepelne opracovaná)</td><td>5–7 dní</td><td>1–2 mesiace</td><td>—</td></tr><tr><td>Surová klobása</td><td>do 1 dňa</td><td>1–2 mesiace</td><td>—</td></tr><tr><td>Trvanlivá saláma (nakrájaná)</td><td>podľa obalu, po otvorení čo najskôr</td><td>1–2 mesiace</td><td>—</td></tr></table><h2>Ako skladovať párky a klobásy</h2><p>Otvorené párky preložte do uzavretej nádoby alebo balenie dobre uzavrite. Údené klobásy zabaľte do papiera alebo fólie, aby nevyschli a nezapáchali celú chladničku. Trvanlivú salámu v celku môžete mať aj v chladnej špajzi, nakrájanú však dajte do chladničky.</p><h2>Ako ich zamraziť</h2><p>Párky a klobásy zamrazte po porciách vo vrecku bez vzduchu, párky môžete zamraziť aj v neotvorenom balení. Vydržia 1–2 mesiace. Po dlhšom čase stráca mäso chuť a môže zvetrať. Rozmrazujte ich v chladničke alebo ich vložte zmrazené priamo do horúcej vody či do jedla.</p><h2>Ako spoznať pokazené párky alebo klobásu</h2><p>Pokazené párky sú slizké, majú kyslý zápach a mliečnu tekutinu v balení. Pri údenej klobáse si všímajte pleseň a lepkavý povrch. Biely povlak na trvanlivej saláme môže byť ušľachtilá pleseň, ktorá k nej patrí, ak to uvádza obal.</p><h2>Párky na ohník a grilovanie</h2><p>Na výlet berte párky v chladiacej taške a pri izbovej teplote ich nenechávajte dlhšie ako 2 hodiny, v horúčave ešte kratšie. Fínsky úrad Ruokavirasto upozorňuje, že v jedle, ktoré bolo v teple viac ako 2 hodiny, môžu byť toxíny baktérií.</p><h2>Párky a klobásy pre tehotné ženy a malé deti</h2><p>Nemecký úrad BfR odporúča tehotným ženám, malým deťom, starším ľuďom a ľuďom s oslabenou imunitou nejesť surové, krátko zrejúce klobásy bez tepelnej úpravy pre riziko listérie. Párky a údeniny im preto pred jedlom dôkladne prehrejte, aby boli horúce aj vo vnútri.</p>",
+      "faq": [
+        {
+          "q": "Ako dlho vydržia otvorené párky v chladničke?",
+          "a": "Do 5 dní v uzavretom balení alebo nádobe. Neotvorené párky podľa dátumu „spotrebujte do“ na obale."
+        },
+        {
+          "q": "Ako dlho vydržia párky v mrazničke?",
+          "a": "1–2 mesiace. Zamraziť ich môžete aj v neotvorenom balení."
+        },
+        {
+          "q": "Ako dlho vydrží klobása v chladničke?",
+          "a": "Údená, tepelne opracovaná klobása 5–7 dní, surovú klobásu pripravte do 1 dňa."
+        }
+      ]
+    },
+    "cs": {
+      "slug": "jak-dlouho-vydrzi-parky-a-klobasy",
+      "name": "Párky, klobásy a salám",
+      "title": "Jak dlouho vydrží párky a klobásy v lednici a mrazáku",
+      "description": "Otevřené párky snězte do 5 dnů, uzené klobásy do 5–7 dnů, neotevřená balení podle data. V mrazáku 1–2 měsíce. Přehled i tipy.",
+      "summary": "Otevřené párky snězte do 5 dnů, uzené klobásy do 5–7 dnů, neotevřená balení podle data „spotřebujte do“ na obalu. Syrové klobásy připravte do 1 dne. Nakrájený trvanlivý salám skladujte podle obalu. V mrazáku vydrží 1–2 měsíce. Těhotným ženám a malým dětem párky důkladně prohřejte.",
+      "body": "<table><tr><th>Potravina</th><th>Lednice</th><th>Mrazák</th><th>Pokojová teplota</th></tr><tr><td>Párky (neotevřené)</td><td>podle data „spotřebujte do“</td><td>1–2 měsíce</td><td>—</td></tr><tr><td>Párky (otevřené)</td><td>do 5 dnů</td><td>1–2 měsíce</td><td>—</td></tr><tr><td>Uzená klobása (tepelně opracovaná)</td><td>5–7 dnů</td><td>1–2 měsíce</td><td>—</td></tr><tr><td>Syrová klobása</td><td>do 1 dne</td><td>1–2 měsíce</td><td>—</td></tr><tr><td>Trvanlivý salám (nakrájený)</td><td>podle obalu, po otevření co nejdříve</td><td>1–2 měsíce</td><td>—</td></tr></table><h2>Jak skladovat párky a klobásy</h2><p>Otevřené párky přendejte do uzavřené nádoby nebo balení dobře uzavřete. Uzené klobásy zabalte do papíru nebo fólie, aby nevyschly a nenačichla jimi celá lednice. Trvanlivý salám v celku můžete mít i v chladné spíži, nakrájený však dejte do lednice.</p><h2>Jak je zamrazit</h2><p>Párky a klobásy zamrazte po porcích v sáčku bez vzduchu, párky můžete zamrazit i v neotevřeném balení. Vydrží 1–2 měsíce. Po delší době maso ztrácí chuť a může žluknout. Rozmrazujte je v lednici nebo je vložte zmrazené přímo do horké vody či do jídla.</p><h2>Jak poznat zkažené párky nebo klobásu</h2><p>Zkažené párky jsou slizké, mají kyselý zápach a mléčnou tekutinu v balení. U uzené klobásy si všímejte plísně a lepkavého povrchu. Bílý povlak na trvanlivém salámu může být ušlechtilá plíseň, která k němu patří, pokud to uvádí obal.</p><h2>Párky na táborák a grilování</h2><p>Na výlet berte párky v chladicí tašce a při pokojové teplotě je nenechávejte déle než 2 hodiny, v horku ještě kratší dobu. Finský úřad Ruokavirasto upozorňuje, že v jídle, které bylo v teple déle než 2 hodiny, mohou být toxiny bakterií.</p><h2>Párky a klobásy pro těhotné ženy a malé děti</h2><p>Německý úřad BfR doporučuje těhotným ženám, malým dětem, starším lidem a lidem s oslabenou imunitou nejíst syrové, krátce zrající klobásy bez tepelné úpravy kvůli riziku listerie. Párky a uzeniny jim proto před jídlem důkladně prohřejte, aby byly horké i uvnitř.</p>",
+      "faq": [
+        {
+          "q": "Jak dlouho vydrží otevřené párky v lednici?",
+          "a": "Do 5 dnů v uzavřeném balení nebo nádobě. Neotevřené párky podle data „spotřebujte do“ na obalu."
+        },
+        {
+          "q": "Jak dlouho vydrží párky v mrazáku?",
+          "a": "1–2 měsíce. Zamrazit je můžete i v neotevřeném balení."
+        },
+        {
+          "q": "Jak dlouho vydrží klobása v lednici?",
+          "a": "Uzená, tepelně opracovaná klobása 5–7 dnů, syrovou klobásu připravte do 1 dne."
+        }
+      ]
+    },
+    "en": {
+      "slug": "how-long-do-sausages-last",
+      "name": "Frankfurters, sausages and salami",
+      "title": "How long do sausages and frankfurters last in the fridge",
+      "description": "Eat opened frankfurters within 5 days and smoked sausage within 5–7 days; unopened packs by the date. In the freezer 1–2 months. An overview and tips.",
+      "summary": "Eat opened frankfurters within 5 days and smoked sausage within 5–7 days; go by the “use by” date for unopened packs. Cook raw sausages within 1 day. Store sliced dry salami as the pack says. In the freezer they keep for 1–2 months. For pregnant women and young children, heat frankfurters thoroughly.",
+      "body": "<table><tr><th>Food</th><th>Fridge</th><th>Freezer</th><th>Room temperature</th></tr><tr><td>Frankfurters (unopened)</td><td>by the “use by” date</td><td>1–2 months</td><td>—</td></tr><tr><td>Frankfurters (opened)</td><td>within 5 days</td><td>1–2 months</td><td>—</td></tr><tr><td>Smoked sausage (cooked)</td><td>5–7 days</td><td>1–2 months</td><td>—</td></tr><tr><td>Raw sausage</td><td>within 1 day</td><td>1–2 months</td><td>—</td></tr><tr><td>Dry salami (sliced)</td><td>as on the pack, as soon as possible once opened</td><td>1–2 months</td><td>—</td></tr></table><h2>How to store frankfurters and sausages</h2><p>Move opened frankfurters into a sealed container or close the pack tightly. Wrap smoked sausages in paper or film so they do not dry out or make the whole fridge smell. A whole dry salami can be kept in a cool pantry, but once sliced, put it in the fridge.</p><h2>How to freeze them</h2><p>Freeze frankfurters and sausages in portions in bags with the air squeezed out; frankfurters can also be frozen in their unopened pack. They keep for 1–2 months. After longer, the meat loses flavour and can go rancid. Thaw them in the fridge or put them frozen straight into hot water or a dish.</p><h2>How to tell if frankfurters or sausage have gone off</h2><p>Spoiled frankfurters are slimy, smell sour and have milky liquid in the pack. With smoked sausage, look out for mould and a sticky surface. A white coating on dry salami may be a noble mould that belongs there, if the pack says so.</p><h2>Sausages for the campfire and barbecue</h2><p>On a trip, carry frankfurters in a cool bag and do not leave them at room temperature for more than 2 hours, and for even less in hot weather. The Finnish Food Authority (Ruokavirasto) warns that food kept warm for more than 2 hours may contain bacterial toxins.</p><h2>Sausages for pregnant women and young children</h2><p>The German institute BfR advises pregnant women, young children, older people and people with weakened immunity not to eat raw, briefly matured sausages without cooking, because of the risk of listeria. So heat frankfurters and cured meats thoroughly for them, until they are piping hot inside.</p>",
+      "faq": [
+        {
+          "q": "How long do opened frankfurters last in the fridge?",
+          "a": "Within 5 days in a sealed pack or container. Unopened frankfurters: go by the “use by” date on the pack."
+        },
+        {
+          "q": "How long do frankfurters last in the freezer?",
+          "a": "1–2 months. You can also freeze them in their unopened pack."
+        },
+        {
+          "q": "How long does sausage last in the fridge?",
+          "a": "Smoked, cooked sausage 5–7 days; cook raw sausage within 1 day."
+        }
+      ]
+    },
+    "de": {
+      "slug": "wie-lange-halten-wuerstchen",
+      "name": "Würstchen, Wurst und Salami",
+      "title": "Wie lange halten Würstchen und Wurst im Kühlschrank?",
+      "description": "Geöffnete Würstchen innerhalb von 5 Tagen essen, Räucherwurst in 5–7 Tagen, ungeöffnete bis zum Datum. Eingefroren 1–2 Monate. Überblick und Tipps.",
+      "summary": "Geöffnete Würstchen (Wiener oder Frankfurter) essen Sie innerhalb von 5 Tagen, geräucherte Wurst innerhalb von 5–7 Tagen; bei ungeöffneten Packungen gilt das Verbrauchsdatum („zu verbrauchen bis“). Rohe Bratwurst garen Sie innerhalb von 1 Tag. Aufgeschnittene Salami lagern Sie laut Packung. Eingefroren halten sie 1–2 Monate. Für Schwangere und Kleinkinder erhitzen Sie Würstchen gründlich.",
+      "body": "<table><tr><th>Lebensmittel</th><th>Kühlschrank</th><th>Gefrierschrank</th><th>Raumtemperatur</th></tr><tr><td>Würstchen (ungeöffnet)</td><td>bis zum Verbrauchsdatum („zu verbrauchen bis“)</td><td>1–2 Monate</td><td>—</td></tr><tr><td>Würstchen (geöffnet)</td><td>innerhalb von 5 Tagen</td><td>1–2 Monate</td><td>—</td></tr><tr><td>Geräucherte Wurst (gebrüht)</td><td>5–7 Tage</td><td>1–2 Monate</td><td>—</td></tr><tr><td>Rohe Bratwurst</td><td>innerhalb von 1 Tag</td><td>1–2 Monate</td><td>—</td></tr><tr><td>Salami (aufgeschnitten)</td><td>laut Packung, nach dem Öffnen so bald wie möglich</td><td>1–2 Monate</td><td>—</td></tr></table><h2>Wie lagert man Würstchen und Wurst?</h2><p>Füllen Sie geöffnete Würstchen in einen verschlossenen Behälter um oder verschließen Sie die Packung gut. Wickeln Sie geräucherte Wurst in Papier oder Folie, damit sie nicht austrocknet und nicht den ganzen Kühlschrank mit ihrem Geruch erfüllt. Eine ganze Salami können Sie in einer kühlen Speisekammer aufbewahren, aufgeschnitten gehört sie aber in den Kühlschrank.</p><h2>Wie friert man Würstchen und Wurst ein?</h2><p>Frieren Sie Würstchen und Wurst portionsweise in Beuteln ein, aus denen Sie die Luft herausdrücken; Würstchen können Sie auch in der ungeöffneten Packung einfrieren. Sie halten 1–2 Monate. Danach verliert das Fleisch Geschmack und kann ranzig werden. Tauen Sie sie im Kühlschrank auf oder geben Sie sie gefroren direkt in heißes Wasser oder in ein Gericht.</p><h2>Woran erkennt man verdorbene Würstchen oder Wurst?</h2><p>Verdorbene Würstchen sind schmierig, riechen sauer, und in der Packung steht eine milchige Flüssigkeit. Bei geräucherter Wurst achten Sie auf Schimmel und eine klebrige Oberfläche. Ein weißer Belag auf Salami kann ein Edelschimmel sein, der dazugehört, wenn das auf der Packung steht.</p><h2>Würstchen fürs Lagerfeuer und zum Grillen</h2><p>Nehmen Sie Würstchen auf Ausflüge in einer Kühltasche mit und lassen Sie sie nicht länger als 2 Stunden bei Raumtemperatur liegen, bei Hitze noch kürzer. Die finnische Lebensmittelbehörde (Ruokavirasto) warnt, dass Speisen, die länger als 2 Stunden warm stehen, Bakteriengifte enthalten können.</p><h2>Würstchen für Schwangere und Kleinkinder</h2><p>Das deutsche Bundesinstitut für Risikobewertung (BfR) rät Schwangeren, Kleinkindern, älteren Menschen und Menschen mit geschwächter Immunabwehr, kurz gereifte Rohwürste wegen des Listerienrisikos nicht ungegart zu essen. Erhitzen Sie Würstchen und Wurstwaren für sie daher gründlich, bis sie innen richtig heiß sind.</p>",
+      "faq": [
+        {
+          "q": "Wie lange halten geöffnete Würstchen im Kühlschrank?",
+          "a": "Innerhalb von 5 Tagen in einer verschlossenen Packung oder einem Behälter. Bei ungeöffneten Würstchen richten Sie sich nach dem Verbrauchsdatum auf der Packung."
+        },
+        {
+          "q": "Wie lange halten Würstchen im Gefrierschrank?",
+          "a": "1–2 Monate. Sie können sie auch in der ungeöffneten Packung einfrieren."
+        },
+        {
+          "q": "Wie lange hält Wurst im Kühlschrank?",
+          "a": "Geräucherte, gebrühte Wurst 5–7 Tage; rohe Bratwurst garen Sie innerhalb von 1 Tag."
+        }
+      ]
+    }
+  }
+}

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Barrierefreiheit – Shoppie</title>
-  <meta name="description" content="Wie Shoppie mit den Bedienungshilfen des iPhone funktioniert: Größerer Text, Dunkelmodus, VoiceOver, Bewegung reduzieren und einfache Bedienung.">
+  <meta name="description" content="Wie Shoppie mit den Bedienungshilfen des iPhone funktioniert: größerer Text, Dunkelmodus, VoiceOver, „Bewegung reduzieren“ und einfache Bedienung.">
   <meta name="author" content="Christián Marušák">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#F2F2F7" media="(prefers-color-scheme: light)">
@@ -13,9 +13,9 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Shoppie">
   <meta property="og:title" content="Barrierefreiheit – Shoppie">
-  <meta property="og:description" content="Wie Shoppie mit den Bedienungshilfen des iPhone funktioniert: Größerer Text, Dunkelmodus, VoiceOver, Bewegung reduzieren und einfache Bedienung.">
+  <meta property="og:description" content="Wie Shoppie mit den Bedienungshilfen des iPhone funktioniert: größerer Text, Dunkelmodus, VoiceOver, „Bewegung reduzieren“ und einfache Bedienung.">
   <meta property="og:url" content="https://shoppieapp.eu/de/accessibility.html">
-  <meta property="og:image" content="https://shoppieapp.eu/assets/og-en.png">
+  <meta property="og:image" content="https://shoppieapp.eu/assets/og-de.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Shoppie – Einkaufsliste fürs iPhone, Bildschirmfotos der App">
@@ -32,13 +32,14 @@
   <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/accessibility.html">
   <link rel="stylesheet" href="../assets/style.css">
   <script src="../assets/xmas.js"></script>
+  <script src="../assets/consent.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Zum Inhalt springen</a>
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="./"><img src="../assets/logo.svg" data-xmas="../assets/img/xmas/icon-christmas.png" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
-    <nav class="main-nav" aria-label="Hauptmenü"><a href="./">Startseite</a><a href="funkcie/">Funktionen</a><a href="./#roadmap">Was kommt</a><a href="navody/">Anleitungen</a><a href="support.html">Hilfe</a><a href="privacy.html">Datenschutz</a></nav>
+    <nav class="main-nav" aria-label="Hauptmenü"><a href="./">Startseite</a><a href="funkcie/">Funktionen</a><a href="./#roadmap">Was kommt</a><a href="navody/">Anleitungen</a><!--blog--><a href="blog/">Blog</a><!--/blog--><a href="support.html">Hilfe</a><a href="privacy.html">Datenschutz</a></nav>
     <div class="header-end">
       <nav aria-label="Sprache">
         <ul class="lang">
@@ -47,7 +48,7 @@
       </nav>
       <details class="menu-toggle">
         <summary aria-label="Menü"><span class="burger" aria-hidden="true"></span></summary>
-        <nav class="menu-panel" aria-label="Hauptmenü" onclick="this.parentNode.open = false"><a href="./">Startseite</a><a href="funkcie/">Funktionen</a><a href="./#roadmap">Was kommt</a><a href="navody/">Anleitungen</a><a href="support.html">Hilfe</a><a href="privacy.html">Datenschutz</a></nav>
+        <nav class="menu-panel" aria-label="Hauptmenü" onclick="this.parentNode.open = false"><a href="./">Startseite</a><a href="funkcie/">Funktionen</a><a href="./#roadmap">Was kommt</a><a href="navody/">Anleitungen</a><!--blog--><a href="blog/">Blog</a><!--/blog--><a href="support.html">Hilfe</a><a href="privacy.html">Datenschutz</a></nav>
       </details>
     </div>
   </div>
@@ -71,7 +72,7 @@
       </section>
       <section aria-labelledby="a4">
         <h2 id="a4">Bewegung reduzieren</h2>
-        <p>Wenn „Bewegung reduzieren“ eingeschaltet ist, bleiben die animierten Vorführungen in der Einführung und unter „Neues in Shoppie“ unbewegt, und der Weihnachtsschnee erscheint nicht.</p>
+        <p>Wenn „Bewegung reduzieren“ eingeschaltet ist, bleiben die animierten Vorführungen in der Einführung und unter „Neues in Shoppie“ statisch, und der Weihnachtsschnee erscheint nicht.</p>
       </section>
       <section aria-labelledby="a5">
         <h2 id="a5">VoiceOver</h2>
@@ -98,12 +99,17 @@
   <div class="wrap">
     <nav aria-label="Shoppie">
       <a href="funkcie/">Funktionen</a> ·
-      <a href="navody/">Anleitungen</a> ·
+      <a href="navody/">Anleitungen</a> ·<!--blogf-->
+      <a href="blog/">Blog</a> ·<!--/blogf-->
+      <a href="nastroje/">Tools</a> ·
       <a href="support.html">Hilfe</a> ·
       <a href="privacy.html">Datenschutz</a> ·
       <a href="accessibility.html">Barrierefreiheit</a> ·
+      <a href="about.html">Über Shoppie</a> ·
+      <a href="legal.html">Rechtliche Hinweise</a> ·
       <a href="mailto:christianm@outlook.sk">christianm@outlook.sk</a>
     </nav>
+    <p class="footer-social">Folgen Sie uns: <a href="https://www.facebook.com/profile.php?id=61597168731425" rel="me noopener">Facebook</a> · <a href="https://www.instagram.com/theshoppieapp/" rel="me noopener">Instagram</a> · <a href="https://www.pinterest.com/shoppieapp/" rel="me noopener">Pinterest</a></p>
     <p>© 2026 Christián Marušák</p>
   </div>
 </footer>

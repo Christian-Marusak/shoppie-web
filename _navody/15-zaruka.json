@@ -131,7 +131,7 @@
         "Kassenbon für Garantie aufbewahren",
         "Erinnerung Garantieende"
       ],
-      "summary": "So nutzen Sie Shoppie als Garantie-App: Schalten Sie zuerst den Tab Garantien ein (Einstellungen → Garantien). Tippen Sie dann auf +, tragen Sie Produkt, Geschäft, Kaufdatum und Garantiedauer ein und fügen Sie ein Foto vom Kassenbon hinzu. Shoppie erinnert Sie einen Monat vor Ende der Garantie. Garantien sind privat und werden nie geteilt.",
+      "summary": "So nutzen Sie Shoppie als Garantie-App: Schalten Sie zuerst den Tab Garantien ein (Einstellungen → Garantien). Tippen Sie dann auf +, tragen Sie Produkt, Geschäft, Kaufdatum und Dauer der Garantie ein und fügen Sie ein Foto vom Kassenbon hinzu. Shoppie erinnert Sie einen Monat vor Ende der Garantie. Garantien sind privat und werden nie geteilt.",
       "steps": [
         {
           "title": "Tab Garantien einschalten",
@@ -140,7 +140,7 @@
         },
         {
           "title": "Garantie hinzufügen",
-          "text": "<p>Tippen Sie im Tab Garantien auf <strong>+</strong>. Tragen Sie unter <strong>Neue Garantie</strong> das Produkt, das <strong>Geschäft</strong>, das Datum bei <strong>Gekauft</strong> und die Dauer bei <strong>Garantie</strong> ein (in der EU gilt für Waren eine Gewährleistung von mindestens 24 Monaten). Unter <strong>Notiz</strong> notieren Sie zum Beispiel eine Seriennummer.</p>",
+          "text": "<p>Tippen Sie im Tab Garantien auf <strong>+</strong>. Tragen Sie unter <strong>Neue Garantie</strong> das Produkt, das <strong>Geschäft</strong>, das Datum bei <strong>Gekauft</strong> und die Dauer bei <strong>Garantie</strong> ein (gesetzliche Gewährleistung in der EU: mindestens 2 Jahre). Unter <strong>Notiz</strong> notieren Sie zum Beispiel eine Seriennummer.</p>",
           "img": "15-2"
         },
         {
