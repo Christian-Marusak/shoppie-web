@@ -208,6 +208,17 @@ Veľkej Británie u nás nemusia platiť (napr. vajcia sa v USA umývajú, v EÚ
 - Konkrétne a užitočné rady. Žiadne vymyslené štatistiky. Ak uvádzaš číslo alebo fakt, musí byť z dôveryhodného
   zdroja a pridaj naň odkaz.
 - Shoppie spomeň prirodzene, najčastejšie v poslednej časti. Článok nesmie byť reklama.
+- **Zrozumiteľnosť (pokyn používateľa 9. 12. 2026):** píš tak, aby článok pochopil každý bez odborného
+  vzdelania – vo všetkých jazykoch, v nadpisoch, zhrnutí, tabuľkách aj FAQ.
+  - Odborné a cudzie slová (napr. akrylamid, solanín, glykoalkaloidy, mikroorganizmy) nepoužívaj. Opíš ich
+    bežnými slovami a povedz, prečo je to dôležité (namiesto „solanín“: „prirodzený jed v zelených zemiakoch,
+    od ktorého môže byť zle od žalúdka“; namiesto „akrylamid“: „látka, ktorá môže škodiť zdraviu a vzniká pri
+    pečení a vyprážaní do hneda“).
+  - Ak sa slovo nedá vynechať (napr. salmonela), hneď pri ňom krátko vysvetli, čo to je.
+  - Čísla zo štúdií (rozsahy percent, mg/kg a pod.) nepreberaj bez vysvetlenia – napíš, čo z nich plynie pre
+    čitateľa („šúpanie pomôže, varenie len málo“). Čísla nechaj tam, kde ich človek priamo použije (teplota
+    v chladničke, počet dní, gramy na osobu). Zdroj v odkaze ostáva.
+  - Pred zverejnením si každý odsek prečítaj očami bežného čitateľa.
 
 ## Čo Shoppie naozaj vie (spomínaj LEN toto)
 
