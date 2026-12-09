@@ -22,8 +22,8 @@ Vetva `release-1.2` obsahuje pripravené zmeny. Zverejniť **až v deň, keď 1.
 
 - [ ] Snímky 1.2 pre funkcie História nákupov a Spoločná domácnosť (teraz snímka prepínača zoznamov 1.1) a pre nové návody Štítky na zozname a Recept z fotky.
 
-- [ ] **Christian skontroluje nemecké texty** (`de/*.html`, `"de"` v `_funkcie/*.json` a `_navody/*.json`).
-- [ ] Dátum „Účinné od“ v `sk/cs/en/de/privacy.html` (zástupný text `DÁTUM_VYDANIA_1_2`).
+- [ ] **Nemecké texty skontroluje chat aplikácie** (`de/*.html`, `"de"` v `_funkcie/*.json` a `_navody/*.json`). Christian nemčinu neovláda a nikoho takého nepozná (9. 12. 2026), kontrolu nerobí.
+- [x] Dátum v `sk/cs/en/de/privacy.html`: „Účinné od 18. 11. 2026 · Aktualizované 9. 12. 2026“. Zásady 1.2 pripravené na zverejnenie už pred review (9. 12. 2026), veta o polohe opravená: neukladá sa a nám sa neposiela, obchody v okolí vyhľadajú Apple Mapy (aj v režime v obchode a v DE súkromí).
 - [ ] Galéria na úvode: nové obrázky z App Store 1.2 pre SK/CS/EN/DE (iPhone aj Duo) z `/Users/christian/Desktop/ClaudeiOS app/Shoppie/AppStore/obrazky-1.2-nahlad/<jazyk>-iphone/` a `<jazyk>-duo/`, hlavička a obrázok do vyhľadávania z `…/hlavicka-a-vyhladavanie/`. Nemecký úvod zatiaľ ukazuje anglické obrázky.
 - [ ] Oficiálny nemecký odznak „Laden im App Store“ z Apple Marketing Tools uložiť ako `assets/badges/app-store-de.svg` (teraz je to kópia anglického odznaku).
 - [ ] Pred zverejnením znova overiť, že `https://apps.apple.com/de/app/id6832107172?l=de` funguje (inak použiť `/at/`).
