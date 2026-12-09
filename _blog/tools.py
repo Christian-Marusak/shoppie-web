@@ -61,7 +61,7 @@ N = {
                private="Alles wird in Ihrem Browser berechnet. Was Sie eingeben, senden und speichern wir nicht.",
                cta_h="Einkäufe im Griff – auch auf dem iPhone", cta_p="Shoppie ist eine Einkaufsliste, die aus Ihren Einkäufen "
                "lernt und Haltbarkeitsdaten im Blick behält. Kostenlos, ohne Werbung und ohne Anmeldung. Die App ist derzeit auf Englisch "
-               "verfügbar – die deutsche Version kommt im Januar 2027 mit Version 1.2."),
+               "verfügbar – die deutsche Version kommt bald mit Version 1.2."),
 }
 
 

@@ -52,7 +52,7 @@ G = {
                step="Schritt", steps="Schritte", steps_few="Schritte", updated="Aktualisiert am", summary="Kurz gesagt",
                faq="Häufige Fragen", related="Ähnliche Anleitungen", back="Alle Anleitungen",
                shot="Bildschirmfoto", more="Weitere Fragen beantworten wir auf der Seite", support="Hilfe",
-               app_note="Die App ist derzeit auf Englisch verfügbar – die deutsche Version kommt im Januar 2027 mit Version 1.2. "
+               app_note="Die App ist derzeit auf Englisch verfügbar – die deutsche Version kommt bald mit Version 1.2. "
                         "Bis dahin nennen wir Tasten und Menüs so, wie sie in der App stehen (auf Englisch), mit der deutschen Bedeutung in Klammern.",
                groups={"list": "Einkaufsliste", "family": "Familie und Haushalt", "receipts": "Kassenbons",
                        "pantry": "Vorrat und Erinnerungen", "warranties": "Garantien", "other": "Sonstiges"}),

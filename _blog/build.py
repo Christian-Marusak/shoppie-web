@@ -117,7 +117,7 @@ T = {
         summary="Kurz gesagt", toc="Inhalt", faq="Häufige Fragen", back="Zurück zum Blog",
         read_more="Artikel lesen",
         cta_h="Shoppie ausprobieren", blog_eyebrow="Tipps für Einkauf und Haushalt",
-        cta_p="Die Einkaufsliste fürs iPhone, die dazulernt. Kostenlos, ohne Werbung und ohne Anmeldung. Die App ist derzeit auf Englisch verfügbar – die deutsche Version kommt im Januar 2027 mit Version 1.2.",
+        cta_p="Die Einkaufsliste fürs iPhone, die dazulernt. Kostenlos, ohne Werbung und ohne Anmeldung. Die App ist derzeit auf Englisch verfügbar – die deutsche Version kommt bald mit Version 1.2.",
         badge_alt="Laden im App Store", rss="RSS-Feed des Shoppie-Blogs",
         og_alt="Shoppie – Einkaufsliste fürs iPhone, Bildschirmfotos der App",
         names={"sk": "Slovenčina", "cs": "Čeština", "en": "English", "de": "Deutsch"},
