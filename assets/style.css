@@ -1131,3 +1131,9 @@ h3, h4 { font-weight: 600; letter-spacing: -0.012em; }
 .lang-dd .lang.open a:hover { background: color-mix(in srgb, var(--text) 6%, transparent); }
 .lang-dd .lang.open .sr-only { position: static; width: auto; height: auto; margin: 0; clip: auto; overflow: visible; white-space: nowrap; }
 .lang-dd .lang.open [aria-hidden="true"] { display: inline-block; min-width: 28px; opacity: .6; }
+
+/* Galéria 1.2: 10 obrázkov z App Store – na širokej obrazovke 2 rady po 5 */
+@media (min-width: 1000px) {
+  .shots.shots-10 { flex-wrap: wrap; row-gap: 24px; }
+  .shots.shots-10 li { width: calc((100% - 4 * 16px) / 5); max-width: 220px; }
+}
