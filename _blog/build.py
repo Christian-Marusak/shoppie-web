@@ -491,7 +491,7 @@ def build_article(p, lang):
         "author": {"@type": "Person", "name": AUTHOR},
         "publisher": {"@type": "Organization", "name": "Shoppie",
                       "logo": {"@type": "ImageObject", "url": f"{SITE}/assets/icon-512.png"}},
-        "image": f"{SITE}/{p['image'].get('share') or p['image']['file']}" if p.get("image") else f"{SITE}/assets/og-{OG_LANG.get(lang, lang)}.png",
+        "image": f"{SITE}/{post_image(p, lang).get('share') or post_image(p, lang)['file']}" if post_image(p, lang) else f"{SITE}/assets/og-{OG_LANG.get(lang, lang)}.png",
         "mainEntityOfPage": canonical,
         "keywords": ", ".join(L.get("keywords", [])),
         "wordCount": total_words,
@@ -530,7 +530,7 @@ def build_article(p, lang):
             f'\n        <details><summary>{e(q["q"])}</summary><div class="answer"><p>{q["a"]}</p></div></details>'
             for q in faq)
         faq_html = f'\n      <section class="post-faq" aria-labelledby="faq-h">\n        <h2 id="faq-h">{t["faq"]}</h2>\n        <div class="card faq">{items}\n        </div>\n      </section>'
-    img = p.get("image")
+    img = post_image(p, lang)
     og = hero = None
     if img:
         alt = L.get("image_alt", "")
@@ -562,8 +562,13 @@ def build_article(p, lang):
 """ + footer(lang, "../") + "\n</body>\n</html>\n"
 
 
+def post_image(p, lang):
+    """Obrázok článku: jazyková verzia (langs.<jazyk>.image, napr. grafiky z aplikácie) má prednosť pred spoločným."""
+    return p["langs"][lang].get("image") or p.get("image")
+
+
 def thumb(p, lang):
-    img = p.get("image")
+    img = post_image(p, lang)
     if not img:
         return ""
     src = img.get("thumb") or img["file"]

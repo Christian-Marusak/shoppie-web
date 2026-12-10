@@ -63,7 +63,10 @@ https://shoppieapp.eu/sk/blog/. Pravidlá tu sú záväzné.
    každý jazyk má vlastné kľúčové slová a miestne reálie (SK: kapustnica, CS: rybí polévka, cukroví; EN: všeobecné;
    DE: Nemecko a Rakúsko – pozri sekciu „Nemecká verzia (DE)“).
 4. **Vytvor súbor** článku.
-5. **Fotka k článku** (ak je nastavená premenná `GEMINI_API_KEY`):
+5. **Obrázok k článku o Shoppie** (pokyn používateľa 10. 12. 2026): články o aplikácii (novinky, funkcie, porovnania aplikácií)
+   **nedostávajú generovanú fotku**. Použi grafiky z aplikácie: `python3 _blog/app_image.py _blog/posts/<súbor>.json 02 01 08`
+   (čísla a význam sú v hlavičke skriptu; vytvorí obrázok pre každý jazyk). `image_alt` opisuje ukázané obrazovky.
+   **Fotka k ostatným článkom** (ak je nastavená premenná `GEMINI_API_KEY`):
    - do každého jazyka (aj `de`) doplň `image_alt` – stručný popis toho, čo je na fotke (max. 200 znakov),
    - spusti `python3 _blog/image.py _blog/posts/<súbor>.json "<popis scény po anglicky>"`.
      Popis opisuje fotku k téme článku (napr. potraviny, kuchyňa, nákup, špajza), stredoeurópske prostredie.

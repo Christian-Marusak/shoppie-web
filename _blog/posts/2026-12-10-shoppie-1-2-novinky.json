@@ -34,7 +34,14 @@
           "a": "Polohu potrebuje, aby spoznal predajňu. Používa ju len pri otvorenej aplikácii a neukladá ju. Bez polohy funguje tiež, ale použije bežné poradie kategórií a novú predajňu sa nenaučí."
         }
       ],
-      "image_alt": "Nákupná taška s potravinami, bylinkami a vernostnými kartami na kuchynskej linke"
+      "image_alt": "Ukážky z aplikácie Shoppie: režim v obchode, vernostná karta, recept do zoznamu.",
+      "image": {
+        "file": "assets/blog/shoppie-1-2-novinky-sk.webp",
+        "thumb": "assets/blog/shoppie-1-2-novinky-sk-640.webp",
+        "share": "assets/blog/shoppie-1-2-novinky-sk.jpg",
+        "width": 1600,
+        "height": 900
+      }
     },
     "cs": {
       "slug": "shoppie-1-2-co-je-noveho",
@@ -67,7 +74,14 @@
           "a": "Polohu potřebuje, aby poznal prodejnu. Používá ji jen při otevřené aplikaci a neukládá ji. Bez polohy funguje také, ale použije běžné pořadí kategorií a novou prodejnu se nenaučí."
         }
       ],
-      "image_alt": "Nákupní taška s potravinami, bylinkami a věrnostními kartami na kuchyňské lince"
+      "image_alt": "Ukázky z aplikace Shoppie: režim v obchodě, věrnostní karta, recept do seznamu.",
+      "image": {
+        "file": "assets/blog/shoppie-1-2-novinky-cs.webp",
+        "thumb": "assets/blog/shoppie-1-2-novinky-cs-640.webp",
+        "share": "assets/blog/shoppie-1-2-novinky-cs.jpg",
+        "width": 1600,
+        "height": 900
+      }
     },
     "en": {
       "slug": "whats-new-in-shoppie-1-2",
@@ -100,7 +114,14 @@
           "a": "It uses your location to recognise the shop, only while the app is open, and never stores it. Without location it still works, but uses the standard category order and can’t learn a new shop."
         }
       ],
-      "image_alt": "Shopping bag with groceries, herbs and loyalty cards on a kitchen counter"
+      "image_alt": "Screens from the Shoppie app: store mode, loyalty card, recipe to list.",
+      "image": {
+        "file": "assets/blog/shoppie-1-2-novinky-en.webp",
+        "thumb": "assets/blog/shoppie-1-2-novinky-en-640.webp",
+        "share": "assets/blog/shoppie-1-2-novinky-en.jpg",
+        "width": 1600,
+        "height": 900
+      }
     },
     "de": {
       "slug": "shoppie-1-2-was-ist-neu",
@@ -133,14 +154,14 @@
           "a": "Er nutzt den Standort, um den Laden zu erkennen – nur bei geöffneter App und ohne ihn zu speichern. Ohne Standort funktioniert er auch, nutzt aber die übliche Reihenfolge der Kategorien und lernt keinen neuen Laden."
         }
       ],
-      "image_alt": "Einkaufstasche mit Lebensmitteln, Kräutern und Kundenkarten auf der Küchenarbeitsplatte"
+      "image_alt": "Ansichten aus der Shoppie-App: Einkaufsmodus, Kundenkarte, Rezept zur Liste.",
+      "image": {
+        "file": "assets/blog/shoppie-1-2-novinky-de.webp",
+        "thumb": "assets/blog/shoppie-1-2-novinky-de-640.webp",
+        "share": "assets/blog/shoppie-1-2-novinky-de.jpg",
+        "width": 1600,
+        "height": 900
+      }
     }
-  },
-  "image": {
-    "file": "assets/blog/shoppie-1-2-novinky.webp",
-    "thumb": "assets/blog/shoppie-1-2-novinky-640.webp",
-    "share": "assets/blog/shoppie-1-2-novinky.jpg",
-    "width": 1376,
-    "height": 768
   }
 }

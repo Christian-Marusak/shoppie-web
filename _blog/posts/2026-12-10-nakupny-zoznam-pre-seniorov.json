@@ -1,0 +1,167 @@
+{
+  "id": "nakupny-zoznam-pre-seniorov",
+  "date": "2026-12-10",
+  "time": "17:31",
+  "langs": {
+    "sk": {
+      "slug": "nakupny-zoznam-pre-seniorov",
+      "title": "Nákupný zoznam pre seniorov: ako nastaviť iPhone rodičom",
+      "description": "Nákupný zoznam pre seniorov na iPhone: väčšie a tučné písmo, diktovanie, VoiceOver a spoločný zoznam, do ktorého deti pridajú položky aj na diaľku.",
+      "keywords": [
+        "nákupný zoznam pre seniorov",
+        "iPhone pre seniorov",
+        "väčšie písmo iPhone",
+        "diktovanie iPhone",
+        "nákupný zoznam na diaľku"
+      ],
+      "summary": "Nákupný zoznam pre seniorov má byť čitateľný a jednoduchý. Na iPhone zväčšite a zhrubnite písmo v Nastaveniach → Prístupnosť → Displej a veľkosť textu, zapnite diktovanie a pridajte zoznam na plochu. So spoločným zoznamom môžu deti pridávať položky na diaľku a rodič len nakúpi.",
+      "body": "<p>Nákupný zoznam pre seniorov nemusí byť zvláštna aplikácia. Stačí dobre nastavený iPhone: väčšie písmo, diktovanie namiesto písania a zoznam, ktorý sa nestratí. Píšeme pre deti, ktoré pomáhajú rodičom, aj pre každého, kto horšie vidí alebo nerád píše na malej klávesnici. Všetky nastavenia sú priamo v iPhone a dajú sa kedykoľvek vrátiť.</p>\n<h2>Ako zväčšiť písmo na iPhone?</h2>\n<p>Otvorte Nastavenia → Prístupnosť → Displej a veľkosť textu a ťuknite na Väčší text. Posuvníkom zvoľte veľkosť, ešte väčšie písmo ponúkne prepínač Väčšie veľkosti prístupnosti. Na tej istej obrazovke zapnite Tučný text, aby boli písmená hrubšie (<a href=\"https://support.apple.com/sk-sk/guide/iphone/iph3c076905a/ios\">podpora Apple</a>).</p>\n<p>Apple upozorňuje, že pri príliš veľkom písme sa niektoré tlačidlá horšie trafia (<a href=\"https://support.apple.com/sk-sk/102453\">podpora Apple</a>). Veľkosť preto nastavujte spolu: nech si rodič prečíta správu aj nákupný zoznam a sám povie, kedy je to akurát.</p>\n<h2>Ako písať nákupný zoznam hlasom?</h2>\n<p>Diktovanie prepíše hovorené slová na text a funguje aj po slovensky a po česky. Zapnete ho v Nastaveniach → Všeobecné → Klávesnica voľbou Povoliť Diktovanie. Potom stačí na klávesnici ťuknúť na mikrofón a povedať napríklad „mlieko, chlieb, banány“ (<a href=\"https://support.apple.com/sk-sk/guide/iphone/iph2c0651d2/ios\">podpora Apple</a>).</p>\n<p>Siri po slovensky zatiaľ nehovorí, diktovanie však áno: slovenčinu aj češtinu uvádza Apple medzi jazykmi diktovania (<a href=\"https://www.apple.com/ios/feature-availability/\">dostupnosť funkcií iOS</a>). Ak diktovanie niečo prepíše zle, položku stačí opraviť prstom. Diktovanie sa samo zastaví, keď chvíľu nehovoríte.</p>\n<h2>Čo pomôže, keď zrak naozaj nestačí?</h2>\n<p>VoiceOver je čítačka obrazovky: nahlas prečíta, čo je na displeji, aj jednotlivé položky zoznamu. Zapnete ho v Nastaveniach → Prístupnosť → VoiceOver. Ovládanie sa s ním mení, preto si ho najprv vyskúšajte sami a rodičovi ho ukážte v pokoji doma, nie pri pokladni.</p>\n<p>Niekomu stačí menej: tmavý režim, ktorý večer menej oslňuje, alebo jas nastavený o niečo vyššie. Každý vidí inak, preto sa pýtajte, čo je príjemné, namiesto toho, aby ste všetko zapli naraz.</p>\n<h2>Ako pomôcť s nákupom na diaľku?</h2>\n<p>Najviac pomôže spoločný nákupný zoznam: dieťa doma alebo v práci pridá položky a rodič ich v obchode len odškrtáva. Funguje to aj naopak, keď nakupujete vy a rodičia si cez týždeň zapisujú, čo im chýba. Dôležité je dohodnúť sa, kto píše a kto nakupuje.</p>\n<table><tr><th>Situácia</th><th>Kto píše</th><th>Kto nakupuje</th><th>Čo nastaviť</th></tr>\n<tr><td>Rodič nakupuje sám, deti pomáhajú</td><td>rodič aj deti</td><td>rodič</td><td>spoločný zoznam, väčšie písmo</td></tr>\n<tr><td>Dieťa nakupuje pre rodiča</td><td>rodič, pokojne hlasom</td><td>dieťa</td><td>diktovanie, štítok pre rodiča</td></tr>\n<tr><td>Rodič nerád píše</td><td>dieťa</td><td>rodič</td><td>zoznam na ploche (widget)</td></tr></table>\n<p>Ako sa dohodnúť, aby sa nič nekupovalo dvakrát, píšeme v článku <a href=\"spolocny-nakupny-zoznam-pre-par-a-rodinu.html\">spoločný nákupný zoznam</a>.</p>\n<h2>Ako to nastaviť v Shoppie?</h2>\n<p>Shoppie preberá veľkosť písma z iPhonu a podporuje VoiceOver, takže v aplikácii netreba nič hľadať. Pri veľmi veľkom písme sa tlačidlo Dokončiť zmení na ikonu ✓, aby ostalo viac miesta na názvy položiek.</p>\n<ol><li>Dieťa otvorí v Shoppie kartu <strong>Nastavenia</strong>, v sekcii <strong>Zdieľanie</strong> ťukne na <strong>Pozvať do domácnosti</strong> a pozvánku pošle rodičovi cez Správy.</li>\n<li>Rodič ju otvorí na svojom iPhone so Shoppie a pridá sa. Stačí zapnutý iCloud, registrácia nie je potrebná.</li>\n<li>Keď dieťa pridá položky, rodič dostane jedno spoločné upozornenie.</li>\n<li>Na plochu rodičovho iPhonu pridajte widget: podržte prst na prázdnom mieste plochy, ťuknite na Upraviť → Pridať widget a vyberte Shoppie. Položky sa dajú odškrtnúť priamo z plochy.</li></ol>\n<p>V obchode stačí ťuknúť na Spustiť režim v obchode nad zoznamom: riadky sa zväčšia, obrazovka nezhasne a ďalšie tri položky sa ukážu aj na zamknutej obrazovke, kde ich odškrtnete bez odomknutia. Veci, ktoré kupujete pre rodiča, označte štítkom, napríklad 👴 Otec. Viac nájdete na stránkach <a href=\"../funkcie/pristupny-nakupny-zoznam.html\">prístupný nákupný zoznam</a> a <a href=\"../navody/pristupnost-voiceover-velke-pismo-tmavy-rezim.html\">VoiceOver a veľké písmo v Shoppie</a>.</p>\n<h2>Na čo si dať pozor</h2>\n<ul><li><strong>Menej zmien naraz.</strong> Jedna-dve novinky pri každej návšteve sa zapamätajú ľahšie než celý nový telefón za jedno popoludnie.</li>\n<li><strong>Nerozhodovať za druhého.</strong> Rodič má vedieť, čo v spoločnom zozname vidíte. Zo spoločnej domácnosti môže kedykoľvek odísť.</li>\n<li><strong>Zamknutá obrazovka.</strong> Počas nákupu sú položky viditeľné aj na zamknutej obrazovke, myslite na to, keď telefón položíte na pult.</li></ul>",
+      "image_alt": "Ukážky z aplikácie Shoppie: nákup na zamknutej obrazovke, nákupný zoznam, režim v obchode.",
+      "faq": [
+        {
+          "q": "Aký nákupný zoznam je vhodný pre seniorov?",
+          "a": "Taký, ktorý sa riadi veľkosťou písma v iPhone, dá sa písať hlasom a zdieľať s rodinou. Pokojne aj papier s veľkým písmom, telefón má však výhodu, že doň pridávate aj na diaľku."
+        },
+        {
+          "q": "Ako zväčšiť písmo na iPhone pre starších rodičov?",
+          "a": "V Nastaveniach → Prístupnosť → Displej a veľkosť textu ťuknite na Väčší text a posuvníkom zvoľte veľkosť. Na tej istej obrazovke zapnite Tučný text."
+        },
+        {
+          "q": "Funguje diktovanie na iPhone po slovensky?",
+          "a": "Áno. Apple uvádza slovenčinu aj češtinu medzi jazykmi diktovania. Zapnete ho v Nastaveniach → Všeobecné → Klávesnica."
+        },
+        {
+          "q": "Môžem rodičom pridávať položky do zoznamu na diaľku?",
+          "a": "Áno, ak máte spoločný zoznam. V Shoppie pozvite rodiča do domácnosti, a keď pridáte položky, dostane jedno spoločné upozornenie."
+        }
+      ],
+      "image": {
+        "file": "assets/blog/nakupny-zoznam-pre-seniorov-sk.webp",
+        "thumb": "assets/blog/nakupny-zoznam-pre-seniorov-sk-640.webp",
+        "share": "assets/blog/nakupny-zoznam-pre-seniorov-sk.jpg",
+        "width": 1600,
+        "height": 900
+      }
+    },
+    "cs": {
+      "slug": "nakupni-seznam-pro-seniory",
+      "title": "Nákupní seznam pro seniory: jak nastavit iPhone rodičům",
+      "description": "Nákupní seznam pro seniory na iPhonu: větší a tučné písmo, diktování, VoiceOver a společný seznam, do kterého děti přidají položky i na dálku.",
+      "keywords": [
+        "nákupní seznam pro seniory",
+        "iPhone pro seniory",
+        "větší písmo iPhone",
+        "diktování iPhone",
+        "nákupní seznam na dálku"
+      ],
+      "summary": "Nákupní seznam pro seniory má být čitelný a jednoduchý. Na iPhonu zvětšete a zesilte písmo v Nastavení → Zpřístupnění → Zobrazení a velikost textu, zapněte diktování a přidejte seznam na plochu. Se společným seznamem můžou děti přidávat položky na dálku a rodič jen nakoupí.",
+      "body": "<p>Nákupní seznam pro seniory nemusí být zvláštní aplikace. Stačí dobře nastavený iPhone: větší písmo, diktování místo psaní a seznam, který se neztratí. Píšeme pro děti, které pomáhají rodičům, i pro každého, kdo hůř vidí nebo nerad píše na malé klávesnici. Všechna nastavení jsou přímo v iPhonu a dají se kdykoli vrátit.</p>\n<h2>Jak zvětšit písmo na iPhonu?</h2>\n<p>Otevřete Nastavení → Zpřístupnění → Zobrazení a velikost textu a klepněte na Větší text. Posuvníkem zvolte velikost, ještě větší písmo nabídne volba Větší velikosti Zpřístupnění. Na stejné obrazovce zapněte Tučný text, aby byla písmena silnější (<a href=\"https://support.apple.com/cs-cz/guide/iphone/iph3c076905a/ios\">podpora Apple</a>).</p>\n<p>Apple upozorňuje, že při příliš velkém písmu se na některá tlačítka hůř klepe (<a href=\"https://support.apple.com/cs-cz/102453\">podpora Apple</a>). Velikost proto nastavujte společně: ať si rodič přečte zprávu i nákupní seznam a sám řekne, kdy je to akorát.</p>\n<h2>Jak psát nákupní seznam hlasem?</h2>\n<p>Diktování převede mluvená slova na text a funguje i česky a slovensky. Zapnete ho v Nastavení → Obecné → Klávesnice volbou Zapnout diktování. Pak stačí na klávesnici klepnout na mikrofon a říct například „mléko, rohlíky, banány“ (<a href=\"https://support.apple.com/cs-cz/guide/iphone/iph2c0651d2/ios\">podpora Apple</a>).</p>\n<p>Siri česky zatím nemluví, diktování ale ano: češtinu i slovenštinu uvádí Apple mezi jazyky diktování (<a href=\"https://www.apple.com/ios/feature-availability/\">dostupnost funkcí iOS</a>). Pokud diktování něco přepíše špatně, položku stačí opravit prstem. Diktování se samo zastaví, když chvíli nemluvíte.</p>\n<h2>Co pomůže, když zrak opravdu nestačí?</h2>\n<p>VoiceOver je čtečka obrazovky: nahlas přečte, co je na displeji, i jednotlivé položky seznamu. Zapnete ho v Nastavení → Zpřístupnění → VoiceOver. Ovládání se s ním mění, proto si ho nejdřív vyzkoušejte sami a rodiči ho ukažte v klidu doma, ne u pokladny.</p>\n<p>Někomu stačí méně: tmavý režim, který večer méně oslňuje, nebo o něco vyšší jas. Každý vidí jinak, proto se ptejte, co je příjemné, místo abyste zapnuli všechno najednou.</p>\n<h2>Jak pomoct s nákupem na dálku?</h2>\n<p>Nejvíc pomůže společný nákupní seznam: dítě doma nebo v práci přidá položky a rodič je v obchodě jen odškrtává. Funguje to i obráceně, když nakupujete vy a rodiče si přes týden zapisují, co jim chybí. Důležité je domluvit se, kdo píše a kdo nakupuje.</p>\n<table><tr><th>Situace</th><th>Kdo píše</th><th>Kdo nakupuje</th><th>Co nastavit</th></tr>\n<tr><td>Rodič nakupuje sám, děti pomáhají</td><td>rodič i děti</td><td>rodič</td><td>společný seznam, větší písmo</td></tr>\n<tr><td>Dítě nakupuje pro rodiče</td><td>rodič, klidně hlasem</td><td>dítě</td><td>diktování, štítek pro rodiče</td></tr>\n<tr><td>Rodič nerad píše</td><td>dítě</td><td>rodič</td><td>seznam na ploše (widget)</td></tr></table>\n<p>Jak se domluvit, aby se nic nekupovalo dvakrát, píšeme v článku <a href=\"sdileny-nakupni-seznam-iphone.html\">sdílený nákupní seznam</a>.</p>\n<h2>Jak to nastavit v Shoppie?</h2>\n<p>Shoppie přebírá velikost písma z iPhonu a podporuje VoiceOver, takže v aplikaci není potřeba nic hledat. Při velmi velkém písmu se tlačítko Dokončit změní na ikonu ✓, aby zůstalo víc místa na názvy položek.</p>\n<ol><li>Dítě otevře v Shoppie kartu <strong>Nastavení</strong>, v sekci <strong>Sdílení</strong> klepne na <strong>Pozvat do domácnosti</strong> a pozvánku pošle rodiči přes Zprávy.</li>\n<li>Rodič ji otevře na svém iPhonu se Shoppie a přidá se. Stačí zapnutý iCloud, registrace není potřeba.</li>\n<li>Když dítě přidá položky, rodič dostane jedno společné upozornění.</li>\n<li>Na plochu rodičova iPhonu přidejte widget: podržte prst na prázdném místě plochy, klepněte na Upravit → Přidat widget a vyberte Shoppie. Položky jdou odškrtnout přímo z plochy.</li></ol>\n<p>V obchodě stačí klepnout na Spustit režim v obchodě nad seznamem: řádky se zvětší, obrazovka nezhasne a další tři položky se ukážou i na zamčené obrazovce, kde je odškrtnete bez odemknutí. Věci, které kupujete pro rodiče, označte štítkem, například 👴 Táta. Víc najdete na stránkách <a href=\"../funkcie/pristupny-nakupni-seznam.html\">přístupný nákupní seznam</a> a <a href=\"../navody/pristupnost-voiceover-velke-pismo-tmavy-rezim.html\">VoiceOver a velké písmo v Shoppie</a>.</p>\n<h2>Na co si dát pozor</h2>\n<ul><li><strong>Méně změn najednou.</strong> Jedna dvě novinky při každé návštěvě se zapamatují snáz než celý nový telefon za jedno odpoledne.</li>\n<li><strong>Nerozhodovat za druhého.</strong> Rodič má vědět, co ve společném seznamu vidíte. Ze společné domácnosti může kdykoli odejít.</li>\n<li><strong>Zamčená obrazovka.</strong> Během nákupu jsou položky vidět i na zamčené obrazovce, myslete na to, když telefon položíte na pult.</li></ul>",
+      "image_alt": "Ukázky z aplikace Shoppie: nákup na zamčené obrazovce, nákupní seznam, režim v obchodě.",
+      "faq": [
+        {
+          "q": "Jaký nákupní seznam je vhodný pro seniory?",
+          "a": "Takový, který se řídí velikostí písma v iPhonu, dá se psát hlasem a sdílet s rodinou. Klidně i papír s velkým písmem, telefon má ale výhodu, že do něj přidáváte i na dálku."
+        },
+        {
+          "q": "Jak zvětšit písmo na iPhonu pro starší rodiče?",
+          "a": "V Nastavení → Zpřístupnění → Zobrazení a velikost textu klepněte na Větší text a posuvníkem zvolte velikost. Na stejné obrazovce zapněte Tučný text."
+        },
+        {
+          "q": "Funguje diktování na iPhonu česky?",
+          "a": "Ano. Apple uvádí češtinu i slovenštinu mezi jazyky diktování. Zapnete ho v Nastavení → Obecné → Klávesnice."
+        },
+        {
+          "q": "Můžu rodičům přidávat položky do seznamu na dálku?",
+          "a": "Ano, pokud máte společný seznam. V Shoppie pozvěte rodiče do domácnosti, a když přidáte položky, dostane jedno společné upozornění."
+        }
+      ],
+      "image": {
+        "file": "assets/blog/nakupny-zoznam-pre-seniorov-cs.webp",
+        "thumb": "assets/blog/nakupny-zoznam-pre-seniorov-cs-640.webp",
+        "share": "assets/blog/nakupny-zoznam-pre-seniorov-cs.jpg",
+        "width": 1600,
+        "height": 900
+      }
+    },
+    "en": {
+      "slug": "grocery-list-app-for-seniors",
+      "title": "Grocery List App for Seniors: Set Up an iPhone for Your Parents",
+      "description": "Grocery list app for seniors on iPhone: larger and bold text, dictation, VoiceOver and a shared list that family can add items to from anywhere.",
+      "keywords": [
+        "grocery list app for seniors",
+        "iPhone for seniors",
+        "larger text iPhone",
+        "iPhone dictation",
+        "shared grocery list for elderly parents"
+      ],
+      "summary": "A grocery list app for seniors should be easy to read and easy to use. On iPhone, make text larger and bolder in Settings → Accessibility → Display & Text Size, turn on dictation and add the list to the Home Screen. With a shared list, family can add items from anywhere and your parent just shops.",
+      "body": "<p>A grocery list app for seniors doesn't have to be a special app. A well set up iPhone does most of the work: larger text, dictation instead of typing, and a list that doesn't get lost. This guide is for adult children helping their parents, and for anyone who finds small text or a tiny keyboard hard work.</p>\n<h2>How do you make text bigger on an iPhone?</h2>\n<p>Go to Settings → Accessibility → Display &amp; Text Size and tap Larger Text. Use the slider to pick a size; for even bigger text, turn on Larger Accessibility Sizes. On the same screen, turn on Bold Text to make letters heavier (<a href=\"https://support.apple.com/en-us/guide/iphone/iph3c076905a/ios\">Apple Support</a>).</p>\n<p>Apple points out that very large text can make some buttons harder to tap (<a href=\"https://support.apple.com/en-us/102453\">Apple Support</a>). So set the size together: let your parent read a message and the grocery list, and say when it feels right.</p>\n<h2>How do you write a grocery list by voice?</h2>\n<p>Dictation turns spoken words into text. Turn it on in Settings → General → Keyboard → Enable Dictation. Then tap the microphone on the keyboard and say something like “milk, bread, bananas” (<a href=\"https://support.apple.com/en-us/guide/iphone/iph2c0651d2/ios\">Apple Support</a>). If a word comes out wrong, simply fix it with a finger.</p>\n<p>Dictation works in many languages, including several varieties of English, and Apple lists them on its <a href=\"https://www.apple.com/ios/feature-availability/\">iOS feature availability</a> page.</p>\n<h2>What helps when eyesight really isn't enough?</h2>\n<p>VoiceOver is a screen reader: it reads aloud what's on the screen, including each item on a list. Turn it on in Settings → Accessibility → VoiceOver. It changes how you control the phone, so try it yourself first and show your parent at home, calmly, not at the checkout.</p>\n<p>Some people need less: Dark Mode, which glares less in the evening, or slightly higher brightness. Everyone sees differently, so ask what feels comfortable instead of switching everything on at once.</p>\n<h2>How can you help with shopping from a distance?</h2>\n<p>A shared grocery list helps most: you add items from home or work, and your parent simply ticks them off in the shop. The key is agreeing who writes and who shops.</p>\n<table><tr><th>Situation</th><th>Who writes</th><th>Who shops</th><th>What to set up</th></tr>\n<tr><td>Parent shops, family helps</td><td>parent and family</td><td>parent</td><td>shared list, larger text</td></tr>\n<tr><td>You shop for your parent</td><td>parent, by voice</td><td>you</td><td>dictation, a tag for your parent</td></tr>\n<tr><td>Parent dislikes typing</td><td>you</td><td>parent</td><td>list on the Home Screen (widget)</td></tr></table>\n<p>For simple rules so nothing gets bought twice, see our guide to a <a href=\"shared-grocery-list-app.html\">shared grocery list app</a>.</p>\n<h2>How do you set this up in Shoppie?</h2>\n<p>Shoppie follows your iPhone's text size and supports VoiceOver, so there's nothing to find in the app. With very large text, the Finish button turns into a ✓ icon to leave more room for item names.</p>\n<ol><li>In Shoppie, open the <strong>Settings</strong> tab, tap <strong>Invite to Household</strong> in the <strong>Sharing</strong> section and send the invitation to your parent via Messages.</li>\n<li>Your parent opens it on their iPhone with Shoppie and joins. iCloud just needs to be on; there's no sign-up.</li>\n<li>When you add items, your parent gets one combined notification.</li>\n<li>Add the widget to your parent's Home Screen: touch and hold an empty spot, tap Edit → Add Widget and choose Shoppie. Items can be ticked off right from the Home Screen.</li></ol>\n<p>In the shop, tap Start Store Mode above the list: rows get bigger, the screen stays on, and the next three items appear on the Lock Screen, where they can be ticked off without unlocking. Mark things you buy for your parent with a tag, such as 👴 Dad. More on the <a href=\"../funkcie/accessible-shopping-list-app.html\">accessible shopping list</a> page and in the guide <a href=\"../navody/accessibility-voiceover-larger-text-dark-mode.html\">VoiceOver and larger text in Shoppie</a>.</p>\n<h2>Things to keep in mind</h2>\n<ul><li><strong>Fewer changes at once.</strong> One or two new things per visit are easier to remember than a whole new phone in one afternoon.</li>\n<li><strong>Don't decide for them.</strong> Your parent should know what you can see on the shared list, and they can leave the household at any time.</li>\n<li><strong>Lock Screen.</strong> While shopping, items are visible on the Lock Screen.</li></ul>",
+      "image_alt": "Screens from the Shoppie app: shopping on the lock screen, shopping list, store mode.",
+      "faq": [
+        {
+          "q": "What is the best grocery list app for seniors?",
+          "a": "One that follows the iPhone's text size, can be filled in by voice and can be shared with family."
+        },
+        {
+          "q": "How do I make the text bigger on my parent's iPhone?",
+          "a": "Go to Settings → Accessibility → Display & Text Size, tap Larger Text and choose a size with the slider. Turn on Bold Text on the same screen."
+        },
+        {
+          "q": "Can my parent write the list by voice?",
+          "a": "Yes. Turn on dictation in Settings → General → Keyboard, then tap the microphone on the keyboard and speak."
+        },
+        {
+          "q": "Can I add items to my parent's list from home?",
+          "a": "Yes, with a shared list. In Shoppie, invite your parent to your household; when you add items, they get one combined notification."
+        }
+      ],
+      "image": {
+        "file": "assets/blog/nakupny-zoznam-pre-seniorov-en.webp",
+        "thumb": "assets/blog/nakupny-zoznam-pre-seniorov-en-640.webp",
+        "share": "assets/blog/nakupny-zoznam-pre-seniorov-en.jpg",
+        "width": 1600,
+        "height": 900
+      }
+    },
+    "de": {
+      "slug": "einkaufsliste-app-fuer-senioren",
+      "title": "Einkaufsliste App für Senioren: iPhone für Eltern einrichten",
+      "description": "Einkaufsliste App für Senioren auf dem iPhone: größere und fette Schrift, Diktieren, VoiceOver und eine gemeinsame Liste, die Kinder aus der Ferne füllen.",
+      "keywords": [
+        "einkaufsliste app für senioren",
+        "iPhone für Senioren",
+        "Schrift größer iPhone",
+        "Diktierfunktion iPhone",
+        "Einkaufsliste für Eltern"
+      ],
+      "summary": "Eine Einkaufsliste App für Senioren sollte gut lesbar und einfach sein. Stellen Sie auf dem iPhone unter Einstellungen → Bedienungshilfen → Anzeige & Textgröße größere und fette Schrift ein, aktivieren Sie die Diktierfunktion und legen Sie die Liste auf den Home-Bildschirm. Mit einer gemeinsamen Liste ergänzen Kinder Artikel aus der Ferne.",
+      "body": "<p>Eine Einkaufsliste App für Senioren muss keine Spezial-App sein. Ein gut eingerichtetes iPhone reicht oft: größere Schrift, Diktieren statt Tippen und eine Liste, die nicht verloren geht. Wir schreiben für erwachsene Kinder, die ihren Eltern helfen, und für alle, denen kleine Schrift oder eine winzige Tastatur schwerfällt.</p>\n<h2>Wie macht man die Schrift auf dem iPhone größer?</h2>\n<p>Öffnen Sie Einstellungen → Bedienungshilfen → Anzeige &amp; Textgröße und tippen Sie auf „Größerer Text“. Mit dem Schieberegler wählen Sie die Größe, noch größere Schrift gibt es mit „Größerer dynamischer Text“. Auf derselben Seite aktivieren Sie „Fetter Text“, damit die Buchstaben kräftiger werden (<a href=\"https://support.apple.com/de-de/guide/iphone/iph3c076905a/ios\">Apple Support</a>).</p>\n<p>Apple weist darauf hin, dass bei sehr großer Schrift manche Tasten schwerer zu treffen sind (<a href=\"https://support.apple.com/de-de/102453\">Apple Support</a>). Stellen Sie die Größe deshalb gemeinsam ein: Ihre Mutter oder Ihr Vater liest eine Nachricht und die Einkaufsliste und sagt selbst, wann es passt.</p>\n<h2>Wie schreibt man die Einkaufsliste per Sprache?</h2>\n<p>Die Diktierfunktion macht aus gesprochenen Wörtern Text. Sie aktivieren sie unter Einstellungen → Allgemein → Tastatur → „Diktierfunktion aktivieren“. Dann genügt ein Tippen auf das Mikrofon der Tastatur und ein Satz wie „Milch, Brot, Bananen“ (<a href=\"https://support.apple.com/de-de/guide/iphone/iph2c0651d2/ios\">Apple Support</a>).</p>\n<p>Deutsch für Deutschland, Österreich und die Schweiz steht auf Apples Liste der Diktiersprachen (<a href=\"https://www.apple.com/ios/feature-availability/\">Verfügbarkeit von iOS-Funktionen</a>). Kommt ein Wort falsch an, korrigieren Sie es einfach mit dem Finger. Nach einer Sprechpause stoppt das Diktat von selbst.</p>\n<h2>Was hilft, wenn die Augen wirklich nicht mehr reichen?</h2>\n<p>VoiceOver ist ein Bildschirmleser: Er liest vor, was auf dem Display steht, auch jeden Artikel der Liste. Sie schalten ihn unter Einstellungen → Bedienungshilfen → VoiceOver ein. Die Bedienung ändert sich damit, probieren Sie ihn also zuerst selbst aus und zeigen Sie ihn in Ruhe zu Hause, nicht an der Kasse.</p>\n<p>Manchen reicht weniger: der Dunkelmodus, der abends weniger blendet, oder etwas mehr Helligkeit. Jeder sieht anders, fragen Sie daher, was angenehm ist, statt alles auf einmal einzuschalten.</p>\n<h2>Wie hilft man beim Einkauf aus der Ferne?</h2>\n<p>Am meisten hilft eine gemeinsame Einkaufsliste: Sie setzen Artikel von zu Hause oder aus dem Büro auf die Liste, und Ihre Eltern haken sie bei Rewe, Billa oder im Supermarkt um die Ecke nur ab. Wichtig ist die Absprache, wer schreibt und wer einkauft.</p>\n<table><tr><th>Situation</th><th>Wer schreibt</th><th>Wer kauft ein</th><th>Was einrichten</th></tr>\n<tr><td>Eltern kaufen selbst, Kinder helfen</td><td>Eltern und Kinder</td><td>Eltern</td><td>gemeinsame Liste, größere Schrift</td></tr>\n<tr><td>Sie kaufen für die Eltern</td><td>Eltern, gern per Sprache</td><td>Sie</td><td>Diktierfunktion, Tag für die Eltern</td></tr>\n<tr><td>Eltern tippen ungern</td><td>Sie</td><td>Eltern</td><td>Liste auf dem Home-Bildschirm (Widget)</td></tr></table>\n<p>Wie Sie sich absprechen, damit nichts doppelt gekauft wird, lesen Sie im Artikel <a href=\"gemeinsame-einkaufsliste-iphone.html\">gemeinsame Einkaufsliste iPhone</a>.</p>\n<h2>Wie richtet man das in Shoppie ein?</h2>\n<p>Shoppie übernimmt die Textgröße des iPhone und unterstützt VoiceOver, in der App müssen Sie also nichts suchen. Bei sehr großer Schrift wird die Taste „Abschließen“ zu einem ✓-Symbol, damit mehr Platz für die Artikel bleibt.</p>\n<ol><li>Öffnen Sie in Shoppie den Tab <strong>Einstellungen</strong>, tippen Sie im Abschnitt <strong>Teilen</strong> auf <strong>In den Haushalt einladen</strong> und senden Sie die Einladung per Nachrichten an Ihre Eltern.</li>\n<li>Ihre Mutter oder Ihr Vater öffnet sie auf dem eigenen iPhone mit Shoppie und tritt bei. Es genügt eingeschaltete iCloud, ohne Registrierung.</li>\n<li>Setzen Sie Artikel auf die Liste, bekommen Ihre Eltern eine gemeinsame Mitteilung.</li>\n<li>Legen Sie das Widget auf den Home-Bildschirm der Eltern: Finger auf eine freie Stelle legen, Bearbeiten → Widget hinzufügen tippen und Shoppie wählen. Artikel lassen sich direkt dort abhaken.</li></ol>\n<p>Im Laden genügt ein Tippen auf „Einkaufsmodus starten“ über der Liste: Die Zeilen werden größer, der Bildschirm bleibt an, und die nächsten drei Artikel erscheinen auf dem Sperrbildschirm, wo man sie ohne Entsperren abhakt. Was Sie für Ihre Eltern kaufen, markieren Sie mit einem Tag wie 👴 Papa. Mehr dazu auf den Seiten <a href=\"../funkcie/barrierefreie-einkaufsliste.html\">barrierefreie Einkaufsliste</a> und <a href=\"../navody/barrierefreiheit-voiceover-grosse-schrift.html\">VoiceOver und große Schrift in Shoppie</a>.</p>\n<h2>Worauf Sie achten sollten</h2>\n<ul><li><strong>Wenige Änderungen auf einmal.</strong> Ein, zwei Neuerungen pro Besuch merkt man sich leichter als ein komplett neues Handy an einem Nachmittag.</li>\n<li><strong>Nicht über den Kopf hinweg entscheiden.</strong> Ihre Eltern sollten wissen, was Sie in der gemeinsamen Liste sehen. Den Haushalt können sie jederzeit verlassen.</li>\n<li><strong>Sperrbildschirm.</strong> Während des Einkaufs sind Artikel auf dem Sperrbildschirm sichtbar.</li></ul>",
+      "image_alt": "Ansichten aus der Shoppie-App: Einkauf auf dem Sperrbildschirm, Einkaufsliste, Einkaufsmodus.",
+      "faq": [
+        {
+          "q": "Welche Einkaufsliste App eignet sich für Senioren?",
+          "a": "Eine, die sich nach der Textgröße des iPhone richtet, per Sprache gefüllt und mit der Familie geteilt werden kann."
+        },
+        {
+          "q": "Wie stelle ich die Schrift auf dem iPhone meiner Eltern größer?",
+          "a": "Unter Einstellungen → Bedienungshilfen → Anzeige & Textgröße auf „Größerer Text“ tippen und die Größe mit dem Regler wählen. Auf derselben Seite „Fetter Text“ aktivieren."
+        },
+        {
+          "q": "Funktioniert die Diktierfunktion auf Deutsch?",
+          "a": "Ja. Apple führt Deutsch für Deutschland, Österreich und die Schweiz als Diktiersprache. Sie aktivieren sie unter Einstellungen → Allgemein → Tastatur."
+        },
+        {
+          "q": "Kann ich Artikel aus der Ferne auf die Liste meiner Eltern setzen?",
+          "a": "Ja, mit einer gemeinsamen Liste. Laden Sie Ihre Eltern in Shoppie in Ihren Haushalt ein; wenn Sie Artikel hinzufügen, bekommen sie eine gemeinsame Mitteilung."
+        }
+      ],
+      "image": {
+        "file": "assets/blog/nakupny-zoznam-pre-seniorov-de.webp",
+        "thumb": "assets/blog/nakupny-zoznam-pre-seniorov-de-640.webp",
+        "share": "assets/blog/nakupny-zoznam-pre-seniorov-de.jpg",
+        "width": 1600,
+        "height": 900
+      }
+    }
+  }
+}
