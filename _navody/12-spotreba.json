@@ -11,102 +11,162 @@
     "sk": {
       "slug": "datum-spotreby-potravin-aplikacia",
       "title": "Ako sledovať dátum spotreby potravín v iPhone",
-      "description": "Ako v Shoppie sledovať dátumy spotreby potravín v karte Spotreba a označiť, čo ste zjedli a čo vyhodili.",
+      "description": "Ako v Shoppie sledovať dátum spotreby potravín v karte Spotreba, opraviť odhad podľa obalu a označiť, čo ste zjedli a čo vyhodili.",
       "keywords": [
         "aplikácia na dátum spotreby",
         "sledovanie dátumu spotreby",
         "menej vyhodeného jedla"
       ],
-      "summary": "Kúpené potraviny sa v karte Spotreba objavia samy, s odhadovaným alebo vami zadaným dátumom spotreby. Dlaždice hore ukazujú, čo sa blíži a čo je po dátume. Potiahnutím doprava potravinu označíte ako Spotrebované, doľava ako Vyhodené.",
+      "summary": "Kúpené potraviny sa v karte Spotreba objavia samy, s odhadovaným dátumom spotreby, ktorý upravíte podľa obalu. Dlaždice hore ukážu, čo sa blíži a čo je po dátume. Potiahnutím doprava potravinu označíte ako Spotrebované, doľava ako Vyhodené.",
       "steps": [
         {
-          "title": "Otvorte Spotrebu",
-          "text": "<p>Ťuknite na kartu <strong>Spotreba</strong>. Dlaždice <strong>Všetky / Blíži sa / Po dátume / V poriadku</strong> slúžia zároveň ako filter.</p>",
+          "title": "Ako sa potraviny dostanú do Spotreby",
+          "text": "<p>Netreba nič prepisovať. Keď <a href=\"dokoncit-nakup-historia-nakupov.html\">dokončíte nákup</a> alebo <a href=\"ako-naskenovat-blocek-iphone.html\">naskenujete bloček</a>, kúpené jedlo – napríklad mlieko, kuracie prsia a syr – sa v Spotrebe objaví samo aj s dátumom spotreby. Drogéria ako zubná pasta sa sem nedostane.</p><p>Funguje to, keď je zapnuté <strong>Nastavenia → Spotreba → Pridávať nákupy do Spotreby</strong>. Potravinu, ktorú ste nekúpili cez Shoppie (napríklad zaváraninu od babky), pridáte ručne tlačidlom <strong>+</strong> vpravo hore v karte Spotreba.</p>"
+        },
+        {
+          "title": "Otvorte Spotrebu a pozrite sa, čo sa blíži",
+          "text": "<p>Ťuknite na kartu <strong>Spotreba</strong>. Dlaždice <strong>Všetky / Blíži sa / Po dátume / V poriadku</strong> ukazujú počty a zároveň slúžia ako filter – ťuknutím na <strong>Blíži sa</strong> uvidíte len to, čo treba zjesť čoskoro.</p><p>Pri každej potravine je dátum a farebná značka: <em>včera</em> (červená – po dátume), <em>dnes</em> a <em>zajtra</em> (oranžová), <em>o 3 dni</em> (zelená). Slovo <em>odhad</em> znamená, že dátum doplnil Shoppie, nie vy.</p>",
           "img": "12-1"
         },
         {
-          "title": "Označte Spotrebované alebo Vyhodené",
-          "text": "<p>Potravinu <strong>potiahnite doprava</strong> → <strong>Spotrebované</strong>, alebo <strong>doľava</strong> → <strong>Vyhodené</strong>.</p>",
+          "title": "Opravte odhadovaný dátum podľa obalu",
+          "text": "<p>Ťuknutím na potravinu otvoríte detail s dátumom <strong>Spotrebovať do</strong>. Ak má jogurt odhad 16. 12., ale na viečku je 14. 12., zmeňte ho na 14. 12. a uložte zelenou fajkou ✓. Pripomienka potom príde v správny deň.</p><p><strong>Dôležité:</strong> Shoppie dátum len odhaduje. Vždy platí dátum na obale – pri mäse, rybách a mliečnych výrobkoch najmä „spotrebujte do“.</p>",
+          "img": "12-3"
+        },
+        {
+          "title": "Označte, čo ste zjedli a čo vyhodili",
+          "text": "<p>Keď potravinu zjete, potiahnite ju <strong>doprava</strong> → <strong>Spotrebované</strong>. Keď ju musíte vyhodiť, potiahnite ju <strong>doľava</strong> → <strong>Vyhodené</strong>. Rovnaké tlačidlá sú aj v detaile potraviny.</p><p><strong>Tip:</strong> označujte poctivo aj vyhodené veci. Z nich Shoppie zostaví prehľad, čo u vás najčastejšie končí v koši – a nabudúce kúpite menej.</p>",
           "img": "12-2"
         },
         {
-          "title": "Upravte dátum v detaile",
-          "text": "<p>Ťuknutím na potravinu otvoríte detail s dátumom <strong>Spotrebovať do</strong> a tlačidlami Spotrebované / Vyhodené. Dátum označený „odhad“ upravte podľa obalu – platí vždy dátum na obale.</p>",
-          "img": "12-3"
+          "title": "Vymažte viac potravín naraz",
+          "text": "<p>Po dovolenke alebo veľkom upratovaní chladničky nemusíte ťahať každú potravinu zvlášť. Ťuknite vpravo hore na <strong>•••</strong> → <strong>Vybrať</strong>, označte potraviny a ťuknite dole na <strong>Vymazať vybrané</strong> (novinka vo verzii 1.2). Vymazanie potvrďte.</p><p>Ak nechcete potraviny po dátume mazať ručne vôbec, zapnite <a href=\"automaticke-odstranenie-potravin-po-datume.html\">automatické odstránenie po dátume</a>.</p><p>Podrobný postup: <a href=\"vymazat-viac-poloziek-naraz.html\">Ako vymazať viac položiek zo zoznamu naraz</a>.</p>"
+        },
+        {
+          "title": "Pozrite si, koľko jedla vyhodíte",
+          "text": "<p>V karte <strong>História</strong> ťuknite vpravo hore na ikonu grafu. V <a href=\"statistiky-nakupov-predpoklad-utraty.html\">štatistikách</a> je časť <strong>Spotreba</strong>: koľko potravín ste zjedli a koľko skončilo v koši (novinka vo verzii 1.2). Ak tam napríklad každý mesiac vidíte vyhodený chlieb, kupujte menší alebo ho zamrazte.</p><p>Aby ste na nič nezabudli, nastavte si <a href=\"pripomienka-datumu-spotreby.html\">rannú pripomienku</a> s jedlom, ktoré treba zjesť ako prvé.</p>"
         }
       ],
       "faq": [
         {
           "q": "Vidí Spotrebu aj rodina?",
-          "a": "Áno, Spotreba sa zdieľa s domácnosťou, takže všetci vidia, čo treba zjesť."
+          "a": "Áno, Spotreba sa zdieľa so spoločnou domácnosťou cez iCloud, takže všetci vidia, čo treba zjesť. Keď partner jogurt označí ako spotrebovaný, zmizne aj u vás."
+        },
+        {
+          "q": "Je dátum v Shoppie presný?",
+          "a": "Nie vždy. Dátum s označením „odhad“ Shoppie len odhaduje podľa druhu potraviny. Platí dátum na obale – upravte ho v detaile potraviny."
+        },
+        {
+          "q": "Ako pridám potravinu, ktorú som nekúpil cez Shoppie?",
+          "a": "V karte Spotreba ťuknite vpravo hore na +, napíšte názov a nastavte dátum Spotrebovať do."
         }
       ]
     },
     "cs": {
       "slug": "datum-spotreby-potravin-aplikace",
       "title": "Jak sledovat datum spotřeby potravin v iPhonu",
-      "description": "Jak v Shoppie sledovat data spotřeby potravin v kartě Spotřeba a označit, co jste snědli a co vyhodili.",
+      "description": "Jak v Shoppie sledovat datum spotřeby potravin v kartě Spotřeba, opravit odhad podle obalu a označit, co jste snědli a co vyhodili.",
       "keywords": [
         "aplikace na datum spotřeby",
         "sledování data spotřeby",
         "méně vyhozeného jídla"
       ],
-      "summary": "Koupené potraviny se v kartě Spotřeba objeví samy, s odhadovaným nebo vámi zadaným datem spotřeby. Dlaždice nahoře ukazují, co se blíží a co je po datu. Potažením doprava potravinu označíte jako Spotřebováno, doleva jako Vyhozeno.",
+      "summary": "Koupené potraviny se v kartě Spotřeba objeví samy, s odhadovaným datem spotřeby, které upravíte podle obalu. Dlaždice nahoře ukážou, co se blíží a co je po datu. Potažením doprava potravinu označíte jako Spotřebováno, doleva jako Vyhozeno.",
       "steps": [
         {
-          "title": "Otevřete Spotřebu",
-          "text": "<p>Klepněte na kartu <strong>Spotřeba</strong>. Dlaždice <strong>Vše / Blíží se / Po datu / V pořádku</strong> slouží zároveň jako filtr.</p>",
+          "title": "Jak se potraviny dostanou do Spotřeby",
+          "text": "<p>Nic nemusíte přepisovat. Když <a href=\"dokoncit-nakup-historie-nakupu.html\">dokončíte nákup</a> nebo <a href=\"jak-naskenovat-uctenku-iphone.html\">naskenujete účtenku</a>, koupené jídlo – například mléko, kuřecí prsa a sýr – se ve Spotřebě objeví samo i s datem spotřeby. Drogerie jako zubní pasta se sem nedostane.</p><p>Funguje to, když je zapnuté <strong>Nastavení → Spotřeba → Přidávat nákupy do Spotřeby</strong>. Potravinu, kterou jste nekoupili přes Shoppie (třeba zavařeninu od babičky), přidáte ručně tlačítkem <strong>+</strong> vpravo nahoře v kartě Spotřeba.</p>"
+        },
+        {
+          "title": "Otevřete Spotřebu a podívejte se, co se blíží",
+          "text": "<p>Klepněte na kartu <strong>Spotřeba</strong>. Dlaždice <strong>Vše / Blíží se / Po datu / V pořádku</strong> ukazují počty a zároveň slouží jako filtr – klepnutím na <strong>Blíží se</strong> uvidíte jen to, co je potřeba sníst brzy.</p><p>U každé potraviny je datum a barevné označení: <em>včera</em> (červená – po datu), <em>dnes</em> a <em>zítra</em> (oranžová), <em>za 3 dny</em> (zelená). Slovo <em>odhad</em> znamená, že datum doplnil Shoppie, ne vy.</p>",
           "img": "12-1"
         },
         {
-          "title": "Označte Spotřebováno nebo Vyhozeno",
-          "text": "<p>Potravinu <strong>přetáhněte doprava</strong> → <strong>Spotřebováno</strong>, nebo <strong>doleva</strong> → <strong>Vyhozeno</strong>.</p>",
+          "title": "Opravte odhadované datum podle obalu",
+          "text": "<p>Klepnutím na potravinu otevřete detail s datem <strong>Spotřebovat do</strong>. Pokud má jogurt odhad 16. 12., ale na víčku je 14. 12., změňte ho na 14. 12. a uložte zelenou fajfkou ✓. Připomínka pak přijde ve správný den.</p><p><strong>Důležité:</strong> Shoppie datum jen odhaduje. Vždy platí datum na obalu – u masa, ryb a mléčných výrobků hlavně „spotřebujte do“.</p>",
+          "img": "12-3"
+        },
+        {
+          "title": "Označte, co jste snědli a co vyhodili",
+          "text": "<p>Když potravinu sníte, přetáhněte ji <strong>doprava</strong> → <strong>Spotřebováno</strong>. Když ji musíte vyhodit, přetáhněte ji <strong>doleva</strong> → <strong>Vyhozeno</strong>. Stejná tlačítka jsou i v detailu potraviny.</p><p><strong>Tip:</strong> označujte poctivě i vyhozené věci. Z nich Shoppie sestaví přehled, co u vás nejčastěji končí v koši – a příště koupíte méně.</p>",
           "img": "12-2"
         },
         {
-          "title": "Upravte datum v detailu",
-          "text": "<p>Klepnutím na potravinu otevřete detail s datem <strong>Spotřebovat do</strong> a tlačítky Spotřebováno / Vyhozeno. Datum označené „odhad“ upravte podle obalu – platí vždy datum na obalu.</p>",
-          "img": "12-3"
+          "title": "Smažte víc potravin najednou",
+          "text": "<p>Po dovolené nebo velkém úklidu lednice nemusíte táhnout každou potravinu zvlášť. Klepněte vpravo nahoře na <strong>•••</strong> → <strong>Vybrat</strong>, označte potraviny a klepněte dole na <strong>Smazat vybrané</strong> (novinka ve verzi 1.2). Smazání potvrďte.</p><p>Pokud nechcete potraviny po datu mazat ručně vůbec, zapněte <a href=\"automaticke-odstraneni-potravin-po-datu.html\">automatické odstranění po datu</a>.</p><p>Podrobný postup: <a href=\"smazat-vice-polozek-najednou.html\">Jak smazat více položek ze seznamu najednou</a>.</p>"
+        },
+        {
+          "title": "Podívejte se, kolik jídla vyhodíte",
+          "text": "<p>V kartě <strong>Historie</strong> klepněte vpravo nahoře na ikonu grafu. Ve <a href=\"statistiky-nakupu-predpoklad-utraty.html\">statistikách</a> je část <strong>Spotřeba</strong>: kolik potravin jste snědli a kolik skončilo v koši (novinka ve verzi 1.2). Pokud tam třeba každý měsíc vidíte vyhozený chléb, kupujte menší nebo ho zamrazte.</p><p>Abyste na nic nezapomněli, nastavte si <a href=\"pripominka-data-spotreby.html\">ranní připomínku</a> s jídlem, které je potřeba sníst jako první.</p>"
         }
       ],
       "faq": [
         {
           "q": "Vidí Spotřebu i rodina?",
-          "a": "Ano, Spotřeba se sdílí s domácností, takže všichni vidí, co je potřeba sníst."
+          "a": "Ano, Spotřeba se sdílí se společnou domácností přes iCloud, takže všichni vidí, co je potřeba sníst. Když partner jogurt označí jako spotřebovaný, zmizí i u vás."
+        },
+        {
+          "q": "Je datum v Shoppie přesné?",
+          "a": "Ne vždy. Datum s označením „odhad“ Shoppie jen odhaduje podle druhu potraviny. Platí datum na obalu – upravte ho v detailu potraviny."
+        },
+        {
+          "q": "Jak přidám potravinu, kterou jsem nekoupil přes Shoppie?",
+          "a": "V kartě Spotřeba klepněte vpravo nahoře na +, napište název a nastavte datum Spotřebovat do."
         }
       ]
     },
     "en": {
       "slug": "track-food-best-before-dates-app",
       "title": "How to track food best-before dates on iPhone",
-      "description": "How to track best-before dates in Shoppie’s Pantry tab and mark what you ate and what you threw away.",
+      "description": "How to track best-before dates in Shoppie’s Pantry tab, correct estimated dates from the pack and mark what you ate or threw away.",
       "keywords": [
         "best before date app",
         "track food expiry",
         "reduce food waste app"
       ],
-      "summary": "Food you buy appears in the Pantry tab on its own, with an estimated or your own use-by date. The tiles at the top show what’s due soon and what’s expired. Swipe right to mark food as Used Up, or left for Thrown Away.",
+      "summary": "Food you buy appears in the Pantry tab by itself, with an estimated use-by date you can correct from the pack. The tiles at the top show what’s due soon and what’s past its date. Swipe right to mark food Used Up, or left for Thrown Away.",
       "steps": [
         {
-          "title": "Open Pantry",
-          "text": "<p>Tap the <strong>Pantry</strong> tab. The <strong>All / Soon / Expired / Fresh</strong> tiles also work as filters.</p>",
+          "title": "How food gets into Pantry",
+          "text": "<p>No typing needed. When you <a href=\"finish-shopping-shopping-history.html\">finish a shopping trip</a> or <a href=\"how-to-scan-a-receipt-iphone.html\">scan a receipt</a>, the food you bought – say milk, chicken breasts and cheese – appears in Pantry by itself, with a use-by date. Toiletries like toothpaste stay out.</p><p>This works while <strong>Settings → Pantry → Add purchases to Pantry</strong> is on. Food you didn’t buy through Shoppie (homemade jam from a relative, for example) you add by hand with <strong>+</strong> at the top right of the Pantry tab.</p>"
+        },
+        {
+          "title": "Open Pantry and see what’s due",
+          "text": "<p>Tap the <strong>Pantry</strong> tab. The <strong>All / Soon / Expired / Fresh</strong> tiles show counts and also work as filters – tap <strong>Soon</strong> to see only what needs eating first.</p><p>Each food shows its date and a coloured label: <em>yesterday</em> (red – past the date), <em>today</em> and <em>tomorrow</em> (orange), <em>in 3 days</em> (green). The word <em>estimate</em> means Shoppie filled in the date, not you.</p>",
           "img": "12-1"
         },
         {
-          "title": "Mark it Used Up or Thrown Away",
-          "text": "<p><strong>Swipe right</strong> → <strong>Used Up</strong>, or <strong>swipe left</strong> → <strong>Thrown Away</strong>.</p>",
+          "title": "Correct an estimated date from the pack",
+          "text": "<p>Tap a food to open its details with the <strong>Use by</strong> date. If the yoghurt’s estimate is 16 Dec but the lid says 14 Dec, change it to 14 Dec and save with the green ✓. Your reminder will then arrive on the right day.</p><p><strong>Important:</strong> Shoppie only estimates dates. The date on the package always wins – especially the “use by” date on meat, fish and dairy.</p>",
+          "img": "12-3"
+        },
+        {
+          "title": "Mark what you ate and what you threw away",
+          "text": "<p>When you’ve eaten something, <strong>swipe right</strong> → <strong>Used Up</strong>. When it has to go in the bin, <strong>swipe left</strong> → <strong>Thrown Away</strong>. The same buttons are in the food’s details.</p><p><strong>Tip:</strong> be honest about thrown-away food too. Shoppie uses it to show what most often ends up in your bin – so next time you buy less of it.</p>",
           "img": "12-2"
         },
         {
-          "title": "Adjust the date in the details",
-          "text": "<p>Tap the food to open its details with the <strong>Use by</strong> date and the Used Up / Thrown Away buttons. Fix any date marked “estimate” to match the pack – the date on the package is what counts.</p>",
-          "img": "12-3"
+          "title": "Delete several items at once",
+          "text": "<p>After a holiday or a big fridge clear-out, you don’t have to swipe each item. Tap <strong>•••</strong> → <strong>Select</strong> at the top right, mark the food and tap <strong>Delete Selected</strong> at the bottom (new in version 1.2). Confirm the deletion.</p><p>If you’d rather not remove expired food by hand at all, turn on <a href=\"auto-remove-food-after-best-before.html\">auto-remove after the date</a>.</p><p>Step by step: <a href=\"delete-several-items-at-once.html\">How to delete several items from your list at once</a>.</p>"
+        },
+        {
+          "title": "See how much food you throw away",
+          "text": "<p>On the <strong>History</strong> tab, tap the chart icon at the top right. The <a href=\"shopping-statistics-spending-forecast.html\">statistics</a> have a <strong>Pantry</strong> section showing how much food you ate and how much ended up in the bin (new in version 1.2). If you see thrown-away bread every month, buy a smaller loaf or freeze half.</p><p>So nothing slips your mind, set a <a href=\"best-before-reminder.html\">morning reminder</a> listing the food to eat first.</p>"
         }
       ],
       "faq": [
         {
           "q": "Can my family see the Pantry?",
-          "a": "Yes, Pantry is shared with your household, so everyone sees what needs eating."
+          "a": "Yes, Pantry is shared with your iCloud household, so everyone sees what needs eating. When your partner marks the yoghurt as used up, it disappears for you too."
+        },
+        {
+          "q": "Are the dates in Shoppie exact?",
+          "a": "Not always. Dates marked “estimate” are guessed from the type of food. The date on the package is what counts – correct it in the food’s details."
+        },
+        {
+          "q": "How do I add food I didn’t buy through Shoppie?",
+          "a": "On the Pantry tab, tap + at the top right, type the name and set the Use by date."
         }
       ]
     },
@@ -119,31 +179,57 @@
         "App für Haltbarkeitsdaten",
         "Lebensmittelverschwendung vermeiden"
       ],
-      "summary": "So behalten Sie das Ablaufdatum von Lebensmitteln im Blick: Gekaufte Lebensmittel erscheinen von selbst im Tab Vorrat, mit geschätztem oder eigenem Ablaufdatum. Die Kacheln oben zeigen, was bald abläuft und was schon abgelaufen ist. Wischen Sie nach rechts für Verbraucht oder nach links für Weggeworfen.",
+      "summary": "Gekaufte Lebensmittel erscheinen von selbst im Tab Vorrat, mit einem geschätzten Ablaufdatum, das Sie laut Verpackung anpassen. Die Kacheln oben zeigen, was bald abläuft und was schon abgelaufen ist. Nach rechts wischen heißt Verbraucht, nach links Weggeworfen.",
       "steps": [
         {
-          "title": "Vorrat öffnen",
-          "text": "<p>Tippen Sie auf den Tab <strong>Vorrat</strong>. Die Kacheln <strong>Alle / Bald / Abgelaufen / Frisch</strong> dienen auch als Filter.</p>",
+          "title": "So kommen Lebensmittel in den Vorrat",
+          "text": "<p>Abtippen ist nicht nötig. Wenn Sie <a href=\"einkauf-abschliessen-verlauf.html\">einen Einkauf abschließen</a> oder <a href=\"kassenbon-scannen-iphone.html\">einen Kassenbon scannen</a>, erscheinen die gekauften Lebensmittel – etwa Milch, Hähnchenbrust und Käse – von selbst im Vorrat, mit Ablaufdatum. Drogerieartikel wie Zahnpasta bleiben draußen.</p><p>Das funktioniert, solange <strong>Einstellungen → Vorrat → Einkäufe in den Vorrat übernehmen</strong> eingeschaltet ist. Lebensmittel, die Sie nicht über Shoppie gekauft haben (zum Beispiel selbst eingekochte Marmelade), fügen Sie mit <strong>+</strong> oben rechts im Tab Vorrat von Hand hinzu.</p>"
+        },
+        {
+          "title": "Vorrat öffnen und sehen, was bald abläuft",
+          "text": "<p>Tippen Sie auf den Tab <strong>Vorrat</strong>. Die Kacheln <strong>Alle / Bald / Abgelaufen / Frisch</strong> zeigen die Anzahl und dienen auch als Filter – mit <strong>Bald</strong> sehen Sie nur, was zuerst gegessen werden sollte.</p><p>Bei jedem Lebensmittel stehen Datum und eine farbige Markierung: <em>gestern</em> (rot – abgelaufen), <em>heute</em> und <em>morgen</em> (orange), <em>in 3 Tagen</em> (grün). Der Hinweis <em>geschätzt</em> bedeutet, dass Shoppie das Datum eingetragen hat, nicht Sie.</p>",
           "img": "12-1"
         },
         {
+          "title": "Geschätztes Datum laut Verpackung korrigieren",
+          "text": "<p>Tippen Sie auf ein Lebensmittel, um die Details mit dem Datum <strong>Verbrauchen bis</strong> zu öffnen. Schätzt Shoppie beim Joghurt den 16.12., auf dem Deckel steht aber der 14.12., ändern Sie es auf den 14.12. und speichern Sie mit dem grünen ✓. Die Erinnerung kommt dann am richtigen Tag.</p><p><strong>Wichtig:</strong> Shoppie schätzt das Datum nur. Es zählt immer das Datum auf der Verpackung – bei Fleisch, Fisch und Milchprodukten vor allem das Verbrauchsdatum („zu verbrauchen bis“).</p>",
+          "img": "12-3"
+        },
+        {
           "title": "Als Verbraucht oder Weggeworfen markieren",
-          "text": "<p><strong>Nach rechts wischen</strong> → <strong>Verbraucht</strong>, oder <strong>nach links wischen</strong> → <strong>Weggeworfen</strong>. Mehrere Lebensmittel auf einmal löschen Sie mit <strong>Auswählen</strong> oben rechts und dann <strong>Auswahl löschen</strong>.</p>",
+          "text": "<p>Haben Sie etwas gegessen, <strong>wischen Sie nach rechts</strong> → <strong>Verbraucht</strong>. Muss es weg, <strong>wischen Sie nach links</strong> → <strong>Weggeworfen</strong>. Dieselben Tasten finden Sie auch in den Details.</p><p><strong>Tipp:</strong> Markieren Sie auch Weggeworfenes ehrlich. Daraus zeigt Shoppie, was bei Ihnen am häufigsten in der Tonne landet – und beim nächsten Mal kaufen Sie weniger davon.</p>",
           "img": "12-2"
         },
         {
-          "title": "Datum in den Details anpassen",
-          "text": "<p>Tippen Sie auf ein Lebensmittel, um die Details mit dem Datum <strong>Verbrauchen bis</strong> und den Tasten Verbraucht / Weggeworfen zu öffnen. Korrigieren Sie ein Datum mit dem Hinweis „geschätzt“ nach der Verpackung – es zählt das Datum auf der Verpackung.</p>",
-          "img": "12-3"
+          "title": "Mehrere Lebensmittel auf einmal löschen",
+          "text": "<p>Nach dem Urlaub oder einem großen Kühlschrank-Aufräumen müssen Sie nicht jedes Lebensmittel einzeln wischen. Tippen Sie oben rechts auf <strong>•••</strong> → <strong>Auswählen</strong>, markieren Sie die Lebensmittel und tippen Sie unten auf <strong>Auswahl löschen</strong> (neu in Version 1.2). Bestätigen Sie das Löschen.</p><p>Wenn Sie Abgelaufenes gar nicht von Hand entfernen möchten, schalten Sie das <a href=\"lebensmittel-nach-ablaufdatum-entfernen.html\">automatische Entfernen nach dem Ablaufdatum</a> ein.</p><p>Schritt für Schritt: <a href=\"mehrere-artikel-loeschen.html\">Mehrere Artikel auf einmal von der Liste löschen</a>.</p>"
+        },
+        {
+          "title": "Sehen, wie viel Sie wegwerfen",
+          "text": "<p>Tippen Sie im Tab <strong>Verlauf</strong> oben rechts auf das Diagramm-Symbol. In der <a href=\"einkaufsstatistik-prognose.html\">Statistik</a> zeigt der Bereich <strong>Vorrat</strong>, wie viele Lebensmittel Sie gegessen haben und wie viele in der Tonne gelandet sind (neu in Version 1.2). Steht dort jeden Monat weggeworfenes Brot, kaufen Sie ein kleineres oder frieren Sie die Hälfte ein.</p><p>Damit Sie nichts vergessen, richten Sie eine <a href=\"erinnerung-ablaufdatum.html\">morgendliche Erinnerung</a> mit den Lebensmitteln ein, die zuerst weg müssen.</p>"
         }
       ],
       "faq": [
         {
           "q": "Sieht meine Familie den Vorrat?",
-          "a": "Ja, der Vorrat wird mit Ihrem Haushalt geteilt. So sehen alle, was bald gegessen werden sollte. Mehr dazu: <a href=\"../funkcie/vorrat-ablaufdatum.html\">Vorrat und Ablaufdatum</a>."
+          "a": "Ja, der Vorrat wird mit Ihrem iCloud-Haushalt geteilt. So sehen alle, was bald gegessen werden sollte. Markiert Ihr Partner den Joghurt als verbraucht, verschwindet er auch bei Ihnen. Mehr dazu: <a href=\"../funkcie/vorrat-ablaufdatum.html\">Vorrat und Ablaufdatum</a>."
+        },
+        {
+          "q": "Sind die Daten in Shoppie genau?",
+          "a": "Nicht immer. Daten mit dem Hinweis „geschätzt“ schätzt Shoppie nach Art des Lebensmittels. Es zählt das Datum auf der Verpackung – korrigieren Sie es in den Details."
+        },
+        {
+          "q": "Wie füge ich Lebensmittel hinzu, die ich nicht über Shoppie gekauft habe?",
+          "a": "Tippen Sie im Tab Vorrat oben rechts auf +, geben Sie den Namen ein und stellen Sie das Datum Verbrauchen bis ein."
         }
       ]
     }
   },
-  "updated": "2026-11-26"
+  "recommended": [
+    "historia-nakupov",
+    "sken-nerozpoznal",
+    "vymazat-viac-poloziek"
+  ],
+  "feature": "spotreba",
+  "updated": "2026-12-10"
 }

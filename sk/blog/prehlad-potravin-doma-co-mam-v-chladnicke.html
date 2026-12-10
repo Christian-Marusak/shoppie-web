@@ -15,10 +15,10 @@
   <meta property="og:title" content="Prehľad potravín doma: čo mám v chladničke a čo sa minie">
   <meta property="og:description" content="Prehľad potravín doma bez chaosu: zoznam zásob, fixka na obaloch, pravidlo „prvé dnu, prvé von“ a Spotreba v Shoppie. Menej vyhodeného jedla.">
   <meta property="og:url" content="https://shoppieapp.eu/sk/blog/prehlad-potravin-doma-co-mam-v-chladnicke.html">
-  <meta property="og:image" content="https://shoppieapp.eu/assets/blog/prehlad-potravin-doma-sk.jpg">
+  <meta property="og:image" content="https://shoppieapp.eu/assets/blog/prehlad-potravin-doma.jpg">
   <meta property="og:image:width" content="1600">
   <meta property="og:image:height" content="900">
-  <meta property="og:image:alt" content="Ukážky z aplikácie Shoppie: Spotreba, sken bločku, nákupný zoznam.">
+  <meta property="og:image:alt" content="Ikony prehľadu potravín doma: zaváraninový pohár, pripomienka a odškrtnutie.">
   <meta name="twitter:card" content="summary_large_image">
   <meta property="og:locale" content="sk_SK">
   <meta name="apple-itunes-app" content="app-id=6832107172">
@@ -29,7 +29,7 @@
   <link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/blog/prehled-potravin-doma.html">
   <link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/blog/track-food-expiration-dates-app.html">
   <link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/blog/vorratsliste-lebensmittel-app.html">
-  <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/blog/prehlad-potravin-doma-co-mam-v-chladnicke.html">
+  <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/en/blog/track-food-expiration-dates-app.html">
   <link rel="alternate" type="application/rss+xml" title="RSS kanál blogu Shoppie" href="https://shoppieapp.eu/sk/blog/feed.xml">
   <link rel="stylesheet" href="../../assets/style.css">
   <link rel="preload" href="../../assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -60,10 +60,11 @@
       "url": "https://shoppieapp.eu/assets/icon-512.png"
     }
   },
-  "image": "https://shoppieapp.eu/assets/blog/prehlad-potravin-doma-sk.jpg",
+  "image": "https://shoppieapp.eu/assets/blog/prehlad-potravin-doma.jpg",
   "mainEntityOfPage": "https://shoppieapp.eu/sk/blog/prehlad-potravin-doma-co-mam-v-chladnicke.html",
   "keywords": "prehľad potravín doma, čo mám v chladničke, zoznam zásob potravín, prvé dnu prvé von, aplikácia na dátum spotreby",
-  "wordCount": 857
+  "articleSection": "Skladovanie a trvanlivosť",
+  "wordCount": 870
 }
   </script>
   <script type="application/ld+json">
@@ -138,9 +139,10 @@
 <a class="skip" href="#main">Preskočiť na obsah</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="../"><img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
+    <a class="brand" href="../"><img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="40" height="40"><span aria-hidden="true">Shoppie</span></a>
     <nav class="main-nav" aria-label="Hlavné menu"><a href="../">Úvod</a><a href="../funkcie/">Funkcie</a><a href="../#roadmap">Čo chystáme</a><a href="../navody/">Návody</a><a href="../blog/" aria-current="page">Blog</a><a href="../support.html">Podpora</a><a href="../privacy.html">Súkromie</a></nav>
     <div class="header-end">
+      <a class="nav-get" href="https://apps.apple.com/sk/app/id6832107172?l=sk&amp;pt=129726386&amp;ct=web-head-sk&amp;mt=8">Stiahnuť<span class="sr-only"> – Stiahnuť v App Store</span></a>
       <nav aria-label="Jazyk">
         <ul class="lang">
           <li><a href="../../sk/blog/prehlad-potravin-doma-co-mam-v-chladnicke.html" hreflang="sk" lang="sk" title="Slovenčina" aria-current="true"><span aria-hidden="true">SK</span><span class="sr-only">Slovenčina</span></a></li><li><a href="../../cs/blog/prehled-potravin-doma.html" hreflang="cs" lang="cs" title="Čeština"><span aria-hidden="true">CS</span><span class="sr-only">Čeština</span></a></li><li><a href="../../en/blog/track-food-expiration-dates-app.html" hreflang="en" lang="en" title="English"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a></li><li><a href="../../de/blog/vorratsliste-lebensmittel-app.html" hreflang="de" lang="de" title="Deutsch"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a></li>
@@ -148,7 +150,10 @@
       </nav>
       <details class="menu-toggle">
         <summary aria-label="Menu"><span class="burger" aria-hidden="true"></span></summary>
-        <nav class="menu-panel" aria-label="Hlavné menu" onclick="this.parentNode.open = false"><a href="../">Úvod</a><a href="../funkcie/">Funkcie</a><a href="../#roadmap">Čo chystáme</a><a href="../navody/">Návody</a><a href="../blog/" aria-current="page">Blog</a><a href="../support.html">Podpora</a><a href="../privacy.html">Súkromie</a></nav>
+        <div class="menu-panel" onclick="this.parentNode.open = false">
+          <nav aria-label="Hlavné menu"><a href="../">Úvod</a><a href="../funkcie/">Funkcie</a><a href="../#roadmap">Čo chystáme</a><a href="../navody/">Návody</a><a href="../blog/" aria-current="page">Blog</a><a href="../support.html">Podpora</a><a href="../privacy.html">Súkromie</a></nav>
+          <a class="menu-get" href="https://apps.apple.com/sk/app/id6832107172?l=sk&amp;pt=129726386&amp;ct=web-nav-sk&amp;mt=8"><svg class="menu-get-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg>Stiahnuť v App Store</a>
+        </div>
       </details>
     </div>
   </div>
@@ -157,9 +162,10 @@
   <div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Úvod</a> › <a href="./">Blog</a></nav>
     <article>
+      <p class="post-cats"><a href="./#cat-storage">Skladovanie a trvanlivosť</a> <a href="./#cat-app">Aplikácia Shoppie</a></p>
       <h1>Prehľad potravín doma: čo mám v chladničke a čo sa minie</h1>
       <p class="meta">Autor <a href="../about.html" rel="author">Christián Marušák</a> · Publikované <time datetime="2026-12-10">10. decembra 2026</time> · 4 min čítania</p>
-      <figure class="post-hero"><img src="../../assets/blog/prehlad-potravin-doma-sk.webp" srcset="../../assets/blog/prehlad-potravin-doma-sk-640.webp 640w, ../../assets/blog/prehlad-potravin-doma-sk-960.webp 960w, ../../assets/blog/prehlad-potravin-doma-sk.webp 1600w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Ukážky z aplikácie Shoppie: Spotreba, sken bločku, nákupný zoznam." width="1600" height="900" fetchpriority="high"></figure>
+      <figure class="post-hero"><img src="../../assets/blog/prehlad-potravin-doma.webp" srcset="../../assets/blog/prehlad-potravin-doma-640.webp 640w, ../../assets/blog/prehlad-potravin-doma-960.webp 960w, ../../assets/blog/prehlad-potravin-doma.webp 1600w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Ikony prehľadu potravín doma: zaváraninový pohár, pripomienka a odškrtnutie." width="1600" height="900" fetchpriority="high"></figure>
       <aside class="post-summary" aria-label="Stručne"><h2>Stručne</h2><p>Prehľad potravín doma získate tromi krokmi: raz spíšte, čo máte v chladničke, mrazničke a špajzi, staršie potraviny dávajte dopredu a dátum otvorenia píšte fixkou na obal. Ak zoznam nechcete prepisovať, pomôže aplikácia, ktorá kúpené potraviny zapíše sama a ráno pripomenie, čo treba zjesť.</p></aside>
       <nav class="post-toc" aria-label="Obsah článku"><h2>Obsah článku</h2><ol><li><a href="#kolko-jedla-domacnosti-vyhodia">Koľko jedla domácnosti vyhodia?</a></li><li><a href="#ake-su-moznosti-ako-mat-prehlad">Aké sú možnosti, ako mať prehľad?</a></li><li><a href="#ako-si-urobit-zoznam-zasob-doma">Ako si urobiť zoznam zásob doma?</a></li><li><a href="#co-je-pravidlo-prve-dnu-prve-von">Čo je pravidlo „prvé dnu, prvé von“?</a></li><li><a href="#ako-mat-prehlad-potravin-v-shoppie">Ako mať prehľad potravín v Shoppie?</a></li><li><a href="#ktory-sposob-sa-hodi-pre-vas">Ktorý spôsob sa hodí pre vás?</a></li></ol></nav>
       <div class="post-body">
@@ -169,11 +175,11 @@
 <p>Európska komisia odhaduje, že asi desatina potravinového odpadu v EÚ súvisí s dátumami na obaloch: niečo prepadne, lebo o tom nevieme, alebo dátumu nerozumieme. Zdroje: <a href="https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260929-1">Eurostat (2026)</a>, <a href="https://food.ec.europa.eu/food-safety/food-waste/frequently-asked-questions-reducing-food-waste-eu_en">Európska komisia</a>.</p>
 <h2 id="ake-su-moznosti-ako-mat-prehlad">Aké sú možnosti, ako mať prehľad?</h2>
 <p>Najčastejšie sa používajú štyri spôsoby: papierový zoznam na dverách chladničky, dátum napísaný fixkou na obale, poznámka v mobile a aplikácia, ktorá potraviny zapisuje sama. Líšia sa hlavne tým, koľko práce vás stoja a či ich vidí celá rodina.</p>
-<table><tr><th>Spôsob</th><th>Výhody</th><th>Slabé miesto</th></tr>
+<div class="table-wrap" role="region" aria-label="Tabuľka: Aké sú možnosti, ako mať prehľad?" tabindex="0"><table><tr><th>Spôsob</th><th>Výhody</th><th>Slabé miesto</th></tr>
 <tr><td>Zoznam na dverách chladničky</td><td>Vidíte ho pri každom otvorení, nič nestojí</td><td>Treba ho prepisovať, v obchode ho nemáte</td></tr>
 <tr><td>Fixka na obale (dátum otvorenia)</td><td>Rýchle, hneď viete, odkedy je vec otvorená</td><td>Celkový prehľad nedá</td></tr>
 <tr><td>Poznámka v mobile</td><td>Máte ju so sebou aj v obchode</td><td>Každú vec zapisujete a odpisujete ručne</td></tr>
-<tr><td>Aplikácia s dátumami (napr. Shoppie)</td><td>Kúpené veci sa zapíšu samy, ráno pripomenie, čo zjesť</td><td>Odhadovaný dátum treba skontrolovať podľa obalu</td></tr></table>
+<tr><td>Aplikácia s dátumami (napr. Shoppie)</td><td>Kúpené veci sa zapíšu samy, ráno pripomenie, čo zjesť</td><td>Odhadovaný dátum treba skontrolovať podľa obalu</td></tr></table></div>
 <h2 id="ako-si-urobit-zoznam-zasob-doma">Ako si urobiť zoznam zásob doma?</h2>
 <p>Raz si sadnite s papierom alebo mobilom a prejdite chladničku, mrazničku a špajzu po jednej polici. Zapíšte len to, čo sa môže pokaziť alebo čo kupujete opakovane, nie každé korenie. Pri každej veci stačí názov a dátum z obalu.</p>
 <ol><li><strong>Začnite chladničkou</strong>, tam sa veci kazia najrýchlejšie. Otvorené balenia dajte spolu na jednu policu.</li>
@@ -186,7 +192,7 @@
 <ul><li><strong>Polica „najprv zjesť“:</strong> jedna polica alebo košík v chladničke len na otvorené a skoro končiace veci. Celá rodina vie, kam siahnuť ako prvé.</li>
 <li><strong>Fixka pri chladničke:</strong> na otvorený pohár či krabičku so zvyškami napíšte dátum. Ako dlho ktoré jedlo vydrží, nájdete v článku <a href="ako-dlho-vydrzi-jedlo-v-chladnicke.html">ako dlho vydrží jedlo v chladničke</a>.</li>
 <li><strong>Priehľadné nádoby</strong> v špajzi: vidíte, koľko ryže či múky zostáva, a nekúpite balenie navyše.</li>
-<li><strong>Dátum na obale má vždy prednosť.</strong> Rozdiel medzi „spotrebujte do“ a „minimálna trvanlivosť do“ vysvetľujeme v článku o <a href="datum-minimalnej-trvanlivosti-spotrebujte-do.html">dátume minimálnej trvanlivosti</a>.</li></ul>
+<li><strong>Dátum na obale má vždy prednosť.</strong> Rozdiel medzi „spotrebujte do“ a „minimálna trvanlivosť do“ vysvetľujeme v článku o <a href="datum-minimalnej-trvanlivosti-spotrebujte-do.html">dátume minimálnej trvanlivosti</a>.</li></ul><p>Koľko dní vydržia jednotlivé potraviny, nájdete v prehľade <a href="../trvanlivost/">Ako dlho vydržia potraviny</a>.</p>
 <h2 id="ako-mat-prehlad-potravin-v-shoppie">Ako mať prehľad potravín v Shoppie?</h2>
 <p>V Shoppie na to slúži karta Spotreba. Kúpené potraviny sa v nej objavia samy po dokončení nákupu alebo po naskenovaní bločku, s odhadovaným dátumom spotreby. Nič neprepisujete, dátum len skontrolujete podľa obalu.</p>
 <ol><li>Po nákupe ťuknite na <strong>Dokončiť</strong> a potvrďte <strong>Dokončiť nákup</strong>, alebo naskenujte bloček.</li>
@@ -214,25 +220,46 @@
         <a class="store-badge" href="https://apps.apple.com/sk/app/id6832107172?l=sk&amp;pt=129726386&amp;ct=blog-prehlad-potravin-doma-sk&amp;mt=8"><img src="../../assets/badges/app-store-sk.svg" alt="Stiahnuť v App Store" width="162" height="54"></a>
       </aside>
     </article>
+    <section class="post-related" aria-labelledby="rel-h">
+      <h2 id="rel-h">Mohlo by vás zaujímať</h2>
+      <ul class="post-list">
+        <li class="card post-card">
+          <img class="post-thumb" src="../../assets/blog/ako-skladovat-chlieb-640.webp" alt="" width="640" height="357" loading="lazy">
+          <h3><a href="ako-skladovat-chlieb.html">Ako skladovať chlieb: mraznička áno, chladnička nie (tabuľka)</a></h3>
+          <p class="meta">Skladovanie a trvanlivosť</p>
+        </li>
+        <li class="card post-card">
+          <img class="post-thumb" src="../../assets/blog/ako-skladovat-zemiaky-640.webp" alt="" width="640" height="357" loading="lazy">
+          <h3><a href="ako-skladovat-zemiaky.html">Ako skladovať zemiaky v zime: pivnica, balkón alebo byt?</a></h3>
+          <p class="meta">Skladovanie a trvanlivosť</p>
+        </li>
+        <li class="card post-card">
+          <img class="post-thumb" src="../../assets/blog/ako-dlho-vydrzi-jedlo-v-chladnicke-640.webp" alt="" width="640" height="357" loading="lazy">
+          <h3><a href="ako-dlho-vydrzi-jedlo-v-chladnicke.html">Ako dlho vydrží jedlo v chladničke: zvyšky po Vianociach 2026</a></h3>
+          <p class="meta">Skladovanie a trvanlivosť</p>
+        </li>
+      </ul>
+    </section>
     <p class="post-back"><a href="./">← Späť na blog</a></p>
   </div>
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <nav aria-label="Shoppie">
-      <a href="../funkcie/">Funkcie</a> ·
-      <a href="../navody/">Návody</a> ·
-      <a href="../blog/">Blog</a> ·
-      <a href="../nastroje/">Nástroje</a> ·
-      <a href="../support.html">Podpora</a> ·
-      <a href="../privacy.html">Súkromie</a> ·
-      <a href="../accessibility.html">Prístupnosť</a> ·
-      <a href="../about.html">O Shoppie</a> ·
-      <a href="../legal.html">Právne upozornenie</a> ·
-      <a href="mailto:christianm@outlook.sk">christianm@outlook.sk</a>
-    </nav>
-    <p class="footer-social">Sledujte nás: <a href="https://www.facebook.com/profile.php?id=61597168731425" rel="me noopener">Facebook</a> · <a href="https://www.instagram.com/theshoppieapp/" rel="me noopener">Instagram</a> · <a href="https://www.pinterest.com/shoppieapp/" rel="me noopener">Pinterest</a></p>
-    <p>© 2026 Christián Marušák</p>
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a class="brand" href="../"><img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="" width="40" height="40" loading="lazy">Shoppie</a>
+        <p>Nákupný zoznam pre iPhone, ktorý sa učí. Zadarmo, bez reklám a bez registrácie.</p>
+        <a class="store-badge" href="https://apps.apple.com/sk/app/id6832107172?l=sk&amp;pt=129726386&amp;ct=web-footer-sk&amp;mt=8"><img src="../../assets/badges/app-store-sk.svg" alt="Stiahnuť v App Store" width="162" height="54"></a>
+        <p class="footer-social"><span>Sledujte nás:</span> <a href="https://www.facebook.com/profile.php?id=61597168731425" rel="me noopener">Facebook</a><a href="https://www.instagram.com/theshoppieapp/" rel="me noopener">Instagram</a><a href="https://www.pinterest.com/shoppieapp/" rel="me noopener">Pinterest</a></p>
+      </div>
+      <nav class="footer-nav" aria-label="Shoppie">
+        <div class="footer-col"><h2 class="footer-h">Aplikácia</h2><ul><li><a href="../funkcie/">Funkcie</a></li><li><a href="../shoppie-1-2.html">Novinky v 1.2</a></li><li><a href="../#roadmap">Čo chystáme</a></li><li><a href="../about.html">O Shoppie</a></li></ul></div>
+        <div class="footer-col"><h2 class="footer-h">Pomoc</h2><ul><li><a href="../navody/">Návody</a></li><li><a href="../support.html">Podpora</a></li><li><a href="../accessibility.html">Prístupnosť</a></li><li><a href="mailto:christianm@outlook.sk">Napíšte nám</a></li></ul></div>
+        <div class="footer-col"><h2 class="footer-h">Tipy a nástroje</h2><ul><li><a href="../blog/">Blog</a></li><li><a href="../nastroje/">Nástroje</a></li><li><a href="../index-kosika/">Index košíka</a></li></ul></div>
+        <div class="footer-col"><h2 class="footer-h">Súkromie a právne</h2><ul><li><a href="../privacy.html">Súkromie</a></li><li><a href="../legal.html">Právne upozornenie</a></li><li class="footer-cookies"></li></ul></div>
+      </nav>
+    </div>
+    <p class="footer-bottom">© 2026 Christián Marušák · <a href="mailto:christianm@outlook.sk">christianm@outlook.sk</a></p>
   </div>
 </footer>
 </body>

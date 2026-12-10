@@ -2,7 +2,7 @@
   "id": "odhad-nakupu",
   "order": 15,
   "icon": "euro",
-  "updated": "2026-11-29",
+  "updated": "2026-12-10",
   "guides": [
     "sken-blocku"
   ],
@@ -11,7 +11,10 @@
     "statistiky",
     "spolocna-domacnost"
   ],
-  "shots": [],
+  "shots": [
+    "26-1",
+    "26-2"
+  ],
   "langs": {
     "sk": {
       "slug": "odhad-ceny-nakupu",
@@ -44,6 +47,10 @@
           "q": "Vidí moje vlastné ceny aj rodina?",
           "a": "Áno. Vlastné ceny sa zdieľajú s domácnosťou, takže odhad je rovnaký pre všetkých členov."
         }
+      ],
+      "shots_alt": [
+        "Okno Odhad nákupu so sumou „asi“ v eurách, počtom položiek so známou cenou a cenami položiek",
+        "Zadanie vlastnej ceny za 1 kg pri položke v Odhade nákupu"
       ]
     },
     "cs": {
@@ -77,6 +84,10 @@
           "q": "Vidí moje vlastní ceny i rodina?",
           "a": "Ano. Vlastní ceny se sdílí s domácností, takže odhad je stejný pro všechny členy."
         }
+      ],
+      "shots_alt": [
+        "Okno Odhad nákupu s částkou „asi“, počtem položek se známou cenou a cenami položek",
+        "Zadání vlastní ceny za 1 kg u položky v Odhadu nákupu"
       ]
     },
     "en": {
@@ -110,6 +121,10 @@
           "q": "Can my family see my own prices?",
           "a": "Yes. Your own prices are shared with your household, so every member sees the same estimate."
         }
+      ],
+      "shots_alt": [
+        "The Shopping Estimate screen with an “about” total, how many items have a known price, and item prices",
+        "Entering your own price per kg for an item in the Shopping Estimate"
       ]
     },
     "de": {
@@ -143,7 +158,12 @@
           "q": "Sieht meine Familie meine eigenen Preise?",
           "a": "Ja. Eigene Preise werden mit dem Haushalt geteilt, damit alle Mitglieder dieselbe Schätzung sehen."
         }
+      ],
+      "shots_alt": [
+        "Die Einkaufsschätzung mit einem „etwa“-Betrag, der Zahl der Artikel mit bekanntem Preis und den Artikelpreisen",
+        "Einen eigenen Preis pro kg für einen Artikel in der Einkaufsschätzung eingeben"
       ]
     }
-  }
+  },
+  "new": "1.2"
 }

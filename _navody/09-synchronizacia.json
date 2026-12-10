@@ -10,131 +10,200 @@
     "sk": {
       "slug": "nakupny-zoznam-sa-nesynchronizuje",
       "title": "Čo robiť, keď nevidíte zmeny od partnera",
-      "description": "Nákupný zoznam sa nesynchronizuje? Čo skontrolovať, keď v Shoppie nevidíte zmeny od ostatných členov domácnosti.",
+      "description": "Nákupný zoznam sa nesynchronizuje? Čo skontrolovať, keď v Shoppie nevidíte zmeny od partnera: iCloud, domácnosť, internet a verzia aplikácie.",
       "keywords": [
         "nákupný zoznam sa nesynchronizuje",
         "zdieľaný zoznam sa neaktualizuje",
         "iCloud synchronizácia"
       ],
-      "summary": "Zmeny sa synchronizujú cez iCloud zvyčajne do pár sekúnd. Ak ich nevidíte, skontrolujte, či máte obaja zapnutý iCloud, ste v rovnakej domácnosti a máte internet, a v zozname potiahnite nadol.",
+      "summary": "Zmeny sa cez iCloud zvyčajne prenesú do pár sekúnd. Ak ich nevidíte, skontrolujte, či ste obaja prihlásení do iCloudu, ste v rovnakej domácnosti, máte internet a najnovšiu verziu Shoppie. Potom zoznam potiahnite nadol a počkajte, kým sa načíta.",
       "steps": [
         {
-          "title": "Skontrolujte iCloud",
-          "text": "<p>Na oboch iPhonoch otvorte <strong>Nastavenia iPhonu → [vaše meno] → iCloud</strong> a overte, že je iCloud zapnutý.</p>"
+          "title": "Skontrolujte iCloud na oboch iPhonoch",
+          "text": "<p>Na oboch iPhonoch otvorte <strong>Nastavenia iPhonu → [vaše meno] → iCloud</strong> a overte, že ste prihlásení. Bez iCloudu Shoppie funguje, ale len v tomto iPhone – nič sa nezdieľa.</p>"
         },
         {
-          "title": "Overte domácnosť a internet",
-          "text": "<p>Skontrolujte, či ste obaja v <strong>rovnakej domácnosti</strong> a či sú oba iPhony pripojené na internet.</p>"
+          "title": "Overte, že ste v rovnakej domácnosti",
+          "text": "<p>V karte <strong>Nastavenia</strong> v časti <strong>Členovia domácnosti</strong> by ste mali vidieť jeden druhého. Ak je pri partnerovi „Ešte neprijal(a) pozvánku“, pozvánku ešte neotvoril – pošlite ju znova podľa návodu <a href=\"zdielat-nakupny-zoznam-s-rodinou-iphone.html\">ako zdieľať nákupný zoznam s rodinou</a>.</p>"
+        },
+        {
+          "title": "Skontrolujte internet a verziu Shoppie",
+          "text": "<p>Oba iPhony musia byť pripojené na internet (Wi-Fi alebo mobilné dáta). Všetci v domácnosti tiež potrebujú najnovšiu verziu Shoppie – ak má jeden staršiu, aktualizujte ju v App Store.</p><p><strong>Častá situácia:</strong> v obchode v pivnici alebo v hypermarkete so slabým signálom sa zmeny prenesú, až keď sa signál vráti.</p>"
         },
         {
           "title": "Obnovte zoznam",
-          "text": "<p>Zoznam <strong>potiahnite prstom nadol</strong>. Kým sa údaje načítavajú z iCloudu, vľavo hore sa točí malé koliesko.</p>",
+          "text": "<p>Zoznam <strong>potiahnite prstom nadol</strong>. Kým sa údaje načítavajú z iCloudu, v strede hore sa točí malé koliesko. Keď zmizne, zoznam je aktuálny.</p>",
           "img": "09-1"
+        },
+        {
+          "title": "Ak to stále nejde",
+          "text": "<p>Zatvorte Shoppie úplne (potiahnite ho nahor v prepínači aplikácií) a otvorte ho znova. Ak ani potom zmeny nevidíte, <a href=\"../support.html\">napíšte nám</a> – opíšte, čo pridal kto a na ktorom iPhone to chýba.</p>"
         }
       ],
       "faq": [
         {
           "q": "Ako dlho trvá synchronizácia?",
           "a": "Zvyčajne pár sekúnd, niekedy aj trochu dlhšie – napríklad pri slabom pripojení."
+        },
+        {
+          "q": "Funguje Shoppie bez internetu?",
+          "a": "Áno. Zoznam môžete upravovať aj offline a zmeny sa ostatným pošlú, keď sa iPhone znova pripojí."
+        },
+        {
+          "q": "Ukladá Shoppie moje údaje na svojom serveri?",
+          "a": "Nie. Shoppie nemá server ani účty. Údaje sú vo vašom iPhone a v súkromnom iCloude, zdieľajú sa len s vašou domácnosťou."
         }
       ]
     },
     "cs": {
       "slug": "nakupni-seznam-se-nesynchronizuje",
       "title": "Co dělat, když nevidíte změny od partnera",
-      "description": "Nákupní seznam se nesynchronizuje? Co zkontrolovat, když v Shoppie nevidíte změny od ostatních členů domácnosti.",
+      "description": "Nákupní seznam se nesynchronizuje? Co zkontrolovat, když v Shoppie nevidíte změny od partnera: iCloud, domácnost, internet a verze aplikace.",
       "keywords": [
         "nákupní seznam se nesynchronizuje",
         "sdílený seznam se neaktualizuje",
         "iCloud synchronizace"
       ],
-      "summary": "Změny se synchronizují přes iCloud obvykle do pár sekund. Pokud je nevidíte, zkontrolujte, jestli máte oba zapnutý iCloud, jste ve stejné domácnosti a máte internet, a v seznamu stáhněte dolů.",
+      "summary": "Změny se přes iCloud obvykle přenesou během pár sekund. Pokud je nevidíte, zkontrolujte, jestli jste oba přihlášení k iCloudu, jste ve stejné domácnosti, máte internet a nejnovější verzi Shoppie. Pak seznam stáhněte dolů a počkejte, až se načte.",
       "steps": [
         {
-          "title": "Zkontrolujte iCloud",
-          "text": "<p>Na obou iPhonech otevřete <strong>Nastavení iPhonu → [vaše jméno] → iCloud</strong> a ověřte, že je iCloud zapnutý.</p>"
+          "title": "Zkontrolujte iCloud na obou iPhonech",
+          "text": "<p>Na obou iPhonech otevřete <strong>Nastavení iPhonu → [vaše jméno] → iCloud</strong> a ověřte, že jste přihlášení. Bez iCloudu Shoppie funguje, ale jen v tomto iPhonu – nic se nesdílí.</p>"
         },
         {
-          "title": "Ověřte domácnost a internet",
-          "text": "<p>Zkontrolujte, jestli jste oba ve <strong>stejné domácnosti</strong> a jestli jsou oba iPhony připojené k internetu.</p>"
+          "title": "Ověřte, že jste ve stejné domácnosti",
+          "text": "<p>V kartě <strong>Nastavení</strong> v části <strong>Členové domácnosti</strong> byste měli vidět jeden druhého. Pokud je u partnera „Ještě nepřijal(a) pozvánku“, pozvánku ještě neotevřel – pošlete ji znovu podle návodu <a href=\"sdilet-nakupni-seznam-s-rodinou-iphone.html\">jak sdílet nákupní seznam s rodinou</a>.</p>"
+        },
+        {
+          "title": "Zkontrolujte internet a verzi Shoppie",
+          "text": "<p>Oba iPhony musí být připojené k internetu (Wi-Fi nebo mobilní data). Všichni v domácnosti také potřebují nejnovější verzi Shoppie – pokud má jeden starší, aktualizujte ji v App Storu.</p><p><strong>Častá situace:</strong> v obchodě v suterénu nebo v hypermarketu se slabým signálem se změny přenesou, až když se signál vrátí.</p>"
         },
         {
           "title": "Obnovte seznam",
-          "text": "<p>Seznam <strong>stáhněte prstem dolů</strong>. Než se data načtou z iCloudu, vlevo nahoře se točí malé kolečko.</p>",
+          "text": "<p>Seznam <strong>stáhněte prstem dolů</strong>. Než se data načtou z iCloudu, uprostřed nahoře se točí malé kolečko. Když zmizí, seznam je aktuální.</p>",
           "img": "09-1"
+        },
+        {
+          "title": "Pokud to pořád nejde",
+          "text": "<p>Zavřete Shoppie úplně (přetáhněte ho nahoru v přepínači aplikací) a otevřete ho znovu. Pokud ani pak změny nevidíte, <a href=\"../support.html\">napište nám</a> – popište, co kdo přidal a na kterém iPhonu to chybí.</p>"
         }
       ],
       "faq": [
         {
           "q": "Jak dlouho trvá synchronizace?",
           "a": "Obvykle pár sekund, někdy i trochu déle – například při slabém připojení."
+        },
+        {
+          "q": "Funguje Shoppie bez internetu?",
+          "a": "Ano. Seznam můžete upravovat i offline a změny se ostatním pošlou, až se iPhone znovu připojí."
+        },
+        {
+          "q": "Ukládá Shoppie moje data na svém serveru?",
+          "a": "Ne. Shoppie nemá server ani účty. Data jsou ve vašem iPhonu a v soukromém iCloudu, sdílejí se jen s vaší domácností."
         }
       ]
     },
     "en": {
       "slug": "shopping-list-not-syncing",
       "title": "What to do when you don’t see your partner’s changes",
-      "description": "Shopping list not syncing? What to check when you don’t see changes from other household members in Shoppie.",
+      "description": "Shopping list not syncing? What to check when you don’t see your partner’s changes in Shoppie: iCloud, household, internet and app version.",
       "keywords": [
         "shopping list not syncing",
         "shared list not updating",
         "iCloud sync"
       ],
-      "summary": "Changes sync through iCloud, usually within a few seconds. If you don’t see them, check that you both have iCloud on, are in the same household and are online, then pull down on the list.",
+      "summary": "Changes usually travel through iCloud within a few seconds. If you don’t see them, check that you’re both signed in to iCloud, in the same household, online and on the latest version of Shoppie. Then pull the list down and wait for it to load.",
       "steps": [
         {
-          "title": "Check iCloud",
-          "text": "<p>On both iPhones, open <strong>iPhone Settings → [your name] → iCloud</strong> and make sure iCloud is on.</p>"
+          "title": "Check iCloud on both iPhones",
+          "text": "<p>On both iPhones, open <strong>iPhone Settings → [your name] → iCloud</strong> and make sure you’re signed in. Without iCloud, Shoppie still works, but only on that iPhone – nothing is shared.</p>"
         },
         {
-          "title": "Check household and internet",
-          "text": "<p>Make sure you’re both in the <strong>same household</strong> and both iPhones are online.</p>"
+          "title": "Make sure you’re in the same household",
+          "text": "<p>On the <strong>Settings</strong> tab, under <strong>Household Members</strong>, you should see each other. If your partner shows “Hasn’t accepted yet”, they haven’t opened the invitation – send it again as described in <a href=\"share-shopping-list-with-family-iphone.html\">how to share a shopping list with your family</a>.</p>"
+        },
+        {
+          "title": "Check the internet and the Shoppie version",
+          "text": "<p>Both iPhones need to be online (Wi-Fi or mobile data). Everyone in the household also needs the latest version of Shoppie – if someone is on an older one, update it in the App Store.</p><p><strong>Typical case:</strong> in a basement shop or a big supermarket with poor signal, changes come through once the signal is back.</p>"
         },
         {
           "title": "Refresh the list",
-          "text": "<p><strong>Pull the list down</strong>. While data loads from iCloud, a small spinner turns at the top left.</p>",
+          "text": "<p><strong>Pull the list down</strong>. While data loads from iCloud, a small spinner turns at the top centre. When it disappears, the list is up to date.</p>",
           "img": "09-1"
+        },
+        {
+          "title": "If it still doesn’t work",
+          "text": "<p>Close Shoppie completely (swipe it up in the app switcher) and open it again. If you still don’t see the changes, <a href=\"../support.html\">write to us</a> – tell us who added what and on which iPhone it’s missing.</p>"
         }
       ],
       "faq": [
         {
           "q": "How long does syncing take?",
           "a": "Usually a few seconds, sometimes a little longer – for example on a weak connection."
+        },
+        {
+          "q": "Does Shoppie work offline?",
+          "a": "Yes. You can edit the list offline, and your changes are sent to the others once your iPhone is back online."
+        },
+        {
+          "q": "Does Shoppie store my data on its own server?",
+          "a": "No. Shoppie has no server and no accounts. Your data is on your iPhone and in your private iCloud, shared only with your household."
         }
       ]
     },
     "de": {
       "slug": "einkaufsliste-synchronisiert-nicht",
       "title": "Einkaufsliste synchronisiert sich nicht? Das können Sie tun",
-      "description": "Ihre Einkaufsliste synchronisiert sich nicht? Was Sie prüfen sollten, wenn Sie Änderungen anderer Mitglieder des Haushalts in Shoppie nicht sehen.",
+      "description": "Ihre Einkaufsliste synchronisiert sich nicht? Was Sie prüfen sollten, wenn Sie Änderungen anderer in Shoppie nicht sehen: iCloud, Haushalt, Internet, Version.",
       "keywords": [
         "Einkaufsliste synchronisiert sich nicht",
         "geteilte Liste aktualisiert nicht",
         "iCloud Synchronisierung"
       ],
-      "summary": "Einkaufsliste synchronisiert sich nicht? Änderungen laufen über iCloud und kommen meist in wenigen Sekunden an. Prüfen Sie, ob Sie beide iCloud eingeschaltet haben, im selben Haushalt sind und online sind. Ziehen Sie die Liste dann nach unten.",
+      "summary": "Einkaufsliste synchronisiert sich nicht? Änderungen laufen über iCloud und kommen meist in wenigen Sekunden an. Prüfen Sie, ob Sie beide bei iCloud angemeldet, im selben Haushalt, online und auf der neuesten Version von Shoppie sind. Ziehen Sie die Liste dann nach unten.",
       "steps": [
         {
-          "title": "iCloud prüfen",
-          "text": "<p>Öffnen Sie auf beiden iPhones <strong>Einstellungen → [Ihr Name] → iCloud</strong> und prüfen Sie, ob iCloud eingeschaltet ist.</p>"
+          "title": "iCloud auf beiden iPhones prüfen",
+          "text": "<p>Öffnen Sie auf beiden iPhones <strong>Einstellungen → [Ihr Name] → iCloud</strong> und prüfen Sie, ob Sie angemeldet sind. Ohne iCloud funktioniert Shoppie, aber nur auf diesem iPhone – geteilt wird dann nichts.</p>"
         },
         {
-          "title": "Haushalt und Internet prüfen",
-          "text": "<p>Prüfen Sie, ob Sie beide im <strong>selben Haushalt</strong> sind und ob beide iPhones mit dem Internet verbunden sind.</p>"
+          "title": "Prüfen, ob Sie im selben Haushalt sind",
+          "text": "<p>Im Tab <strong>Einstellungen</strong> unter <strong>Mitglieder des Haushalts</strong> sollten Sie sich gegenseitig sehen. Steht bei Ihrem Partner „Hat noch nicht angenommen“, hat er die Einladung noch nicht geöffnet – senden Sie sie erneut, wie unter <a href=\"einkaufsliste-mit-familie-teilen-iphone.html\">Einkaufsliste mit der Familie teilen</a> beschrieben.</p>"
+        },
+        {
+          "title": "Internet und Shoppie-Version prüfen",
+          "text": "<p>Beide iPhones müssen online sein (WLAN oder mobile Daten). Außerdem brauchen alle im Haushalt die neueste Version von Shoppie – ist eine ältere installiert, aktualisieren Sie sie im App Store.</p><p><strong>Typischer Fall:</strong> Im Supermarkt mit schwachem Empfang kommen Änderungen erst an, wenn das Netz wieder da ist.</p>"
         },
         {
           "title": "Liste aktualisieren",
-          "text": "<p><strong>Ziehen Sie die Liste nach unten</strong>. Während Daten aus iCloud geladen werden, dreht sich oben links ein kleines Ladesymbol.</p>",
+          "text": "<p><strong>Ziehen Sie die Liste nach unten</strong>. Während Daten aus iCloud geladen werden, dreht sich oben in der Mitte ein kleines Ladesymbol. Verschwindet es, ist die Liste aktuell.</p>",
           "img": "09-1"
+        },
+        {
+          "title": "Wenn es immer noch nicht klappt",
+          "text": "<p>Schließen Sie Shoppie ganz (im App-Umschalter nach oben wischen) und öffnen Sie es neu. Sehen Sie die Änderungen dann immer noch nicht, <a href=\"../support.html\">schreiben Sie uns</a> – mit Angabe, wer was hinzugefügt hat und auf welchem iPhone es fehlt.</p>"
         }
       ],
       "faq": [
         {
           "q": "Wie lange dauert die Synchronisierung?",
-          "a": "Meist ein paar Sekunden, manchmal etwas länger – zum Beispiel bei schwacher Verbindung. Hilft nichts davon, <a href=\"../support.html\">schreiben Sie uns</a>."
+          "a": "Meist ein paar Sekunden, manchmal etwas länger – zum Beispiel bei schwacher Verbindung."
+        },
+        {
+          "q": "Funktioniert Shoppie ohne Internet?",
+          "a": "Ja. Sie können die Liste auch offline bearbeiten. Die Änderungen gehen an die anderen, sobald Ihr iPhone wieder online ist."
+        },
+        {
+          "q": "Speichert Shoppie meine Daten auf einem eigenen Server?",
+          "a": "Nein. Shoppie hat keinen Server und keine Konten. Ihre Daten liegen auf Ihrem iPhone und in Ihrer privaten iCloud und werden nur mit Ihrem Haushalt geteilt."
         }
       ]
     }
   },
-  "updated": "2026-11-26"
+  "recommended": [
+    "stitky-na-zozname",
+    "vytvorit-zoznam"
+  ],
+  "feature": "spolocna-domacnost",
+  "updated": "2026-12-10"
 }

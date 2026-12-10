@@ -158,7 +158,9 @@
   // Skript sa načítava s „defer“ – DOM už môže byť hotový, preto nečakáme slepo na DOMContentLoaded.
   function onReady() {
     if (!get()) show();
-    var nav = document.querySelector('.site-footer nav');
+    // Päta (vlna 2): tlačidlo patrí do <li class="footer-cookies"> v stĺpci Súkromie; staršia päta – na koniec .site-footer nav.
+    var slot = document.querySelector('.site-footer .footer-cookies');
+    var nav = slot || document.querySelector('.site-footer nav');
     if (nav) {
       // „Cookies“ otvára lištu, nikam nevedie – preto tlačidlo (vyzerá ako odkaz), nie <a href="#">.
       var link = document.createElement('button');
@@ -166,7 +168,7 @@
       link.className = 'link-btn';
       link.textContent = T.link;
       link.onclick = function () { show(); var b = bar && bar.querySelector('button'); if (b) b.focus(); };
-      nav.insertBefore(document.createTextNode(' · '), null);
+      if (!slot) nav.appendChild(document.createTextNode(' · '));
       nav.appendChild(link);
     }
   }

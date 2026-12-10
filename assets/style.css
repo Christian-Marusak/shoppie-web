@@ -1179,3 +1179,279 @@ h3, h4 { font-weight: 600; letter-spacing: -0.012em; }
 .link-btn:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; border-radius: 4px; }
 
 .teaser-get + .teaser-foot { margin-top: 12px; }
+
+/* ===== Vlna 2 (10. 12. 2026): hlavička, päta a úvod ===== */
+/* Hlavička: menu je v toku medzi logom a jazykom (už sa neprekrýva s logom pri 901–1000 px),
+   na užšej obrazovke sa skryje pod ☰. Dotykové ciele min. 44 × 44 px. */
+.site-header .wrap { gap: 12px; min-height: 60px; }
+.main-nav { position: static; transform: none; flex: 1 1 auto; min-width: 0; justify-content: center; gap: 2px; }
+.main-nav a { display: flex; align-items: center; min-height: 44px; padding: 0 11px; }
+.header-end { gap: 8px; flex: none; }
+.lang-btn { height: 44px; min-width: 44px; padding: 0 14px; }
+.lang a { display: flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; }
+.lang-dd .lang.open a { display: flex; align-items: center; min-height: 44px; }
+.menu-toggle summary { width: 44px; height: 44px; }
+@media (min-width: 1001px) and (max-width: 1100px) { .main-nav a { padding: 0 9px; } }
+@media (max-width: 1000px) {
+  .main-nav { display: none; }
+  .menu-toggle { display: block; }
+}
+/* Tlačidlo „Stiahnuť“ v hlavičke – len na širokej obrazovke (na mobile je v menu) */
+.nav-get { display: none; }
+@media (min-width: 1200px) {
+  .nav-get { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px;
+    background: var(--link); color: #fff; font-size: 14.5px; font-weight: 700; white-space: nowrap; } /* 8,0:1 */
+  .nav-get:hover { text-decoration: none; background: color-mix(in srgb, var(--link) 86%, #000); }
+}
+@media (prefers-color-scheme: dark) { .nav-get { color: #000; } } /* 13,9:1 na mätovej */
+@media (prefers-color-scheme: dark) and (min-width: 1200px) { .nav-get:hover { background: color-mix(in srgb, var(--link) 86%, #fff); } }
+/* Mobilné menu: odkazy + výrazné tlačidlo na stiahnutie */
+.menu-panel { padding: 6px 0 14px; max-height: calc(100vh - 84px); max-height: calc(100svh - 84px); overflow-y: auto; z-index: 50; }
+.menu-panel nav { display: flex; flex-direction: column; }
+.menu-panel nav a { display: flex; align-items: center; min-height: 50px; }
+.menu-panel .menu-get {
+  display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; margin: 10px 14px 0; padding: 0 18px;
+  border: 0; border-radius: 14px; background: var(--link); color: #fff; font-weight: 700;
+}
+.menu-panel .menu-get:hover { background: color-mix(in srgb, var(--link) 86%, #000); }
+.menu-get-ico { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+
+/* Päta: mriežka odkazov v stĺpcoch, odznak App Store a sociálne siete */
+.site-footer { text-align: left; padding: 48px 0 40px; font-size: 15px; }
+.footer-grid { display: grid; grid-template-columns: minmax(240px, 1.1fr) 3fr; gap: 40px; }
+.footer-about .brand { font-size: 21px; }
+.footer-about p { color: var(--text-2); margin: 12px 0 0; max-width: 30em; }
+.footer-about .store-badge { margin: 18px 0 0; }
+.site-footer .footer-social { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 18px 0 0; }
+.site-footer .footer-social span { flex-basis: 100%; }
+.site-footer .footer-social a {
+  display: inline-flex; align-items: center; min-height: 44px; margin: 0; padding: 0 16px; border-radius: 999px;
+  border: 1px solid var(--line); background: color-mix(in srgb, var(--card) 85%, transparent); color: var(--text); font-weight: 600; font-size: 14.5px;
+}
+.site-footer .footer-social a:hover { text-decoration: none; border-color: color-mix(in srgb, var(--green) 45%, var(--line)); }
+.footer-nav { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
+.site-footer .footer-h { font-family: inherit; font-size: 13px; line-height: 1.3; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--text); margin: 0 0 8px; }
+.footer-col ul { list-style: none; margin: 0; padding: 0; }
+.site-footer .footer-nav a, .site-footer .footer-nav .link-btn {
+  display: flex; align-items: center; min-height: 44px; margin: 0; padding: 0; color: var(--text-2); text-align: left; line-height: 1.3;
+}
+.site-footer .footer-nav a:hover, .site-footer .footer-nav .link-btn:hover { color: var(--link); }
+.footer-cookies:empty { display: none; }
+.site-footer .footer-bottom { margin: 32px 0 0; padding-top: 20px; border-top: 1px solid var(--line); color: var(--text-2); font-size: 14px; }
+.footer-bottom a { display: inline-block; padding: 10px 0; }
+@media (max-width: 900px) {
+  .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+  .footer-nav { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 20px; }
+}
+@media (max-width: 330px) { .footer-nav { grid-template-columns: 1fr; } }
+
+/* Úvod: na mobile je tlačidlo App Store viditeľné bez posúvania (bez opakovaného loga, štítky pod tlačidlom) */
+.hero-chips-after { margin: 20px 0 0; }
+@media (max-width: 860px) {
+  .hero { padding-top: 20px; padding-bottom: 24px; }
+  .hero .teaser-pill-wrap { margin: 0 0 14px; }
+  .hero h1 { font-size: clamp(36px, 10.5vw, 48px); margin-bottom: 14px; }
+  .hero .lede { font-size: 17px; margin-bottom: 18px; }
+  .hero-cta { flex-direction: column; gap: 12px; }
+  .hero-chips-after { margin-top: 16px; }
+}
+/* 9 hlavných funkcií a výrazný odkaz na všetky */
+.features h3 .badge-new { font-size: 12px; margin-left: 6px; }
+.features-more a.features-all {
+  font-size: 15px; padding: 14px 28px; min-height: 48px; border-color: transparent; background: var(--link); color: #fff; /* 8,0:1 */
+}
+.features-more a.features-all:hover { background: color-mix(in srgb, var(--link) 86%, #000); }
+@media (prefers-color-scheme: dark) {
+  .features-more a.features-all, .menu-panel .menu-get { color: #000; } /* 13,9:1 na mätovej */
+  .features-more a.features-all:hover, .menu-panel .menu-get:hover { background: color-mix(in srgb, var(--link) 86%, #fff); }
+}
+/* Výzva na stiahnutie v strede stránky (za Súkromím) */
+section.get-app-mid { padding: 0 20px 40px; }
+.get-app-mid .wrap { padding-top: 32px; padding-bottom: 32px; }
+.get-app-mid h2 { font-size: clamp(26px, 4vw, 34px); margin: 0 0 8px; }
+/* Kratšia animácia iPhone Duo: 300vh → 200vh (posúvanie počas animácie 200vh → 100vh; priebeh je viazaný na sekciu,
+   preto sa prepočíta sám). Bez podpory skrolovacích animácií a pri „Obmedziť pohyb“ ostáva height: auto. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) { .duo-section { height: 200vh; } }
+}
+
+/* ===== Vlna 2: funkcie ===== */
+/* Vlna 2 – funkcie (10. 12. 2026): skupiny v prehľade funkcií a štítok „Vylepšené v 1.2“ */
+/* Prehľad funkcií: skupina „Nové vo verzii 1.2“ navrchu, potom „Ďalšie funkcie“ (karty majú h3) */
+.feature-hub .feature-group .feature-list { margin-top: 0; }
+.feature-card h3 { font-size: 20px; line-height: 1.3; margin: 4px 0 0; color: var(--text); }
+.feature-group-note { margin: -4px 0 14px; color: var(--text-2); font-size: 15px; }
+.feature-group-note a { color: var(--link); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+/* „Vylepšené v 1.2“: obrys namiesto plnej farby, aby sa odlíšil od „Nové v 1.2“ (zelená #185C2E na bielej 8:1, mint na tmavej karte 11:1) */
+.badge-new.badge-upd { background: transparent; color: var(--link); box-shadow: inset 0 0 0 1.5px var(--link); }
+@media (prefers-color-scheme: dark) { .badge-new.badge-upd { background: transparent; color: var(--mint); box-shadow: inset 0 0 0 1.5px var(--mint); } }
+/* Štítok pri návode v zozname „Návody krok za krokom“ na stránke funkcie */
+.howto-related li .badge-new { font-size: 12px; padding: 2px 8px; }
+
+/* ===== Vlna 2: blog ===== */
+/* ===== Vlna 2 – BLOG (kategórie, súvisiace články, tabuľky, trvanlivosť, Index košíka) ===== */
+
+/* Kategórie: filter na zozname blogu bez JavaScriptu (odkaz #cat-<id> → :target) */
+.cat-target { display: block; height: 0; scroll-margin-top: 90px; }
+.blog-cats { margin: 0 0 24px; }
+.blog-cats ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.blog-cat {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 8px 16px; border-radius: 999px;
+  border: 1px solid var(--field-line); background: var(--card); color: var(--text); font-weight: 600; font-size: 15px;
+}
+.blog-cat:hover { text-decoration: none; border-color: var(--green); background: var(--tint); }
+.blog-cat:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
+.blog-cat-n { font-weight: 500; color: var(--text-2); }
+/* aktívna téma: zelené pozadie, biely text (8:1); tmavý režim mätová s tmavým textom */
+.blog:has(#cat-app:target) .blog-cat[data-cat="app"],
+.blog:has(#cat-storage:target) .blog-cat[data-cat="storage"],
+.blog:has(#cat-holidays:target) .blog-cat[data-cat="holidays"],
+.blog:has(#cat-saving:target) .blog-cat[data-cat="saving"],
+.blog:has(#cat-all:target) .blog-cat-all,
+.blog:not(:has(.cat-target:target)) .blog-cat-all { background: var(--link); border-color: var(--link); color: #fff; }
+.blog:has(#cat-app:target) .blog-cat[data-cat="app"] .blog-cat-n,
+.blog:has(#cat-storage:target) .blog-cat[data-cat="storage"] .blog-cat-n,
+.blog:has(#cat-holidays:target) .blog-cat[data-cat="holidays"] .blog-cat-n,
+.blog:has(#cat-saving:target) .blog-cat[data-cat="saving"] .blog-cat-n,
+.blog:has(#cat-all:target) .blog-cat-all .blog-cat-n,
+.blog:not(:has(.cat-target:target)) .blog-cat-all .blog-cat-n { color: inherit; }
+@media (prefers-color-scheme: dark) {
+  .blog:has(#cat-app:target) .blog-cat[data-cat="app"],
+  .blog:has(#cat-storage:target) .blog-cat[data-cat="storage"],
+  .blog:has(#cat-holidays:target) .blog-cat[data-cat="holidays"],
+  .blog:has(#cat-saving:target) .blog-cat[data-cat="saving"],
+  .blog:has(#cat-all:target) .blog-cat-all,
+  .blog:not(:has(.cat-target:target)) .blog-cat-all { color: #0B2412; }
+}
+/* skrytie článkov mimo vybranej témy */
+.blog:has(#cat-app:target) .post-card:not([data-cat~="app"]),
+.blog:has(#cat-storage:target) .post-card:not([data-cat~="storage"]),
+.blog:has(#cat-holidays:target) .post-card:not([data-cat~="holidays"]),
+.blog:has(#cat-saving:target) .post-card:not([data-cat~="saving"]) { display: none; }
+
+/* Štítok kategórie: v zozname (v riadku s dátumom) a nad nadpisom článku */
+.post-cat { font-weight: 600; }
+.post-cats { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.post-cats a {
+  display: inline-block; padding: 5px 12px; border-radius: 999px; background: var(--tint); color: var(--link);
+  font-size: 14px; font-weight: 700; line-height: 1.3;
+}
+.post-cats a:hover { text-decoration: underline; }
+.post-cats a:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
+
+/* „Mohlo by vás zaujímať“ pod článkom */
+.post-related { margin: 44px 0 0; }
+.post-related h2 { font-size: clamp(23px, 3.6vw, 28px); margin: 0 0 14px; }
+.post-related .post-list { grid-template-columns: repeat(auto-fill, minmax(min(210px, 100%), 1fr)); }
+.post-related .post-card h3 { font-size: 18px; line-height: 1.3; margin: 0 0 8px; text-wrap: balance; }
+.post-related .post-card h3 a { color: var(--text); }
+.post-related .post-card h3 a::after { content: ""; position: absolute; inset: 0; border-radius: inherit; z-index: 2; }
+.post-related .post-card h3 a:hover { text-decoration: none; }
+.post-related .post-card .meta { margin: auto 0 0; font-size: 14px; }
+
+/* Tabuľky: posuvný blok s tieňom na okraji, ktorý ukazuje, že tabuľka pokračuje (_blog/build.py wrap_tables) */
+.table-wrap {
+  margin: 0 0 16px; overflow-x: auto; -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain;
+  background:
+    linear-gradient(to right, var(--bg) 30%, transparent) left center / 32px 100% no-repeat local,
+    linear-gradient(to left, var(--bg) 30%, transparent) right center / 32px 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%, rgba(0, 0, 0, .2), transparent) left center / 12px 100% no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, rgba(0, 0, 0, .2), transparent) right center / 12px 100% no-repeat scroll;
+}
+@media (prefers-color-scheme: dark) {
+  .table-wrap {
+    background:
+      linear-gradient(to right, var(--bg) 30%, transparent) left center / 32px 100% no-repeat local,
+      linear-gradient(to left, var(--bg) 30%, transparent) right center / 32px 100% no-repeat local,
+      radial-gradient(farthest-side at 0 50%, rgba(155, 227, 166, .28), transparent) left center / 12px 100% no-repeat scroll,
+      radial-gradient(farthest-side at 100% 50%, rgba(155, 227, 166, .28), transparent) right center / 12px 100% no-repeat scroll;
+  }
+}
+.table-wrap:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; border-radius: 6px; }
+.post-body .table-wrap table { display: table; margin: 0; width: 100%; }
+.post-body .table-wrap td { background: transparent; }
+@media (max-width: 700px) {
+  .post-body .table-wrap table { min-width: min(var(--tw, 100%), 640px); font-size: 15px; line-height: 1.45; }
+  .post-body .table-wrap th, .post-body .table-wrap td { white-space: normal; vertical-align: top; padding: 8px; }
+  .post-body .table-wrap th:first-child, .post-body .table-wrap td:first-child { min-width: 7.5em; }
+}
+
+/* Nadpis článku na úzkom mobile ešte menší (dlhé nadpisy mali 4–5 riadkov) */
+@media (max-width: 480px) {
+  .post h1 { font-size: 26px; line-height: 1.18; letter-spacing: -0.015em; }
+  .post-body { font-size: 17px; }
+}
+
+/* Rozcestník trvanlivosti (/<jazyk>/trvanlivost/) */
+.food-hub .food-group { margin: 34px 0 0; }
+.food-hub .food-group h2 { font-size: clamp(23px, 3.6vw, 28px); margin: 0 0 14px; }
+.food-hub .howto-card { display: flex; flex-direction: column; }
+.food-hub .howto-card p { flex: 1; margin-bottom: 10px; }
+.food-hub-tool { padding: 16px 20px; margin: 22px 0 0; }
+.food-hub > .wrap > .meta { margin-top: 28px; }
+
+/* Index košíka: na mobile užší graf s väčším písmom, na počítači široký */
+.kosik-chart .kg-narrow { display: none; }
+@media (max-width: 600px) {
+  .kosik-chart .kg-wide { display: none; }
+  .kosik-chart .kg-narrow { display: block; }
+  .kg-narrow .kg-ax { font-size: 13px; }
+  .kosik-legend { line-height: 1.9; }
+  .kosik-legend .kg-key:first-child { margin-left: 0; }
+}
+.kg-val { font-size: 13px; font-weight: 700; }
+.kg-val-sk { fill: var(--green-strong); }
+.kg-val-cz { fill: #9A5A17; }
+@media (prefers-color-scheme: dark) { .kg-val-cz { fill: #E3A365; } }
+
+/* ===== Vlna 2: navody ===== */
+
+/* Vlna 2 – návody (pomocník NÁVODY-NOVÉ, 10. 12. 2026) */
+/* Stránka návodu je o niečo širšia, aby sa text a snímka zmestili vedľa seba */
+.page.howto .wrap { max-width: 900px; }
+.page.howto .post-summary, .page.howto .meta { max-width: 760px; }
+
+/* Krok so snímkou: na počítači 2 stĺpce (text vľavo, snímka vpravo), na mobile pod sebou */
+.howto-body { min-width: 0; }
+@media (min-width: 760px) {
+  .howto-step.has-shot { display: grid; grid-template-columns: minmax(0, 1fr) 230px; gap: 8px 32px; align-items: start; padding: 26px 28px; }
+  .howto-step.has-shot .howto-shot { margin: 0; max-width: none; grid-column: 2; grid-row: 1; }
+  .howto-step.has-shot .howto-body { grid-column: 1; grid-row: 1; align-self: center; }
+}
+.howto-text ul, .howto-text ol { margin: 0 0 10px; padding-left: 1.3em; }
+.howto-text li { margin: 0 0 6px; }
+.howto-text li:last-child { margin-bottom: 0; }
+
+/* Odkaz „Viac o funkcii …“ */
+.howto-feature { margin: 24px 0 0; font-weight: 600; }
+.howto-feature a { display: inline-flex; align-items: center; gap: 6px; padding: 10px 18px; border-radius: 999px;
+  border: 1.5px solid var(--link); color: var(--link); }
+.howto-feature a:hover { text-decoration: none; background: color-mix(in srgb, var(--link) 10%, transparent); }
+
+/* Video – len odkaz (karta), žiadne vložené cudzie skripty */
+.howto-video { margin: 0 0 28px; }
+.howto-video a { display: flex; align-items: center; gap: 16px; padding: 16px 20px; border-radius: 18px;
+  background: var(--card); border: 1px solid var(--line); color: var(--text); }
+.howto-video a:hover { text-decoration: none; border-color: var(--link); }
+.howto-video-icon { flex: 0 0 48px; height: 48px; border-radius: 50%; background: var(--link); position: relative; }
+.howto-video-icon::after { content: ""; position: absolute; left: 19px; top: 15px; border-style: solid;
+  border-width: 9px 0 9px 15px; border-color: transparent transparent transparent #fff; }
+.howto-video strong { display: block; color: var(--link); font-size: 17px; }
+.howto-video-title { display: block; font-size: 16px; }
+.howto-video-note { display: block; font-size: 14px; color: var(--text-2); }
+@media (prefers-color-scheme: dark) { .howto-video-icon::after { border-left-color: #0B2412; } .howto-video-icon { background: var(--mint); } }
+
+/* Blok „Odporúčame“ na konci návodu: karty návodov a funkcií */
+.howto-rec { margin-top: 36px; }
+.howto-rec h2 { font-size: clamp(21px, 3.2vw, 26px); margin: 0 0 12px; }
+.howto-rec .howto-list { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+.rec-kind { display: inline-block; margin-bottom: 6px; font-size: 12px; font-weight: 700; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--link); }
+
+/* ===== Úvod: odkazy na trvanlivosť a nástroje ===== */
+.free-links{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.free-card{display:flex;flex-direction:column;gap:6px;padding:20px 22px;border-radius:20px;background:var(--card);border:1px solid var(--line, rgba(0,0,0,.08));color:var(--text);text-decoration:none}
+.free-card strong{color:var(--link);font-size:18px}
+.free-card span{color:var(--text-2)}
+.free-card:hover strong,.free-card:focus-visible strong{text-decoration:underline}

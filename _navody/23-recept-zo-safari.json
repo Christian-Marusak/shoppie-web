@@ -1,0 +1,219 @@
+{
+  "id": "recept-zo-safari",
+  "order": 23,
+  "group": "list",
+  "related": [
+    "recept-z-fotky",
+    "stitky-na-zozname"
+  ],
+  "recommended": [
+    "odhad-a-vlastna-cena",
+    "spustit-rezim-v-obchode",
+    "vytvorit-zoznam"
+  ],
+  "feature": "recept",
+  "langs": {
+    "sk": {
+      "slug": "recept-zo-safari-do-nakupneho-zoznamu",
+      "title": "Ako pridať recept zo Safari do nákupného zoznamu",
+      "description": "Ako cez Zdieľať → Shoppie pridať suroviny z receptu na webe do nákupného zoznamu: skontrolujete ich, odškrtnete, čo máte doma, a pridáte jedným ťuknutím.",
+      "keywords": [
+        "recept do nákupného zoznamu",
+        "suroviny z receptu do zoznamu",
+        "recept zo safari",
+        "nákupný zoznam z receptu"
+      ],
+      "summary": "Na stránke s receptom v Safari ťuknite na Zdieľať a vyberte Shoppie. Shoppie prečíta suroviny a ukáže ich na kontrolu. Odškrtnite, čo máte doma (napríklad soľ), ťuknutím surovinu upravíte a tlačidlom Pridať (N) dáte zvyšok na zoznam. Funguje to aj s odkazom zo správy, označeným textom či obrázkom receptu. Recept sa číta priamo v iPhone a neukladá sa.",
+      "steps": [
+        {
+          "title": "Otvorte recept a ťuknite na Zdieľať",
+          "img": "23-1",
+          "text": "<p>Otvorte v Safari stránku s receptom, napríklad hovädzí guláš. Ťuknite na tlačidlo <strong>Zdieľať</strong> (štvorček so šípkou) a v rade aplikácií vyberte <strong>Shoppie</strong>.</p><p>Ak Shoppie v rade nevidíte, posuňte rad doprava a ťuknite na <strong>Viac</strong> – tam si Shoppie môžete pridať medzi obľúbené. Rovnako to funguje aj v iných aplikáciách s tlačidlom Zdieľať.</p>"
+        },
+        {
+          "title": "Skontrolujte suroviny",
+          "img": "23-2",
+          "text": "<p>Shoppie prečíta suroviny, postup vynechá a ukáže ich v okne s názvom receptu. Pri každej vidíte názov na zoznam (<em>Hovädzie mäso</em>), pod ním pôvodný riadok z receptu (<em>500 g hovädzieho mäsa</em>) a vpravo množstvo na nákup. Pri koreninách a pretlaku je to celé balenie – „2 lyžice sladkej papriky“ znamená 1 ks.</p><p>Ťuknutím na surovinu ju upravíte, napríklad zmeníte 3 cibule na 4, keď varíte pre viac ľudí.</p>"
+        },
+        {
+          "title": "Odškrtnite, čo máte doma",
+          "text": "<p>Zelená fajka znamená, že sa surovina pridá. Ťuknutím na krúžok ju odškrtnete – napríklad soľ, cesnak či olej, ktoré máte v špajzi. <strong>Nezaškrtnuté sa nepridajú.</strong> Tak na zozname nebude nič zbytočné.</p>"
+        },
+        {
+          "title": "Pridajte suroviny na zoznam",
+          "text": "<p>Ťuknite vpravo hore na <strong>Pridať (N)</strong> – N je počet zaškrtnutých surovín, napríklad <strong>Pridať (6)</strong>. Suroviny sú na zozname ako bežné položky aj s kategóriou, takže sa v obchode zoradia podľa oddelení a započítajú sa do <a href=\"kolko-bude-stat-nakup-odhad-ceny.html\">odhadu nákupu</a>. Ak chcete mať veci na jedno jedlo pokope, označte ich <a href=\"stitky-na-nakupnom-zozname.html\">štítkom</a>, napríklad 🍲 Guláš.</p>"
+        },
+        {
+          "title": "Čo všetko sa dá zdieľať",
+          "text": "<ul><li><strong>Stránku s receptom</strong> priamo zo Safari.</li><li><strong>Odkaz</strong> na recept, napríklad zo správy od kamarátky.</li><li><strong>Text</strong> receptu – označte ho a zdieľajte.</li><li><strong>Obrázok</strong> receptu, napríklad snímku obrazovky.</li></ul><p>Ak Shoppie suroviny nenájde, ukáže <strong>Nenašiel som prísady</strong>. Vtedy skúste zdieľať samotný text receptu. Recept z papierovej kuchárky odfotíte priamo v Shoppie – pozrite si návod <a href=\"recept-z-fotky-do-nakupneho-zoznamu.html\">Ako pridať recept z fotky do nákupného zoznamu</a>.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Prečo Shoppie nevidím v ponuke Zdieľať?",
+          "a": "Posuňte rad aplikácií v hárku Zdieľať doprava a ťuknite na Viac. Tam Shoppie nájdete a môžete si ho pridať medzi obľúbené, aby bol vždy na začiatku."
+        },
+        {
+          "q": "Ukladá Shoppie recepty?",
+          "a": "Nie. Recept sa prečíta priamo v iPhone a na zozname ostanú len suroviny. Pri odkaze si Shoppie stránku otvorí rovnako ako prehliadač; nám sa nič neposiela."
+        },
+        {
+          "q": "Čo ak Shoppie napíše Nenašiel som prísady?",
+          "a": "Niektoré stránky majú recept schovaný medzi reklamami alebo v obrázku. Označte text so surovinami a zdieľajte ho, alebo urobte snímku obrazovky a zdieľajte obrázok."
+        }
+      ]
+    },
+    "cs": {
+      "slug": "recept-ze-safari-do-nakupniho-seznamu",
+      "title": "Jak přidat recept ze Safari do nákupního seznamu",
+      "description": "Jak přes Sdílet → Shoppie přidat suroviny z receptu na webu do nákupního seznamu: zkontrolujete je, odškrtnete, co máte doma, a přidáte jedním klepnutím.",
+      "keywords": [
+        "recept do nákupního seznamu",
+        "suroviny z receptu do seznamu",
+        "recept ze safari",
+        "nákupní seznam z receptu"
+      ],
+      "summary": "Na stránce s receptem v Safari klepněte na Sdílet a vyberte Shoppie. Shoppie přečte suroviny a ukáže je ke kontrole. Odškrtněte, co máte doma (třeba sůl), klepnutím surovinu upravíte a tlačítkem Přidat (N) dáte zbytek na seznam. Funguje to i s odkazem ze zprávy, označeným textem nebo obrázkem receptu. Recept se čte přímo v iPhonu a neukládá se.",
+      "steps": [
+        {
+          "title": "Otevřete recept a klepněte na Sdílet",
+          "img": "23-1",
+          "text": "<p>Otevřete v Safari stránku s receptem, třeba hovězí guláš. Klepněte na tlačítko <strong>Sdílet</strong> (čtvereček se šipkou) a v řadě aplikací vyberte <strong>Shoppie</strong>.</p><p>Pokud Shoppie v řadě nevidíte, posuňte řadu doprava a klepněte na <strong>Více</strong> – tam si Shoppie můžete přidat mezi oblíbené. Stejně to funguje i v jiných aplikacích s tlačítkem Sdílet.</p>"
+        },
+        {
+          "title": "Zkontrolujte suroviny",
+          "img": "23-2",
+          "text": "<p>Shoppie přečte suroviny, postup vynechá a ukáže je v okně s názvem receptu. U každé vidíte název na seznam (<em>Hovězí maso</em>), pod ním původní řádek z receptu (<em>500 g hovězího masa</em>) a vpravo množství na nákup. U koření a protlaku je to celé balení – „2 lžíce sladké papriky“ znamená 1 ks.</p><p>Klepnutím na surovinu ji upravíte, například změníte 3 cibule na 4, když vaříte pro víc lidí.</p>"
+        },
+        {
+          "title": "Odškrtněte, co máte doma",
+          "text": "<p>Zelená fajfka znamená, že se surovina přidá. Klepnutím na kroužek ji odškrtnete – třeba sůl, česnek nebo olej, které máte ve spíži. <strong>Nezaškrtnuté se nepřidají.</strong> Na seznamu tak nebude nic zbytečného.</p>"
+        },
+        {
+          "title": "Přidejte suroviny na seznam",
+          "text": "<p>Klepněte vpravo nahoře na <strong>Přidat (N)</strong> – N je počet zaškrtnutých surovin, například <strong>Přidat (6)</strong>. Suroviny jsou na seznamu jako běžné položky i s kategorií, takže se v obchodě seřadí podle oddělení a započítají se do <a href=\"kolik-bude-stat-nakup-odhad-ceny.html\">odhadu nákupu</a>. Pokud chcete mít věci na jedno jídlo pohromadě, označte je <a href=\"stitky-na-nakupnim-seznamu.html\">štítkem</a>, třeba 🍲 Guláš.</p>"
+        },
+        {
+          "title": "Co všechno se dá sdílet",
+          "text": "<ul><li><strong>Stránku s receptem</strong> přímo ze Safari.</li><li><strong>Odkaz</strong> na recept, například ze zprávy od kamarádky.</li><li><strong>Text</strong> receptu – označte ho a sdílejte.</li><li><strong>Obrázek</strong> receptu, například snímek obrazovky.</li></ul><p>Když Shoppie suroviny nenajde, ukáže <strong>Nenašel jsem suroviny</strong>. Pak zkuste sdílet samotný text receptu. Recept z papírové kuchařky vyfotíte přímo v Shoppie – viz návod <a href=\"recept-z-fotky-do-nakupniho-seznamu.html\">Jak přidat recept z fotky do nákupního seznamu</a>.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Proč Shoppie nevidím v nabídce Sdílet?",
+          "a": "Posuňte řadu aplikací v nabídce Sdílet doprava a klepněte na Více. Tam Shoppie najdete a můžete si ho přidat mezi oblíbené, aby byl vždy na začátku."
+        },
+        {
+          "q": "Ukládá Shoppie recepty?",
+          "a": "Ne. Recept se přečte přímo v iPhonu a na seznamu zůstanou jen suroviny. U odkazu si Shoppie stránku otevře stejně jako prohlížeč; nám se nic neposílá."
+        },
+        {
+          "q": "Co když Shoppie napíše Nenašel jsem suroviny?",
+          "a": "Některé stránky mají recept schovaný mezi reklamami nebo v obrázku. Označte text se surovinami a sdílejte ho, nebo udělejte snímek obrazovky a sdílejte obrázek."
+        }
+      ]
+    },
+    "en": {
+      "slug": "recipe-from-safari-to-shopping-list",
+      "title": "How to add a recipe from Safari to your shopping list",
+      "description": "How to use Share → Shoppie to add a web recipe's ingredients to your shopping list: check them, untick what you already have and add the rest in one tap.",
+      "keywords": [
+        "recipe to shopping list",
+        "add recipe ingredients to list",
+        "recipe from safari",
+        "grocery list from recipe"
+      ],
+      "summary": "On a recipe page in Safari, tap Share and choose Shoppie. Shoppie reads the ingredients and shows them for review. Untick what you already have (salt, say), tap an ingredient to change it, and tap Add (N) to put the rest on your list. It also works with a link from a message, selected text or a picture of a recipe. The recipe is read on your iPhone and not saved.",
+      "steps": [
+        {
+          "title": "Open the recipe and tap Share",
+          "img": "23-1",
+          "text": "<p>Open a recipe page in Safari – beef goulash, for example. Tap <strong>Share</strong> (the square with an arrow) and choose <strong>Shoppie</strong> in the row of apps.</p><p>Can't see Shoppie? Scroll the row to the right and tap <strong>More</strong>; there you can add Shoppie to your favourites. It works the same in other apps with a Share button.</p>"
+        },
+        {
+          "title": "Check the ingredients",
+          "img": "23-2",
+          "text": "<p>Shoppie reads the ingredients, skips the method and shows them under the recipe's name. For each one you see the name for your list (<em>Beef</em>), the original line from the recipe underneath (<em>500 g beef</em>) and the amount to buy on the right. For spices and paste that's one pack – “1 tsp caraway seeds” becomes 1 pc.</p><p>Tap an ingredient to change it, for example 3 onions to 4 when you're cooking for more people.</p>"
+        },
+        {
+          "title": "Untick what you already have",
+          "text": "<p>A green tick means the ingredient will be added. Tap the circle to untick it – salt, garlic or oil you already have in the cupboard. <strong>Unticked ingredients are left out</strong>, so nothing unnecessary ends up on your list.</p>"
+        },
+        {
+          "title": "Add the ingredients to your list",
+          "text": "<p>Tap <strong>Add (N)</strong> at the top right – N is the number of ticked ingredients, such as <strong>Add (6)</strong>. They land on your list as normal items with a category, so in the shop they're sorted by aisle and counted in your <a href=\"how-much-will-my-shopping-cost.html\">shopping estimate</a>. To keep everything for one meal together, give it a <a href=\"how-to-use-tags-on-shopping-list.html\">tag</a> such as 🍲 Goulash.</p>"
+        },
+        {
+          "title": "What you can share",
+          "text": "<ul><li><strong>A recipe page</strong> straight from Safari.</li><li><strong>A link</strong> to a recipe, for example from a friend's message.</li><li><strong>Text</strong> of a recipe – select it and share it.</li><li><strong>An image</strong> of a recipe, such as a screenshot.</li></ul><p>If Shoppie finds no ingredients, it shows <strong>No ingredients found</strong>. Try sharing just the recipe text instead. For a paper cookbook, take a photo right in Shoppie – see <a href=\"recipe-from-photo-to-shopping-list.html\">How to add a recipe from a photo to your shopping list</a>.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Why isn't Shoppie in the Share menu?",
+          "a": "Scroll the row of apps on the Share sheet to the right and tap More. You'll find Shoppie there and can add it to your favourites so it's always first."
+        },
+        {
+          "q": "Does Shoppie save recipes?",
+          "a": "No. The recipe is read on your iPhone and only the ingredients stay on your list. With a link, Shoppie opens the page just like a browser would; nothing is sent to us."
+        },
+        {
+          "q": "What if Shoppie says No ingredients found?",
+          "a": "Some pages hide the recipe between ads or inside an image. Select the ingredient text and share that, or take a screenshot and share the image."
+        }
+      ]
+    },
+    "de": {
+      "slug": "rezept-aus-safari-zur-einkaufsliste",
+      "title": "Rezept aus Safari zur Einkaufsliste hinzufügen",
+      "description": "So übernehmen Sie mit Teilen → Shoppie die Zutaten eines Online-Rezepts in die Einkaufsliste: prüfen, Vorhandenes abwählen und alles mit einem Tipp hinzufügen.",
+      "keywords": [
+        "Rezept zur Einkaufsliste",
+        "Zutaten aus Rezept in Einkaufsliste",
+        "Rezept aus Safari",
+        "Einkaufsliste aus Rezept erstellen"
+      ],
+      "summary": "Tippen Sie auf einer Rezeptseite in Safari auf Teilen und wählen Sie Shoppie. Shoppie liest die Zutaten und zeigt sie zur Kontrolle. Wählen Sie ab, was Sie schon haben (etwa Salz), ändern Sie eine Zutat per Tipp und übernehmen Sie den Rest mit Hinzufügen (N). Das klappt auch mit einem Link aus einer Nachricht, markiertem Text oder einem Bild des Rezepts. Das Rezept wird auf dem iPhone gelesen und nicht gespeichert.",
+      "steps": [
+        {
+          "title": "Rezept öffnen und auf Teilen tippen",
+          "img": "23-1",
+          "text": "<p>Öffnen Sie in Safari eine Rezeptseite, zum Beispiel für Gulasch. Tippen Sie auf <strong>Teilen</strong> (das Quadrat mit Pfeil) und wählen Sie in der Reihe der Apps <strong>Shoppie</strong>.</p><p>Sehen Sie Shoppie nicht, wischen Sie die Reihe nach links und tippen Sie auf <strong>Mehr</strong> – dort können Sie Shoppie zu den Favoriten hinzufügen. Genauso funktioniert es in anderen Apps mit einer Teilen-Taste.</p>"
+        },
+        {
+          "title": "Zutaten prüfen",
+          "img": "23-2",
+          "text": "<p>Shoppie liest die Zutaten, lässt die Zubereitung weg und zeigt sie unter dem Namen des Rezepts. Bei jeder Zutat sehen Sie den Namen für die Liste (<em>Rindfleisch</em>), darunter die ursprüngliche Zeile aus dem Rezept (<em>500 g Rindfleisch</em>) und rechts die Menge zum Einkaufen. Bei Gewürzen und Mark ist das eine Packung – aus „2 EL Paprikapulver“ wird 1 Stk.</p><p>Tippen Sie auf eine Zutat, um sie zu ändern, etwa 3 Zwiebeln auf 4, wenn Sie für mehr Personen kochen.</p>"
+        },
+        {
+          "title": "Abwählen, was Sie schon haben",
+          "text": "<p>Ein grüner Haken heißt: Die Zutat wird hinzugefügt. Tippen Sie auf den Kreis, um sie abzuwählen – zum Beispiel Salz, Knoblauch oder Öl, die Sie im Vorratsschrank haben. <strong>Nicht angehakte Zutaten werden weggelassen.</strong> So landet nichts Unnötiges auf der Liste.</p>"
+        },
+        {
+          "title": "Zutaten zur Liste hinzufügen",
+          "text": "<p>Tippen Sie oben rechts auf <strong>Hinzufügen (N)</strong> – N ist die Zahl der angehakten Zutaten, etwa <strong>Hinzufügen (6)</strong>. Die Zutaten stehen als normale Artikel mit Kategorie auf der Liste, werden im Geschäft nach Gängen sortiert und in die <a href=\"was-kostet-mein-einkauf.html\">Einkaufsschätzung</a> eingerechnet. Möchten Sie alles für ein Gericht beisammen haben, versehen Sie es mit einem <a href=\"tags-auf-der-einkaufsliste.html\">Tag</a>, etwa 🍲 Gulasch.</p>"
+        },
+        {
+          "title": "Was Sie teilen können",
+          "text": "<ul><li><strong>Eine Rezeptseite</strong> direkt aus Safari.</li><li><strong>Einen Link</strong> zu einem Rezept, etwa aus der Nachricht einer Freundin.</li><li><strong>Den Text</strong> eines Rezepts – markieren und teilen.</li><li><strong>Ein Bild</strong> eines Rezepts, zum Beispiel ein Bildschirmfoto.</li></ul><p>Findet Shoppie keine Zutaten, erscheint <strong>Keine Zutaten gefunden</strong>. Teilen Sie dann nur den Rezepttext. Ein Rezept aus dem Kochbuch fotografieren Sie direkt in Shoppie – siehe <a href=\"rezept-vom-foto-zur-einkaufsliste.html\">Rezept vom Foto zur Einkaufsliste hinzufügen</a>.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Warum sehe ich Shoppie nicht im Teilen-Menü?",
+          "a": "Wischen Sie die Reihe der Apps im Teilen-Menü nach links und tippen Sie auf Mehr. Dort finden Sie Shoppie und können es zu den Favoriten hinzufügen, damit es immer vorne steht."
+        },
+        {
+          "q": "Speichert Shoppie Rezepte?",
+          "a": "Nein. Das Rezept wird direkt auf dem iPhone gelesen, auf der Liste bleiben nur die Zutaten. Bei einem Link öffnet Shoppie die Seite wie ein Browser; an uns wird nichts gesendet."
+        },
+        {
+          "q": "Was tun, wenn Shoppie Keine Zutaten gefunden meldet?",
+          "a": "Manche Seiten verstecken das Rezept zwischen Werbung oder in einem Bild. Markieren Sie den Text mit den Zutaten und teilen Sie ihn, oder teilen Sie ein Bildschirmfoto."
+        }
+      ]
+    }
+  },
+  "updated": "2026-12-10",
+  "new": "1.2"
+}

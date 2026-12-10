@@ -20,15 +20,16 @@
         "rozdeliť nákupný zoznam",
         "viac nákupných zoznamov"
       ],
-      "summary": "Vo formulári položky vyberte v časti Štítok štítok alebo Nový štítok. Štítok veci na zozname zmeníte, keď na ňu ťuknete a vyberiete iný, alebo ju potiahnete doľava či podržíte → Štítok. Ťuknutím na štítok nad zoznamom uvidíte len jeho veci, ďalším ťuknutím zase všetko. Štítky spravujete v Nastavenia → Zoznam a nákup → Štítky. Ak ste mali vo verzii 1.1 viac zoznamov, sú z nich štítky s rovnakým názvom.",
+      "summary": "Štítky delia jeden nákupný zoznam na skupiny, napríklad Drogéria, Vianoce alebo Otec. Vo formulári položky vyberte v časti Štítok štítok alebo Nový štítok. Ťuknutím na štítok nad zoznamom uvidíte len jeho veci, ďalším ťuknutím zase všetko. Spravujete ich v Nastavenia → Zoznam a nákup → Štítky.",
       "steps": [
         {
           "title": "Vyberte štítok vo formulári položky",
-          "text": "<p>Ťuknite na zelené tlačidlo <strong>+</strong>. Vo formulári položky v časti <strong>Štítok</strong> vyberte štítok, napríklad <em>🌱 Záhrada</em>. Keď štítok nevyberiete, vec bude bez štítku.</p>"
+          "text": "<p>Ťuknite na zelené tlačidlo <strong>+</strong>. Vo formulári položky v časti <strong>Štítok</strong> vyberte štítok, napríklad <em>🌱 Záhrada</em>. Keď štítok nevyberiete, vec bude bez štítku.</p><p>Príklad: dávate otcovi kúpiť noviny. Napíšte <em>Noviny</em> a v časti Štítok ťuknite na <em>Otec</em> – štítok sa vyfarbí. Po potvrdení ✓ je vec v zozname aj so štítkom vedľa názvu.</p>",
+          "img": "04-1"
         },
         {
           "title": "Vytvorte nový štítok",
-          "text": "<p>V časti <strong>Štítok</strong> ťuknite na <strong>Nový štítok</strong>. Zadajte názov (napríklad <em>Drogéria</em>), vyberte emoji a farbu.</p>"
+          "text": "<p>V časti <strong>Štítok</strong> ťuknite na <strong>Nový štítok</strong>. Zadajte názov (napríklad <em>Drogéria</em>), vyberte emoji a farbu.</p><p><strong>Tip:</strong> Štítky sa hodia na obchod (<em>Drogéria</em>, <em>Lekáreň</em>), na príležitosť (<em>🎄 Vianoce</em>, <em>Grilovačka</em>) aj na človeka (<em>Otec</em> – čo kúpi on cestou z práce). Krátky názov a výrazné emoji sa nad zoznamom ľahšie hľadajú.</p>"
         },
         {
           "title": "Zmeňte štítok veci na zozname",
@@ -36,11 +37,12 @@
         },
         {
           "title": "Zobrazte len veci s jedným štítkom",
-          "text": "<p>Nad zoznamom je rad štítkov. Ťuknite na štítok – rozsvieti sa a uvidíte len jeho veci. Ďalším ťuknutím uvidíte zase celý zoznam.</p>"
+          "text": "<p>Nad zoznamom je rad štítkov. Ťuknite na štítok – rozsvieti sa a uvidíte len jeho veci. Ďalším ťuknutím uvidíte zase celý zoznam.</p><p>Pri každom štítku je číslo – koľko vecí s ním ešte treba kúpiť, napríklad <em>Otec 2</em> a <em>Drogéria 1</em>. Hneď vidíte, či sa oplatí zastaviť aj v drogérii.</p>",
+          "img": "04-2"
         },
         {
           "title": "Pridávajte rovno so štítkom",
-          "text": "<p>Keď je štítok nad zoznamom rozsvietený, nové veci dostanú tento štítok – aj tie, ktoré pridáte z návrhov alebo z kolieska.</p>"
+          "text": "<p>Keď je štítok nad zoznamom rozsvietený, nové veci dostanú tento štítok – aj tie, ktoré pridáte z návrhov alebo z kolieska.</p><p>Príklad: pred Vianocami rozsvieťte <em>🎄 Vianoce</em> a pridajte múku, maslo, orechy a 2 kg kapra – všetko dostane štítok automaticky.</p>"
         },
         {
           "title": "Spravujte štítky v nastaveniach",
@@ -78,15 +80,16 @@
         "rozdělit nákupní seznam",
         "více nákupních seznamů"
       ],
-      "summary": "Ve formuláři položky vyberte v části Štítek štítek nebo Nový štítek. Štítek věci na seznamu změníte, když na ni klepnete a vyberete jiný, nebo ji přetáhnete doleva či podržíte → Štítek. Klepnutím na štítek nad seznamem uvidíte jen jeho věci, dalším klepnutím zase vše. Štítky spravujete v Nastavení → Seznam a nákup → Štítky. Pokud jste měli ve verzi 1.1 více seznamů, jsou z nich štítky se stejným názvem.",
+      "summary": "Štítky dělí jeden nákupní seznam na skupiny, například Drogerie, Vánoce nebo Táta. Ve formuláři položky vyberte v části Štítek štítek nebo Nový štítek. Klepnutím na štítek nad seznamem uvidíte jen jeho věci, dalším klepnutím zase vše. Spravujete je v Nastavení → Seznam a nákup → Štítky.",
       "steps": [
         {
           "title": "Vyberte štítek ve formuláři položky",
-          "text": "<p>Klepněte na zelené tlačítko <strong>+</strong>. Ve formuláři položky v části <strong>Štítek</strong> vyberte štítek, například <em>🌱 Zahrada</em>. Když štítek nevyberete, věc bude bez štítku.</p>"
+          "text": "<p>Klepněte na zelené tlačítko <strong>+</strong>. Ve formuláři položky v části <strong>Štítek</strong> vyberte štítek, například <em>🌱 Zahrada</em>. Když štítek nevyberete, věc bude bez štítku.</p><p>Příklad: tátovi dáváte koupit noviny. Napište <em>Noviny</em> a v části Štítek klepněte na jeho štítek – vybarví se. Po potvrzení ✓ je věc v seznamu i se štítkem vedle názvu.</p>",
+          "img": "04-1"
         },
         {
           "title": "Vytvořte nový štítek",
-          "text": "<p>V části <strong>Štítek</strong> klepněte na <strong>Nový štítek</strong>. Zadejte název (například <em>Drogerie</em>), vyberte emoji a barvu.</p>"
+          "text": "<p>V části <strong>Štítek</strong> klepněte na <strong>Nový štítek</strong>. Zadejte název (například <em>Drogerie</em>), vyberte emoji a barvu.</p><p><strong>Tip:</strong> Štítky se hodí na obchod (<em>Drogerie</em>, <em>Lékárna</em>), na příležitost (<em>🎄 Vánoce</em>, <em>Grilovačka</em>) i na člověka (<em>Táta</em> – co koupí on cestou z práce). Krátký název a výrazné emoji se nad seznamem snáz hledají.</p>"
         },
         {
           "title": "Změňte štítek věci na seznamu",
@@ -94,11 +97,12 @@
         },
         {
           "title": "Zobrazte jen věci s jedním štítkem",
-          "text": "<p>Nad seznamem je řada štítků. Klepněte na štítek – rozsvítí se a uvidíte jen jeho věci. Dalším klepnutím uvidíte zase celý seznam.</p>"
+          "text": "<p>Nad seznamem je řada štítků. Klepněte na štítek – rozsvítí se a uvidíte jen jeho věci. Dalším klepnutím uvidíte zase celý seznam.</p><p>U každého štítku je číslo – kolik věcí s ním ještě musíte koupit, například <em>2</em> u jednoho a <em>1</em> u druhého. Hned vidíte, jestli se vyplatí zastavit i v drogerii.</p>",
+          "img": "04-2"
         },
         {
           "title": "Přidávejte rovnou se štítkem",
-          "text": "<p>Když je štítek nad seznamem rozsvícený, nové věci dostanou tento štítek – i ty, které přidáte z návrhů nebo z kolečka.</p>"
+          "text": "<p>Když je štítek nad seznamem rozsvícený, nové věci dostanou tento štítek – i ty, které přidáte z návrhů nebo z kolečka.</p><p>Příklad: před Vánoci rozsviťte <em>🎄 Vánoce</em> a přidejte mouku, máslo, ořechy a 2 kg kapra – všechno dostane štítek automaticky.</p>"
         },
         {
           "title": "Spravujte štítky v nastavení",
@@ -136,15 +140,16 @@
         "organise shopping list",
         "multiple shopping lists"
       ],
-      "summary": "In the item form, choose a tag under Tag or create a New Tag. To change the tag of an item on the list, tap it and choose another tag, or swipe it left or touch and hold it → Tag. Tap a tag above the list to see only its items, tap it again to see everything. Manage tags in Settings → List & Shopping → Tags. If you had several lists in version 1.1, they are now tags with the same name.",
+      "summary": "Tags split one shopping list into groups such as Drugstore, Christmas or Dad. In the item form, choose a tag under Tag or tap New Tag. Tap a tag above the list to see only its items; tap again to see everything. Manage tags in Settings → List & Shopping → Tags.",
       "steps": [
         {
           "title": "Choose a tag in the item form",
-          "text": "<p>Tap the green <strong>+</strong> button. In the item form, under <strong>Tag</strong>, choose a tag, for example <em>🌱 Garden</em>. If you don’t choose one, the item has no tag.</p>"
+          "text": "<p>Tap the green <strong>+</strong> button. In the item form, under <strong>Tag</strong>, choose a tag, for example <em>🌱 Garden</em>. If you don’t choose one, the item has no tag.</p><p>Example: Dad is picking up the newspaper. Type <em>Newspaper</em> and, under Tag, tap his tag – it fills with colour. After you confirm with ✓, the item is on the list with the tag next to its name.</p>",
+          "img": "04-1"
         },
         {
           "title": "Create a new tag",
-          "text": "<p>Under <strong>Tag</strong>, tap <strong>New Tag</strong>. Enter a name (for example <em>Drugstore</em>) and pick an emoji and a colour.</p>"
+          "text": "<p>Under <strong>Tag</strong>, tap <strong>New Tag</strong>. Enter a name (for example <em>Drugstore</em>) and pick an emoji and a colour.</p><p><strong>Tip:</strong> Tags work for a shop (<em>Drugstore</em>, <em>Pharmacy</em>), an occasion (<em>🎄 Christmas</em>, <em>Barbecue</em>) or a person (<em>Dad</em> – what he picks up on the way home). Short names and a clear emoji are easier to spot above the list.</p>"
         },
         {
           "title": "Change the tag of an item on the list",
@@ -152,11 +157,12 @@
         },
         {
           "title": "Show only the items with one tag",
-          "text": "<p>Above the list there is a row of tags. Tap a tag – it lights up and you see only its items. Tap it again to see the whole list.</p>"
+          "text": "<p>Above the list there is a row of tags. Tap a tag – it lights up and you see only its items. Tap it again to see the whole list.</p><p>Each tag shows a number – how many of its items are still to buy, for example <em>2</em> on one and <em>1</em> on another. You see at a glance whether a stop at the drugstore is worth it.</p>",
+          "img": "04-2"
         },
         {
           "title": "Add items with a tag straight away",
-          "text": "<p>While a tag above the list is lit, new items get that tag – including the ones you add from suggestions or the wheel.</p>"
+          "text": "<p>While a tag above the list is lit, new items get that tag – including the ones you add from suggestions or the wheel.</p><p>Example: before Christmas, light up <em>🎄 Christmas</em> and add flour, butter, walnuts and a turkey – everything gets the tag automatically.</p>"
         },
         {
           "title": "Manage tags in Settings",
@@ -194,15 +200,16 @@
         "Einkaufsliste sortieren",
         "mehrere Einkaufslisten"
       ],
-      "summary": "Wählen Sie im Artikelformular unter Tag einen Tag aus oder legen Sie über „Neuer Tag“ einen neuen Tag an. Den Tag eines Artikels auf der Liste ändern Sie, indem Sie darauf tippen und einen anderen Tag wählen oder ihn nach links wischen bzw. gedrückt halten → Tag. Tippen Sie über der Liste auf einen Tag, sehen Sie nur seine Artikel, ein weiterer Tipp zeigt wieder alles. Ihre Tags verwalten Sie unter Einstellungen → Liste &amp; Einkauf → Tags. Hatten Sie in Version 1.1 mehrere Listen, sind daraus Tags mit demselben Namen geworden.",
+      "summary": "Tags teilen eine Einkaufsliste in Gruppen, etwa Drogerie, Weihnachten oder Papa. Wählen Sie im Artikelformular unter Tag einen Tag oder tippen Sie auf Neuer Tag. Ein Tipp auf einen Tag über der Liste zeigt nur seine Artikel, ein weiterer wieder alles. Verwaltet werden Tags unter Einstellungen → Liste & Einkauf → Tags.",
       "steps": [
         {
           "title": "Tag im Artikelformular wählen",
-          "text": "<p>Tippen Sie auf die grüne Taste <strong>+</strong>. Wählen Sie im Artikelformular unter <strong>Tag</strong> einen Tag aus, zum Beispiel <em>🌱 Garten</em>. Wählen Sie keinen, bleibt der Artikel ohne Tag.</p>"
+          "text": "<p>Tippen Sie auf die grüne Taste <strong>+</strong>. Wählen Sie im Artikelformular unter <strong>Tag</strong> einen Tag aus, zum Beispiel <em>🌱 Garten</em>. Wählen Sie keinen, bleibt der Artikel ohne Tag.</p><p>Beispiel: Papa bringt die Zeitung mit. Schreiben Sie <em>Zeitung</em> und tippen Sie unter Tag auf <em>Papa</em> – der Tag färbt sich ein. Nach dem Bestätigen mit ✓ steht der Artikel samt Tag neben dem Namen auf der Liste.</p>",
+          "img": "04-1"
         },
         {
           "title": "Einen neuen Tag anlegen",
-          "text": "<p>Tippen Sie unter <strong>Tag</strong> auf <strong>Neuer Tag</strong>. Geben Sie einen Namen ein (zum Beispiel <em>Drogerie</em>) und wählen Sie ein Emoji und eine Farbe.</p>"
+          "text": "<p>Tippen Sie unter <strong>Tag</strong> auf <strong>Neuer Tag</strong>. Geben Sie einen Namen ein (zum Beispiel <em>Drogerie</em>) und wählen Sie ein Emoji und eine Farbe.</p><p><strong>Tipp:</strong> Tags passen für ein Geschäft (<em>Drogerie</em>, <em>Apotheke</em>), einen Anlass (<em>🎄 Weihnachten</em>, <em>Grillen</em>) oder eine Person (<em>Papa</em> – was er auf dem Heimweg besorgt). Kurze Namen und ein deutliches Emoji findet man über der Liste schneller.</p>"
         },
         {
           "title": "Tag eines Artikels auf der Liste ändern",
@@ -210,11 +217,12 @@
         },
         {
           "title": "Nur Artikel mit einem Tag anzeigen",
-          "text": "<p>Über der Liste steht eine Reihe mit Tags. Tippen Sie auf einen Tag – er leuchtet auf, und Sie sehen nur seine Artikel. Ein weiterer Tipp zeigt wieder die ganze Liste.</p>"
+          "text": "<p>Über der Liste steht eine Reihe mit Tags. Tippen Sie auf einen Tag – er leuchtet auf, und Sie sehen nur seine Artikel. Ein weiterer Tipp zeigt wieder die ganze Liste.</p><p>Neben jedem Tag steht eine Zahl – wie viele seiner Artikel noch offen sind, zum Beispiel <em>Papa 2</em> und <em>Drogerie 1</em>. So sehen Sie sofort, ob sich der Abstecher in die Drogerie lohnt.</p>",
+          "img": "04-2"
         },
         {
           "title": "Gleich mit Tag hinzufügen",
-          "text": "<p>Solange über der Liste ein Tag leuchtet, bekommen neue Artikel diesen Tag – auch die, die Sie aus den Vorschlägen oder über das Rad hinzufügen.</p>"
+          "text": "<p>Solange über der Liste ein Tag leuchtet, bekommen neue Artikel diesen Tag – auch die, die Sie aus den Vorschlägen oder über das Rad hinzufügen.</p><p>Beispiel: Lassen Sie vor Weihnachten <em>🎄 Weihnachten</em> leuchten und fügen Sie Mehl, Butter, Nüsse und Zucker hinzu – alles bekommt den Tag automatisch.</p>"
         },
         {
           "title": "Tags in den Einstellungen verwalten",
@@ -241,6 +249,12 @@
       ]
     }
   },
-  "updated": "2026-12-02",
-  "new": "1.2"
+  "new": "1.2",
+  "recommended": [
+    "recept-z-fotky",
+    "kolesko-oblubenych",
+    "pravidelne-nakupy"
+  ],
+  "feature": "stitky",
+  "updated": "2026-12-10"
 }

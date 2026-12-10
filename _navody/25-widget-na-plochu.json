@@ -1,0 +1,199 @@
+{
+  "id": "widget-na-plochu",
+  "order": 25,
+  "group": "shop",
+  "related": [
+    "nakup-na-zamknutej-obrazovke",
+    "vytvorit-zoznam"
+  ],
+  "recommended": [
+    "zdielat-zoznam",
+    "kolesko-oblubenych",
+    "spustit-rezim-v-obchode"
+  ],
+  "feature": "zamknuta-obrazovka-widget",
+  "langs": {
+    "sk": {
+      "slug": "widget-nakupneho-zoznamu-na-plochu",
+      "title": "Ako pridať widget nákupného zoznamu na plochu iPhonu",
+      "description": "Ako pridať widget Shoppie na plochu iPhonu: malý alebo veľký, vidíte, čo treba kúpiť, a položky odškrtnete priamo z plochy bez otvorenia aplikácie.",
+      "keywords": [
+        "widget nákupný zoznam",
+        "nákupný zoznam na ploche iphonu",
+        "widget shoppie",
+        "ako pridať widget na iphone"
+      ],
+      "summary": "Na ploche iPhonu podržte prst na prázdnom mieste, ťuknite na Upraviť → Pridať widget, vyhľadajte Shoppie a vyberte malý alebo veľký widget Nákupný zoznam. Malý ukáže 3 položky a počet ďalších, veľký až 7 položiek. Ťuknutím na krúžok položku odškrtnete priamo z plochy. Zmeny z rodiny sa vo widgete objavia samy.",
+      "steps": [
+        {
+          "title": "Upravte plochu",
+          "text": "<p>Na ploche iPhonu podržte prst na prázdnom mieste, kým sa ikony nezačnú hýbať. Vľavo hore ťuknite na <strong>Upraviť</strong> a potom na <strong>Pridať widget</strong>.</p>"
+        },
+        {
+          "title": "Vyberte Shoppie a veľkosť",
+          "text": "<p>Do vyhľadávania napíšte <strong>Shoppie</strong> a ťuknite naň. Potiahnutím do strán si vyberte veľkosť widgetu <strong>Nákupný zoznam</strong>:</p><ul><li><strong>Malý</strong> – názov zoznamu, veľké číslo s počtom vecí na kúpu a prvé 3 položky, pod nimi napríklad „+ 4 ďalšie“. Hodí sa vedľa iných malých widgetov.</li><li><strong>Veľký</strong> – až 7 položiek aj s množstvom (mlieko 2 l, chlieb 1 ks, vajcia 10 ks…) a hore počet, napríklad <strong>7 na kúpu</strong>.</li></ul><p>Ťuknite na <strong>Pridať widget</strong>, presuňte ho, kam chcete, a ťuknite na <strong>Hotovo</strong>.</p>"
+        },
+        {
+          "title": "Odškrtávajte priamo z plochy",
+          "img": "25-1",
+          "text": "<p>Pri každej položke je krúžok. Ťuknutím naň položku odškrtnete – bez otvorenia aplikácie. Hodí sa to doma, keď vybaľujete tašky, alebo keď zistíte, že mlieko ešte máte. Ťuknutím na iné miesto widgetu sa otvorí Shoppie, kde <a href=\"ako-vytvorit-nakupny-zoznam-iphone.html\">pridáte ďalšie položky</a>.</p>"
+        },
+        {
+          "title": "Widget je stále aktuálny",
+          "text": "<p>Widget ukazuje to isté ako zoznam v Shoppie. Keď partner pridá maslo alebo odškrtne vajcia, zmena sa cez iCloud objaví aj vo vašom widgete (<a href=\"zdielat-nakupny-zoznam-s-rodinou-iphone.html\">ako zdieľať zoznam s rodinou</a>). V obchode vám zas pomôže <a href=\"nakupny-zoznam-na-zamknutej-obrazovke.html\">zoznam na zamknutej obrazovke</a>.</p><p>Pamätajte, že položky z widgetu vidí každý, kto sa pozrie na vašu plochu.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Prečo Shoppie nevidím medzi widgetmi?",
+          "a": "Otvorte Shoppie aspoň raz po inštalácii alebo aktualizácii na verziu 1.2. Potom ho vyhľadajte v Upraviť → Pridať widget podľa názvu."
+        },
+        {
+          "q": "Dá sa položka odškrtnúť priamo vo widgete?",
+          "a": "Áno. Ťuknite na krúžok pri položke – odškrtne sa bez otvorenia aplikácie, aj v zozname ostatných členov domácnosti."
+        },
+        {
+          "q": "Koľko položiek widget ukáže?",
+          "a": "Malý widget ukáže 3 položky a počet ďalších, veľký až 7 položiek aj s množstvom."
+        }
+      ]
+    },
+    "cs": {
+      "slug": "widget-nakupniho-seznamu-na-plochu",
+      "title": "Jak přidat widget nákupního seznamu na plochu iPhonu",
+      "description": "Jak přidat widget Shoppie na plochu iPhonu: malý nebo velký, vidíte, co je potřeba koupit, a položky odškrtnete přímo z plochy bez otevření aplikace.",
+      "keywords": [
+        "widget nákupní seznam",
+        "nákupní seznam na ploše iphonu",
+        "widget shoppie",
+        "jak přidat widget na iphone"
+      ],
+      "summary": "Na ploše iPhonu podržte prst na prázdném místě, klepněte na Upravit → Přidat widget, vyhledejte Shoppie a vyberte malý nebo velký widget Nákupní seznam. Malý ukáže 3 položky a počet dalších, velký až 7 položek. Klepnutím na kroužek položku odškrtnete přímo z plochy. Změny od rodiny se ve widgetu objeví samy.",
+      "steps": [
+        {
+          "title": "Upravte plochu",
+          "text": "<p>Na ploše iPhonu podržte prst na prázdném místě, dokud se ikony nezačnou hýbat. Vlevo nahoře klepněte na <strong>Upravit</strong> a pak na <strong>Přidat widget</strong>.</p>"
+        },
+        {
+          "title": "Vyberte Shoppie a velikost",
+          "text": "<p>Do vyhledávání napište <strong>Shoppie</strong> a klepněte na něj. Přetažením do stran si vyberte velikost widgetu <strong>Nákupní seznam</strong>:</p><ul><li><strong>Malý</strong> – název seznamu, velké číslo s počtem věcí ke koupi a první 3 položky, pod nimi třeba „+ 4 další“. Hodí se vedle jiných malých widgetů.</li><li><strong>Velký</strong> – až 7 položek i s množstvím (mléko 2 l, chléb 1 ks, vejce 10 ks…) a nahoře počet, například <strong>7 ke koupi</strong>.</li></ul><p>Klepněte na <strong>Přidat widget</strong>, přesuňte ho, kam chcete, a klepněte na <strong>Hotovo</strong>.</p>"
+        },
+        {
+          "title": "Odškrtávejte přímo z plochy",
+          "img": "25-1",
+          "text": "<p>U každé položky je kroužek. Klepnutím na něj položku odškrtnete – bez otevření aplikace. Hodí se to doma, když vybalujete tašky, nebo když zjistíte, že mléko ještě máte. Klepnutím jinam do widgetu se otevře Shoppie, kde <a href=\"jak-vytvorit-nakupni-seznam-iphone.html\">přidáte další položky</a>.</p>"
+        },
+        {
+          "title": "Widget je pořád aktuální",
+          "text": "<p>Widget ukazuje totéž co seznam v Shoppie. Když partner přidá máslo nebo odškrtne vejce, změna se přes iCloud objeví i ve vašem widgetu (<a href=\"sdilet-nakupni-seznam-s-rodinou-iphone.html\">jak sdílet seznam s rodinou</a>). V obchodě vám zase pomůže <a href=\"nakupni-seznam-na-zamcene-obrazovce.html\">seznam na zamčené obrazovce</a>.</p><p>Pamatujte, že položky z widgetu vidí každý, kdo se podívá na vaši plochu.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Proč Shoppie nevidím mezi widgety?",
+          "a": "Otevřete Shoppie aspoň jednou po instalaci nebo aktualizaci na verzi 1.2. Pak ho vyhledejte v Upravit → Přidat widget podle názvu."
+        },
+        {
+          "q": "Dá se položka odškrtnout přímo ve widgetu?",
+          "a": "Ano. Klepněte na kroužek u položky – odškrtne se bez otevření aplikace, i v seznamu ostatních členů domácnosti."
+        },
+        {
+          "q": "Kolik položek widget ukáže?",
+          "a": "Malý widget ukáže 3 položky a počet dalších, velký až 7 položek i s množstvím."
+        }
+      ]
+    },
+    "en": {
+      "slug": "shopping-list-widget-iphone",
+      "title": "How to add a shopping list widget to your iPhone",
+      "description": "How to add the Shoppie widget to your iPhone Home Screen: small or large, it shows what's left to buy and lets you tick items off without opening the app.",
+      "keywords": [
+        "shopping list widget",
+        "grocery list widget iphone",
+        "shopping list on home screen",
+        "shoppie widget"
+      ],
+      "summary": "Touch and hold an empty spot on your Home Screen, tap Edit → Add Widget, search for Shoppie and pick the small or large Shopping List widget. The small one shows 3 items and how many more, the large one up to 7 items. Tap a circle to tick an item off right from the Home Screen. Changes from your family show up by themselves.",
+      "steps": [
+        {
+          "title": "Edit your Home Screen",
+          "text": "<p>Touch and hold an empty spot on your Home Screen until the icons start to jiggle. Tap <strong>Edit</strong> at the top left, then <strong>Add Widget</strong>.</p>"
+        },
+        {
+          "title": "Pick Shoppie and a size",
+          "text": "<p>Type <strong>Shoppie</strong> into the search field and tap it. Swipe sideways to choose a size for the <strong>Shopping List</strong> widget:</p><ul><li><strong>Small</strong> – the list name, a big number of things to buy and the first 3 items, with “+ 4 more” underneath, for example. It fits next to other small widgets.</li><li><strong>Large</strong> – up to 7 items with amounts (milk 2 l, bread 1 pc, eggs 10 pcs…) and the count at the top, such as <strong>7 to buy</strong>.</li></ul><p>Tap <strong>Add Widget</strong>, drag it where you want it and tap <strong>Done</strong>.</p>"
+        },
+        {
+          "title": "Tick items off from the Home Screen",
+          "img": "25-1",
+          "text": "<p>Every item has a circle. Tap it to tick the item off – without opening the app. Handy at home while unpacking the bags, or when you notice you still have milk. Tap anywhere else on the widget to open Shoppie and <a href=\"how-to-make-a-shopping-list-on-iphone.html\">add more items</a>.</p>"
+        },
+        {
+          "title": "The widget stays up to date",
+          "text": "<p>The widget shows the same as your list in Shoppie. When your partner adds butter or ticks off the eggs, the change arrives in your widget via iCloud too (<a href=\"share-shopping-list-with-family-iphone.html\">how to share your list with family</a>). In the shop, the <a href=\"shopping-list-on-lock-screen.html\">list on your Lock Screen</a> helps instead.</p><p>Remember that anyone looking at your Home Screen can see the items in the widget.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Why isn't Shoppie among the widgets?",
+          "a": "Open Shoppie at least once after installing it or updating to version 1.2. Then search for it by name in Edit → Add Widget."
+        },
+        {
+          "q": "Can I tick an item off in the widget?",
+          "a": "Yes. Tap the circle next to the item – it's ticked off without opening the app, for everyone in your household too."
+        },
+        {
+          "q": "How many items does the widget show?",
+          "a": "The small widget shows 3 items and how many more there are; the large one up to 7 items with amounts."
+        }
+      ]
+    },
+    "de": {
+      "slug": "einkaufsliste-widget-iphone",
+      "title": "Einkaufslisten-Widget auf dem iPhone-Home-Bildschirm",
+      "description": "So kommt das Shoppie-Widget auf den Home-Bildschirm: klein oder groß, mit allem, was noch fehlt – Artikel haken Sie dort direkt ab, ohne die App zu öffnen.",
+      "keywords": [
+        "Einkaufsliste Widget",
+        "Einkaufsliste auf dem Home-Bildschirm",
+        "Shoppie Widget",
+        "Widget hinzufügen iPhone"
+      ],
+      "summary": "Legen Sie auf dem Home-Bildschirm den Finger auf eine freie Stelle, tippen Sie auf Bearbeiten → Widget hinzufügen, suchen Sie Shoppie und wählen Sie das kleine oder große Widget Einkaufsliste. Das kleine zeigt 3 Artikel und wie viele noch kommen, das große bis zu 7. Mit einem Tipp auf den Kreis haken Sie direkt auf dem Home-Bildschirm ab. Änderungen der Familie erscheinen von selbst.",
+      "steps": [
+        {
+          "title": "Home-Bildschirm bearbeiten",
+          "text": "<p>Legen Sie den Finger auf eine freie Stelle des Home-Bildschirms, bis die Symbole wackeln. Tippen Sie oben links auf <strong>Bearbeiten</strong> und dann auf <strong>Widget hinzufügen</strong>.</p>"
+        },
+        {
+          "title": "Shoppie und Größe wählen",
+          "text": "<p>Geben Sie in die Suche <strong>Shoppie</strong> ein und tippen Sie darauf. Wischen Sie zur Seite, um die Größe des Widgets <strong>Einkaufsliste</strong> zu wählen:</p><ul><li><strong>Klein</strong> – Name der Liste, eine große Zahl offener Artikel und die ersten 3 Artikel, darunter etwa „+ 4 weitere“. Passt neben andere kleine Widgets.</li><li><strong>Groß</strong> – bis zu 7 Artikel mit Menge (Milch 2 l, Brot 1 Stk., Eier 10 Stk. …) und oben die Zahl, etwa <strong>7 zu kaufen</strong>.</li></ul><p>Tippen Sie auf <strong>Widget hinzufügen</strong>, schieben Sie es an die gewünschte Stelle und tippen Sie auf <strong>Fertig</strong>.</p>"
+        },
+        {
+          "title": "Direkt auf dem Home-Bildschirm abhaken",
+          "img": "25-1",
+          "text": "<p>Neben jedem Artikel ist ein Kreis. Ein Tipp darauf hakt den Artikel ab – ohne die App zu öffnen. Praktisch zu Hause beim Auspacken oder wenn Sie merken, dass noch Milch da ist. Ein Tipp an eine andere Stelle des Widgets öffnet Shoppie, wo Sie <a href=\"einkaufsliste-erstellen-iphone.html\">weitere Artikel hinzufügen</a>.</p>"
+        },
+        {
+          "title": "Das Widget ist immer aktuell",
+          "text": "<p>Das Widget zeigt dasselbe wie die Liste in Shoppie. Fügt Ihr Partner Butter hinzu oder hakt die Eier ab, erscheint die Änderung über iCloud auch in Ihrem Widget (<a href=\"einkaufsliste-mit-familie-teilen-iphone.html\">Einkaufsliste mit der Familie teilen</a>). Im Geschäft hilft Ihnen dann die <a href=\"einkaufsliste-auf-dem-sperrbildschirm.html\">Liste auf dem Sperrbildschirm</a>.</p><p>Bedenken Sie, dass jeder, der auf Ihren Home-Bildschirm schaut, die Artikel im Widget sieht.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Warum finde ich Shoppie nicht bei den Widgets?",
+          "a": "Öffnen Sie Shoppie nach der Installation oder dem Update auf Version 1.2 mindestens einmal. Suchen Sie es dann unter Bearbeiten → Widget hinzufügen nach Namen."
+        },
+        {
+          "q": "Kann ich Artikel direkt im Widget abhaken?",
+          "a": "Ja. Tippen Sie auf den Kreis neben dem Artikel – er wird abgehakt, ohne dass sich die App öffnet, auch für die anderen im Haushalt."
+        },
+        {
+          "q": "Wie viele Artikel zeigt das Widget?",
+          "a": "Das kleine Widget zeigt 3 Artikel und wie viele noch folgen, das große bis zu 7 Artikel mit Menge."
+        }
+      ]
+    }
+  },
+  "updated": "2026-12-10",
+  "new": "1.2"
+}

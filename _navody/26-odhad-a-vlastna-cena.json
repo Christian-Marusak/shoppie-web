@@ -1,0 +1,203 @@
+{
+  "id": "odhad-a-vlastna-cena",
+  "order": 26,
+  "group": "money",
+  "related": [
+    "statistiky-nakupov",
+    "sken-blocku"
+  ],
+  "recommended": [
+    "recept-zo-safari",
+    "spustit-rezim-v-obchode",
+    "funkcie:statistiky"
+  ],
+  "feature": "odhad-nakupu",
+  "langs": {
+    "sk": {
+      "slug": "kolko-bude-stat-nakup-odhad-ceny",
+      "title": "Koľko bude stáť nákup? Odhad ceny a vlastná cena",
+      "description": "Ako v Shoppie zistiť, koľko asi zaplatíte za nákup: odhad pod zoznamom, rozpis po položkách, odkiaľ sú ceny a ako si nastaviť vlastnú cenu.",
+      "keywords": [
+        "koľko bude stáť nákup",
+        "odhad ceny nákupu",
+        "cena nákupu vopred",
+        "vlastná cena položky"
+      ],
+      "summary": "Pod nákupným zoznamom Shoppie ukáže, koľko asi zaplatíte, napríklad „Odhad: asi 39 €“. Ťuknutím naň (alebo cez ••• → Odhad nákupu) otvoríte rozpis po položkách s pôvodom ceny: z bločku, orientačná, vlastná. Vlastnú cenu nastavíte ťuknutím na položku – zadáte ju za kus, kg alebo l a uložíte. Odhad je vždy len orientačný.",
+      "steps": [
+        {
+          "title": "Pozrite sa pod zoznam",
+          "text": "<p>Na konci nákupného zoznamu, pod položkami v košíku, je zelený riadok <strong>Odhad: asi … €</strong>. Shoppie ho počíta z toho, čo máte na zozname, aj s množstvom – 2 l mlieka stoja viac než 1 l. Keď pridáte alebo odškrtnete položku, odhad sa hneď prepočíta.</p>"
+        },
+        {
+          "title": "Otvorte rozpis po položkách",
+          "img": "26-1",
+          "text": "<p>Ťuknite na riadok s odhadom, alebo vpravo hore na <strong>•••</strong> a vyberte <strong>Odhad nákupu</strong>. Hore je celková suma, napríklad <strong>asi 37,17 €</strong>, a pod ňou, pri koľkých položkách Shoppie cenu pozná (<em>Cenu poznáme pri 9 z 9 položiek</em>).</p><p>Pri každej položke vidíte cenu spolu, cenu za jednotku a odkiaľ je:</p><ul><li><strong>Z bločku</strong> – z vašich <a href=\"ako-naskenovat-blocek-iphone.html\">naskenovaných bločkov</a>, napríklad mlieko 1,39 € za l. Dopĺňa sa samo.</li><li><strong>Orientačná cena</strong> – zabudovaná bežná cena asi 540 produktov pre Slovensko, Česko (v Kč), Nemecko a Rakúsko.</li><li><strong>Vlastná cena</strong> – cena, ktorú ste zadali sami.</li><li><strong>Zatiaľ bez ceny</strong> – cenu Shoppie ešte nepozná.</li></ul>"
+        },
+        {
+          "title": "Nastavte si vlastnú cenu",
+          "img": "26-2",
+          "text": "<p>Ceny sa líšia podľa obchodu aj akcií. Keď viete, že paradajky v obchode pri vás stoja 2,49 € za kg, ťuknite v Odhade nákupu na <strong>Paradajky</strong>, do poľa <strong>Cena za 1 kg</strong> napíšte 2,49 a ťuknite na <strong>Uložiť</strong>. Pri kusových veciach zadáte cenu za kus, pri nápojoch za liter.</p><p>Vlastná cena platí pre celú domácnosť, takže odhad je rovnaký pre všetkých. Odstránite ju v tom istom okne cez <strong>Zrušiť moju cenu</strong>.</p>"
+        },
+        {
+          "title": "Spresnite odhad bločkami",
+          "text": "<p>Čím viac bločkov naskenujete, tým lepšie odhad sedí s obchodmi, kde naozaj nakupujete. Ceny z bločkov sa doplnia samé, netreba nič prepisovať. Mena sa riadi krajinou v nastaveniach iPhonu; mimo Slovenska, Česka, Nemecka a Rakúska Shoppie počíta len s cenami z bločkov a s vlastnými cenami.</p><p>Odhad je orientačný – pri pokladni môže suma vyjsť inak podľa akcií či balenia. Ten istý odhad Shoppie použije aj v <a href=\"statistiky-nakupov-predpoklad-utraty.html\">štatistikách</a> pri nákupoch bez bločku.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Je odhad nákupu presný?",
+          "a": "Nie, je orientačný. Ceny sa líšia podľa obchodu, akcií a balenia. Presnejší bude, keď naskenujete bločky alebo si nastavíte vlastné ceny."
+        },
+        {
+          "q": "Ako zmením cenu, ktorá nesedí?",
+          "a": "Otvorte ••• → Odhad nákupu, ťuknite na položku, zadajte cenu za kus, kg alebo l a ťuknite na Uložiť. Vlastnú cenu zrušíte tlačidlom Zrušiť moju cenu."
+        },
+        {
+          "q": "Má Shoppie mesačný rozpočet?",
+          "a": "Nie. Shoppie ukáže odhad pre aktuálny zoznam a v štatistikách, koľko ste minuli, ale rozpočet nenastavuje."
+        }
+      ]
+    },
+    "cs": {
+      "slug": "kolik-bude-stat-nakup-odhad-ceny",
+      "title": "Kolik bude stát nákup? Odhad ceny a vlastní cena",
+      "description": "Jak v Shoppie zjistit, kolik asi zaplatíte za nákup: odhad pod seznamem, rozpis po položkách, odkud jsou ceny a jak si nastavit vlastní cenu.",
+      "keywords": [
+        "kolik bude stát nákup",
+        "odhad ceny nákupu",
+        "cena nákupu předem",
+        "vlastní cena položky"
+      ],
+      "summary": "Pod nákupním seznamem Shoppie ukáže, kolik asi zaplatíte, například „Odhad: asi 177 Kč“. Klepnutím na něj (nebo přes ••• → Odhad nákupu) otevřete rozpis po položkách s původem ceny: z účtenky, orientační, vlastní. Vlastní cenu nastavíte klepnutím na položku – zadáte ji za kus, kg nebo l a uložíte. Odhad je vždy jen orientační.",
+      "steps": [
+        {
+          "title": "Podívejte se pod seznam",
+          "text": "<p>Na konci nákupního seznamu, pod položkami v košíku, je zelený řádek <strong>Odhad: asi … Kč</strong>. Shoppie ho počítá z toho, co máte na seznamu, i s množstvím – 2 l mléka stojí víc než 1 l. Když přidáte nebo odškrtnete položku, odhad se hned přepočítá.</p>"
+        },
+        {
+          "title": "Otevřete rozpis po položkách",
+          "img": "26-1",
+          "text": "<p>Klepněte na řádek s odhadem, nebo vpravo nahoře na <strong>•••</strong> a vyberte <strong>Odhad nákupu</strong>. Nahoře je celková částka s „asi“ a pod ní, u kolika položek Shoppie cenu zná (<em>Cenu známe u 9 z 9 položek</em>).</p><p>U každé položky vidíte cenu celkem, cenu za jednotku a odkud je:</p><ul><li><strong>Z účtenky</strong> – z vašich <a href=\"jak-naskenovat-uctenku-iphone.html\">naskenovaných účtenek</a>. Doplňuje se sama.</li><li><strong>Orientační cena</strong> – vestavěná běžná cena asi 540 produktů pro Česko (v Kč), Slovensko, Německo a Rakousko.</li><li><strong>Vlastní cena</strong> – cena, kterou jste zadali sami.</li><li><strong>Zatím bez ceny</strong> – cenu Shoppie ještě nezná.</li></ul>"
+        },
+        {
+          "title": "Nastavte si vlastní cenu",
+          "img": "26-2",
+          "text": "<p>Ceny se liší podle obchodu i akcí. Když víte, že rajčata v obchodě u vás stojí 59,90 Kč za kg, klepněte v Odhadu nákupu na <strong>Rajčata</strong>, do pole <strong>Cena za 1 kg</strong> napište 59,90 a klepněte na <strong>Uložit</strong>. U kusových věcí zadáte cenu za kus, u nápojů za litr.</p><p>Vlastní cena platí pro celou domácnost, takže odhad je stejný pro všechny. Odstraníte ji ve stejném okně přes <strong>Zrušit moji cenu</strong>.</p>"
+        },
+        {
+          "title": "Zpřesněte odhad účtenkami",
+          "text": "<p>Čím víc účtenek naskenujete, tím lépe odhad sedí s obchody, kde opravdu nakupujete. Ceny z účtenek se doplní samy, nic není potřeba přepisovat. Měna se řídí zemí v nastavení iPhonu; mimo Česko, Slovensko, Německo a Rakousko Shoppie počítá jen s cenami z účtenek a s vlastními cenami.</p><p>Odhad je orientační – u pokladny může částka vyjít jinak podle akcí či balení. Stejný odhad Shoppie použije i ve <a href=\"statistiky-nakupu-predpoklad-utraty.html\">statistikách</a> u nákupů bez účtenky.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Je odhad nákupu přesný?",
+          "a": "Ne, je orientační. Ceny se liší podle obchodu, akcí a balení. Přesnější bude, když naskenujete účtenky nebo si nastavíte vlastní ceny."
+        },
+        {
+          "q": "Jak změním cenu, která nesedí?",
+          "a": "Otevřete ••• → Odhad nákupu, klepněte na položku, zadejte cenu za kus, kg nebo l a klepněte na Uložit. Vlastní cenu zrušíte tlačítkem Zrušit moji cenu."
+        },
+        {
+          "q": "Má Shoppie měsíční rozpočet?",
+          "a": "Ne. Shoppie ukáže odhad pro aktuální seznam a ve statistikách, kolik jste utratili, ale rozpočet nenastavuje."
+        }
+      ]
+    },
+    "en": {
+      "slug": "how-much-will-my-shopping-cost",
+      "title": "How much will my shopping cost? Estimate and own prices",
+      "description": "How to see roughly what your shopping will cost in Shoppie: the estimate under your list, the per-item breakdown, where prices come from, and setting your own.",
+      "keywords": [
+        "how much will my shopping cost",
+        "grocery cost estimate",
+        "estimate grocery bill",
+        "set your own item price"
+      ],
+      "summary": "Under your shopping list, Shoppie shows roughly what you'll pay, such as “Estimate: about €31”. Tap it (or ••• → Shopping Estimate) for a per-item breakdown showing where each price comes from: a receipt, a typical price or your own. To set your own price, tap an item, enter the price per piece, kg or l and save. The estimate is always only a guide.",
+      "steps": [
+        {
+          "title": "Look under your list",
+          "text": "<p>At the end of your shopping list, below the items in the cart, there's a green line <strong>Estimate: about €…</strong>. Shoppie works it out from what's on your list, including amounts – 2 l of milk costs more than 1 l. Add or tick off an item and the estimate updates straight away.</p>"
+        },
+        {
+          "title": "Open the per-item breakdown",
+          "img": "26-1",
+          "text": "<p>Tap the estimate line, or tap <strong>•••</strong> at the top right and choose <strong>Shopping Estimate</strong>. At the top is the total, such as <strong>about €29.90</strong>, and how many items Shoppie knows a price for (<em>Price known for 9 of 9 items</em>).</p><p>For each item you see the total, the unit price and where it comes from:</p><ul><li><strong>From a receipt</strong> – from your <a href=\"how-to-scan-a-receipt-iphone.html\">scanned receipts</a>, for example milk at €4.65 per l. It fills in by itself.</li><li><strong>Typical price</strong> – a built-in usual price for about 540 products in Slovakia, Czechia (in CZK), Germany and Austria.</li><li><strong>Your price</strong> – a price you set yourself.</li><li><strong>No price yet</strong> – Shoppie doesn't know the price yet.</li></ul>"
+        },
+        {
+          "title": "Set your own price",
+          "img": "26-2",
+          "text": "<p>Prices differ between shops and offers. If tomatoes cost €2.49 per kg at your shop, tap <strong>Tomatoes</strong> in the Shopping Estimate, type 2.49 into <strong>Price for 1 kg</strong> and tap <strong>Save</strong>. For things sold by the piece you enter a price per piece, for drinks per litre.</p><p>Your price applies to the whole household, so everyone sees the same estimate. Remove it in the same window with <strong>Remove My Price</strong>.</p>"
+        },
+        {
+          "title": "Make the estimate better with receipts",
+          "text": "<p>The more receipts you scan, the closer the estimate gets to the shops where you really buy. Receipt prices fill in by themselves – no typing needed. The currency follows the region in your iPhone's settings; outside Slovakia, Czechia, Germany and Austria, Shoppie uses only receipt prices and your own prices.</p><p>The estimate is a guide – the total at the till can differ because of offers or pack sizes. Shoppie also uses it in <a href=\"shopping-statistics-spending-forecast.html\">statistics</a> for trips without a receipt.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is the shopping estimate exact?",
+          "a": "No, it's a guide. Prices vary by shop, offer and pack size. It gets closer when you scan receipts or set your own prices."
+        },
+        {
+          "q": "How do I change a price that's wrong?",
+          "a": "Open ••• → Shopping Estimate, tap the item, enter the price per piece, kg or l and tap Save. Remove My Price takes your price away again."
+        },
+        {
+          "q": "Does Shoppie have a monthly budget?",
+          "a": "No. Shoppie estimates your current list and shows what you spent in statistics, but it doesn't set a budget."
+        }
+      ]
+    },
+    "de": {
+      "slug": "was-kostet-mein-einkauf",
+      "title": "Was kostet mein Einkauf? Schätzung und eigene Preise",
+      "description": "So sehen Sie in Shoppie, was Ihr Einkauf ungefähr kostet: Schätzung unter der Liste, Aufstellung pro Artikel, Herkunft der Preise und eigene Preise festlegen.",
+      "keywords": [
+        "was kostet mein Einkauf",
+        "Einkaufskosten schätzen",
+        "Einkauf vorher berechnen",
+        "eigenen Preis festlegen"
+      ],
+      "summary": "Unter der Einkaufsliste zeigt Shoppie, was Sie ungefähr zahlen, etwa „Schätzung: ca. 40 €“. Ein Tipp darauf (oder ••• → Einkaufsschätzung) öffnet die Aufstellung pro Artikel mit der Herkunft jedes Preises: vom Kassenbon, Richtpreis oder eigener Preis. Einen eigenen Preis legen Sie per Tipp auf den Artikel fest – pro Stück, kg oder l. Die Schätzung ist immer nur ein Richtwert.",
+      "steps": [
+        {
+          "title": "Unter die Liste schauen",
+          "text": "<p>Am Ende der Einkaufsliste, unter den Artikeln im Korb, steht in Grün <strong>Schätzung: ca. … €</strong>. Shoppie rechnet sie aus dem, was auf der Liste steht, samt Menge – 2 l Milch kosten mehr als 1 l. Fügen Sie einen Artikel hinzu oder haken ihn ab, wird sofort neu gerechnet.</p>"
+        },
+        {
+          "title": "Aufstellung pro Artikel öffnen",
+          "img": "26-1",
+          "text": "<p>Tippen Sie auf die Zeile mit der Schätzung oder oben rechts auf <strong>•••</strong> und wählen Sie <strong>Einkaufsschätzung</strong>. Oben steht die Summe, etwa <strong>ca. 33,79 €</strong>, darunter, für wie viele Artikel Shoppie den Preis kennt (<em>Preis bekannt bei 9 von 9 Artikeln</em>).</p><p>Bei jedem Artikel sehen Sie den Gesamtpreis, den Preis pro Einheit und woher er stammt:</p><ul><li><strong>Vom Kassenbon</strong> – aus Ihren <a href=\"kassenbon-scannen-iphone.html\">gescannten Kassenbons</a>, etwa Milch für 4,52 € pro l. Wird von selbst ergänzt.</li><li><strong>Richtpreis</strong> – ein eingebauter üblicher Preis für etwa 540 Produkte; Deutschland und Österreich haben eigene Preise in Euro.</li><li><strong>Ihr eigener Preis</strong> – den Sie selbst festgelegt haben.</li><li><strong>Noch kein Preis</strong> – Shoppie kennt den Preis noch nicht.</li></ul>"
+        },
+        {
+          "title": "Eigenen Preis festlegen",
+          "img": "26-2",
+          "text": "<p>Preise unterscheiden sich je nach Geschäft und Angebot. Kosten Tomaten bei Ihnen 2,49 € pro kg, tippen Sie in der Einkaufsschätzung auf <strong>Tomaten</strong>, geben unter <strong>Preis für 1 kg</strong> 2,49 ein und tippen auf <strong>Speichern</strong>. Bei Stückware geben Sie den Preis pro Stück ein, bei Getränken pro Liter.</p><p>Ihr Preis gilt für den ganzen Haushalt, alle sehen also dieselbe Schätzung. Entfernen können Sie ihn im selben Fenster mit <strong>Meinen Preis entfernen</strong>.</p>"
+        },
+        {
+          "title": "Schätzung mit Kassenbons verbessern",
+          "text": "<p>Je mehr Kassenbons Sie scannen, desto besser passt die Schätzung zu den Geschäften, in denen Sie wirklich einkaufen. Die Preise vom Kassenbon kommen von selbst dazu, abtippen ist nicht nötig. Die Währung richtet sich nach der Region in den iPhone-Einstellungen; außerhalb von Deutschland, Österreich, der Slowakei und Tschechien rechnet Shoppie nur mit Kassenbon-Preisen und eigenen Preisen.</p><p>Die Schätzung ist ein Richtwert – an der Kasse kann die Summe wegen Angeboten oder Packungsgrößen anders ausfallen. Dieselbe Schätzung nutzt Shoppie auch in der <a href=\"einkaufsstatistik-prognose.html\">Statistik</a> für Einkäufe ohne Kassenbon.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ist die Einkaufsschätzung genau?",
+          "a": "Nein, sie ist ein Richtwert. Preise unterscheiden sich je nach Geschäft, Angebot und Packung. Genauer wird sie, wenn Sie Kassenbons scannen oder eigene Preise festlegen."
+        },
+        {
+          "q": "Wie ändere ich einen Preis, der nicht stimmt?",
+          "a": "Öffnen Sie ••• → Einkaufsschätzung, tippen Sie auf den Artikel, geben Sie den Preis pro Stück, kg oder l ein und tippen Sie auf Speichern. Mit Meinen Preis entfernen nehmen Sie ihn wieder heraus."
+        },
+        {
+          "q": "Hat Shoppie ein Monatsbudget?",
+          "a": "Nein. Shoppie schätzt die aktuelle Liste und zeigt in der Statistik, was Sie ausgegeben haben, legt aber kein Budget fest."
+        }
+      ]
+    }
+  },
+  "updated": "2026-12-10",
+  "new": "1.2"
+}

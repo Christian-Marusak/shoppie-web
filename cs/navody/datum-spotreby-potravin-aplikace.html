@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Jak sledovat datum spotřeby potravin v iPhonu – Shoppie</title>
-  <meta name="description" content="Jak v Shoppie sledovat data spotřeby potravin v kartě Spotřeba a označit, co jste snědli a co vyhodili.">
+  <meta name="description" content="Jak v Shoppie sledovat datum spotřeby potravin v kartě Spotřeba, opravit odhad podle obalu a označit, co jste snědli a co vyhodili.">
   <meta name="author" content="Christián Marušák">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#F2F2F7" media="(prefers-color-scheme: light)">
@@ -13,7 +13,7 @@
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Shoppie">
   <meta property="og:title" content="Jak sledovat datum spotřeby potravin v iPhonu – Shoppie">
-  <meta property="og:description" content="Jak v Shoppie sledovat data spotřeby potravin v kartě Spotřeba a označit, co jste snědli a co vyhodili.">
+  <meta property="og:description" content="Jak v Shoppie sledovat datum spotřeby potravin v kartě Spotřeba, opravit odhad podle obalu a označit, co jste snědli a co vyhodili.">
   <meta property="og:url" content="https://shoppieapp.eu/cs/navody/datum-spotreby-potravin-aplikace.html">
   <meta property="og:image" content="https://shoppieapp.eu/assets/og-cs.png">
   <meta property="og:image:width" content="1200">
@@ -29,7 +29,7 @@
   <link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/datum-spotreby-potravin-aplikace.html">
   <link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/track-food-best-before-dates-app.html">
   <link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/ablaufdatum-lebensmittel-app.html">
-  <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/datum-spotreby-potravin-aplikacia.html">
+  <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/en/navody/track-food-best-before-dates-app.html">
   <link rel="alternate" type="application/rss+xml" title="RSS kanál blogu Shoppie" href="https://shoppieapp.eu/cs/blog/feed.xml">
   <link rel="stylesheet" href="../../assets/style.css">
   <link rel="preload" href="../../assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -41,40 +41,61 @@
   "@context": "https://schema.org",
   "@type": "HowTo",
   "name": "Jak sledovat datum spotřeby potravin v iPhonu",
-  "description": "Jak v Shoppie sledovat data spotřeby potravin v kartě Spotřeba a označit, co jste snědli a co vyhodili.",
+  "description": "Jak v Shoppie sledovat datum spotřeby potravin v kartě Spotřeba, opravit odhad podle obalu a označit, co jste snědli a co vyhodili.",
   "inLanguage": "cs",
   "step": [
     {
       "@type": "HowToStep",
       "position": 1,
-      "name": "Otevřete Spotřebu",
-      "text": "Klepněte na kartu Spotřeba. Dlaždice Vše / Blíží se / Po datu / V pořádku slouží zároveň jako filtr.",
-      "url": "https://shoppieapp.eu/cs/navody/datum-spotreby-potravin-aplikace.html#krok-1",
-      "image": "https://shoppieapp.eu/assets/navody/12-1-cs.webp"
+      "name": "Jak se potraviny dostanou do Spotřeby",
+      "text": "Nic nemusíte přepisovat. Když dokončíte nákup nebo naskenujete účtenku, koupené jídlo – například mléko, kuřecí prsa a sýr – se ve Spotřebě objeví samo i s datem spotřeby. Drogerie jako zubní pasta se sem nedostane.Funguje to, když je zapnuté Nastavení → Spotřeba → Přidávat nákupy do Spotřeby. Potravinu, kterou jste nekoupili přes Shoppie (třeba zavařeninu od babičky), přidáte ručně tlačítkem + vpravo nahoře v kartě Spotřeba.",
+      "url": "https://shoppieapp.eu/cs/navody/datum-spotreby-potravin-aplikace.html#krok-1"
     },
     {
       "@type": "HowToStep",
       "position": 2,
-      "name": "Označte Spotřebováno nebo Vyhozeno",
-      "text": "Potravinu přetáhněte doprava → Spotřebováno, nebo doleva → Vyhozeno.",
+      "name": "Otevřete Spotřebu a podívejte se, co se blíží",
+      "text": "Klepněte na kartu Spotřeba. Dlaždice Vše / Blíží se / Po datu / V pořádku ukazují počty a zároveň slouží jako filtr – klepnutím na Blíží se uvidíte jen to, co je potřeba sníst brzy.U každé potraviny je datum a barevné označení: včera (červená – po datu), dnes a zítra (oranžová), za 3 dny (zelená). Slovo odhad znamená, že datum doplnil Shoppie, ne vy.",
       "url": "https://shoppieapp.eu/cs/navody/datum-spotreby-potravin-aplikace.html#krok-2",
-      "image": "https://shoppieapp.eu/assets/navody/12-2-cs.webp"
+      "image": "https://shoppieapp.eu/assets/navody/12-1-cs.webp"
     },
     {
       "@type": "HowToStep",
       "position": 3,
-      "name": "Upravte datum v detailu",
-      "text": "Klepnutím na potravinu otevřete detail s datem Spotřebovat do a tlačítky Spotřebováno / Vyhozeno. Datum označené „odhad“ upravte podle obalu – platí vždy datum na obalu.",
+      "name": "Opravte odhadované datum podle obalu",
+      "text": "Klepnutím na potravinu otevřete detail s datem Spotřebovat do. Pokud má jogurt odhad 16. 12., ale na víčku je 14. 12., změňte ho na 14. 12. a uložte zelenou fajfkou ✓. Připomínka pak přijde ve správný den.Důležité: Shoppie datum jen odhaduje. Vždy platí datum na obalu – u masa, ryb a mléčných výrobků hlavně „spotřebujte do“.",
       "url": "https://shoppieapp.eu/cs/navody/datum-spotreby-potravin-aplikace.html#krok-3",
       "image": "https://shoppieapp.eu/assets/navody/12-3-cs.webp"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Označte, co jste snědli a co vyhodili",
+      "text": "Když potravinu sníte, přetáhněte ji doprava → Spotřebováno. Když ji musíte vyhodit, přetáhněte ji doleva → Vyhozeno. Stejná tlačítka jsou i v detailu potraviny.Tip: označujte poctivě i vyhozené věci. Z nich Shoppie sestaví přehled, co u vás nejčastěji končí v koši – a příště koupíte méně.",
+      "url": "https://shoppieapp.eu/cs/navody/datum-spotreby-potravin-aplikace.html#krok-4",
+      "image": "https://shoppieapp.eu/assets/navody/12-2-cs.webp"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Smažte víc potravin najednou",
+      "text": "Po dovolené nebo velkém úklidu lednice nemusíte táhnout každou potravinu zvlášť. Klepněte vpravo nahoře na ••• → Vybrat, označte potraviny a klepněte dole na Smazat vybrané (novinka ve verzi 1.2). Smazání potvrďte.Pokud nechcete potraviny po datu mazat ručně vůbec, zapněte automatické odstranění po datu.Podrobný postup: Jak smazat více položek ze seznamu najednou.",
+      "url": "https://shoppieapp.eu/cs/navody/datum-spotreby-potravin-aplikace.html#krok-5"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Podívejte se, kolik jídla vyhodíte",
+      "text": "V kartě Historie klepněte vpravo nahoře na ikonu grafu. Ve statistikách je část Spotřeba: kolik potravin jste snědli a kolik skončilo v koši (novinka ve verzi 1.2). Pokud tam třeba každý měsíc vidíte vyhozený chléb, kupujte menší nebo ho zamrazte.Abyste na nic nezapomněli, nastavte si ranní připomínku s jídlem, které je potřeba sníst jako první.",
+      "url": "https://shoppieapp.eu/cs/navody/datum-spotreby-potravin-aplikace.html#krok-6"
     }
   ],
   "tool": {
     "@type": "HowToTool",
     "name": "iPhone + Shoppie"
   },
-  "datePublished": "2026-11-26",
-  "dateModified": "2026-11-26",
+  "datePublished": "2026-12-10",
+  "dateModified": "2026-12-10",
   "image": "https://shoppieapp.eu/assets/navody/12-1-cs.webp"
 }
   </script>
@@ -114,7 +135,23 @@
       "name": "Vidí Spotřebu i rodina?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ano, Spotřeba se sdílí s domácností, takže všichni vidí, co je potřeba sníst."
+        "text": "Ano, Spotřeba se sdílí se společnou domácností přes iCloud, takže všichni vidí, co je potřeba sníst. Když partner jogurt označí jako spotřebovaný, zmizí i u vás."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Je datum v Shoppie přesné?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ne vždy. Datum s označením „odhad“ Shoppie jen odhaduje podle druhu potraviny. Platí datum na obalu – upravte ho v detailu potraviny."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak přidám potravinu, kterou jsem nekoupil přes Shoppie?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "V kartě Spotřeba klepněte vpravo nahoře na +, napište název a nastavte datum Spotřebovat do."
       }
     }
   ]
@@ -125,9 +162,10 @@
 <a class="skip" href="#main">Přeskočit na obsah</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="../"><img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
+    <a class="brand" href="../"><img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="40" height="40"><span aria-hidden="true">Shoppie</span></a>
     <nav class="main-nav" aria-label="Hlavní menu"><a href="../">Úvod</a><a href="../funkcie/">Funkce</a><a href="../#roadmap">Co chystáme</a><a href="../navody/" aria-current="page">Návody</a><a href="../blog/">Blog</a><a href="../support.html">Podpora</a><a href="../privacy.html">Soukromí</a></nav>
     <div class="header-end">
+      <a class="nav-get" href="https://apps.apple.com/cz/app/id6832107172?l=cs&amp;pt=129726386&amp;ct=web-head-cs&amp;mt=8">Stáhnout<span class="sr-only"> – Stáhnout v App Store</span></a>
       <nav aria-label="Jazyk">
         <ul class="lang">
           <li><a href="../../sk/navody/datum-spotreby-potravin-aplikacia.html" hreflang="sk" lang="sk" title="Slovenčina"><span aria-hidden="true">SK</span><span class="sr-only">Slovenčina</span></a></li><li><a href="../../cs/navody/datum-spotreby-potravin-aplikace.html" hreflang="cs" lang="cs" title="Čeština" aria-current="true"><span aria-hidden="true">CS</span><span class="sr-only">Čeština</span></a></li><li><a href="../../en/navody/track-food-best-before-dates-app.html" hreflang="en" lang="en" title="English"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a></li><li><a href="../../de/navody/ablaufdatum-lebensmittel-app.html" hreflang="de" lang="de" title="Deutsch"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a></li>
@@ -135,7 +173,10 @@
       </nav>
       <details class="menu-toggle">
         <summary aria-label="Menu"><span class="burger" aria-hidden="true"></span></summary>
-        <nav class="menu-panel" aria-label="Hlavní menu" onclick="this.parentNode.open = false"><a href="../">Úvod</a><a href="../funkcie/">Funkce</a><a href="../#roadmap">Co chystáme</a><a href="../navody/" aria-current="page">Návody</a><a href="../blog/">Blog</a><a href="../support.html">Podpora</a><a href="../privacy.html">Soukromí</a></nav>
+        <div class="menu-panel" onclick="this.parentNode.open = false">
+          <nav aria-label="Hlavní menu"><a href="../">Úvod</a><a href="../funkcie/">Funkce</a><a href="../#roadmap">Co chystáme</a><a href="../navody/" aria-current="page">Návody</a><a href="../blog/">Blog</a><a href="../support.html">Podpora</a><a href="../privacy.html">Soukromí</a></nav>
+          <a class="menu-get" href="https://apps.apple.com/cz/app/id6832107172?l=cs&amp;pt=129726386&amp;ct=web-nav-cs&amp;mt=8"><svg class="menu-get-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg>Stáhnout v App Store</a>
+        </div>
       </details>
     </div>
   </div>
@@ -145,32 +186,67 @@
     <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Úvod</a> › <a href="./">Návody</a> › Spotřeba a připomínky</nav>
     <article>
       <h1>Jak sledovat datum spotřeby potravin v iPhonu</h1>
-      <p class="meta">Aktualizováno <time datetime="2026-11-26">26. listopadu 2026</time> · 3 kroky</p>
-      <aside class="post-summary" aria-label="Stručně"><h2>Stručně</h2><p>Koupené potraviny se v kartě Spotřeba objeví samy, s odhadovaným nebo vámi zadaným datem spotřeby. Dlaždice nahoře ukazují, co se blíží a co je po datu. Potažením doprava potravinu označíte jako Spotřebováno, doleva jako Vyhozeno.</p></aside>
+      <p class="meta">Aktualizováno <time datetime="2026-12-10">10. prosince 2026</time> · 6 kroků</p>
+      <aside class="post-summary" aria-label="Stručně"><h2>Stručně</h2><p>Koupené potraviny se v kartě Spotřeba objeví samy, s odhadovaným datem spotřeby, které upravíte podle obalu. Dlaždice nahoře ukážou, co se blíží a co je po datu. Potažením doprava potravinu označíte jako Spotřebováno, doleva jako Vyhozeno.</p></aside>
       <ol class="howto-steps">
         <li class="howto-step" id="krok-1">
-          <h2><span class="howto-num">Krok 1</span> Otevřete Spotřebu</h2>
-          <div class="howto-text"><p>Klepněte na kartu <strong>Spotřeba</strong>. Dlaždice <strong>Vše / Blíží se / Po datu / V pořádku</strong> slouží zároveň jako filtr.</p></div>
-          <figure class="howto-shot"><img src="../../assets/navody/12-1-cs.webp" alt="Snímek obrazovky: Otevřete Spotřebu" width="600" height="1304" loading="eager" fetchpriority="high"></figure>
+          <div class="howto-body">
+            <h2><span class="howto-num">Krok 1</span> Jak se potraviny dostanou do Spotřeby</h2>
+            <div class="howto-text"><p>Nic nemusíte přepisovat. Když <a href="dokoncit-nakup-historie-nakupu.html">dokončíte nákup</a> nebo <a href="jak-naskenovat-uctenku-iphone.html">naskenujete účtenku</a>, koupené jídlo – například mléko, kuřecí prsa a sýr – se ve Spotřebě objeví samo i s datem spotřeby. Drogerie jako zubní pasta se sem nedostane.</p><p>Funguje to, když je zapnuté <strong>Nastavení → Spotřeba → Přidávat nákupy do Spotřeby</strong>. Potravinu, kterou jste nekoupili přes Shoppie (třeba zavařeninu od babičky), přidáte ručně tlačítkem <strong>+</strong> vpravo nahoře v kartě Spotřeba.</p></div>
+          </div>
         </li>
-        <li class="howto-step" id="krok-2">
-          <h2><span class="howto-num">Krok 2</span> Označte Spotřebováno nebo Vyhozeno</h2>
-          <div class="howto-text"><p>Potravinu <strong>přetáhněte doprava</strong> → <strong>Spotřebováno</strong>, nebo <strong>doleva</strong> → <strong>Vyhozeno</strong>.</p></div>
-          <figure class="howto-shot"><img src="../../assets/navody/12-2-cs.webp" alt="Snímek obrazovky: Označte Spotřebováno nebo Vyhozeno" width="600" height="1304" loading="lazy"></figure>
+        <li class="howto-step has-shot" id="krok-2">
+          <div class="howto-body">
+            <h2><span class="howto-num">Krok 2</span> Otevřete Spotřebu a podívejte se, co se blíží</h2>
+            <div class="howto-text"><p>Klepněte na kartu <strong>Spotřeba</strong>. Dlaždice <strong>Vše / Blíží se / Po datu / V pořádku</strong> ukazují počty a zároveň slouží jako filtr – klepnutím na <strong>Blíží se</strong> uvidíte jen to, co je potřeba sníst brzy.</p><p>U každé potraviny je datum a barevné označení: <em>včera</em> (červená – po datu), <em>dnes</em> a <em>zítra</em> (oranžová), <em>za 3 dny</em> (zelená). Slovo <em>odhad</em> znamená, že datum doplnil Shoppie, ne vy.</p></div>
+          </div>
+          <figure class="howto-shot"><img src="../../assets/navody/12-1-cs.webp" alt="Snímek obrazovky: Otevřete Spotřebu a podívejte se, co se blíží" width="600" height="1304" loading="eager" fetchpriority="high"></figure>
         </li>
-        <li class="howto-step" id="krok-3">
-          <h2><span class="howto-num">Krok 3</span> Upravte datum v detailu</h2>
-          <div class="howto-text"><p>Klepnutím na potravinu otevřete detail s datem <strong>Spotřebovat do</strong> a tlačítky Spotřebováno / Vyhozeno. Datum označené „odhad“ upravte podle obalu – platí vždy datum na obalu.</p></div>
-          <figure class="howto-shot"><img src="../../assets/navody/12-3-cs.webp" alt="Snímek obrazovky: Upravte datum v detailu" width="600" height="1304" loading="lazy"></figure>
+        <li class="howto-step has-shot" id="krok-3">
+          <div class="howto-body">
+            <h2><span class="howto-num">Krok 3</span> Opravte odhadované datum podle obalu</h2>
+            <div class="howto-text"><p>Klepnutím na potravinu otevřete detail s datem <strong>Spotřebovat do</strong>. Pokud má jogurt odhad 16. 12., ale na víčku je 14. 12., změňte ho na 14. 12. a uložte zelenou fajfkou ✓. Připomínka pak přijde ve správný den.</p><p><strong>Důležité:</strong> Shoppie datum jen odhaduje. Vždy platí datum na obalu – u masa, ryb a mléčných výrobků hlavně „spotřebujte do“.</p></div>
+          </div>
+          <figure class="howto-shot"><img src="../../assets/navody/12-3-cs.webp" alt="Snímek obrazovky: Opravte odhadované datum podle obalu" width="600" height="1304" loading="lazy"></figure>
+        </li>
+        <li class="howto-step has-shot" id="krok-4">
+          <div class="howto-body">
+            <h2><span class="howto-num">Krok 4</span> Označte, co jste snědli a co vyhodili</h2>
+            <div class="howto-text"><p>Když potravinu sníte, přetáhněte ji <strong>doprava</strong> → <strong>Spotřebováno</strong>. Když ji musíte vyhodit, přetáhněte ji <strong>doleva</strong> → <strong>Vyhozeno</strong>. Stejná tlačítka jsou i v detailu potraviny.</p><p><strong>Tip:</strong> označujte poctivě i vyhozené věci. Z nich Shoppie sestaví přehled, co u vás nejčastěji končí v koši – a příště koupíte méně.</p></div>
+          </div>
+          <figure class="howto-shot"><img src="../../assets/navody/12-2-cs.webp" alt="Snímek obrazovky: Označte, co jste snědli a co vyhodili" width="600" height="1304" loading="lazy"></figure>
+        </li>
+        <li class="howto-step" id="krok-5">
+          <div class="howto-body">
+            <h2><span class="howto-num">Krok 5</span> Smažte víc potravin najednou</h2>
+            <div class="howto-text"><p>Po dovolené nebo velkém úklidu lednice nemusíte táhnout každou potravinu zvlášť. Klepněte vpravo nahoře na <strong>•••</strong> → <strong>Vybrat</strong>, označte potraviny a klepněte dole na <strong>Smazat vybrané</strong> (novinka ve verzi 1.2). Smazání potvrďte.</p><p>Pokud nechcete potraviny po datu mazat ručně vůbec, zapněte <a href="automaticke-odstraneni-potravin-po-datu.html">automatické odstranění po datu</a>.</p><p>Podrobný postup: <a href="smazat-vice-polozek-najednou.html">Jak smazat více položek ze seznamu najednou</a>.</p></div>
+          </div>
+        </li>
+        <li class="howto-step" id="krok-6">
+          <div class="howto-body">
+            <h2><span class="howto-num">Krok 6</span> Podívejte se, kolik jídla vyhodíte</h2>
+            <div class="howto-text"><p>V kartě <strong>Historie</strong> klepněte vpravo nahoře na ikonu grafu. Ve <a href="statistiky-nakupu-predpoklad-utraty.html">statistikách</a> je část <strong>Spotřeba</strong>: kolik potravin jste snědli a kolik skončilo v koši (novinka ve verzi 1.2). Pokud tam třeba každý měsíc vidíte vyhozený chléb, kupujte menší nebo ho zamrazte.</p><p>Abyste na nic nezapomněli, nastavte si <a href="pripominka-data-spotreby.html">ranní připomínku</a> s jídlem, které je potřeba sníst jako první.</p></div>
+          </div>
         </li>
       </ol>
+      <p class="howto-feature"><a href="../funkcie/spotreba.html">Více o funkci Spotřeba <span aria-hidden="true">→</span></a></p>
       <section class="post-faq" aria-labelledby="faq-h">
         <h2 id="faq-h">Časté otázky</h2>
         <div class="card faq">
-        <details><summary>Vidí Spotřebu i rodina?</summary><div class="answer"><p>Ano, Spotřeba se sdílí s domácností, takže všichni vidí, co je potřeba sníst.</p></div></details>
+        <details><summary>Vidí Spotřebu i rodina?</summary><div class="answer"><p>Ano, Spotřeba se sdílí se společnou domácností přes iCloud, takže všichni vidí, co je potřeba sníst. Když partner jogurt označí jako spotřebovaný, zmizí i u vás.</p></div></details>
+        <details><summary>Je datum v Shoppie přesné?</summary><div class="answer"><p>Ne vždy. Datum s označením „odhad“ Shoppie jen odhaduje podle druhu potraviny. Platí datum na obalu – upravte ho v detailu potraviny.</p></div></details>
+        <details><summary>Jak přidám potravinu, kterou jsem nekoupil přes Shoppie?</summary><div class="answer"><p>V kartě Spotřeba klepněte vpravo nahoře na +, napište název a nastavte datum Spotřebovat do.</p></div></details>
         </div>
       </section>
       <nav class="howto-related" aria-labelledby="rel-h"><h2 id="rel-h">Související návody</h2><ul><li><a href="pripominka-data-spotreby.html">Jak nastavit ranní připomínku, co sníst</a></li><li><a href="automaticke-odstraneni-potravin-po-datu.html">Jak zapnout automatické odstranění potravin po datu</a></li><li><a href="jak-naskenovat-uctenku-iphone.html">Jak naskenovat účtenku v iPhonu</a></li></ul></nav>
+      <section class="howto-rec" aria-labelledby="rec-h">
+        <h2 id="rec-h">Doporučujeme</h2>
+        <ul class="howto-list">
+          <li><a class="card howto-card rec-card" href="dokoncit-nakup-historie-nakupu.html"><span class="rec-kind">Návod</span><h3>Jak dokončit nákup a najít ho v historii</h3><p>Jak v Shoppie dokončit nákup, kde najdete historii nákupů s obchodem, částkou a počtem položek a jak starý nákup jedním klepnutím zopakovat.</p></a></li>
+          <li><a class="card howto-card rec-card" href="sken-uctenky-nefunguje.html"><span class="rec-kind">Návod</span><h3>Co dělat, když sken účtenky nerozpozná vše</h3><p>Sken účtenky v Shoppie nerozpoznal všechny položky? Jak opravit názvy, vybrat produkt u „Možná něco jiného?“ a udělat lepší fotku.</p></a></li>
+          <li><a class="card howto-card rec-card" href="smazat-vice-polozek-najednou.html"><span class="rec-kind">Návod</span><h3>Jak smazat více položek ze seznamu najednou</h3><p>Jak v Shoppie smazat více položek z nákupního seznamu najednou: ••• → Vybrat, označit položky nebo Vybrat vše a klepnout na koš. Funguje to i ve Spotřebě.</p></a></li>
+        </ul>
+      </section>
       <p class="howto-more">Další otázky najdete na stránce <a href="../support.html">Podpora</a>.</p>
       <aside class="post-cta">
         <img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="Logo aplikace Shoppie" width="64" height="64">
@@ -183,20 +259,21 @@
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <nav aria-label="Shoppie">
-      <a href="../funkcie/">Funkce</a> ·
-      <a href="../navody/">Návody</a> ·
-      <a href="../blog/">Blog</a> ·
-      <a href="../nastroje/">Nástroje</a> ·
-      <a href="../support.html">Podpora</a> ·
-      <a href="../privacy.html">Soukromí</a> ·
-      <a href="../accessibility.html">Přístupnost</a> ·
-      <a href="../about.html">O Shoppie</a> ·
-      <a href="../legal.html">Právní upozornění</a> ·
-      <a href="mailto:christianm@outlook.sk">christianm@outlook.sk</a>
-    </nav>
-    <p class="footer-social">Sledujte nás: <a href="https://www.facebook.com/profile.php?id=61597168731425" rel="me noopener">Facebook</a> · <a href="https://www.instagram.com/theshoppieapp/" rel="me noopener">Instagram</a> · <a href="https://www.pinterest.com/shoppieapp/" rel="me noopener">Pinterest</a></p>
-    <p>© 2026 Christián Marušák</p>
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a class="brand" href="../"><img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="" width="40" height="40" loading="lazy">Shoppie</a>
+        <p>Nákupní seznam pro iPhone, který se učí. Zdarma, bez reklam a bez registrace.</p>
+        <a class="store-badge" href="https://apps.apple.com/cz/app/id6832107172?l=cs&amp;pt=129726386&amp;ct=web-footer-cs&amp;mt=8"><img src="../../assets/badges/app-store-cs.svg" alt="Stáhnout v App Store" width="162" height="54"></a>
+        <p class="footer-social"><span>Sledujte nás:</span> <a href="https://www.facebook.com/profile.php?id=61597168731425" rel="me noopener">Facebook</a><a href="https://www.instagram.com/theshoppieapp/" rel="me noopener">Instagram</a><a href="https://www.pinterest.com/shoppieapp/" rel="me noopener">Pinterest</a></p>
+      </div>
+      <nav class="footer-nav" aria-label="Shoppie">
+        <div class="footer-col"><h2 class="footer-h">Aplikace</h2><ul><li><a href="../funkcie/">Funkce</a></li><li><a href="../shoppie-1-2.html">Novinky ve verzi 1.2</a></li><li><a href="../#roadmap">Co chystáme</a></li><li><a href="../about.html">O Shoppie</a></li></ul></div>
+        <div class="footer-col"><h2 class="footer-h">Pomoc</h2><ul><li><a href="../navody/">Návody</a></li><li><a href="../support.html">Podpora</a></li><li><a href="../accessibility.html">Přístupnost</a></li><li><a href="mailto:christianm@outlook.sk">Napište nám</a></li></ul></div>
+        <div class="footer-col"><h2 class="footer-h">Tipy a nástroje</h2><ul><li><a href="../blog/">Blog</a></li><li><a href="../nastroje/">Nástroje</a></li><li><a href="../index-kosika/">Index košíku</a></li></ul></div>
+        <div class="footer-col"><h2 class="footer-h">Soukromí a právní info</h2><ul><li><a href="../privacy.html">Soukromí</a></li><li><a href="../legal.html">Právní upozornění</a></li><li class="footer-cookies"></li></ul></div>
+      </nav>
+    </div>
+    <p class="footer-bottom">© 2026 Christián Marušák · <a href="mailto:christianm@outlook.sk">christianm@outlook.sk</a></p>
   </div>
 </footer>
 </body>

@@ -1,0 +1,219 @@
+{
+  "id": "nakup-na-zamknutej-obrazovke",
+  "order": 24,
+  "group": "shop",
+  "related": [
+    "spustit-rezim-v-obchode",
+    "widget-na-plochu"
+  ],
+  "recommended": [
+    "pridat-vernostnu-kartu",
+    "zdielat-zoznam",
+    "historia-nakupov"
+  ],
+  "feature": "zamknuta-obrazovka-widget",
+  "langs": {
+    "sk": {
+      "slug": "nakupny-zoznam-na-zamknutej-obrazovke",
+      "title": "Ako odškrtávať nákup na zamknutej obrazovke iPhonu",
+      "description": "Ako mať nákupný zoznam na zamknutej obrazovke a v Dynamic Island: ďalšie 3 položky odškrtnete bez odomknutia iPhonu. Aj ako to zapnúť a vypnúť.",
+      "keywords": [
+        "nákupný zoznam na zamknutej obrazovke",
+        "dynamic island nákupný zoznam",
+        "živá aktivita nákup",
+        "odškrtnúť bez odomknutia"
+      ],
+      "summary": "Keď v obchode spustíte režim v obchode a zamknete iPhone, na zamknutej obrazovke uvidíte ďalšie 3 položky a koľko ešte ostáva. Ťuknutím na krúžok položku odškrtnete bez odomknutia. V Dynamic Island je počas nákupu vozík s počtom zostávajúcich vecí. Zapnete to v Nastavenia → Zoznam a nákup → Na zamknutej obrazovke.",
+      "steps": [
+        {
+          "title": "Spustite režim v obchode",
+          "text": "<p>Zoznam na zamknutej obrazovke funguje počas režimu v obchode. V predajni preto ťuknite nad zoznamom na <strong>Spustiť režim v obchode</strong> – postup je v návode <a href=\"ako-pouzivat-rezim-v-obchode.html\">Režim v obchode: ako nakupovať podľa oddelení</a>.</p>"
+        },
+        {
+          "title": "Zamknite iPhone a pozrite sa na zoznam",
+          "img": "24-1",
+          "text": "<p>Zamknite iPhone bočným tlačidlom. Na zamknutej obrazovke sa ukáže Shoppie: názov zoznamu a obchodu (<em>Potraviny · Supermarket</em>), vpravo <strong>Ostáva 7 z 9</strong> a pod tým ďalšie 3 položky v poradí oddelení – napríklad chlieb, banány a paradajky aj s množstvom.</p>"
+        },
+        {
+          "title": "Odškrtnite položku bez odomknutia",
+          "text": "<p>Keď vložíte chlieb do košíka, ťuknite na krúžok pri ňom. Položka sa odškrtne a na jej miesto príde ďalšia, napríklad kuracie prsia. iPhone netreba odomykať ani otvárať aplikáciu. Ak zoznam zdieľate s rodinou, odškrtnutie hneď uvidia aj ostatní.</p>"
+        },
+        {
+          "title": "Sledujte nákup v Dynamic Island",
+          "img": "24-2",
+          "text": "<p>Na iPhonoch s Dynamic Island vidíte počas nákupu aj po odomknutí hore v ostrove ikonu vozíka a počet vecí, ktoré ešte ostávajú (napríklad <strong>7</strong>). Môžete si tak popri nákupe pozrieť správu alebo kalkulačku a stále viete, koľko vám chýba.</p>"
+        },
+        {
+          "title": "Kedy položky zmiznú a ako to vypnúť",
+          "text": "<p>Položky zo zamknutej obrazovky zmiznú, keď dokončíte nákup, ukončíte režim v obchode krížikom <strong>×</strong> alebo po 3 hodinách bez aktivity.</p><p>Ak ich nechcete, vypnite prepínač v Shoppie: <strong>Nastavenia → Zoznam a nákup → Na zamknutej obrazovke</strong>. Alternatívne v Nastaveniach iPhonu: <strong>Apky → Shoppie → Živé aktivity</strong>. Myslite na to, že položky sú na zamknutej obrazovke vidieť, keď iPhone necháte ležať na stole. Zoznam stále po ruke máte aj s <a href=\"widget-nakupneho-zoznamu-na-plochu.html\">widgetom na ploche</a>.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Prečo nevidím zoznam na zamknutej obrazovke?",
+          "a": "Zoznam sa ukazuje len počas režimu v obchode. Skontrolujte, či je zapnutý prepínač Na zamknutej obrazovke v Nastavenia → Zoznam a nákup a Živé aktivity pre Shoppie v Nastaveniach iPhonu (Apky → Shoppie)."
+        },
+        {
+          "q": "Koľko položiek je na zamknutej obrazovke?",
+          "a": "Vždy ďalšie 3 v poradí oddelení a počet vecí, ktoré ešte ostávajú. Po odškrtnutí príde na rad ďalšia."
+        },
+        {
+          "q": "Posiela sa môj zoznam niekam?",
+          "a": "Nie. Zamknutú obrazovku aj Dynamic Island zobrazuje priamo váš iPhone, údaje sa nikam neposielajú."
+        }
+      ]
+    },
+    "cs": {
+      "slug": "nakupni-seznam-na-zamcene-obrazovce",
+      "title": "Jak odškrtávat nákup na zamčené obrazovce iPhonu",
+      "description": "Jak mít nákupní seznam na zamčené obrazovce a v Dynamic Island: další 3 položky odškrtnete bez odemknutí iPhonu. Také jak to zapnout a vypnout.",
+      "keywords": [
+        "nákupní seznam na zamčené obrazovce",
+        "dynamic island nákupní seznam",
+        "živá aktivita nákup",
+        "odškrtnout bez odemknutí"
+      ],
+      "summary": "Když v obchodě spustíte režim v obchodě a zamknete iPhone, na zamčené obrazovce uvidíte další 3 položky a kolik ještě zbývá. Klepnutím na kroužek položku odškrtnete bez odemknutí. V Dynamic Island je během nákupu vozík s počtem zbývajících věcí. Zapnete to v Nastavení → Seznam a nákup → Na zamčené obrazovce.",
+      "steps": [
+        {
+          "title": "Spusťte režim v obchodě",
+          "text": "<p>Seznam na zamčené obrazovce funguje během režimu v obchodě. V prodejně proto klepněte nad seznamem na <strong>Spustit režim v obchodě</strong> – postup je v návodu <a href=\"jak-pouzivat-rezim-v-obchode.html\">Režim v obchodě: jak nakupovat podle oddělení</a>.</p>"
+        },
+        {
+          "title": "Zamkněte iPhone a podívejte se na seznam",
+          "img": "24-1",
+          "text": "<p>Zamkněte iPhone bočním tlačítkem. Na zamčené obrazovce se objeví Shoppie: název seznamu a obchodu (<em>Potraviny · Supermarket</em>), vpravo <strong>Zbývá 7 z 9</strong> a pod tím další 3 položky v pořadí oddělení – třeba chléb, banány a rajčata i s množstvím.</p>"
+        },
+        {
+          "title": "Odškrtněte položku bez odemknutí",
+          "text": "<p>Když vložíte chléb do košíku, klepněte na kroužek u něj. Položka se odškrtne a na její místo přijde další, například kuřecí prsa. iPhone nemusíte odemykat ani otevírat aplikaci. Pokud seznam sdílíte s rodinou, odškrtnutí hned uvidí i ostatní.</p>"
+        },
+        {
+          "title": "Sledujte nákup v Dynamic Island",
+          "img": "24-2",
+          "text": "<p>Na iPhonech s Dynamic Island vidíte během nákupu i po odemknutí nahoře v ostrůvku ikonu vozíku a počet věcí, které ještě zbývají (například <strong>7</strong>). Můžete si tak při nákupu přečíst zprávu nebo otevřít kalkulačku a pořád víte, kolik vám chybí.</p>"
+        },
+        {
+          "title": "Kdy položky zmizí a jak to vypnout",
+          "text": "<p>Položky ze zamčené obrazovky zmizí, když dokončíte nákup, ukončíte režim v obchodě křížkem <strong>×</strong> nebo po 3 hodinách bez aktivity.</p><p>Pokud je nechcete, vypněte přepínač v Shoppie: <strong>Nastavení → Seznam a nákup → Na zamčené obrazovce</strong>. Případně v Nastavení iPhonu: <strong>Aplikace → Shoppie → Živé aktivity</strong>. Myslete na to, že položky jsou na zamčené obrazovce vidět, když iPhone necháte ležet na stole. Seznam po ruce máte i s <a href=\"widget-nakupniho-seznamu-na-plochu.html\">widgetem na ploše</a>.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Proč nevidím seznam na zamčené obrazovce?",
+          "a": "Seznam se ukazuje jen během režimu v obchodě. Zkontrolujte, jestli je zapnutý přepínač Na zamčené obrazovce v Nastavení → Seznam a nákup a Živé aktivity pro Shoppie v Nastavení iPhonu (Aplikace → Shoppie)."
+        },
+        {
+          "q": "Kolik položek je na zamčené obrazovce?",
+          "a": "Vždy další 3 v pořadí oddělení a počet věcí, které ještě zbývají. Po odškrtnutí přijde na řadu další."
+        },
+        {
+          "q": "Posílá se můj seznam někam?",
+          "a": "Ne. Zamčenou obrazovku i Dynamic Island zobrazuje přímo váš iPhone, data se nikam neposílají."
+        }
+      ]
+    },
+    "en": {
+      "slug": "shopping-list-on-lock-screen",
+      "title": "How to tick off groceries on your iPhone Lock Screen",
+      "description": "How to get your shopping list on the Lock Screen and in the Dynamic Island: tick off the next 3 items without unlocking. Plus how to turn it on and off.",
+      "keywords": [
+        "shopping list on lock screen",
+        "dynamic island shopping list",
+        "grocery list live activity",
+        "tick off without unlocking"
+      ],
+      "summary": "Start store mode in the shop and lock your iPhone: the Lock Screen shows the next 3 items and how many are left. Tap a circle to tick an item off without unlocking. While you shop, the Dynamic Island shows a cart with the number of things left. Turn it on in Settings → List &amp; Shopping → On the Lock Screen.",
+      "steps": [
+        {
+          "title": "Start store mode",
+          "text": "<p>The list on your Lock Screen works during store mode. In the shop, tap <strong>Start Store Mode</strong> above your list – the steps are in <a href=\"how-to-use-store-mode.html\">Store mode: how to shop in the order of the aisles</a>.</p>"
+        },
+        {
+          "title": "Lock your iPhone and look at the list",
+          "img": "24-1",
+          "text": "<p>Lock your iPhone with the side button. Shoppie appears on the Lock Screen: the list and shop name (<em>Groceries · Supermarket</em>), <strong>7 of 9 left</strong> on the right, and below it the next 3 items in aisle order – bread, bananas and tomatoes, say, with their amounts.</p>"
+        },
+        {
+          "title": "Tick an item off without unlocking",
+          "text": "<p>Put the bread in your basket and tap the circle next to it. The item is ticked off and the next one, such as chicken breast, takes its place. No need to unlock your iPhone or open the app. If you share the list with family, they see the tick straight away.</p>"
+        },
+        {
+          "title": "Follow your trip in the Dynamic Island",
+          "img": "24-2",
+          "text": "<p>On iPhones with a Dynamic Island, a cart icon and the number of things left (for example <strong>7</strong>) stay at the top even after you unlock. So you can read a message or open the calculator mid-shop and still know how much is left.</p>"
+        },
+        {
+          "title": "When the items disappear, and how to turn it off",
+          "text": "<p>The items leave your Lock Screen when you finish shopping, close store mode with <strong>×</strong>, or after 3 hours without activity.</p><p>Don't want them? Turn off the switch in Shoppie: <strong>Settings → List &amp; Shopping → On the Lock Screen</strong>. Or in your iPhone's Settings: <strong>Apps → Shoppie → Live Activities</strong>. Keep in mind that the items are visible on the Lock Screen if you leave your iPhone on a table. For your list at a glance at home, add the <a href=\"shopping-list-widget-iphone.html\">Home Screen widget</a>.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Why don't I see my list on the Lock Screen?",
+          "a": "The list only shows during store mode. Check that On the Lock Screen is on in Settings → List &amp; Shopping, and that Live Activities are allowed for Shoppie in your iPhone's Settings (Apps → Shoppie)."
+        },
+        {
+          "q": "How many items are on the Lock Screen?",
+          "a": "Always the next 3 in aisle order, plus the number of things left. Tick one off and the next one moves up."
+        },
+        {
+          "q": "Is my list sent anywhere?",
+          "a": "No. Your iPhone shows the Lock Screen and Dynamic Island itself; nothing is sent anywhere."
+        }
+      ]
+    },
+    "de": {
+      "slug": "einkaufsliste-auf-dem-sperrbildschirm",
+      "title": "Einkauf auf dem Sperrbildschirm abhaken – so geht’s",
+      "description": "So erscheint Ihre Einkaufsliste auf dem Sperrbildschirm und in der Dynamic Island: die nächsten 3 Artikel abhaken, ohne das iPhone zu entsperren.",
+      "keywords": [
+        "Einkaufsliste Sperrbildschirm",
+        "Einkaufsliste Dynamic Island",
+        "Live-Aktivität Einkauf",
+        "abhaken ohne entsperren"
+      ],
+      "summary": "Starten Sie im Geschäft den Einkaufsmodus und sperren Sie das iPhone: Auf dem Sperrbildschirm sehen Sie die nächsten 3 Artikel und wie viele noch fehlen. Mit einem Tipp auf den Kreis haken Sie einen Artikel ab, ohne zu entsperren. In der Dynamic Island zeigt ein Einkaufswagen die Zahl der offenen Artikel. Einschalten: Einstellungen → Liste &amp; Einkauf → Auf dem Sperrbildschirm.",
+      "steps": [
+        {
+          "title": "Einkaufsmodus starten",
+          "text": "<p>Die Liste auf dem Sperrbildschirm gibt es während des Einkaufsmodus. Tippen Sie im Geschäft über der Liste auf <strong>Einkaufsmodus starten</strong> – die Schritte stehen in <a href=\"einkaufsmodus-verwenden.html\">Einkaufsmodus: in der Reihenfolge der Gänge einkaufen</a>.</p>"
+        },
+        {
+          "title": "iPhone sperren und auf die Liste schauen",
+          "img": "24-1",
+          "text": "<p>Sperren Sie das iPhone mit der Seitentaste. Auf dem Sperrbildschirm erscheint Shoppie: Name der Liste und des Geschäfts (<em>Lebensmittel · Supermarkt</em>), rechts <strong>Noch 7 von 9</strong> und darunter die nächsten 3 Artikel in der Reihenfolge der Gänge – etwa Brot, Bananen und Tomaten mit Menge.</p>"
+        },
+        {
+          "title": "Artikel abhaken, ohne zu entsperren",
+          "text": "<p>Liegt das Brot im Korb, tippen Sie auf den Kreis daneben. Der Artikel ist abgehakt, und der nächste rückt nach, zum Beispiel Hähnchenbrust. Sie müssen das iPhone weder entsperren noch die App öffnen. Teilen Sie die Liste mit der Familie, sehen die anderen das Häkchen sofort.</p>"
+        },
+        {
+          "title": "Einkauf in der Dynamic Island verfolgen",
+          "img": "24-2",
+          "text": "<p>Auf iPhones mit Dynamic Island sehen Sie auch nach dem Entsperren oben einen Einkaufswagen und die Zahl der Artikel, die noch fehlen (zum Beispiel <strong>7</strong>). So können Sie beim Einkaufen kurz eine Nachricht lesen oder den Taschenrechner öffnen und wissen trotzdem, was noch fehlt.</p>"
+        },
+        {
+          "title": "Wann die Artikel verschwinden und wie Sie es ausschalten",
+          "text": "<p>Die Artikel verschwinden vom Sperrbildschirm, wenn Sie den Einkauf abschließen, den Einkaufsmodus mit <strong>×</strong> beenden oder nach 3 Stunden ohne Aktivität.</p><p>Möchten Sie das nicht, schalten Sie in Shoppie den Schalter <strong>Einstellungen → Liste &amp; Einkauf → Auf dem Sperrbildschirm</strong> aus. Oder in den iPhone-Einstellungen: <strong>Apps → Shoppie → Live-Aktivitäten</strong>. Denken Sie daran, dass die Artikel auf dem Sperrbildschirm sichtbar sind, wenn das iPhone auf dem Tisch liegt. Zu Hause haben Sie die Liste mit dem <a href=\"einkaufsliste-widget-iphone.html\">Widget auf dem Home-Bildschirm</a> im Blick.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Warum sehe ich die Liste nicht auf dem Sperrbildschirm?",
+          "a": "Die Liste erscheint nur im Einkaufsmodus. Prüfen Sie, ob Auf dem Sperrbildschirm unter Einstellungen → Liste &amp; Einkauf an ist und ob Live-Aktivitäten für Shoppie in den iPhone-Einstellungen (Apps → Shoppie) erlaubt sind."
+        },
+        {
+          "q": "Wie viele Artikel stehen auf dem Sperrbildschirm?",
+          "a": "Immer die nächsten 3 in der Reihenfolge der Gänge und die Zahl der offenen Artikel. Nach dem Abhaken rückt der nächste nach."
+        },
+        {
+          "q": "Wird meine Liste irgendwohin gesendet?",
+          "a": "Nein. Sperrbildschirm und Dynamic Island zeigt Ihr iPhone selbst an, es wird nichts gesendet."
+        }
+      ]
+    }
+  },
+  "updated": "2026-12-10",
+  "new": "1.2"
+}

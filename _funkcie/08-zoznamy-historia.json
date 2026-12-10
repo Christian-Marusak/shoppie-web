@@ -2,7 +2,7 @@
   "id": "zoznamy-historia",
   "order": 8,
   "icon": "history",
-  "updated": "2026-12-01",
+  "updated": "2026-12-10",
   "guides": [
     "historia-nakupov",
     "stitky-na-zozname"
@@ -15,8 +15,8 @@
     "sken-blocku"
   ],
   "shots": [
-    "04-1",
-    "06-2"
+    "06-2",
+    "06-3"
   ],
   "langs": {
     "sk": {
@@ -33,8 +33,8 @@
       ],
       "summary": "História nákupov v Shoppie ukáže každý dokončený nákup s dátumom, obchodom a počtom položiek. Potiahnutím doprava položku znova pridáte do zoznamu a tlačidlom Pridať všetko do zoznamu vrátite celý nákup – aj so štítkami. Z histórie sa Shoppie učí, čo vám asi dochádza.",
       "shots_alt": [
-        "Ponuka zoznamov v Shoppie so zoznamami Potraviny a Drogéria a voľbami Nový zoznam a Spravovať zoznamy",
-        "Karta História so zoznamom nákupov podľa dátumu s obchodom, počtom položiek a sumou"
+        "Karta História so zoznamom nákupov podľa dátumu s obchodom, počtom položiek a sumou",
+        "Detail nákupu: položka potiahnutá doprava s tlačidlom Pridať do zoznamu a dole Pridať všetko do zoznamu"
       ],
       "body": "<p>Keď nákup dokončíte, Shoppie ho uloží do Histórie. Vždy tak viete, čo ste kupovali minule, a týždenný nákup zopakujete jedným ťuknutím.</p><h2>Ako to funguje</h2><ol><li>V obchode položky odškrtávajte.</li><li>Nakoniec ťuknite na <strong>Dokončiť</strong> → <strong>Dokončiť nákup</strong>.</li><li>Odškrtnuté položky sa uložia do Histórie a zo zoznamu zmiznú.</li></ol><p>Podrobný postup so snímkami nájdete v návode <a href=\"../navody/dokoncit-nakup-historia-nakupov.html\">Ako dokončiť nákup a nájsť ho v histórii</a>.</p><h2>História nákupov: čo ste kúpili minule</h2><p>V karte <strong>História</strong> vidíte všetky nákupy s dátumom, obchodom a počtom položiek. Otvorte nákup a položku <strong>potiahnite doprava</strong> → <strong>Pridať do zoznamu</strong>. Celý nákup naraz vrátite tlačidlom <strong>Pridať všetko do zoznamu</strong> – praktické, keď nakupujete každý týždeň podobne. História si pamätá aj <a href=\"stitky-v-nakupnom-zozname.html\">štítok</a> každej položky, takže sa veci vrátia aj so štítkom.</p><h2>Prečo sa oplatí nákup dokončiť</h2><p>Dokončený nákup nie je len záznam. Shoppie sa z neho učí, čo a ako často kupujete, a podľa toho navrhuje, čo vám asi dochádza. Ak k nákupu naskenujete bloček, uloží sa do Histórie aj s cenami a potraviny sa objavia v Spotrebe s odhadovaným dátumom spotreby.</p><h2>História pre celú domácnosť</h2><p>Ak máte spoločnú domácnosť cez iCloud, členovia vidia zoznam aj históriu nákupov a zmeny sa ukážu hneď. Jeden môže dopĺňať veci so štítkom 🎄 Vianoce, druhý zatiaľ nakupuje potraviny – a obaja vidia, čo je už kúpené.</p><h2>Tipy</h2><ul><li>Nákup dokončite hneď po zaplatení, nech je História presná.</li><li>Pred veľkým nákupom otvorte Históriu a minulý nákup vráťte do zoznamu tlačidlom Pridať všetko do zoznamu.</li><li>Koľko ste minuli, ukážu <a href=\"statistiky-vydavkov-na-nakupy.html\">štatistiky</a> pod ikonou grafu v karte História.</li></ul>",
       "faq": [
@@ -73,8 +73,8 @@
       ],
       "summary": "Historie nákupů v Shoppie ukáže každý dokončený nákup s datem, obchodem a počtem položek. Přetažením doprava položku znovu přidáte do seznamu a tlačítkem Přidat vše do seznamu vrátíte celý nákup – i se štítky. Z historie se Shoppie učí, co vám asi dochází.",
       "shots_alt": [
-        "Nabídka seznamů v Shoppie se seznamy Potraviny a Drogerie a volbami Nový seznam a Spravovat seznamy",
-        "Karta Historie se seznamem nákupů podle data s obchodem, počtem položek a částkou"
+        "Karta Historie se seznamem nákupů podle data s obchodem, počtem položek a částkou",
+        "Detail nákupu: položka přetažená doprava s tlačítkem Přidat do seznamu a dole Přidat vše do seznamu"
       ],
       "body": "<p>Když nákup dokončíte, Shoppie ho uloží do Historie. Vždy tak víte, co jste kupovali minule, a týdenní nákup zopakujete jedním klepnutím.</p><h2>Jak to funguje</h2><ol><li>V obchodě položky odškrtávejte.</li><li>Nakonec klepněte na <strong>Dokončit</strong> → <strong>Dokončit nákup</strong>.</li><li>Odškrtnuté položky se uloží do Historie a ze seznamu zmizí.</li></ol><p>Podrobný postup se snímky najdete v návodu <a href=\"../navody/dokoncit-nakup-historie-nakupu.html\">Jak dokončit nákup a najít ho v historii</a>.</p><h2>Historie nákupů: co jste koupili minule</h2><p>V kartě <strong>Historie</strong> vidíte všechny nákupy s datem, obchodem a počtem položek. Otevřete nákup a položku <strong>přetáhněte doprava</strong> → <strong>Přidat do seznamu</strong>. Celý nákup najednou vrátíte tlačítkem <strong>Přidat vše do seznamu</strong> – praktické, když nakupujete každý týden podobně. Historie si pamatuje i <a href=\"stitky-v-nakupnim-seznamu.html\">štítek</a> každé položky, takže se věci vrátí i se štítkem.</p><h2>Proč se vyplatí nákup dokončit</h2><p>Dokončený nákup není jen záznam. Shoppie se z něj učí, co a jak často kupujete, a podle toho navrhuje, co vám asi dochází. Pokud k nákupu naskenujete účtenku, uloží se do Historie i s cenami a potraviny se objeví ve Spotřebě s odhadovaným datem spotřeby.</p><h2>Historie pro celou domácnost</h2><p>Pokud máte společnou domácnost přes iCloud, členové vidí seznam i historii nákupů a změny se ukážou hned. Jeden může doplňovat věci se štítkem 🎄 Vánoce, druhý mezitím nakupuje potraviny – a oba vidí, co už je koupené.</p><h2>Tipy</h2><ul><li>Nákup dokončete hned po zaplacení, ať je Historie přesná.</li><li>Před velkým nákupem otevřete Historii a minulý nákup vraťte do seznamu tlačítkem Přidat vše do seznamu.</li><li>Kolik jste utratili, ukážou <a href=\"statistiky-vydaju-za-nakupy.html\">statistiky</a> pod ikonou grafu v kartě Historie.</li></ul>",
       "faq": [
@@ -113,8 +113,8 @@
       ],
       "summary": "Shoppie’s shopping history shows every finished trip with the date, store and number of items. Swipe an item to the right to add it back to your list, or use Add All to List to bring back the whole trip – tags included. Shoppie also learns from your history what you’re probably running low on.",
       "shots_alt": [
-        "Shoppie’s list menu showing the Groceries and Drugstore lists with New List and Manage Lists",
-        "The History tab listing past trips by date with store, number of items and total"
+        "The History tab listing past trips by date with store, number of items and total",
+        "A past trip: an item swiped right showing Add to List, and Add All to List at the bottom"
       ],
       "body": "<p>When you finish a trip, Shoppie saves it to History. So you always know what you bought last time, and you can repeat your weekly shop with one tap.</p><h2>How it works</h2><ol><li>Tick items off in the shop.</li><li>When you’re done, tap <strong>Finish</strong> → <strong>Finish Shopping</strong>.</li><li>Ticked items are saved to History and removed from the list.</li></ol><p>For a step-by-step version with screenshots, see <a href=\"../navody/finish-shopping-shopping-history.html\">How to finish shopping and find it in your history</a>.</p><h2>Shopping history: what you bought last time</h2><p>The <strong>History</strong> tab shows every trip with the date, store and number of items. Open a trip and <strong>swipe an item to the right</strong> → <strong>Add to List</strong>. To bring back the whole trip, use <strong>Add All to List</strong> – handy when your weekly shop looks much the same. History also remembers each item’s <a href=\"shopping-list-tags.html\">tag</a>, so items come back with their tags.</p><h2>Why finishing a trip pays off</h2><p>A finished trip is more than a record. Shoppie learns from it what you buy and how often, and suggests what you’re probably running low on. If you scan the receipt, the trip is saved to History with prices, and food appears in Pantry with an estimated best-before date.</p><h2>History for the whole household</h2><p>If you share a household via iCloud, members see the list and the shopping history, and changes show up straight away. One person can keep adding things tagged 🎄 Christmas while another does the grocery run – and both can see what’s already been bought.</p><h2>Tips</h2><ul><li>Finish the trip right after paying so your History stays accurate.</li><li>Before a big shop, open History and bring back your last trip with Add All to List.</li><li>To see what you spent, open the <a href=\"grocery-spending-statistics.html\">statistics</a> with the chart icon on the History tab.</li></ul>",
       "faq": [
@@ -153,8 +153,8 @@
       ],
       "summary": "Der Einkaufsverlauf in Shoppie zeigt jeden abgeschlossenen Einkauf mit Datum, Geschäft und Anzahl der Artikel. Ein Wisch nach rechts setzt einen Artikel wieder auf die Liste, und mit Alle zur Liste hinzufügen holen Sie den ganzen Einkauf zurück – samt Tags. Aus dem Verlauf lernt Shoppie außerdem, was Ihnen wahrscheinlich bald ausgeht.",
       "shots_alt": [
-        "Das Menü der Listen in Shoppie mit Lebensmittel und Drogerie sowie Neue Liste und Listen verwalten",
-        "Der Tab Verlauf mit früheren Einkäufen nach Datum, mit Geschäft, Anzahl der Artikel und Summe"
+        "Der Tab Verlauf mit früheren Einkäufen nach Datum, mit Geschäft, Anzahl der Artikel und Summe",
+        "Ein früherer Einkauf: ein Artikel nach rechts gewischt mit Zur Liste hinzufügen, unten Alle zur Liste hinzufügen"
       ],
       "body": "<p>Schließen Sie einen Einkauf ab, speichert Shoppie ihn im Verlauf. So wissen Sie immer, was Sie zuletzt gekauft haben, und wiederholen den Wocheneinkauf mit einem Tipp.</p><h2>So funktioniert es</h2><ol><li>Haken Sie im Geschäft die Artikel ab.</li><li>Tippen Sie zum Schluss auf <strong>Abschließen</strong> → <strong>Einkauf abschließen</strong>.</li><li>Die abgehakten Artikel werden im Verlauf gespeichert und von der Liste entfernt.</li></ol><p>Eine Anleitung Schritt für Schritt mit Bildschirmfotos finden Sie unter <a href=\"../navody/einkauf-abschliessen-verlauf.html\">Einkauf abschließen und im Verlauf finden</a>.</p><h2>Einkaufsverlauf: was Sie zuletzt gekauft haben</h2><p>Der Tab <strong>Verlauf</strong> zeigt jeden Einkauf mit Datum, Geschäft und Anzahl der Artikel. Öffnen Sie einen Einkauf und <strong>wischen Sie einen Artikel nach rechts</strong> → <strong>Zur Liste hinzufügen</strong>. Den ganzen Einkauf holen Sie mit <strong>Alle zur Liste hinzufügen</strong> zurück – praktisch, wenn der Wocheneinkauf meist gleich aussieht. Der Verlauf merkt sich auch, welchen <a href=\"tags-in-der-einkaufsliste.html\">Tag</a> ein Artikel hatte, die Artikel kommen also mitsamt ihren Tags zurück.</p><h2>Statistik: was Sie im Monat ausgeben</h2><p>Über das Diagramm-Symbol im Tab Verlauf öffnen Sie die <strong>Statistik</strong>: Einkäufe, Artikel, ausgegebenes Geld und Geschäfte für einen Monat, 3 Monate oder ein Jahr. Einkäufe ohne Kassenbon schätzt Shoppie, dann steht „ca.“ beim Betrag. Was gezählt wird, wählen Sie unter <strong>Einstellungen → Verlauf → Ausgaben in der Statistik</strong>. Mehr unter <a href=\"ausgaben-statistik-einkauf.html\">Ausgaben-Statistik</a>.</p><h2>Warum sich das Abschließen lohnt</h2><p>Ein abgeschlossener Einkauf ist mehr als ein Eintrag. Shoppie lernt daraus, was Sie wie oft kaufen, und schlägt vor, was Ihnen wahrscheinlich bald ausgeht. Scannen Sie den <a href=\"kassenbon-scanner.html\">Kassenbon</a>, wird der Einkauf mit Preisen gespeichert, und Lebensmittel erscheinen im Vorrat mit einem geschätzten Ablaufdatum.</p><h2>Verlauf für den ganzen Haushalt</h2><p>Teilen Sie einen <a href=\"geteilte-einkaufsliste.html\">Haushalt über iCloud</a>, sehen die Mitglieder die Liste und den Einkaufsverlauf, und Änderungen erscheinen sofort. Eine Person ergänzt Dinge mit dem Tag 🎄 Weihnachten, während die andere Lebensmittel einkauft – und beide sehen, was schon gekauft ist.</p><h2>Tipps</h2><ul><li>Schließen Sie den Einkauf gleich nach dem Bezahlen ab, dann stimmt Ihr Verlauf.</li><li>Öffnen Sie vor einem großen Einkauf den Verlauf und holen Sie den letzten Einkauf mit Alle zur Liste hinzufügen zurück.</li></ul>",
       "faq": [

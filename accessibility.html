@@ -22,9 +22,9 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="stylesheet" href="assets/style.css">
   <script>
-    // Jediný JavaScript na webe: presmeruje podľa jazyka prehliadača (predvolene slovenčina).
+    // Presmeruje podľa jazyka prehliadača (predvolene angličtina – zhodne s x-default, rozhodnutie 10. 12. 2026).
     (function () {
-      var supported = ["sk", "cs", "en", "de"], target = "sk";
+      var supported = ["sk", "cs", "en", "de"], target = "en";
       var langs = navigator.languages || [navigator.language || ""];
       for (var i = 0; i < langs.length; i++) {
         var code = String(langs[i]).toLowerCase().slice(0, 2);

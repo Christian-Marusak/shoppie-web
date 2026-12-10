@@ -10,127 +10,200 @@
     "sk": {
       "slug": "odobrat-clena-opustit-domacnost",
       "title": "Ako odobrať člena alebo opustiť domácnosť",
-      "description": "Ako v Shoppie ukončiť zdieľanie nákupného zoznamu: vlastník môže odobrať člena, člen môže domácnosť opustiť.",
+      "description": "Ako v Shoppie ukončiť zdieľanie nákupného zoznamu: vlastník odoberie člena alebo zruší zdieľanie, člen môže domácnosť sám opustiť.",
       "keywords": [
         "ukončiť zdieľanie nákupného zoznamu",
         "odobrať člena domácnosti",
         "opustiť domácnosť"
       ],
-      "summary": "V Nastaveniach v sekcii Členovia domácnosti ťuknite na ⋯ pri mene. Vlastník môže člena odstrániť z domácnosti alebo zrušiť zdieľanie, člen môže z domácnosti odísť.",
+      "summary": "V karte Nastavenia v časti Členovia domácnosti ťuknite na ⋯ pri mene a zvoľte Odstrániť z domácnosti. Ak chcete zdieľanie ukončiť pre všetkých, ťuknite na červené tlačidlo Zrušiť zdieľanie pod členmi. Člen môže domácnosť opustiť sám tlačidlom Odísť z domácnosti.",
       "steps": [
         {
           "title": "Otvorte Členov domácnosti",
-          "text": "<p>V karte <strong>Nastavenia</strong> nájdite sekciu <strong>Členovia domácnosti</strong> a ťuknite na <strong>⋯</strong> pri mene.</p>"
+          "text": "<p>V karte <strong>Nastavenia</strong> je úplne hore časť <strong>Členovia domácnosti</strong> so všetkými, s ktorými zoznam zdieľate, aj s tými, ktorí pozvánku ešte neprijali.</p>"
         },
         {
-          "title": "Vlastník: odstrániť člena alebo zrušiť zdieľanie",
-          "text": "<p>Vyberte <strong>Odstrániť z domácnosti</strong> – zoznam zostane u vás a z druhého iPhonu zmizne. Alebo <strong>Zrušiť zdieľanie</strong> – ostatní stratia prístup a váš zoznam zostane u vás.</p>"
+          "title": "Vlastník: odstráňte jedného člena",
+          "text": "<p>Ťuknite na <strong>⋯</strong> pri mene a vyberte <strong>Odstrániť z domácnosti</strong>. Zoznam ostane u vás a z jeho iPhonu zmizne. Ostatní členovia zdieľajú ďalej.</p><p>Príklad: Tomáš sa odsťahoval na internát a už s vami nenakupuje. Odstránite len jeho, Jana ostáva.</p><p><strong>Tip:</strong> Rovnako zrušíte pozvánku, ktorú niekto ešte neprijal – napríklad keď ste ju poslali na zlé číslo.</p>",
+          "img": "08-1"
         },
         {
-          "title": "Člen: odísť z domácnosti",
-          "text": "<p>Vyberte <strong>Odísť z domácnosti</strong>. Zoznam zostane vlastníkovi domácnosti a vy začnete s prázdnym zoznamom.</p>"
+          "title": "Vlastník: zrušte zdieľanie pre všetkých",
+          "text": "<p>Pod členmi je samostatné červené tlačidlo <strong>Zrušiť zdieľanie</strong> (nie je v menu ⋯). Po ťuknutí stratia prístup všetci ostatní naraz a váš zoznam ostane len u vás.</p>"
+        },
+        {
+          "title": "Člen: odíďte z domácnosti",
+          "text": "<p>Ak ste v cudzej domácnosti, v časti <strong>Členovia domácnosti</strong> ťuknite na <strong>Odísť z domácnosti</strong>. Zoznam ostane vlastníkovi a ostatným, vy začnete s prázdnym zoznamom.</p><p><strong>Častá chyba:</strong> čakať, že si zoznam odnesiete. Ak niečo z neho chcete mať aj potom, zapíšte si to pred odchodom.</p>"
+        },
+        {
+          "title": "Čo vám ostane",
+          "text": "<p><a href=\"ulozit-zaruku-a-blocek-v-iphone.html\">Záruky</a> a nastavenia sa nikdy nezdieľali, takže vám ostanú vždy, nech domácnosť opustíte vy, alebo vás z nej niekto odstráni.</p><p>Neskôr sa môžete kedykoľvek pridať znova – stačí nová pozvánka. Postup je v návode <a href=\"zdielat-nakupny-zoznam-s-rodinou-iphone.html\">ako zdieľať nákupný zoznam s rodinou</a>.</p>"
         }
       ],
       "faq": [
         {
           "q": "Čo sa stane s mojimi zárukami, keď odídem?",
           "a": "Záruky a nastavenia sa nikdy nezdieľali, takže vám zostávajú."
+        },
+        {
+          "q": "Kde je Zrušiť zdieľanie?",
+          "a": "Je to samostatné červené tlačidlo pod zoznamom členov v Nastaveniach. V menu ⋯ pri mene je len Odstrániť z domácnosti."
+        },
+        {
+          "q": "Dozvie sa člen, že som ho odstránil?",
+          "a": "Zoznam domácnosti z jeho iPhonu zmizne. Ak ho chcete neskôr znova pridať, pošlite mu novú pozvánku."
         }
       ]
     },
     "cs": {
       "slug": "odebrat-clena-opustit-domacnost",
       "title": "Jak odebrat člena nebo opustit domácnost",
-      "description": "Jak v Shoppie ukončit sdílení nákupního seznamu: vlastník může odebrat člena, člen může domácnost opustit.",
+      "description": "Jak v Shoppie ukončit sdílení nákupního seznamu: vlastník odebere člena nebo zruší sdílení, člen může domácnost sám opustit.",
       "keywords": [
         "ukončit sdílení nákupního seznamu",
         "odebrat člena domácnosti",
         "opustit domácnost"
       ],
-      "summary": "V Nastavení v sekci Členové domácnosti klepněte na ⋯ u jména. Vlastník může člena odebrat z domácnosti nebo zrušit sdílení, člen může z domácnosti odejít.",
+      "summary": "V kartě Nastavení v části Členové domácnosti klepněte na ⋯ u jména a zvolte Odebrat z domácnosti. Pokud chcete sdílení ukončit pro všechny, klepněte na červené tlačítko Zrušit sdílení pod členy. Člen může domácnost opustit sám tlačítkem Odejít z domácnosti.",
       "steps": [
         {
           "title": "Otevřete Členy domácnosti",
-          "text": "<p>V kartě <strong>Nastavení</strong> najděte sekci <strong>Členové domácnosti</strong> a klepněte na <strong>⋯</strong> u jména.</p>"
+          "text": "<p>V kartě <strong>Nastavení</strong> je úplně nahoře část <strong>Členové domácnosti</strong> se všemi, se kterými seznam sdílíte, i s těmi, kdo pozvánku ještě nepřijali.</p>"
         },
         {
-          "title": "Vlastník: odebrat člena nebo zrušit sdílení",
-          "text": "<p>Vyberte <strong>Odebrat z domácnosti</strong> – seznam zůstane u vás a z druhého iPhonu zmizí. Nebo <strong>Zrušit sdílení</strong> – ostatní ztratí přístup a váš seznam zůstane u vás.</p>"
+          "title": "Vlastník: odeberte jednoho člena",
+          "text": "<p>Klepněte na <strong>⋯</strong> u jména a vyberte <strong>Odebrat z domácnosti</strong>. Seznam zůstane u vás a z jeho iPhonu zmizí. Ostatní členové sdílejí dál.</p><p>Příklad: Tomáš se odstěhoval na kolej a už s vámi nenakupuje. Odeberete jen jeho, Jana zůstává.</p><p><strong>Tip:</strong> Stejně zrušíte pozvánku, kterou někdo ještě nepřijal – například když jste ji poslali na špatné číslo.</p>",
+          "img": "08-1"
         },
         {
-          "title": "Člen: odejít z domácnosti",
-          "text": "<p>Vyberte <strong>Odejít z domácnosti</strong>. Seznam zůstane vlastníkovi domácnosti a vy začnete s prázdným seznamem.</p>"
+          "title": "Vlastník: zrušte sdílení pro všechny",
+          "text": "<p>Pod členy je samostatné červené tlačítko <strong>Zrušit sdílení</strong> (není v nabídce ⋯). Po klepnutí ztratí přístup všichni ostatní najednou a váš seznam zůstane jen u vás.</p>"
+        },
+        {
+          "title": "Člen: odejděte z domácnosti",
+          "text": "<p>Pokud jste v cizí domácnosti, v části <strong>Členové domácnosti</strong> klepněte na <strong>Odejít z domácnosti</strong>. Seznam zůstane vlastníkovi a ostatním, vy začnete s prázdným seznamem.</p><p><strong>Častá chyba:</strong> čekat, že si seznam odnesete. Pokud z něj něco chcete mít i potom, zapište si to před odchodem.</p>"
+        },
+        {
+          "title": "Co vám zůstane",
+          "text": "<p><a href=\"ulozit-zaruku-a-uctenku-v-iphonu.html\">Záruky</a> a nastavení se nikdy nesdílely, takže vám zůstanou vždy, ať domácnost opustíte vy, nebo vás z ní někdo odebere.</p><p>Později se můžete kdykoli přidat znovu – stačí nová pozvánka. Postup je v návodu <a href=\"sdilet-nakupni-seznam-s-rodinou-iphone.html\">jak sdílet nákupní seznam s rodinou</a>.</p>"
         }
       ],
       "faq": [
         {
           "q": "Co se stane s mými zárukami, když odejdu?",
           "a": "Záruky a nastavení se nikdy nesdílely, takže vám zůstávají."
+        },
+        {
+          "q": "Kde je Zrušit sdílení?",
+          "a": "Je to samostatné červené tlačítko pod seznamem členů v Nastavení. V nabídce ⋯ u jména je jen Odebrat z domácnosti."
+        },
+        {
+          "q": "Dozví se člen, že jsem ho odebral?",
+          "a": "Seznam domácnosti z jeho iPhonu zmizí. Pokud ho chcete později znovu přidat, pošlete mu novou pozvánku."
         }
       ]
     },
     "en": {
       "slug": "remove-member-leave-household",
       "title": "How to remove a member or leave a household",
-      "description": "How to stop sharing a shopping list in Shoppie: the owner can remove a member, and a member can leave the household.",
+      "description": "How to stop sharing a shopping list in Shoppie: the owner removes a member or stops sharing, and a member can leave the household on their own.",
       "keywords": [
         "stop sharing shopping list",
         "remove household member",
         "leave household"
       ],
-      "summary": "In Settings, under Household Members, tap ⋯ next to a name. The owner can remove a member or stop sharing; a member can leave the household.",
+      "summary": "On the Settings tab, under Household Members, tap ⋯ next to a name and choose Remove from Household. To stop sharing with everyone, tap the red Stop Sharing button below the members. A member can leave on their own with Leave Household.",
       "steps": [
         {
           "title": "Open Household Members",
-          "text": "<p>On the <strong>Settings</strong> tab, find <strong>Household Members</strong> and tap <strong>⋯</strong> next to a name.</p>"
+          "text": "<p>At the very top of the <strong>Settings</strong> tab is <strong>Household Members</strong>, listing everyone you share with – including people who haven’t accepted their invitation yet.</p>"
         },
         {
-          "title": "Owner: remove a member or stop sharing",
-          "text": "<p>Choose <strong>Remove from Household</strong> – the list stays with you and disappears from the other iPhone. Or <strong>Stop Sharing</strong> – everyone else loses access and your list stays with you.</p>"
+          "title": "Owner: remove one member",
+          "text": "<p>Tap <strong>⋯</strong> next to a name and choose <strong>Remove from Household</strong>. The list stays with you and disappears from their iPhone. Everyone else keeps sharing.</p><p>Example: Tom has moved out to university and no longer shops with you. You remove just him; Anna stays.</p><p><strong>Tip:</strong> this also cancels an invitation that hasn’t been accepted yet – for example one sent to the wrong number.</p>",
+          "img": "08-1"
+        },
+        {
+          "title": "Owner: stop sharing with everyone",
+          "text": "<p>Below the members there is a separate red <strong>Stop Sharing</strong> button (it isn’t in the ⋯ menu). Tap it and everyone else loses access at once; your list stays with you.</p>"
         },
         {
           "title": "Member: leave the household",
-          "text": "<p>Choose <strong>Leave Household</strong>. The list stays with the household’s owner and you start with an empty list.</p>"
+          "text": "<p>If you’re in someone else’s household, tap <strong>Leave Household</strong> under <strong>Household Members</strong>. The list stays with the owner and the others, and you start with an empty list.</p><p><strong>Common mistake:</strong> expecting to take the list with you. If you want to keep anything from it, note it down before you leave.</p>"
+        },
+        {
+          "title": "What you keep",
+          "text": "<p><a href=\"save-warranty-and-receipt-on-iphone.html\">Warranties</a> and settings were never shared, so they always stay with you, whether you leave or someone removes you.</p><p>You can rejoin at any time with a new invitation. See <a href=\"share-shopping-list-with-family-iphone.html\">how to share a shopping list with your family</a>.</p>"
         }
       ],
       "faq": [
         {
           "q": "What happens to my warranties when I leave?",
           "a": "Warranties and settings were never shared, so they stay with you."
+        },
+        {
+          "q": "Where is Stop Sharing?",
+          "a": "It’s a separate red button below the member list in Settings. The ⋯ menu next to a name only has Remove from Household."
+        },
+        {
+          "q": "Will the member notice I removed them?",
+          "a": "The household list disappears from their iPhone. To add them again later, send a new invitation."
         }
       ]
     },
     "de": {
       "slug": "mitglied-entfernen-haushalt-verlassen",
       "title": "Mitglied entfernen oder den Haushalt verlassen",
-      "description": "So beenden Sie das Teilen einer Einkaufsliste in Shoppie: Der Eigentümer kann ein Mitglied entfernen, ein Mitglied kann den Haushalt verlassen.",
+      "description": "So beenden Sie das Teilen einer Einkaufsliste in Shoppie: Der Eigentümer entfernt ein Mitglied oder beendet das Teilen, Mitglieder können selbst gehen.",
       "keywords": [
         "Mitglied entfernen",
         "Haushalt verlassen",
         "Einkaufsliste nicht mehr teilen"
       ],
-      "summary": "Sie möchten die Einkaufsliste nicht mehr teilen? Ganz oben in den Einstellungen sehen Sie die Mitglieder des Haushalts. Der Eigentümer kann ein Mitglied entfernen oder das Teilen beenden, ein Mitglied kann den Haushalt verlassen.",
+      "summary": "Tippen Sie in den Einstellungen unter Mitglieder des Haushalts neben einem Namen auf ⋯ und wählen Sie Aus dem Haushalt entfernen. Möchten Sie das Teilen für alle beenden, tippen Sie auf die rote Taste Teilen beenden unter den Mitgliedern. Ein Mitglied kann selbst mit Haushalt verlassen gehen.",
       "steps": [
         {
           "title": "Mitglieder des Haushalts öffnen",
-          "text": "<p>Ganz oben im Tab <strong>Einstellungen</strong> finden Sie <strong>Mitglieder des Haushalts</strong> mit allen Personen, die Ihre Liste teilen.</p>"
+          "text": "<p>Ganz oben im Tab <strong>Einstellungen</strong> finden Sie <strong>Mitglieder des Haushalts</strong> mit allen Personen, die Ihre Liste teilen – auch mit denen, die die Einladung noch nicht angenommen haben.</p>"
         },
         {
-          "title": "Eigentümer: Mitglied entfernen oder Teilen beenden",
-          "text": "<p>Tippen Sie neben einem Namen auf <strong>⋯</strong> und wählen Sie <strong>Aus dem Haushalt entfernen</strong> – die Liste bleibt bei Ihnen und verschwindet vom anderen iPhone. Oder tippen Sie auf <strong>Teilen beenden</strong> – alle anderen verlieren den Zugriff, Ihre Liste bleibt bei Ihnen.</p>"
+          "title": "Eigentümer: ein Mitglied entfernen",
+          "text": "<p>Tippen Sie neben einem Namen auf <strong>⋯</strong> und wählen Sie <strong>Aus dem Haushalt entfernen</strong>. Die Liste bleibt bei Ihnen und verschwindet von seinem iPhone. Alle anderen teilen weiter.</p><p>Beispiel: Thomas ist zum Studium ausgezogen und kauft nicht mehr mit ein. Sie entfernen nur ihn, Anna bleibt.</p><p><strong>Tipp:</strong> So ziehen Sie auch eine Einladung zurück, die noch nicht angenommen wurde – etwa wenn sie an die falsche Nummer ging.</p>",
+          "img": "08-1"
+        },
+        {
+          "title": "Eigentümer: Teilen für alle beenden",
+          "text": "<p>Unter den Mitgliedern gibt es eine eigene rote Taste <strong>Teilen beenden</strong> (sie ist nicht im Menü ⋯). Danach verlieren alle anderen auf einmal den Zugriff, Ihre Liste bleibt bei Ihnen.</p>"
         },
         {
           "title": "Mitglied: Haushalt verlassen",
-          "text": "<p>Tippen Sie auf <strong>Haushalt verlassen</strong>. Die Liste bleibt beim Eigentümer des Haushalts, und Sie beginnen mit einer leeren Liste.</p>"
+          "text": "<p>Sind Sie in einem fremden Haushalt, tippen Sie unter <strong>Mitglieder des Haushalts</strong> auf <strong>Haushalt verlassen</strong>. Die Liste bleibt beim Eigentümer und den anderen, Sie beginnen mit einer leeren Liste.</p><p><strong>Häufiger Fehler:</strong> zu erwarten, dass Sie die Liste mitnehmen. Was Sie behalten möchten, notieren Sie sich vorher.</p>"
+        },
+        {
+          "title": "Was Ihnen bleibt",
+          "text": "<p><a href=\"garantie-und-kassenbon-speichern.html\">Garantien</a> und Einstellungen wurden nie geteilt. Sie bleiben Ihnen immer – egal, ob Sie gehen oder entfernt werden.</p><p>Mit einer neuen Einladung können Sie jederzeit wieder beitreten. So geht’s: <a href=\"einkaufsliste-mit-familie-teilen-iphone.html\">Einkaufsliste mit der Familie teilen</a>.</p>"
         }
       ],
       "faq": [
         {
           "q": "Was passiert mit meinen Garantien, wenn ich den Haushalt verlasse?",
           "a": "Garantien und Einstellungen wurden nie geteilt, sie bleiben also bei Ihnen."
+        },
+        {
+          "q": "Wo finde ich Teilen beenden?",
+          "a": "Es ist eine eigene rote Taste unter der Liste der Mitglieder in den Einstellungen. Im Menü ⋯ neben einem Namen steht nur Aus dem Haushalt entfernen."
+        },
+        {
+          "q": "Merkt das Mitglied, dass ich es entfernt habe?",
+          "a": "Die Liste des Haushalts verschwindet von seinem iPhone. Möchten Sie es später wieder aufnehmen, senden Sie eine neue Einladung."
         }
       ]
     }
   },
-  "updated": "2026-12-01"
+  "recommended": [
+    "vymazat-udaje",
+    "stitky-na-zozname"
+  ],
+  "feature": "spolocna-domacnost",
+  "updated": "2026-12-10"
 }

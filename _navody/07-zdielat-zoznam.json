@@ -5,41 +5,58 @@
   "related": [
     "odobrat-clena",
     "synchronizacia",
-    "viac-zoznamov"
+    "stitky-na-zozname"
   ],
   "langs": {
     "sk": {
       "slug": "zdielat-nakupny-zoznam-s-rodinou-iphone",
       "title": "Ako zdieľať nákupný zoznam s rodinou na iPhone",
-      "description": "Ako v Shoppie pozvať rodinu do spoločnej domácnosti cez iCloud a zdieľať nákupný zoznam – zmeny vidia všetci hneď.",
+      "description": "Ako v Shoppie pozvať rodinu do spoločnej domácnosti cez iCloud a zdieľať nákupný zoznam. Bez registrácie, zmeny vidia všetci hneď.",
       "keywords": [
         "zdieľaný nákupný zoznam",
         "spoločný nákupný zoznam pre rodinu",
         "zdieľať nákupný zoznam iPhone"
       ],
-      "summary": "V Nastaveniach v časti Zdieľanie ťuknite na Pozvať do domácnosti a pošlite pozvánku, napríklad cez Správy. Zdieľanie prebieha cez iCloud, takže stačí, aby mal každý iPhone s prihláseným iCloudom. Zdieľa sa všetko okrem záruk a nastavení.",
+      "summary": "V karte Nastavenia v časti Zdieľanie ťuknite na Pozvať do domácnosti a pošlite pozvánku, napríklad cez Správy. Zdieľa sa cez iCloud, účet ani registrácia netreba. S domácnosťou zdieľate všetko okrem záruk a nastavení a zmeny vidia všetci hneď.",
       "steps": [
         {
-          "title": "Otvorte Zdieľanie",
-          "text": "<p>V karte <strong>Nastavenia</strong> nájdite sekciu <strong>Zdieľanie</strong>. Ak vidíte výzvu na prihlásenie, prihláste sa do iCloudu v Nastaveniach iPhonu.</p>"
+          "title": "Skontrolujte iCloud",
+          "text": "<p>Zdieľanie ide cez iCloud, preto musíte byť vy aj pozvaný prihlásení do iCloudu (Nastavenia iPhonu → vaše meno). Obaja potrebujete najnovšiu verziu Shoppie – pozrite si aktualizácie v App Store.</p>"
+        },
+        {
+          "title": "Otvorte Zdieľanie a ťuknite na Pozvať do domácnosti",
+          "text": "<p>V karte <strong>Nastavenia</strong> je úplne hore časť <strong>Zdieľanie</strong>. Kým ste nikoho nepozvali, je v nej len tlačidlo <strong>Pozvať do domácnosti</strong>. Ťuknite naň.</p>",
+          "img": "07-1"
         },
         {
           "title": "Pošlite pozvánku",
-          "text": "<p>Ťuknite na <strong>Pozvať do domácnosti</strong> a vyberte, ako pozvánku pošlete – napríklad Správy alebo Mail. Pozvaný ju otvorí na svojom iPhone a pridá sa. Pozývať môže len vlastník domácnosti.</p>"
+          "text": "<p>Vyberte, ako pozvánku pošlete – napríklad <strong>Správy</strong>, <strong>Mail</strong> alebo WhatsApp. Pozvaný ju otvorí na svojom iPhone a pridá sa do domácnosti.</p><p>Pozývať môže len vlastník domácnosti, teda ten, kto pozvánku poslal ako prvý.</p>"
         },
         {
           "title": "Skontrolujte členov",
-          "text": "<p>V sekcii <strong>Členovia domácnosti</strong> vidíte, kto sa pridal. Pri pozvanom, ktorý sa ešte nepridal, je „Ešte neprijal(a) pozvánku“. Ďalšieho člena pridáte cez <strong>Pozvať ďalšieho</strong>.</p>"
+          "text": "<p>Po prvej pozvánke sa časť premenuje na <strong>Členovia domácnosti</strong>. Vidíte v nej všetkých pozvaných, aj tých, ktorí ešte neprijali – pri nich je „Ešte neprijal(a) pozvánku“. Ďalšieho člena pridáte tlačidlom <strong>Pozvať ďalšieho</strong>.</p><p>Príklad: pozvete Janu aj syna Tomáša. Jana prijme hneď, Tomáš večer – dovtedy pri ňom svieti, že pozvánku ešte neprijal.</p>"
+        },
+        {
+          "title": "Čo všetko sa zdieľa",
+          "text": "<p>S domácnosťou zdieľate všetko okrem záruk a nastavení:</p><ul><li>nákupný zoznam so <a href=\"stitky-na-nakupnom-zozname.html\">štítkami</a>,</li><li><a href=\"dokoncit-nakup-historia-nakupov.html\">históriu nákupov</a> a <a href=\"datum-spotreby-potravin-aplikacia.html\">Spotrebu</a>,</li><li><a href=\"pravidelne-nakupy-opakovane-polozky.html\">pravidelné položky</a> a predajne,</li><li>vlastné ceny pri odhade nákupu a <a href=\"pridat-vernostne-karty-do-mobilu.html\">vernostné karty</a> (novinka vo verzii 1.2).</li></ul><p>Kto sa pridá, prinesie si aj svoje položky a štítky, takže nič nestratí.</p>"
+        },
+        {
+          "title": "Nakupujte spolu",
+          "text": "<p>Keď Jana doma pridá mlieko, chlieb a 2 kg zemiakov, vy ich v obchode uvidíte o pár sekúnd. Ostatní dostanú jedno spoločné upozornenie, nie správu za každú položku. A keď niečo odškrtnete, Jana hneď vie, že to už netreba kupovať.</p><p><strong>Tip:</strong> Ak zmeny nevidíte, pozrite si návod <a href=\"nakupny-zoznam-sa-nesynchronizuje.html\">čo robiť, keď sa zoznam nesynchronizuje</a>.</p>"
         }
       ],
       "faq": [
         {
           "q": "Čo všetko sa s domácnosťou zdieľa?",
-          "a": "Všetko okrem záruk a nastavení – zoznam so štítkami, história nákupov, Spotreba a pravidelné položky. Kto sa pridá, prinesie si aj svoje položky a štítky. Všetci v domácnosti potrebujú najnovšiu verziu Shoppie."
+          "a": "Všetko okrem záruk a nastavení – zoznam so štítkami, história nákupov, Spotreba, pravidelné položky, predajne, vlastné ceny a vernostné karty. Kto sa pridá, prinesie si aj svoje položky a štítky. Všetci v domácnosti potrebujú najnovšiu verziu Shoppie. Viac: <a href=\"../funkcie/zdielany-nakupny-zoznam.html\">Zdieľaný nákupný zoznam</a>."
         },
         {
-          "q": "Potrebuje pozvaný aplikáciu?",
-          "a": "Áno, pozvaný potrebuje iPhone so Shoppie a prihlásený iCloud."
+          "q": "Potrebuje pozvaný aplikáciu alebo účet?",
+          "a": "Potrebuje iPhone so Shoppie a prihlásený iCloud. Účet v Shoppie ani registráciu nie."
+        },
+        {
+          "q": "Ako zdieľanie ukončím?",
+          "a": "Člena odstránite alebo zdieľanie zrušíte v Nastaveniach v časti Členovia domácnosti. Postup je v návode <a href=\"odobrat-clena-opustit-domacnost.html\">ako odobrať člena alebo opustiť domácnosť</a>."
         },
         {
           "q": "Čo sa stane, keď prijmem pozvánku do inej domácnosti?",
@@ -50,35 +67,52 @@
     "cs": {
       "slug": "sdilet-nakupni-seznam-s-rodinou-iphone",
       "title": "Jak sdílet nákupní seznam s rodinou na iPhonu",
-      "description": "Jak v Shoppie pozvat rodinu do společné domácnosti přes iCloud a sdílet nákupní seznam – změny vidí všichni hned.",
+      "description": "Jak v Shoppie pozvat rodinu do společné domácnosti přes iCloud a sdílet nákupní seznam. Bez registrace, změny vidí všichni hned.",
       "keywords": [
         "sdílený nákupní seznam",
         "společný nákupní seznam pro rodinu",
         "sdílet nákupní seznam iPhone"
       ],
-      "summary": "V Nastavení v části Sdílení klepněte na Pozvat do domácnosti a pošlete pozvánku, například přes Zprávy. Sdílení probíhá přes iCloud, takže stačí, aby měl každý iPhone s přihlášeným iCloudem. Sdílí se vše kromě záruk a nastavení.",
+      "summary": "V kartě Nastavení v části Sdílení klepněte na Pozvat do domácnosti a pošlete pozvánku, například přes Zprávy. Sdílí se přes iCloud, účet ani registrace nejsou potřeba. S domácností sdílíte vše kromě záruk a nastavení a změny vidí všichni hned.",
       "steps": [
         {
-          "title": "Otevřete Sdílení",
-          "text": "<p>V kartě <strong>Nastavení</strong> najděte sekci <strong>Sdílení</strong>. Pokud vidíte výzvu k přihlášení, přihlaste se k iCloudu v Nastavení iPhonu.</p>"
+          "title": "Zkontrolujte iCloud",
+          "text": "<p>Sdílení jde přes iCloud, proto musíte být vy i pozvaný přihlášení k iCloudu (Nastavení iPhonu → vaše jméno). Oba potřebujete nejnovější verzi Shoppie – podívejte se na aktualizace v App Storu.</p>"
+        },
+        {
+          "title": "Otevřete Sdílení a klepněte na Pozvat do domácnosti",
+          "text": "<p>V kartě <strong>Nastavení</strong> je úplně nahoře část <strong>Sdílení</strong>. Dokud jste nikoho nepozvali, je v ní jen tlačítko <strong>Pozvat do domácnosti</strong>. Klepněte na něj.</p>",
+          "img": "07-1"
         },
         {
           "title": "Pošlete pozvánku",
-          "text": "<p>Klepněte na <strong>Pozvat do domácnosti</strong> a vyberte, jak pozvánku pošlete – například Zprávy nebo Mail. Pozvaný ji otevře na svém iPhonu a přidá se. Zvát může jen vlastník domácnosti.</p>"
+          "text": "<p>Vyberte, jak pozvánku pošlete – například <strong>Zprávy</strong>, <strong>Mail</strong> nebo WhatsApp. Pozvaný ji otevře na svém iPhonu a přidá se do domácnosti.</p><p>Zvát může jen vlastník domácnosti, tedy ten, kdo pozvánku poslal jako první.</p>"
         },
         {
           "title": "Zkontrolujte členy",
-          "text": "<p>V sekci <strong>Členové domácnosti</strong> vidíte, kdo se přidal. U pozvaného, který se ještě nepřidal, je „Ještě nepřijal(a) pozvánku“. Dalšího člena přidáte přes <strong>Pozvat dalšího</strong>.</p>"
+          "text": "<p>Po první pozvánce se část přejmenuje na <strong>Členové domácnosti</strong>. Vidíte v ní všechny pozvané, i ty, kdo ještě nepřijali – u nich je „Ještě nepřijal(a) pozvánku“. Dalšího člena přidáte tlačítkem <strong>Pozvat dalšího</strong>.</p><p>Příklad: pozvete Janu i syna Tomáše. Jana přijme hned, Tomáš večer – do té doby u něj svítí, že pozvánku ještě nepřijal.</p>"
+        },
+        {
+          "title": "Co všechno se sdílí",
+          "text": "<p>S domácností sdílíte vše kromě záruk a nastavení:</p><ul><li>nákupní seznam se <a href=\"stitky-na-nakupnim-seznamu.html\">štítky</a>,</li><li><a href=\"dokoncit-nakup-historie-nakupu.html\">historii nákupů</a> a <a href=\"datum-spotreby-potravin-aplikace.html\">Spotřebu</a>,</li><li><a href=\"pravidelne-nakupy-opakovane-polozky.html\">pravidelné položky</a> a prodejny,</li><li>vlastní ceny u odhadu nákupu a <a href=\"pridat-vernostni-karty-do-mobilu.html\">věrnostní karty</a> (novinka ve verzi 1.2).</li></ul><p>Kdo se přidá, přinese si i své položky a štítky, takže nic neztratí.</p>"
+        },
+        {
+          "title": "Nakupujte společně",
+          "text": "<p>Když Jana doma přidá mléko, rohlíky a 2 kg brambor, vy je v obchodě uvidíte za pár sekund. Ostatní dostanou jedno společné upozornění, ne zprávu za každou položku. A když něco odškrtnete, Jana hned ví, že to už kupovat nemusí.</p><p><strong>Tip:</strong> Pokud změny nevidíte, podívejte se na návod <a href=\"nakupni-seznam-se-nesynchronizuje.html\">co dělat, když se seznam nesynchronizuje</a>.</p>"
         }
       ],
       "faq": [
         {
           "q": "Co všechno se s domácností sdílí?",
-          "a": "Vše kromě záruk a nastavení – seznam se štítky, historie nákupů, Spotřeba a pravidelné položky. Kdo se přidá, přinese si i své položky a štítky. Všichni v domácnosti potřebují nejnovější verzi Shoppie."
+          "a": "Vše kromě záruk a nastavení – seznam se štítky, historie nákupů, Spotřeba, pravidelné položky, prodejny, vlastní ceny a věrnostní karty. Kdo se přidá, přinese si i své položky a štítky. Všichni v domácnosti potřebují nejnovější verzi Shoppie. Více: <a href=\"../funkcie/sdileny-nakupni-seznam.html\">Sdílený nákupní seznam</a>."
         },
         {
-          "q": "Potřebuje pozvaný aplikaci?",
-          "a": "Ano, pozvaný potřebuje iPhone se Shoppie a přihlášený iCloud."
+          "q": "Potřebuje pozvaný aplikaci nebo účet?",
+          "a": "Potřebuje iPhone se Shoppie a přihlášený iCloud. Účet v Shoppie ani registraci ne."
+        },
+        {
+          "q": "Jak sdílení ukončím?",
+          "a": "Člena odeberete nebo sdílení zrušíte v Nastavení v části Členové domácnosti. Postup je v návodu <a href=\"odebrat-clena-opustit-domacnost.html\">jak odebrat člena nebo opustit domácnost</a>."
         },
         {
           "q": "Co se stane, když přijmu pozvánku do jiné domácnosti?",
@@ -89,35 +123,52 @@
     "en": {
       "slug": "share-shopping-list-with-family-iphone",
       "title": "How to share a shopping list with your family on iPhone",
-      "description": "How to invite your family to a shared household in Shoppie via iCloud and share your shopping list – everyone sees changes straight away.",
+      "description": "How to invite your family to a shared household in Shoppie via iCloud and share your shopping list. No sign-up, and everyone sees changes straight away.",
       "keywords": [
         "shared shopping list",
         "family shopping list app",
         "share shopping list iPhone"
       ],
-      "summary": "In Settings, under Sharing, tap Invite to Household and send the invitation, for example via Messages. Sharing works through iCloud, so everyone just needs an iPhone signed in to iCloud. Everything is shared except warranties and settings.",
+      "summary": "On the Settings tab, under Sharing, tap Invite to Household and send the invitation, for example via Messages. Sharing runs through iCloud, so nobody needs an account or sign-up. You share everything except warranties and settings, and everyone sees changes straight away.",
       "steps": [
         {
-          "title": "Open Sharing",
-          "text": "<p>On the <strong>Settings</strong> tab, find the <strong>Sharing</strong> section. If you see a prompt to sign in, sign in to iCloud in iPhone Settings.</p>"
+          "title": "Check iCloud",
+          "text": "<p>Sharing works through iCloud, so you and the person you invite both need to be signed in to iCloud (iPhone Settings → your name). You both also need the latest version of Shoppie – check for updates in the App Store.</p>"
         },
         {
-          "title": "Send an invitation",
-          "text": "<p>Tap <strong>Invite to Household</strong> and choose how to send it – for example Messages or Mail. They open it on their iPhone and join. Only the household owner can invite.</p>"
+          "title": "Open Sharing and tap Invite to Household",
+          "text": "<p>At the very top of the <strong>Settings</strong> tab is the <strong>Sharing</strong> section. Until you’ve invited someone, it only has the <strong>Invite to Household</strong> button. Tap it.</p>",
+          "img": "07-1"
+        },
+        {
+          "title": "Send the invitation",
+          "text": "<p>Choose how to send it – for example <strong>Messages</strong>, <strong>Mail</strong> or WhatsApp. They open it on their iPhone and join your household.</p><p>Only the household owner – the person who sent the first invitation – can invite people.</p>"
         },
         {
           "title": "Check the members",
-          "text": "<p><strong>Household Members</strong> shows who has joined. Someone who hasn’t joined yet shows “Hasn’t accepted yet”. Add more people with <strong>Invite Someone Else</strong>.</p>"
+          "text": "<p>After the first invitation, the section is renamed <strong>Household Members</strong>. It lists everyone you’ve invited, including people who haven’t accepted yet – they show “Hasn’t accepted yet”. Add more people with <strong>Invite Someone Else</strong>.</p><p>Example: you invite Anna and your son Tom. Anna accepts straight away, Tom in the evening – until then he shows as not accepted.</p>"
+        },
+        {
+          "title": "What is shared",
+          "text": "<p>You share everything with your household except warranties and settings:</p><ul><li>the shopping list with its <a href=\"how-to-use-tags-on-shopping-list.html\">tags</a>,</li><li><a href=\"finish-shopping-shopping-history.html\">shopping history</a> and <a href=\"track-food-best-before-dates-app.html\">Pantry</a>,</li><li><a href=\"regular-items-repeat-purchases.html\">recurring items</a> and stores,</li><li>your own prices for the cost estimate and <a href=\"how-to-add-loyalty-cards-to-shoppie.html\">loyalty cards</a> (new in version 1.2).</li></ul><p>Whoever joins brings their own items and tags along, so nothing gets lost.</p>"
+        },
+        {
+          "title": "Shop together",
+          "text": "<p>When Anna adds milk, bread and 2 kg of potatoes at home, you’ll see them in the shop within seconds. Everyone else gets one combined notification, not a message for every item. And when you tick something off, Anna knows straight away it’s been bought.</p><p><strong>Tip:</strong> not seeing changes? See <a href=\"shopping-list-not-syncing.html\">what to do when the list isn’t syncing</a>.</p>"
         }
       ],
       "faq": [
         {
           "q": "What is shared with the household?",
-          "a": "Everything except warranties and settings – the list with its tags, shopping history, Pantry and regular items. Whoever joins brings their own items and tags too. Everyone in the household needs the latest version of Shoppie."
+          "a": "Everything except warranties and settings – the list with its tags, shopping history, Pantry, recurring items, stores, your own prices and loyalty cards. Whoever joins brings their own items and tags too. Everyone in the household needs the latest version of Shoppie. More: <a href=\"../funkcie/shared-shopping-list.html\">Shared shopping list</a>."
         },
         {
-          "q": "Does the person I invite need the app?",
-          "a": "Yes – an iPhone with Shoppie, signed in to iCloud."
+          "q": "Does the person I invite need the app or an account?",
+          "a": "They need an iPhone with Shoppie, signed in to iCloud. No Shoppie account or sign-up."
+        },
+        {
+          "q": "How do I stop sharing?",
+          "a": "Remove a member or stop sharing in Settings under Household Members. See <a href=\"remove-member-leave-household.html\">how to remove a member or leave a household</a>."
         },
         {
           "q": "What happens when I accept an invitation to another household?",
@@ -128,25 +179,38 @@
     "de": {
       "slug": "einkaufsliste-mit-familie-teilen-iphone",
       "title": "Einkaufsliste mit der Familie teilen – auf dem iPhone",
-      "description": "So teilen Sie die Einkaufsliste mit der Familie: Laden Sie sie über iCloud in einen gemeinsamen Haushalt in Shoppie ein. Alle sehen Änderungen sofort.",
+      "description": "So laden Sie Ihre Familie über iCloud in einen gemeinsamen Haushalt in Shoppie ein und teilen die Einkaufsliste – ohne Anmeldung, alle sehen Änderungen sofort.",
       "keywords": [
         "Einkaufsliste mit der Familie teilen",
         "geteilte Einkaufsliste",
         "Einkaufsliste teilen iPhone"
       ],
-      "summary": "So können Sie die Einkaufsliste mit der Familie teilen: Tippen Sie in den Einstellungen unter Teilen auf In den Haushalt einladen und senden Sie die Einladung, etwa per Nachrichten. Das Teilen läuft über iCloud, alle brauchen also nur ein iPhone mit iCloud. Geteilt wird alles außer Garantien und Einstellungen.",
+      "summary": "So können Sie die Einkaufsliste mit der Familie teilen: Tippen Sie in den Einstellungen unter Teilen auf In den Haushalt einladen und senden Sie die Einladung, etwa per Nachrichten. Das Teilen läuft über iCloud, ohne Konto und ohne Anmeldung. Geteilt wird alles außer Garantien und Einstellungen.",
       "steps": [
         {
-          "title": "Teilen öffnen",
-          "text": "<p>Ganz oben im Tab <strong>Einstellungen</strong> finden Sie den Bereich <strong>Teilen</strong>. Sehen Sie dort einen Hinweis zur Anmeldung, melden Sie sich in den iPhone-Einstellungen bei iCloud an.</p>"
+          "title": "iCloud prüfen",
+          "text": "<p>Geteilt wird über iCloud. Sie und die eingeladene Person müssen also bei iCloud angemeldet sein (iPhone-Einstellungen → Ihr Name). Außerdem brauchen beide die neueste Version von Shoppie – schauen Sie im App Store nach Updates.</p>"
+        },
+        {
+          "title": "Teilen öffnen und auf In den Haushalt einladen tippen",
+          "text": "<p>Ganz oben im Tab <strong>Einstellungen</strong> finden Sie den Bereich <strong>Teilen</strong>. Solange Sie noch niemanden eingeladen haben, steht dort nur die Taste <strong>In den Haushalt einladen</strong>. Tippen Sie darauf.</p>",
+          "img": "07-1"
         },
         {
           "title": "Einladung senden",
-          "text": "<p>Tippen Sie auf <strong>In den Haushalt einladen</strong> und wählen Sie, wie Sie die Einladung senden – zum Beispiel per Nachrichten oder Mail. Die eingeladene Person öffnet sie auf ihrem iPhone und tritt bei. Nur der Eigentümer des Haushalts kann einladen.</p>"
+          "text": "<p>Wählen Sie, wie Sie die Einladung senden – zum Beispiel per <strong>Nachrichten</strong>, <strong>Mail</strong> oder WhatsApp. Die eingeladene Person öffnet sie auf ihrem iPhone und tritt Ihrem Haushalt bei.</p><p>Einladen kann nur der Eigentümer des Haushalts, also wer die erste Einladung gesendet hat.</p>"
         },
         {
           "title": "Mitglieder prüfen",
-          "text": "<p>Unter <strong>Mitglieder des Haushalts</strong> sehen Sie, wer beigetreten ist. Bei Personen, die noch nicht beigetreten sind, steht „Hat noch nicht angenommen“. Weitere Personen laden Sie mit <strong>Weitere Person einladen</strong> ein.</p>"
+          "text": "<p>Nach der ersten Einladung heißt der Bereich <strong>Mitglieder des Haushalts</strong>. Dort sehen Sie alle Eingeladenen, auch wer noch nicht angenommen hat – bei ihnen steht „Hat noch nicht angenommen“. Weitere Personen laden Sie mit <strong>Weitere Person einladen</strong> ein.</p><p>Beispiel: Sie laden Anna und Ihren Sohn Thomas ein. Anna nimmt sofort an, Thomas erst am Abend – bis dahin steht bei ihm, dass er noch nicht angenommen hat.</p>"
+        },
+        {
+          "title": "Was geteilt wird",
+          "text": "<p>Mit dem Haushalt teilen Sie alles außer Garantien und Einstellungen:</p><ul><li>die Einkaufsliste mit ihren <a href=\"tags-auf-der-einkaufsliste.html\">Tags</a>,</li><li>den <a href=\"einkauf-abschliessen-verlauf.html\">Einkaufsverlauf</a> und den <a href=\"ablaufdatum-lebensmittel-app.html\">Vorrat</a>,</li><li><a href=\"regelmaessige-artikel.html\">regelmäßige Artikel</a> und Geschäfte,</li><li>eigene Preise für die Einkaufsschätzung und <a href=\"kundenkarten-aufs-handy-uebertragen.html\">Kundenkarten</a> (neu in Version 1.2).</li></ul><p>Wer beitritt, bringt seine eigenen Artikel und Tags mit – es geht nichts verloren.</p>"
+        },
+        {
+          "title": "Gemeinsam einkaufen",
+          "text": "<p>Setzt Anna zu Hause Milch, Brot und 2 kg Kartoffeln auf die Liste, sehen Sie die Artikel im Geschäft nach wenigen Sekunden. Die anderen bekommen eine gemeinsame Mitteilung, nicht eine pro Artikel. Und haken Sie etwas ab, weiß Anna sofort, dass es schon gekauft ist.</p><p><strong>Tipp:</strong> Sie sehen keine Änderungen? Lesen Sie, <a href=\"einkaufsliste-synchronisiert-nicht.html\">was zu tun ist, wenn sich die Liste nicht synchronisiert</a>.</p>"
         }
       ],
       "faq": [
@@ -155,8 +219,12 @@
           "a": "Alles außer Garantien und Einstellungen: die Liste mit ihren Tags, Einkaufsverlauf, Vorrat, regelmäßige Artikel, Geschäfte mit der Reihenfolge ihrer Gänge, eigene Preise und Kundenkarten. Wer beitritt, bringt auch seine eigenen Artikel und Tags mit. Alle im Haushalt brauchen die neueste Version von Shoppie. Mehr dazu: <a href=\"../funkcie/geteilte-einkaufsliste.html\">Geteilte Einkaufsliste</a>."
         },
         {
-          "q": "Braucht die eingeladene Person die App?",
-          "a": "Ja – ein iPhone mit Shoppie, angemeldet bei iCloud."
+          "q": "Braucht die eingeladene Person die App oder ein Konto?",
+          "a": "Sie braucht ein iPhone mit Shoppie, angemeldet bei iCloud. Ein Shoppie-Konto oder eine Anmeldung braucht sie nicht."
+        },
+        {
+          "q": "Wie beende ich das Teilen?",
+          "a": "Mitglieder entfernen oder das Teilen beenden Sie in den Einstellungen unter Mitglieder des Haushalts. So geht’s: <a href=\"mitglied-entfernen-haushalt-verlassen.html\">Mitglied entfernen oder Haushalt verlassen</a>."
         },
         {
           "q": "Was passiert, wenn ich eine Einladung in einen anderen Haushalt annehme?",
@@ -165,5 +233,11 @@
       ]
     }
   },
-  "updated": "2026-12-07"
+  "recommended": [
+    "pravidelne-nakupy",
+    "spotreba",
+    "historia-nakupov"
+  ],
+  "feature": "spolocna-domacnost",
+  "updated": "2026-12-10"
 }

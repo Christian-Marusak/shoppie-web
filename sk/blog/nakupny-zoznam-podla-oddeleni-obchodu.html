@@ -15,10 +15,10 @@
   <meta property="og:title" content="Nákupný zoznam podľa oddelení: rýchlejší nákup bez vracania">
   <meta property="og:description" content="Nákupný zoznam podľa oddelení obchodu ušetrí čas aj nákupy navyše. Typické poradie oddelení v supermarkete, postup na papieri aj v iPhone.">
   <meta property="og:url" content="https://shoppieapp.eu/sk/blog/nakupny-zoznam-podla-oddeleni-obchodu.html">
-  <meta property="og:image" content="https://shoppieapp.eu/assets/blog/nakupny-zoznam-podla-oddeleni-sk.jpg">
+  <meta property="og:image" content="https://shoppieapp.eu/assets/blog/nakupny-zoznam-podla-oddeleni.jpg">
   <meta property="og:image:width" content="1600">
   <meta property="og:image:height" content="900">
-  <meta property="og:image:alt" content="Ukážky z aplikácie Shoppie: režim v obchode, nákupný zoznam, nákup na zamknutej obrazovke.">
+  <meta property="og:image:alt" content="Ikony nákupného zoznamu podľa oddelení: obchod, nákupný košík a odškrtnutá položka.">
   <meta name="twitter:card" content="summary_large_image">
   <meta property="og:locale" content="sk_SK">
   <meta name="apple-itunes-app" content="app-id=6832107172">
@@ -29,7 +29,7 @@
   <link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/blog/nakupni-seznam-podle-oddeleni.html">
   <link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/blog/grocery-list-sorted-by-aisle.html">
   <link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/blog/einkaufsliste-nach-laden-sortieren.html">
-  <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/blog/nakupny-zoznam-podla-oddeleni-obchodu.html">
+  <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/en/blog/grocery-list-sorted-by-aisle.html">
   <link rel="alternate" type="application/rss+xml" title="RSS kanál blogu Shoppie" href="https://shoppieapp.eu/sk/blog/feed.xml">
   <link rel="stylesheet" href="../../assets/style.css">
   <link rel="preload" href="../../assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -60,9 +60,10 @@
       "url": "https://shoppieapp.eu/assets/icon-512.png"
     }
   },
-  "image": "https://shoppieapp.eu/assets/blog/nakupny-zoznam-podla-oddeleni-sk.jpg",
+  "image": "https://shoppieapp.eu/assets/blog/nakupny-zoznam-podla-oddeleni.jpg",
   "mainEntityOfPage": "https://shoppieapp.eu/sk/blog/nakupny-zoznam-podla-oddeleni-obchodu.html",
   "keywords": "nákupný zoznam podľa oddelení, poradie oddelení v supermarkete, zoradený nákupný zoznam, nákupný zoznam podľa kategórií, ako písať nákupný zoznam",
+  "articleSection": "Šetrenie a nákupy",
   "wordCount": 884
 }
   </script>
@@ -130,9 +131,10 @@
 <a class="skip" href="#main">Preskočiť na obsah</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="../"><img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
+    <a class="brand" href="../"><img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="40" height="40"><span aria-hidden="true">Shoppie</span></a>
     <nav class="main-nav" aria-label="Hlavné menu"><a href="../">Úvod</a><a href="../funkcie/">Funkcie</a><a href="../#roadmap">Čo chystáme</a><a href="../navody/">Návody</a><a href="../blog/" aria-current="page">Blog</a><a href="../support.html">Podpora</a><a href="../privacy.html">Súkromie</a></nav>
     <div class="header-end">
+      <a class="nav-get" href="https://apps.apple.com/sk/app/id6832107172?l=sk&amp;pt=129726386&amp;ct=web-head-sk&amp;mt=8">Stiahnuť<span class="sr-only"> – Stiahnuť v App Store</span></a>
       <nav aria-label="Jazyk">
         <ul class="lang">
           <li><a href="../../sk/blog/nakupny-zoznam-podla-oddeleni-obchodu.html" hreflang="sk" lang="sk" title="Slovenčina" aria-current="true"><span aria-hidden="true">SK</span><span class="sr-only">Slovenčina</span></a></li><li><a href="../../cs/blog/nakupni-seznam-podle-oddeleni.html" hreflang="cs" lang="cs" title="Čeština"><span aria-hidden="true">CS</span><span class="sr-only">Čeština</span></a></li><li><a href="../../en/blog/grocery-list-sorted-by-aisle.html" hreflang="en" lang="en" title="English"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a></li><li><a href="../../de/blog/einkaufsliste-nach-laden-sortieren.html" hreflang="de" lang="de" title="Deutsch"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a></li>
@@ -140,7 +142,10 @@
       </nav>
       <details class="menu-toggle">
         <summary aria-label="Menu"><span class="burger" aria-hidden="true"></span></summary>
-        <nav class="menu-panel" aria-label="Hlavné menu" onclick="this.parentNode.open = false"><a href="../">Úvod</a><a href="../funkcie/">Funkcie</a><a href="../#roadmap">Čo chystáme</a><a href="../navody/">Návody</a><a href="../blog/" aria-current="page">Blog</a><a href="../support.html">Podpora</a><a href="../privacy.html">Súkromie</a></nav>
+        <div class="menu-panel" onclick="this.parentNode.open = false">
+          <nav aria-label="Hlavné menu"><a href="../">Úvod</a><a href="../funkcie/">Funkcie</a><a href="../#roadmap">Čo chystáme</a><a href="../navody/">Návody</a><a href="../blog/" aria-current="page">Blog</a><a href="../support.html">Podpora</a><a href="../privacy.html">Súkromie</a></nav>
+          <a class="menu-get" href="https://apps.apple.com/sk/app/id6832107172?l=sk&amp;pt=129726386&amp;ct=web-nav-sk&amp;mt=8"><svg class="menu-get-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg>Stiahnuť v App Store</a>
+        </div>
       </details>
     </div>
   </div>
@@ -149,9 +154,10 @@
   <div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Úvod</a> › <a href="./">Blog</a></nav>
     <article>
+      <p class="post-cats"><a href="./#cat-saving">Šetrenie a nákupy</a> <a href="./#cat-app">Aplikácia Shoppie</a></p>
       <h1>Nákupný zoznam podľa oddelení: rýchlejší nákup bez vracania</h1>
       <p class="meta">Autor <a href="../about.html" rel="author">Christián Marušák</a> · Publikované <time datetime="2026-12-10">10. decembra 2026</time> · 4 min čítania</p>
-      <figure class="post-hero"><img src="../../assets/blog/nakupny-zoznam-podla-oddeleni-sk.webp" srcset="../../assets/blog/nakupny-zoznam-podla-oddeleni-sk-640.webp 640w, ../../assets/blog/nakupny-zoznam-podla-oddeleni-sk-960.webp 960w, ../../assets/blog/nakupny-zoznam-podla-oddeleni-sk.webp 1600w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Ukážky z aplikácie Shoppie: režim v obchode, nákupný zoznam, nákup na zamknutej obrazovke." width="1600" height="900" fetchpriority="high"></figure>
+      <figure class="post-hero"><img src="../../assets/blog/nakupny-zoznam-podla-oddeleni.webp" srcset="../../assets/blog/nakupny-zoznam-podla-oddeleni-640.webp 640w, ../../assets/blog/nakupny-zoznam-podla-oddeleni-960.webp 960w, ../../assets/blog/nakupny-zoznam-podla-oddeleni.webp 1600w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Ikony nákupného zoznamu podľa oddelení: obchod, nákupný košík a odškrtnutá položka." width="1600" height="900" fetchpriority="high"></figure>
       <aside class="post-summary" aria-label="Stručne"><h2>Stručne</h2><p>Nákupný zoznam podľa oddelení píšete v poradí, v akom idete obchodom: ovocie a zelenina, pečivo, mäso, mliečne výrobky, trvanlivé potraviny, nápoje, mrazené, drogéria. Nemusíte sa vracať, nakúpite rýchlejšie a menej často siahnete po niečom navyše. Pomôže šablóna na papieri, Pripomienky v iPhone alebo aplikácia, ktorá sa poradie predajne naučí.</p></aside>
       <nav class="post-toc" aria-label="Obsah článku"><h2>Obsah článku</h2><ol><li><a href="#preco-sa-oplati-zoradit-zoznam-podla-oddeleni">Prečo sa oplatí zoradiť zoznam podľa oddelení?</a></li><li><a href="#ake-je-typicke-poradie-oddeleni-v-supermarkete">Aké je typické poradie oddelení v supermarkete?</a></li><li><a href="#ako-urobit-nakupny-zoznam-podla-oddeleni-rucne">Ako urobiť nákupný zoznam podľa oddelení ručne?</a></li><li><a href="#da-sa-zoznam-podla-oddeleni-urobit-v-iphone">Dá sa zoznam podľa oddelení urobiť v iPhone?</a></li><li><a href="#ako-zoradi-zoznam-shoppie">Ako zoradí zoznam Shoppie?</a></li><li><a href="#najcastejsie-chyby-pri-zoradenom-zozname">Najčastejšie chyby pri zoradenom zozname</a></li></ol></nav>
       <div class="post-body">
@@ -161,7 +167,7 @@
 <p>Nejde len o čas. Podľa Eurostatu sa v EÚ v roku 2024 vyhodilo asi 129 kg potravín na obyvateľa (vrátane nejedlých častí, ako sú šupky a kosti) a 69 kg z toho pripadá na domácnosti (<a href="https://ec.europa.eu/eurostat/statistics-explained/index.php/Food_waste_and_food_waste_prevention_-_estimates">Eurostat</a>). Každá vec kúpená navyše alebo dvakrát má šancu skončiť v koši. Dobrý zoznam je najlacnejší spôsob, ako tomu predísť.</p>
 <h2 id="ake-je-typicke-poradie-oddeleni-v-supermarkete">Aké je typické poradie oddelení v supermarkete?</h2>
 <p>Mnohé supermarkety na Slovensku majú podobnú logiku: pri vchode ovocie a zelenina, potom pečivo, mäso a mliečne výrobky, v strede suché potraviny a konzervy, ďalej nápoje a mrazené, drogéria býva v zadnej časti alebo pri pokladniach. Presné poradie sa líši v každej predajni, preto berte tabuľku ako východisko pre vlastnú šablónu.</p>
-<table><tr><th>Poradie</th><th>Oddelenie</th><th>Čo sem patrí</th></tr>
+<div class="table-wrap" role="region" aria-label="Tabuľka: Aké je typické poradie oddelení v supermarkete?" tabindex="0"><table><tr><th>Poradie</th><th>Oddelenie</th><th>Čo sem patrí</th></tr>
 <tr><td>1</td><td>Ovocie a zelenina</td><td>jablká, banány, cibuľa, zemiaky, bylinky</td></tr>
 <tr><td>2</td><td>Pečivo</td><td>chlieb, rožky, pečivo na raňajky</td></tr>
 <tr><td>3</td><td>Mäso a údeniny</td><td>kuracie, mleté, šunka, saláma</td></tr>
@@ -170,7 +176,7 @@
 <tr><td>6</td><td>Sladkosti a slané pochutiny</td><td>čokoláda, sušienky, oriešky</td></tr>
 <tr><td>7</td><td>Nápoje</td><td>voda, džúsy, pivo, víno</td></tr>
 <tr><td>8</td><td>Mrazené potraviny</td><td>zelenina, ryby, zmrzlina</td></tr>
-<tr><td>9</td><td>Drogéria a domácnosť</td><td>toaletný papier, prací prášok, zubná pasta</td></tr></table>
+<tr><td>9</td><td>Drogéria a domácnosť</td><td>toaletný papier, prací prášok, zubná pasta</td></tr></table></div>
 <p>Mrazené veci dávajte na koniec zoznamu, aj keď sú v predajni skôr. V košíku tak budú čo najkratšie.</p>
 <h2 id="ako-urobit-nakupny-zoznam-podla-oddeleni-rucne">Ako urobiť nákupný zoznam podľa oddelení ručne?</h2>
 <p>Najjednoduchšie je rozdeliť papier na bloky podľa oddelení vo vašej predajni a položky písať rovno do správneho bloku. Trvá to rovnako dlho ako bežný zoznam. Keď máte šablónu, nemusíte pri každej položke rozmýšľať, kam patrí, a v obchode len idete odhora nadol.</p>
@@ -208,25 +214,46 @@
         <a class="store-badge" href="https://apps.apple.com/sk/app/id6832107172?l=sk&amp;pt=129726386&amp;ct=blog-nakupny-zoznam-podla-oddeleni-sk&amp;mt=8"><img src="../../assets/badges/app-store-sk.svg" alt="Stiahnuť v App Store" width="162" height="54"></a>
       </aside>
     </article>
+    <section class="post-related" aria-labelledby="rel-h">
+      <h2 id="rel-h">Mohlo by vás zaujímať</h2>
+      <ul class="post-list">
+        <li class="card post-card">
+          <img class="post-thumb" src="../../assets/blog/sledovat-vydavky-na-potraviny-640.webp" alt="" width="640" height="360" loading="lazy">
+          <h3><a href="ako-sledovat-vydavky-na-potraviny.html">Ako sledovať výdavky na potraviny: 4 spôsoby porovnané</a></h3>
+          <p class="meta">Šetrenie a nákupy</p>
+        </li>
+        <li class="card post-card">
+          <img class="post-thumb" src="../../assets/blog/nakupny-zoznam-z-receptu-640.webp" alt="" width="640" height="360" loading="lazy">
+          <h3><a href="nakupny-zoznam-z-receptu.html">Nákupný zoznam z receptu: postup, prepočet porcií a týždeň</a></h3>
+          <p class="meta">Šetrenie a nákupy</p>
+        </li>
+        <li class="card post-card">
+          <img class="post-thumb" src="../../assets/blog/vyblednuty-blocek-640.webp" alt="" width="640" height="360" loading="lazy">
+          <h3><a href="vyblednuty-blocek-reklamacia.html">Vyblednutý bloček: ako ho zachrániť a reklamovať aj bez neho</a></h3>
+          <p class="meta">Šetrenie a nákupy</p>
+        </li>
+      </ul>
+    </section>
     <p class="post-back"><a href="./">← Späť na blog</a></p>
   </div>
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <nav aria-label="Shoppie">
-      <a href="../funkcie/">Funkcie</a> ·
-      <a href="../navody/">Návody</a> ·
-      <a href="../blog/">Blog</a> ·
-      <a href="../nastroje/">Nástroje</a> ·
-      <a href="../support.html">Podpora</a> ·
-      <a href="../privacy.html">Súkromie</a> ·
-      <a href="../accessibility.html">Prístupnosť</a> ·
-      <a href="../about.html">O Shoppie</a> ·
-      <a href="../legal.html">Právne upozornenie</a> ·
-      <a href="mailto:christianm@outlook.sk">christianm@outlook.sk</a>
-    </nav>
-    <p class="footer-social">Sledujte nás: <a href="https://www.facebook.com/profile.php?id=61597168731425" rel="me noopener">Facebook</a> · <a href="https://www.instagram.com/theshoppieapp/" rel="me noopener">Instagram</a> · <a href="https://www.pinterest.com/shoppieapp/" rel="me noopener">Pinterest</a></p>
-    <p>© 2026 Christián Marušák</p>
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a class="brand" href="../"><img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="" width="40" height="40" loading="lazy">Shoppie</a>
+        <p>Nákupný zoznam pre iPhone, ktorý sa učí. Zadarmo, bez reklám a bez registrácie.</p>
+        <a class="store-badge" href="https://apps.apple.com/sk/app/id6832107172?l=sk&amp;pt=129726386&amp;ct=web-footer-sk&amp;mt=8"><img src="../../assets/badges/app-store-sk.svg" alt="Stiahnuť v App Store" width="162" height="54"></a>
+        <p class="footer-social"><span>Sledujte nás:</span> <a href="https://www.facebook.com/profile.php?id=61597168731425" rel="me noopener">Facebook</a><a href="https://www.instagram.com/theshoppieapp/" rel="me noopener">Instagram</a><a href="https://www.pinterest.com/shoppieapp/" rel="me noopener">Pinterest</a></p>
+      </div>
+      <nav class="footer-nav" aria-label="Shoppie">
+        <div class="footer-col"><h2 class="footer-h">Aplikácia</h2><ul><li><a href="../funkcie/">Funkcie</a></li><li><a href="../shoppie-1-2.html">Novinky v 1.2</a></li><li><a href="../#roadmap">Čo chystáme</a></li><li><a href="../about.html">O Shoppie</a></li></ul></div>
+        <div class="footer-col"><h2 class="footer-h">Pomoc</h2><ul><li><a href="../navody/">Návody</a></li><li><a href="../support.html">Podpora</a></li><li><a href="../accessibility.html">Prístupnosť</a></li><li><a href="mailto:christianm@outlook.sk">Napíšte nám</a></li></ul></div>
+        <div class="footer-col"><h2 class="footer-h">Tipy a nástroje</h2><ul><li><a href="../blog/">Blog</a></li><li><a href="../nastroje/">Nástroje</a></li><li><a href="../index-kosika/">Index košíka</a></li></ul></div>
+        <div class="footer-col"><h2 class="footer-h">Súkromie a právne</h2><ul><li><a href="../privacy.html">Súkromie</a></li><li><a href="../legal.html">Právne upozornenie</a></li><li class="footer-cookies"></li></ul></div>
+      </nav>
+    </div>
+    <p class="footer-bottom">© 2026 Christián Marušák · <a href="mailto:christianm@outlook.sk">christianm@outlook.sk</a></p>
   </div>
 </footer>
 </body>

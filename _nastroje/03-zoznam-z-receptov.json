@@ -29,7 +29,9 @@
           "q": "Dá sa zoznam preniesť do aplikácie Shoppie?",
           "a": "Áno. Zoznam skopírujte tlačidlom, v iPhone ho vložte napríklad do Poznámok, označte ho a ťuknite na Zdieľať → Shoppie. Suroviny skontrolujete a jedným ťuknutím pridáte na zoznam."
         }
-      ]
+      ],
+      "cta_h": "Recept rovno do nákupného zoznamu",
+      "cta_p": "V iPhone stačí recept zdieľať: Zdieľať → Shoppie. Suroviny skontrolujete a jedným ťuknutím pridáte na nákupný zoznam. Zadarmo, bez reklám a bez registrácie."
     },
     "cs": {
       "slug": "nakupni-seznam-z-receptu",
@@ -56,7 +58,9 @@
           "q": "Dá se seznam přenést do aplikace Shoppie?",
           "a": "Ano. Seznam zkopírujte tlačítkem, v iPhonu ho vložte například do Poznámek, označte ho a klepněte na Sdílet → Shoppie. Suroviny zkontrolujete a jedním klepnutím přidáte na seznam."
         }
-      ]
+      ],
+      "cta_h": "Recept rovnou do nákupního seznamu",
+      "cta_p": "V iPhonu stačí recept sdílet: Sdílet → Shoppie. Suroviny zkontrolujete a jedním klepnutím přidáte na nákupní seznam. Zdarma, bez reklam a bez registrace."
     },
     "en": {
       "slug": "shopping-list-from-recipes",
@@ -83,7 +87,9 @@
           "q": "Can I move the list into the Shoppie app?",
           "a": "Yes. Copy the list with the button, paste it on your iPhone into Notes, for example, select it and tap Share → Shoppie. You check the ingredients and add them to your list with one tap."
         }
-      ]
+      ],
+      "cta_h": "Send a recipe straight to your list",
+      "cta_p": "On iPhone, just share the recipe: Share → Shoppie. Check the ingredients and add them to your shopping list with one tap. Free, no ads, no sign-up."
     },
     "de": {
       "slug": "einkaufsliste-aus-rezepten",
@@ -110,7 +116,9 @@
           "q": "Kann ich die Liste in die App Shoppie übernehmen?",
           "a": "Ja. Kopieren Sie die Liste mit der Schaltfläche, fügen Sie sie auf dem iPhone zum Beispiel in Notizen ein, markieren Sie sie und tippen Sie auf Teilen → Shoppie. Sie prüfen die Zutaten und fügen sie mit einem Tippen zur Liste hinzu."
         }
-      ]
+      ],
+      "cta_h": "Rezept direkt auf die Einkaufsliste",
+      "cta_p": "Auf dem iPhone teilen Sie das Rezept einfach: Teilen → Shoppie. Sie prüfen die Zutaten und fügen sie mit einem Tippen zur Einkaufsliste hinzu. Kostenlos, ohne Werbung und ohne Anmeldung."
     }
   }
 }

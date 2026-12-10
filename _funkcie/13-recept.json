@@ -2,7 +2,7 @@
   "id": "recept",
   "order": 13,
   "icon": "recipe",
-  "updated": "2026-12-01",
+  "updated": "2026-12-10",
   "guides": [
     "recept-z-fotky"
   ],
@@ -12,7 +12,10 @@
     "odhad-nakupu",
     "sukromie"
   ],
-  "shots": [],
+  "shots": [
+    "23-1",
+    "20-2"
+  ],
   "langs": {
     "sk": {
       "slug": "recept-do-nakupneho-zoznamu",
@@ -49,6 +52,10 @@
           "q": "Čo ak Shoppie suroviny nenájde?",
           "a": "Ukáže Nenašiel som prísady. Skúste zdieľať priamo stránku s receptom alebo označený text receptu."
         }
+      ],
+      "shots_alt": [
+        "Recept na hovädzí guláš v Safari s otvoreným hárkom Zdieľať, v ktorom je aj Shoppie",
+        "Kontrola surovín z receptu z fotky: zaškrtnuté sa pridajú, hore tlačidlo Pridať s počtom surovín"
       ]
     },
     "cs": {
@@ -86,6 +93,10 @@
           "q": "Co když Shoppie suroviny nenajde?",
           "a": "Ukáže Nenašel jsem suroviny. Zkuste sdílet přímo stránku s receptem nebo označený text receptu."
         }
+      ],
+      "shots_alt": [
+        "Recept na hovězí guláš v Safari s otevřeným listem Sdílet, ve kterém je i Shoppie",
+        "Kontrola surovin z receptu z fotky: zaškrtnuté se přidají, nahoře tlačítko Přidat s počtem surovin"
       ]
     },
     "en": {
@@ -123,6 +134,10 @@
           "q": "What if Shoppie doesn't find the ingredients?",
           "a": "It shows No ingredients found. Try sharing the recipe page itself or the selected text of the recipe."
         }
+      ],
+      "shots_alt": [
+        "A beef goulash recipe in Safari with the Share sheet open, showing Shoppie",
+        "Checking the ingredients from a recipe photo: ticked ones are added, with an Add button showing the count"
       ]
     },
     "de": {
@@ -160,7 +175,12 @@
           "q": "Was tun, wenn Shoppie keine Zutaten findet?",
           "a": "Dann erscheint „Keine Zutaten gefunden“. Teilen Sie am besten direkt die Rezeptseite oder den markierten Text des Rezepts."
         }
+      ],
+      "shots_alt": [
+        "Ein Rezept für Rindergulasch in Safari mit geöffnetem Teilen-Menü, in dem auch Shoppie ist",
+        "Zutaten aus einem Rezeptfoto prüfen: angehakte werden hinzugefügt, mit der Taste Hinzufügen und der Anzahl"
       ]
     }
-  }
+  },
+  "new": "1.2"
 }

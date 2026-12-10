@@ -5,37 +5,54 @@
   "related": [
     "zmenit-jazyk"
   ],
+  "recommended": [
+    "kolesko-oblubenych",
+    "spustit-rezim-v-obchode"
+  ],
+  "feature": "pristupnost",
   "langs": {
     "sk": {
       "slug": "pristupnost-voiceover-velke-pismo-tmavy-rezim",
       "title": "Shoppie pre každého: VoiceOver, veľké písmo a tmavý režim",
-      "description": "Shoppie podporuje VoiceOver, veľké písmo, tmavý režim a režim na šírku. Ako ich zapnúť na iPhone.",
+      "description": "Shoppie podporuje VoiceOver, veľké písmo, tmavý režim, obmedzenie pohybu aj režim na šírku. Ako ich zapnúť na iPhone krok za krokom.",
       "keywords": [
         "prístupná aplikácia na nákupy",
         "VoiceOver nákupný zoznam",
         "veľké písmo iPhone"
       ],
-      "summary": "Shoppie podporuje VoiceOver, veľké písmo aj tmavý režim a funguje aj na šírku. Všetko sa riadi nastaveniami iPhonu, takže v aplikácii netreba nič nastavovať.",
+      "summary": "Shoppie sa riadi nastaveniami prístupnosti iPhonu: veľkým písmom, tmavým režimom, VoiceOverom aj obmedzením pohybu, a funguje na šírku. Svetlý alebo tmavý vzhľad si od verzie 1.2 môžete nastaviť aj len pre Shoppie v Nastavenia → Vzhľad.",
       "steps": [
         {
-          "title": "Veľké písmo",
-          "text": "<p>V <strong>Nastaveniach iPhonu → Zobrazenie a jas → Veľkosť textu</strong> zväčšite písmo. Shoppie ho prevezme.</p>",
+          "title": "Zväčšite písmo",
+          "text": "<p>V <strong>Nastaveniach iPhonu → Zobrazenie a jas → Veľkosť textu</strong> posuňte jazdec doprava. Shoppie písmo prevezme v zozname, v Spotrebe aj v Nastaveniach.</p><p>Pri veľmi veľkom písme sa tlačidlo <strong>Dokončiť</strong> zmení na ikonu ✓, aby sa zmestili názvy položiek. Funguje rovnako.</p>",
           "img": "18-1"
         },
         {
-          "title": "Tmavý režim",
-          "text": "<p>V <strong>Nastaveniach iPhonu → Zobrazenie a jas</strong> zvoľte <strong>Tmavý</strong>. Shoppie sa prispôsobí.</p><p>Ak chcete mať Shoppie svetlé alebo tmavé nezávisle od iPhonu, zvoľte v Shoppie <strong>Nastavenia → Vzhľad → Svetlý alebo tmavý</strong>: <strong>Podľa iPhonu</strong>, <strong>Svetlý</strong> alebo <strong>Tmavý</strong>. Platí to len pre tento iPhone; widget a zamknutá obrazovka sa vždy riadia iPhonom.</p>",
+          "title": "Zapnite tmavý režim",
+          "text": "<p>V <strong>Nastaveniach iPhonu → Zobrazenie a jas</strong> zvoľte <strong>Tmavý</strong>. Shoppie sa prispôsobí – večer pri písaní zoznamu na gauči vás displej neoslní.</p><p>Ak chcete mať Shoppie svetlé alebo tmavé nezávisle od iPhonu, zvoľte v Shoppie <strong>Nastavenia → Vzhľad → Svetlý alebo tmavý</strong>: <strong>Podľa iPhonu</strong>, <strong>Svetlý</strong> alebo <strong>Tmavý</strong> (novinka vo verzii 1.2). Platí to len pre tento iPhone; widget a zamknutá obrazovka sa vždy riadia iPhonom.</p>",
           "img": "18-2"
         },
         {
-          "title": "VoiceOver",
-          "text": "<p>V <strong>Nastaveniach iPhonu → Prístupnosť → VoiceOver</strong> zapnite čítačku obrazovky. Položky, tlačidlá aj návrhy v Shoppie sú popísané.</p>"
+          "title": "Používajte VoiceOver",
+          "text": "<p>V <strong>Nastaveniach iPhonu → Prístupnosť → VoiceOver</strong> zapnite čítačku obrazovky. Položky, tlačidlá aj návrhy v Shoppie sú popísané.</p><p>Obľúbené položky pridáte aj bez ťahania: na tlačidle <strong>+</strong> potiahnite jedným prstom hore alebo dole a vyberte položku – to je <a href=\"kolesko-oblubenych-rychle-pridavanie.html\">koliesko obľúbených</a> pre VoiceOver. Čísla <a href=\"pridat-vernostne-karty-do-mobilu.html\">vernostných kariet</a> VoiceOver číta po skupinách (novinka vo verzii 1.2).</p>"
+        },
+        {
+          "title": "Ovládajte všetko ťuknutím",
+          "text": "<p>Všetko, čo sa robí podržaním a ťahaním, sa dá spraviť aj ťuknutím. Na <strong>+</strong> stačí ťuknúť a napísať, čo potrebujete, napríklad <em>chlieb</em>.</p><p>V <a href=\"ako-pouzivat-rezim-v-obchode.html\">režime v obchode</a> odškrtnete položku ťuknutím kamkoľvek na riadok, nielen na malý krúžok, a displej počas nákupu nezhasne (novinka vo verzii 1.2).</p>"
+        },
+        {
+          "title": "Obmedzte pohyb",
+          "text": "<p>Ak vám vadia animácie, zapnite v <strong>Nastaveniach iPhonu → Prístupnosť → Pohyb → Obmedziť pohyb</strong>. Animované ukážky v úvode a v novinkách sa potom nehýbu a vianočný sneh sa nezobrazí.</p>"
+        },
+        {
+          "title": "Otočte iPhone na šírku",
+          "text": "<p>Shoppie funguje na výšku aj na šírku, takže si zoznam môžete čítať aj z iPhonu v stojane na kuchynskej linke. Podporuje aj skladací iPhone Duo. Všetko o prístupnosti nájdete na stránke <a href=\"../accessibility.html\">Prístupnosť</a>.</p>"
         }
       ],
       "faq": [
         {
           "q": "Funguje Shoppie aj na šírku?",
-          "a": "Áno, Shoppie funguje aj v režime na šírku a podporuje aj skladací iPhone."
+          "a": "Áno, Shoppie funguje aj v režime na šírku a podporuje aj skladací iPhone Duo."
         },
         {
           "q": "Prečo sa pri veľkom písme Dokončiť zmenilo na ikonu?",
@@ -43,40 +60,56 @@
         },
         {
           "q": "Dá sa mať Shoppie tmavé, aj keď je iPhone svetlý?",
-          "a": "Áno: v Shoppie zvoľte Nastavenia → Vzhľad → Tmavý."
+          "a": "Áno, od verzie 1.2: v Shoppie zvoľte Nastavenia → Vzhľad → Tmavý."
+        },
+        {
+          "q": "Niečo mi pri VoiceOveri nefunguje. Čo s tým?",
+          "a": "Napíšte nám, aj keď ide o maličkosť. Kontakt nájdete na stránke <a href=\"../accessibility.html\">Prístupnosť</a>; opravy prístupnosti riešime prednostne."
         }
       ]
     },
     "cs": {
       "slug": "pristupnost-voiceover-velke-pismo-tmavy-rezim",
       "title": "Shoppie pro každého: VoiceOver, velké písmo a tmavý režim",
-      "description": "Shoppie podporuje VoiceOver, velké písmo, tmavý režim a režim na šířku. Jak je zapnout na iPhonu.",
+      "description": "Shoppie podporuje VoiceOver, velké písmo, tmavý režim, omezení pohybu i režim na šířku. Jak je zapnout na iPhonu krok za krokem.",
       "keywords": [
         "přístupná aplikace na nákupy",
         "VoiceOver nákupní seznam",
         "velké písmo iPhone"
       ],
-      "summary": "Shoppie podporuje VoiceOver, velké písmo i tmavý režim a funguje i na šířku. Vše se řídí nastavením iPhonu, takže v aplikaci není nic potřeba nastavovat.",
+      "summary": "Shoppie se řídí nastavením zpřístupnění iPhonu: velkým písmem, tmavým režimem, VoiceOverem i omezením pohybu, a funguje na šířku. Světlý nebo tmavý vzhled si od verze 1.2 můžete nastavit i jen pro Shoppie v Nastavení → Vzhled.",
       "steps": [
         {
-          "title": "Velké písmo",
-          "text": "<p>V <strong>Nastavení iPhonu → Zobrazení a jas → Velikost textu</strong> zvětšete písmo. Shoppie ho převezme.</p>",
+          "title": "Zvětšete písmo",
+          "text": "<p>V <strong>Nastavení iPhonu → Zobrazení a jas → Velikost textu</strong> posuňte jezdec doprava. Shoppie písmo převezme v seznamu, ve Spotřebě i v Nastavení.</p><p>U hodně velkého písma se tlačítko <strong>Dokončit</strong> změní na ikonu ✓, aby se vešly názvy položek. Funguje stejně.</p>",
           "img": "18-1"
         },
         {
-          "title": "Tmavý režim",
-          "text": "<p>V <strong>Nastavení iPhonu → Zobrazení a jas</strong> zvolte <strong>Tmavý</strong>. Shoppie se přizpůsobí.</p><p>Pokud chcete mít Shoppie světlé nebo tmavé nezávisle na iPhonu, zvolte v Shoppie <strong>Nastavení → Vzhled → Světlý nebo tmavý</strong>: <strong>Podle iPhonu</strong>, <strong>Světlý</strong> nebo <strong>Tmavý</strong>. Platí to jen pro tento iPhone; widget a zamčená obrazovka se vždy řídí iPhonem.</p>",
+          "title": "Zapněte tmavý režim",
+          "text": "<p>V <strong>Nastavení iPhonu → Zobrazení a jas</strong> zvolte <strong>Tmavý</strong>. Shoppie se přizpůsobí – večer při psaní seznamu na gauči vás displej neoslní.</p><p>Pokud chcete mít Shoppie světlé nebo tmavé nezávisle na iPhonu, zvolte v Shoppie <strong>Nastavení → Vzhled → Světlý nebo tmavý</strong>: <strong>Podle iPhonu</strong>, <strong>Světlý</strong> nebo <strong>Tmavý</strong> (novinka ve verzi 1.2). Platí to jen pro tento iPhone; widget a zamčená obrazovka se vždy řídí iPhonem.</p>",
           "img": "18-2"
         },
         {
-          "title": "VoiceOver",
-          "text": "<p>V <strong>Nastavení iPhonu → Zpřístupnění → VoiceOver</strong> zapněte čtečku obrazovky. Položky, tlačítka i návrhy v Shoppie jsou popsané.</p>"
+          "title": "Používejte VoiceOver",
+          "text": "<p>V <strong>Nastavení iPhonu → Zpřístupnění → VoiceOver</strong> zapněte čtečku obrazovky. Položky, tlačítka i návrhy v Shoppie jsou popsané.</p><p>Oblíbené položky přidáte i bez tažení: na tlačítku <strong>+</strong> přejeďte jedním prstem nahoru nebo dolů a vyberte položku – to je <a href=\"kolecko-oblibenych-rychle-pridavani.html\">kolečko oblíbených</a> pro VoiceOver. Čísla <a href=\"pridat-vernostni-karty-do-mobilu.html\">věrnostních karet</a> čte VoiceOver po skupinách (novinka ve verzi 1.2).</p>"
+        },
+        {
+          "title": "Ovládejte vše klepnutím",
+          "text": "<p>Vše, co se dělá podržením a tažením, jde udělat i klepnutím. Na <strong>+</strong> stačí klepnout a napsat, co potřebujete, například <em>chléb</em>.</p><p>V <a href=\"jak-pouzivat-rezim-v-obchode.html\">režimu v obchodě</a> odškrtnete položku klepnutím kamkoli na řádek, nejen na malý kroužek, a displej během nákupu nezhasne (novinka ve verzi 1.2).</p>"
+        },
+        {
+          "title": "Omezte pohyb",
+          "text": "<p>Pokud vám vadí animace, zapněte v <strong>Nastavení iPhonu → Zpřístupnění → Pohyb → Omezit pohyb</strong>. Animované ukázky v úvodu a v novinkách se pak nehýbou a vánoční sníh se nezobrazí.</p>"
+        },
+        {
+          "title": "Otočte iPhone na šířku",
+          "text": "<p>Shoppie funguje na výšku i na šířku, takže si seznam můžete číst i z iPhonu ve stojánku na kuchyňské lince. Podporuje i skládací iPhone Duo. Vše o přístupnosti najdete na stránce <a href=\"../accessibility.html\">Přístupnost</a>.</p>"
         }
       ],
       "faq": [
         {
           "q": "Funguje Shoppie i na šířku?",
-          "a": "Ano, Shoppie funguje i v režimu na šířku a podporuje i skládací iPhone."
+          "a": "Ano, Shoppie funguje i v režimu na šířku a podporuje i skládací iPhone Duo."
         },
         {
           "q": "Proč se u velkého písma Dokončit změnilo na ikonu?",
@@ -84,40 +117,56 @@
         },
         {
           "q": "Dá se mít Shoppie tmavé, i když je iPhone světlý?",
-          "a": "Ano: v Shoppie zvolte Nastavení → Vzhled → Tmavý."
+          "a": "Ano, od verze 1.2: v Shoppie zvolte Nastavení → Vzhled → Tmavý."
+        },
+        {
+          "q": "Něco mi u VoiceOveru nefunguje. Co s tím?",
+          "a": "Napište nám, i když jde o maličkost. Kontakt najdete na stránce <a href=\"../accessibility.html\">Přístupnost</a>; opravy přístupnosti řešíme přednostně."
         }
       ]
     },
     "en": {
       "slug": "accessibility-voiceover-larger-text-dark-mode",
       "title": "Shoppie for everyone: VoiceOver, larger text and Dark Mode",
-      "description": "Shoppie supports VoiceOver, larger text, Dark Mode and landscape. How to turn them on on iPhone.",
+      "description": "Shoppie supports VoiceOver, larger text, Dark Mode, Reduce Motion and landscape. How to turn each of them on on your iPhone, step by step.",
       "keywords": [
         "accessible shopping list app",
         "VoiceOver shopping list",
         "larger text iPhone"
       ],
-      "summary": "Shoppie supports VoiceOver, larger text and Dark Mode, and works in landscape too. It all follows your iPhone settings, so there’s nothing to set up in the app.",
+      "summary": "Shoppie follows your iPhone’s accessibility settings – larger text, Dark Mode, VoiceOver and Reduce Motion – and works in landscape. Since version 1.2 you can also set a light or dark look just for Shoppie in Settings → Appearance.",
       "steps": [
         {
-          "title": "Larger text",
-          "text": "<p>In <strong>iPhone Settings → Display &amp; Brightness → Text Size</strong>, make the text bigger. Shoppie follows it.</p>",
+          "title": "Make the text bigger",
+          "text": "<p>In <strong>iPhone Settings → Display &amp; Brightness → Text Size</strong>, drag the slider to the right. Shoppie follows it in your list, in Pantry and in Settings.</p><p>With very large text, the <strong>Finish</strong> button turns into a ✓ icon so item names still fit. It works the same way.</p>",
           "img": "18-1"
         },
         {
-          "title": "Dark Mode",
-          "text": "<p>In <strong>iPhone Settings → Display &amp; Brightness</strong>, choose <strong>Dark</strong>. Shoppie adapts.</p><p>To set Shoppie light or dark regardless of your iPhone, choose <strong>Settings → Appearance → Light or Dark</strong> in Shoppie: <strong>Like iPhone</strong>, <strong>Light</strong> or <strong>Dark</strong>. This applies to this iPhone only; the widget and the Lock Screen always follow your iPhone.</p>",
+          "title": "Turn on Dark Mode",
+          "text": "<p>In <strong>iPhone Settings → Display &amp; Brightness</strong>, choose <strong>Dark</strong>. Shoppie adapts, so writing the list on the sofa in the evening won’t dazzle you.</p><p>To set Shoppie light or dark regardless of your iPhone, choose <strong>Settings → Appearance → Light or Dark</strong> in Shoppie: <strong>Like iPhone</strong>, <strong>Light</strong> or <strong>Dark</strong> (new in version 1.2). This applies to this iPhone only; the widget and the Lock Screen always follow your iPhone.</p>",
           "img": "18-2"
         },
         {
-          "title": "VoiceOver",
-          "text": "<p>In <strong>iPhone Settings → Accessibility → VoiceOver</strong>, turn on the screen reader. Items, buttons and suggestions in Shoppie are all labelled.</p>"
+          "title": "Use VoiceOver",
+          "text": "<p>In <strong>iPhone Settings → Accessibility → VoiceOver</strong>, turn on the screen reader. Items, buttons and suggestions in Shoppie are all labelled.</p><p>You can add your usual items without dragging: on the <strong>+</strong> button, swipe up or down with one finger and pick an item – the VoiceOver version of the <a href=\"quick-add-wheel-favourites.html\">favourites wheel</a>. VoiceOver reads <a href=\"how-to-add-loyalty-cards-to-shoppie.html\">loyalty card</a> numbers in groups (new in version 1.2).</p>"
+        },
+        {
+          "title": "Do everything with a tap",
+          "text": "<p>Everything you can do by holding and dragging also works with a tap. Just tap <strong>+</strong> and type what you need, such as <em>bread</em>.</p><p>In <a href=\"how-to-use-store-mode.html\">Store mode</a>, tap anywhere on a row to tick the item off, not just the small circle, and the screen stays on while you shop (new in version 1.2).</p>"
+        },
+        {
+          "title": "Reduce motion",
+          "text": "<p>If animations bother you, turn on <strong>iPhone Settings → Accessibility → Motion → Reduce Motion</strong>. The animated demos in the intro and in What’s New then stay still, and the Christmas snow doesn’t appear.</p>"
+        },
+        {
+          "title": "Turn your iPhone sideways",
+          "text": "<p>Shoppie works in portrait and landscape, so you can read the list from an iPhone propped up on the kitchen counter. It supports the foldable iPhone Duo too. Everything about accessibility is on our <a href=\"../accessibility.html\">Accessibility</a> page.</p>"
         }
       ],
       "faq": [
         {
           "q": "Does Shoppie work in landscape?",
-          "a": "Yes, Shoppie works in landscape and supports the foldable iPhone too."
+          "a": "Yes, Shoppie works in landscape and supports the foldable iPhone Duo too."
         },
         {
           "q": "Why is Finish just an icon with larger text?",
@@ -125,34 +174,50 @@
         },
         {
           "q": "Can Shoppie be dark while my iPhone is light?",
-          "a": "Yes: in Shoppie, choose Settings → Appearance → Dark."
+          "a": "Yes, since version 1.2: in Shoppie, choose Settings → Appearance → Dark."
+        },
+        {
+          "q": "Something doesn’t work with VoiceOver. What can I do?",
+          "a": "Write to us, even about small things. You’ll find the contact on our <a href=\"../accessibility.html\">Accessibility</a> page; accessibility fixes come first."
         }
       ]
     },
     "de": {
       "slug": "barrierefreiheit-voiceover-grosse-schrift",
       "title": "Barrierefreie Einkaufsliste mit VoiceOver und großer Schrift",
-      "description": "Shoppie ist eine barrierefreie Einkaufsliste: VoiceOver, größere Schrift, Dunkelmodus und Querformat. So schalten Sie es auf dem iPhone ein.",
+      "description": "Shoppie unterstützt VoiceOver, größere Schrift, Dunkelmodus, „Bewegung reduzieren“ und Querformat. So schalten Sie alles auf dem iPhone ein.",
       "keywords": [
         "barrierefreie Einkaufsliste",
         "Einkaufsliste VoiceOver",
         "größere Schrift iPhone"
       ],
-      "summary": "Shoppie ist eine barrierefreie Einkaufsliste: Es unterstützt VoiceOver, größere Schrift und den Dunkelmodus und funktioniert auch im Querformat. Alles folgt den Einstellungen Ihres iPhone, in der App müssen Sie nichts einrichten.",
+      "summary": "Shoppie ist eine barrierefreie Einkaufsliste: Es folgt größerer Schrift, Dunkelmodus, VoiceOver und „Bewegung reduzieren“ auf Ihrem iPhone und funktioniert im Querformat. Seit Version 1.2 können Sie hell oder dunkel auch nur für Shoppie unter Einstellungen → Erscheinungsbild wählen.",
       "steps": [
         {
           "title": "Größere Schrift",
-          "text": "<p>Machen Sie die Schrift in <strong>Einstellungen → Anzeige &amp; Helligkeit → Textgröße</strong> größer. Shoppie passt sich an.</p>",
+          "text": "<p>Ziehen Sie in <strong>Einstellungen → Anzeige &amp; Helligkeit → Textgröße</strong> den Regler nach rechts. Shoppie übernimmt die Schrift in der Liste, im Vorrat und in den Einstellungen.</p><p>Bei sehr großer Schrift wird die Taste <strong>Abschließen</strong> zum Symbol ✓, damit die Artikelnamen Platz haben. Sie funktioniert genauso.</p>",
           "img": "18-1"
         },
         {
           "title": "Dunkelmodus",
-          "text": "<p>Wählen Sie in <strong>Einstellungen → Anzeige &amp; Helligkeit</strong> die Option <strong>Dunkel</strong>. Shoppie passt sich an.</p><p>Soll Shoppie unabhängig vom iPhone hell oder dunkel sein, wählen Sie in Shoppie <strong>Einstellungen → Erscheinungsbild → Hell oder dunkel</strong>: <strong>Wie iPhone</strong>, <strong>Hell</strong> oder <strong>Dunkel</strong>. Das gilt nur für dieses iPhone; Widget und Sperrbildschirm richten sich immer nach dem iPhone.</p>",
+          "text": "<p>Wählen Sie in <strong>Einstellungen → Anzeige &amp; Helligkeit</strong> die Option <strong>Dunkel</strong>. Shoppie passt sich an – abends auf dem Sofa blendet die Liste nicht.</p><p>Soll Shoppie unabhängig vom iPhone hell oder dunkel sein, wählen Sie in Shoppie <strong>Einstellungen → Erscheinungsbild → Hell oder dunkel</strong>: <strong>Wie iPhone</strong>, <strong>Hell</strong> oder <strong>Dunkel</strong> (neu in Version 1.2). Das gilt nur für dieses iPhone; Widget und Sperrbildschirm richten sich immer nach dem iPhone.</p>",
           "img": "18-2"
         },
         {
-          "title": "VoiceOver",
-          "text": "<p>Schalten Sie in <strong>Einstellungen → Bedienungshilfen → VoiceOver</strong> den Bildschirmleser ein. Artikel, Tasten und Vorschläge in Shoppie sind alle beschriftet.</p>"
+          "title": "VoiceOver nutzen",
+          "text": "<p>Schalten Sie in <strong>Einstellungen → Bedienungshilfen → VoiceOver</strong> den Bildschirmleser ein. Artikel, Tasten und Vorschläge in Shoppie sind alle beschriftet.</p><p>Ihre üblichen Artikel fügen Sie auch ohne Ziehen hinzu: Wischen Sie auf der Taste <strong>+</strong> mit einem Finger nach oben oder unten und wählen Sie einen Artikel – das <a href=\"schnellauswahl-rad-favoriten.html\">Schnellauswahl-Rad</a> für VoiceOver. Die Nummern von <a href=\"kundenkarten-aufs-handy-uebertragen.html\">Kundenkarten</a> liest VoiceOver in Gruppen vor (neu in Version 1.2).</p>"
+        },
+        {
+          "title": "Alles mit einem Tippen",
+          "text": "<p>Alles, was Sie durch Gedrückthalten und Ziehen tun können, funktioniert auch mit einem Tippen. Tippen Sie einfach auf <strong>+</strong> und schreiben Sie, was Sie brauchen, zum Beispiel <em>Brot</em>.</p><p>Im <a href=\"einkaufsmodus-verwenden.html\">Einkaufsmodus</a> haken Sie einen Artikel ab, indem Sie irgendwo auf die Zeile tippen, nicht nur auf den kleinen Kreis, und der Bildschirm bleibt beim Einkaufen an (neu in Version 1.2).</p>"
+        },
+        {
+          "title": "Bewegung reduzieren",
+          "text": "<p>Stören Sie Animationen, schalten Sie <strong>Einstellungen → Bedienungshilfen → Bewegung → Bewegung reduzieren</strong> ein. Die animierten Vorführungen in der Einführung und unter „Neues in Shoppie“ bleiben dann statisch, und der Weihnachtsschnee erscheint nicht.</p>"
+        },
+        {
+          "title": "iPhone quer halten",
+          "text": "<p>Shoppie funktioniert im Hoch- und Querformat, so können Sie die Liste auch vom iPhone im Ständer auf der Küchenarbeitsplatte ablesen. Auch das faltbare iPhone Duo wird unterstützt. Alles zur Barrierefreiheit lesen Sie auf der Seite <a href=\"../accessibility.html\">Barrierefreiheit</a>.</p>"
         }
       ],
       "faq": [
@@ -166,10 +231,14 @@
         },
         {
           "q": "Kann Shoppie dunkel sein, auch wenn mein iPhone hell ist?",
-          "a": "Ja: Wählen Sie in Shoppie Einstellungen → Erscheinungsbild → Dunkel."
+          "a": "Ja, seit Version 1.2: Wählen Sie in Shoppie Einstellungen → Erscheinungsbild → Dunkel."
+        },
+        {
+          "q": "Mit VoiceOver funktioniert etwas nicht. Was tun?",
+          "a": "Schreiben Sie uns, auch bei Kleinigkeiten. Den Kontakt finden Sie auf der Seite <a href=\"../accessibility.html\">Barrierefreiheit</a>; Fehler bei der Barrierefreiheit beheben wir vorrangig."
         }
       ]
     }
   },
-  "updated": "2026-12-01"
+  "updated": "2026-12-10"
 }

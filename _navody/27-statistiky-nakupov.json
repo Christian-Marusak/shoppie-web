@@ -1,0 +1,224 @@
+{
+  "id": "statistiky-nakupov",
+  "order": 27,
+  "group": "money",
+  "related": [
+    "odhad-a-vlastna-cena",
+    "sken-blocku",
+    "historia-nakupov"
+  ],
+  "recommended": [
+    "spotreba",
+    "pravidelne-nakupy",
+    "funkcie:odhad-nakupu"
+  ],
+  "feature": "statistiky",
+  "langs": {
+    "sk": {
+      "slug": "statistiky-nakupov-predpoklad-utraty",
+      "title": "Štatistiky nákupov: koľko míňate a predpoklad útraty",
+      "description": "Ako v Shoppie otvoriť štatistiky nákupov: minuté peniaze za mesiac či rok, predpoklad útraty, ceny produktov z bločkov, obchody a vyhodené potraviny.",
+      "keywords": [
+        "štatistiky nákupov",
+        "koľko míňam za nákupy",
+        "predpoveď výdavkov na potraviny",
+        "sledovanie výdavkov na nákupy"
+      ],
+      "summary": "V karte História ťuknite vpravo hore na ikonu grafu. Vyberte Mesiac, 3 mesiace alebo Rok a uvidíte počet nákupov, položiek, minuté peniaze a graf útraty. Sivé stĺpce za prerušovanou čiarou sú predpoklad na najbližšie týždne. Ťuknutím na produkt uvidíte, ako často ho kupujete a ako sa menila jeho cena. Sumy sú z bločkov, nákupy bez bločku Shoppie odhadne („asi“).",
+      "steps": [
+        {
+          "title": "Otvorte štatistiky a vyberte obdobie",
+          "img": "27-1",
+          "text": "<p>Ťuknite na kartu <strong>História</strong> a vpravo hore na ikonu grafu. Hore prepnete obdobie: <strong>Mesiac</strong>, <strong>3 mesiace</strong> alebo <strong>Rok</strong>. Pod tým sú tri čísla: <strong>Nákupy</strong> (koľkokrát ste nakupovali, napríklad 6), <strong>Položky</strong> (33) a <strong>Minuté</strong> (97 €). Keď história siaha aj do predchádzajúceho obdobia, pod číslami je malé porovnanie, napríklad +2.</p><p>Štatistiky vznikajú z <a href=\"dokoncit-nakup-historia-nakupov.html\">dokončených nákupov</a>. Kým žiadny nemáte, Shoppie to napíše.</p>"
+        },
+        {
+          "title": "Prečítajte si graf útraty a predpoklad",
+          "text": "<p>Graf <strong>Útrata</strong> ukazuje výdavky po týždňoch alebo mesiacoch. Zelená časť sú sumy z bločkov, fialová pravidelné položky. Za prerušovanou čiarou sú sivé stĺpce s <strong>predpokladom</strong>: pri mesiaci do konca týždňa a na 4 týždne, pri 3 mesiacoch a roku do konca mesiaca a na 3 mesiace. Pod grafom je napríklad „Predpoklad do …: asi 120 €“.</p><p>Shoppie počíta <a href=\"pravidelne-nakupy-opakovane-polozky.html\">pravidelné položky</a> v dňoch, keď prídu na rad, a ostatné nákupy podľa toho, koľko ste minuli za posledné týždne. Predpoklad sa ukáže, keď máte aspoň 2 týždne histórie. Je to len odhad, nie rozpočet. Nižšie nájdete ešte <strong>Priemerne na nákup</strong> a koľko z útraty išlo na pravidelné položky.</p>"
+        },
+        {
+          "title": "Pozrite si detail produktu",
+          "img": "27-2",
+          "text": "<p>V časti <strong>Najčastejšie kupované</strong> ťuknite na produkt, napríklad rožky. Uvidíte, koľkokrát ste ho kúpili (<em>6×</em>), ako často ho zvyčajne kupujete (<em>každých 5 dní</em>) a kedy naposledy. Z bločkov je tu aj graf <strong>Cena na bločkoch</strong> a poslednú, najnižšiu a najvyššiu cenu za kus, kg alebo l aj s obchodom a dátumom. Tak hneď vidíte, kde a kedy boli rožky najlacnejšie. Pravidelné položky sú v zozname označené značkou ↻.</p>"
+        },
+        {
+          "title": "Obchody a vyhodené potraviny",
+          "img": "27-3",
+          "text": "<p>V časti <strong>Obchody</strong> vidíte, kde nakupujete najčastejšie a koľko ste tam minuli – napríklad Supermarket 3 nákupy, Hypermarket 2 nákupy. Ak používate <a href=\"datum-spotreby-potravin-aplikacia.html\">Spotrebu</a>, v časti <strong>Spotreba</strong> nájdete, koľko potravín ste spotrebovali a koľko vyhodili, <strong>Podiel vyhodených</strong>, približnú <strong>Hodnotu vyhodených potravín</strong> a ktoré potraviny vyhadzujete najčastejšie, napríklad chlieb. Podľa toho viete, čo kupovať menej.</p>"
+        },
+        {
+          "title": "Vyberte, čo sa má počítať",
+          "text": "<p>Presné sumy sú z <a href=\"ako-naskenovat-blocek-iphone.html\">naskenovaných bločkov</a>. Nákupy bez bločku Shoppie ocení ako v <a href=\"kolko-bude-stat-nakup-odhad-ceny.html\">odhade nákupu</a> – v grafe sú svetlejšie a pri sume je „asi“. V <strong>Nastavenia → História → Útrata v štatistikách</strong> si vyberiete:</p><ul><li><strong>Bločky a odhad</strong> – suma z bločku, kde ho máte, inak odhad,</li><li><strong>Iba bločky</strong> – len to, čo je na naskenovaných bločkoch,</li><li><strong>Iba odhad</strong> – každý nákup ocenený odhadom.</li></ul><p>Štatistiky sa počítajú priamo v iPhone, nič sa nikam neposiela.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Prečo nevidím predpoklad útraty?",
+          "a": "Predpoklad sa ukáže, keď máte aspoň 2 týždne histórie dokončených nákupov. Dovtedy graf ukazuje len doterajšie výdavky."
+        },
+        {
+          "q": "Odkiaľ Shoppie vie, koľko som minul bez bločku?",
+          "a": "Odhadne to z vašich vlastných cien, cien z bločkov a bežných cien, rovnako ako odhad nákupu. Pri takej sume je „asi“. Pre presnú sumu naskenujte bloček."
+        },
+        {
+          "q": "Vidí moje výdavky niekto iný?",
+          "a": "Štatistiky sa počítajú v iPhone z histórie, ktorú má vaša domácnosť v iCloude. Shoppie nemá server a o výdavkoch nič nezbiera."
+        }
+      ]
+    },
+    "cs": {
+      "slug": "statistiky-nakupu-predpoklad-utraty",
+      "title": "Statistiky nákupů: kolik utrácíte a předpoklad útraty",
+      "description": "Jak v Shoppie otevřít statistiky nákupů: utracené peníze za měsíc či rok, předpoklad útraty, ceny produktů z účtenek, obchody a vyhozené potraviny.",
+      "keywords": [
+        "statistiky nákupů",
+        "kolik utrácím za nákupy",
+        "předpověď výdajů za potraviny",
+        "sledování výdajů za nákupy"
+      ],
+      "summary": "V kartě Historie klepněte vpravo nahoře na ikonu grafu. Vyberte Měsíc, 3 měsíce nebo Rok a uvidíte počet nákupů, položek, utracené peníze a graf útraty. Šedé sloupce za přerušovanou čarou jsou předpoklad na nejbližší týdny. Klepnutím na produkt uvidíte, jak často ho kupujete a jak se měnila jeho cena. Částky jsou z účtenek, nákupy bez účtenky Shoppie odhadne („asi“).",
+      "steps": [
+        {
+          "title": "Otevřete statistiky a vyberte období",
+          "img": "27-1",
+          "text": "<p>Klepněte na kartu <strong>Historie</strong> a vpravo nahoře na ikonu grafu. Nahoře přepnete období: <strong>Měsíc</strong>, <strong>3 měsíce</strong> nebo <strong>Rok</strong>. Pod tím jsou tři čísla: <strong>Nákupy</strong> (kolikrát jste nakupovali, třeba 6), <strong>Položky</strong> (33) a <strong>Utraceno</strong>. Když historie sahá i do předchozího období, je pod čísly malé srovnání, například +2.</p><p>Statistiky vznikají z <a href=\"dokoncit-nakup-historie-nakupu.html\">dokončených nákupů</a>. Dokud žádný nemáte, Shoppie to napíše.</p>"
+        },
+        {
+          "title": "Přečtěte si graf útraty a předpoklad",
+          "text": "<p>Graf <strong>Útrata</strong> ukazuje výdaje po týdnech nebo měsících. Zelená část jsou částky z účtenek, fialová pravidelné položky. Za přerušovanou čarou jsou šedé sloupce s <strong>předpokladem</strong>: u měsíce do konce týdne a na 4 týdny, u 3 měsíců a roku do konce měsíce a na 3 měsíce. Pod grafem je odhad s „asi“.</p><p>Shoppie počítá <a href=\"pravidelne-nakupy-opakovane-polozky.html\">pravidelné položky</a> ve dnech, kdy přijdou na řadu, a ostatní nákupy podle toho, kolik jste utratili za poslední týdny. Předpoklad se ukáže, když máte aspoň 2 týdny historie. Je to jen odhad, ne rozpočet. Níže najdete ještě <strong>Průměrně na nákup</strong> a kolik z útraty šlo na pravidelné položky.</p>"
+        },
+        {
+          "title": "Podívejte se na detail produktu",
+          "img": "27-2",
+          "text": "<p>V části <strong>Nejčastěji kupované</strong> klepněte na produkt, například rohlíky. Uvidíte, kolikrát jste ho koupili (<em>6×</em>), jak často ho obvykle kupujete (<em>každých 5 dní</em>) a kdy naposledy. Z účtenek je tu i graf <strong>Cena na účtenkách</strong> a poslední, nejnižší a nejvyšší cena za kus, kg nebo l i s obchodem a datem. Hned tak vidíte, kde a kdy byly rohlíky nejlevnější. Pravidelné položky jsou v seznamu označené značkou ↻.</p>"
+        },
+        {
+          "title": "Obchody a vyhozené potraviny",
+          "img": "27-3",
+          "text": "<p>V části <strong>Obchody</strong> vidíte, kde nakupujete nejčastěji a kolik jste tam utratili – třeba Supermarket 3 nákupy, Hypermarket 2 nákupy. Pokud používáte <a href=\"datum-spotreby-potravin-aplikace.html\">Spotřebu</a>, v části <strong>Spotřeba</strong> najdete, kolik potravin jste spotřebovali a kolik vyhodili, <strong>Podíl vyhozených</strong>, přibližnou <strong>Hodnotu vyhozených potravin</strong> a které potraviny vyhazujete nejčastěji, třeba chléb. Podle toho víte, co kupovat méně.</p>"
+        },
+        {
+          "title": "Vyberte, co se má počítat",
+          "text": "<p>Přesné částky jsou z <a href=\"jak-naskenovat-uctenku-iphone.html\">naskenovaných účtenek</a>. Nákupy bez účtenky Shoppie ocení jako v <a href=\"kolik-bude-stat-nakup-odhad-ceny.html\">odhadu nákupu</a> – v grafu jsou světlejší a u částky je „asi“. V <strong>Nastavení → Historie → Útrata ve statistikách</strong> si vyberete:</p><ul><li><strong>Účtenky a odhad</strong> – částka z účtenky, kde ji máte, jinak odhad,</li><li><strong>Jen účtenky</strong> – jen to, co je na naskenovaných účtenkách,</li><li><strong>Jen odhad</strong> – každý nákup oceněný odhadem.</li></ul><p>Statistiky se počítají přímo v iPhonu, nic se nikam neposílá.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Proč nevidím předpoklad útraty?",
+          "a": "Předpoklad se ukáže, když máte aspoň 2 týdny historie dokončených nákupů. Do té doby graf ukazuje jen dosavadní výdaje."
+        },
+        {
+          "q": "Odkud Shoppie ví, kolik jsem utratil bez účtenky?",
+          "a": "Odhadne to z vašich vlastních cen, cen z účtenek a běžných cen, stejně jako odhad nákupu. U takové částky je „asi“. Pro přesnou částku naskenujte účtenku."
+        },
+        {
+          "q": "Vidí moje výdaje někdo jiný?",
+          "a": "Statistiky se počítají v iPhonu z historie, kterou má vaše domácnost v iCloudu. Shoppie nemá server a o výdajích nic nesbírá."
+        }
+      ]
+    },
+    "en": {
+      "slug": "shopping-statistics-spending-forecast",
+      "title": "Shopping statistics: what you spend and a forecast",
+      "description": "How to open shopping statistics in Shoppie: money spent per month or year, a spending forecast, product prices from receipts, shops and food you threw away.",
+      "keywords": [
+        "shopping statistics",
+        "how much do i spend on groceries",
+        "grocery spending forecast",
+        "track grocery spending app"
+      ],
+      "summary": "On the History tab, tap the chart icon at the top right. Pick Month, 3 Months or Year to see your trips, items, money spent and a spending chart. Grey bars after the dashed line are a forecast for the coming weeks. Tap a product to see how often you buy it and how its price has changed. Amounts come from receipts; trips without one are estimated (“about”).",
+      "steps": [
+        {
+          "title": "Open statistics and pick a period",
+          "img": "27-1",
+          "text": "<p>Tap the <strong>History</strong> tab, then the chart icon at the top right. Switch the period at the top: <strong>Month</strong>, <strong>3 Months</strong> or <strong>Year</strong>. Below are three numbers: <strong>Trips</strong> (how often you shopped, say 6), <strong>Items</strong> (33) and <strong>Spent</strong> (€107). When your history reaches back into the previous period, a small comparison such as +2 appears under them.</p><p>Statistics are built from <a href=\"finish-shopping-shopping-history.html\">finished shopping trips</a>. Until you have one, Shoppie tells you so.</p>"
+        },
+        {
+          "title": "Read the spending chart and forecast",
+          "text": "<p>The <strong>Spending</strong> chart shows what you spent by week or month. Green is receipts, purple is regular items. After the dashed line, grey bars show the <strong>forecast</strong>: for Month, to the end of the week and for 4 weeks; for 3 Months and Year, to the end of the month and for 3 months. Below the chart you see the forecast with “about”.</p><p>Shoppie counts <a href=\"regular-items-repeat-purchases.html\">regular items</a> on the days they're due and everything else from what you spent over the last few weeks. The forecast appears once you have at least 2 weeks of history. It's an estimate, not a budget. Further down you'll find <strong>Average per trip</strong> and how much went on regular items.</p>"
+        },
+        {
+          "title": "Look at a product's details",
+          "img": "27-2",
+          "text": "<p>Under <strong>Most Bought</strong>, tap a product – bread rolls, for example. You see how many times you bought it (<em>6×</em>), how often you usually buy it (<em>every 5 days</em>) and when you last did. From your receipts there's also a <strong>Price on Receipts</strong> chart with the latest, lowest and highest price per piece, kg or l, with shop and date. So you can see at a glance where and when the rolls were cheapest. Regular items are marked with ↻ in the list.</p>"
+        },
+        {
+          "title": "Shops and food thrown away",
+          "img": "27-3",
+          "text": "<p>Under <strong>Stores</strong> you see where you shop most and how much you spent there – Supermarket 3 trips, Hypermarket 2 trips, for example. If you use the <a href=\"track-food-best-before-dates-app.html\">Pantry</a>, the <strong>Pantry</strong> section shows how much food you used up and threw away, the thrown-away share, the rough <strong>Value of thrown-away food</strong> and which foods you bin most often, such as bread. That tells you what to buy less of.</p>"
+        },
+        {
+          "title": "Choose what is counted",
+          "text": "<p>Exact amounts come from <a href=\"how-to-scan-a-receipt-iphone.html\">scanned receipts</a>. Shoppie prices trips without a receipt like the <a href=\"how-much-will-my-shopping-cost.html\">shopping estimate</a> – they're lighter in the chart and the amount says “about”. In <strong>Settings → History → Spending in Statistics</strong> you choose:</p><ul><li><strong>Receipts and estimate</strong> – the receipt total where you have one, otherwise the estimate,</li><li><strong>Receipts only</strong> – only what's on scanned receipts,</li><li><strong>Estimate only</strong> – every trip priced by the estimate.</li></ul><p>Statistics are worked out on your iPhone; nothing is sent anywhere.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Why don't I see a spending forecast?",
+          "a": "The forecast appears once you have at least 2 weeks of finished shopping trips. Until then the chart shows only what you've spent so far."
+        },
+        {
+          "q": "How does Shoppie know what I spent without a receipt?",
+          "a": "It estimates it from your own prices, receipt prices and typical prices, just like the shopping estimate. Those amounts say “about”. Scan the receipt for the exact total."
+        },
+        {
+          "q": "Can anyone else see my spending?",
+          "a": "Statistics are worked out on your iPhone from the history your household keeps in iCloud. Shoppie has no server and collects nothing about your spending."
+        }
+      ]
+    },
+    "de": {
+      "slug": "einkaufsstatistik-prognose",
+      "title": "Einkaufsstatistik: Ausgaben ansehen und Prognose nutzen",
+      "description": "So öffnen Sie in Shoppie die Einkaufsstatistik: Ausgaben pro Monat oder Jahr, Prognose, Preise vom Kassenbon, Geschäfte und weggeworfene Lebensmittel.",
+      "keywords": [
+        "Einkaufsstatistik",
+        "Ausgaben für Lebensmittel im Blick",
+        "Prognose Lebensmittelausgaben",
+        "Einkaufsausgaben App"
+      ],
+      "summary": "Tippen Sie im Tab Verlauf oben rechts auf das Diagramm-Symbol. Wählen Sie Monat, 3 Monate oder Jahr und sehen Sie Einkäufe, Artikel, ausgegebenes Geld und ein Ausgaben-Diagramm. Graue Balken hinter der gestrichelten Linie sind die Prognose für die nächsten Wochen. Tippen Sie auf ein Produkt, sehen Sie, wie oft Sie es kaufen und wie sich der Preis verändert hat. Beträge stammen von Kassenbons; Einkäufe ohne Bon schätzt Shoppie („ca.“).",
+      "steps": [
+        {
+          "title": "Statistik öffnen und Zeitraum wählen",
+          "img": "27-1",
+          "text": "<p>Tippen Sie auf den Tab <strong>Verlauf</strong> und oben rechts auf das Diagramm-Symbol. Oben wählen Sie den Zeitraum: <strong>Monat</strong>, <strong>3 Monate</strong> oder <strong>Jahr</strong>. Darunter stehen drei Zahlen: <strong>Einkäufe</strong> (wie oft Sie eingekauft haben, etwa 6), <strong>Artikel</strong> (33) und <strong>Ausgegeben</strong> (101 €). Reicht der Verlauf in den vorigen Zeitraum zurück, steht darunter ein kleiner Vergleich, etwa +2.</p><p>Die Statistik entsteht aus <a href=\"einkauf-abschliessen-verlauf.html\">abgeschlossenen Einkäufen</a>. Solange es keinen gibt, sagt Shoppie Ihnen das.</p>"
+        },
+        {
+          "title": "Ausgaben-Diagramm und Prognose lesen",
+          "text": "<p>Das Diagramm <strong>Ausgaben</strong> zeigt, was Sie pro Woche oder Monat ausgegeben haben. Grün sind Beträge von Kassenbons, violett regelmäßige Artikel. Hinter der gestrichelten Linie stehen graue Balken mit der <strong>Prognose</strong>: bei Monat bis Ende der Woche und für 4 Wochen, bei 3 Monaten und Jahr bis Ende des Monats und für 3 Monate. Unter dem Diagramm steht die Prognose mit „ca.“.</p><p>Shoppie rechnet <a href=\"regelmaessige-artikel.html\">regelmäßige Artikel</a> an den Tagen, an denen sie fällig sind, und alles andere danach, was Sie in den letzten Wochen ausgegeben haben. Die Prognose erscheint ab 2 Wochen Verlauf. Sie ist eine Schätzung, kein Budget. Weiter unten finden Sie <strong>Durchschnitt pro Einkauf</strong> und den Anteil der regelmäßigen Artikel.</p>"
+        },
+        {
+          "title": "Details zu einem Produkt ansehen",
+          "img": "27-2",
+          "text": "<p>Tippen Sie unter <strong>Am häufigsten gekauft</strong> auf ein Produkt, etwa Brötchen. Sie sehen, wie oft Sie es gekauft haben (<em>6×</em>), wie oft Sie es üblicherweise kaufen (<em>alle 5 Tage</em>) und wann zuletzt. Aus den Kassenbons gibt es das Diagramm <strong>Preis auf Kassenbons</strong> und den aktuellen, niedrigsten und höchsten Preis pro Stück, kg oder l samt Geschäft und Datum. So sehen Sie sofort, wo und wann die Brötchen am günstigsten waren. Regelmäßige Artikel sind in der Liste mit ↻ markiert.</p>"
+        },
+        {
+          "title": "Geschäfte und weggeworfene Lebensmittel",
+          "img": "27-3",
+          "text": "<p>Unter <strong>Geschäfte</strong> sehen Sie, wo Sie am häufigsten einkaufen und wie viel Sie dort ausgegeben haben – etwa Supermarkt 3 Einkäufe, Verbrauchermarkt 2 Einkäufe. Nutzen Sie den <a href=\"ablaufdatum-lebensmittel-app.html\">Vorrat</a>, zeigt der Bereich <strong>Vorrat</strong>, wie viele Lebensmittel Sie verbraucht und wie viele weggeworfen haben, den <strong>Anteil weggeworfen</strong>, den ungefähren <strong>Wert weggeworfener Lebensmittel</strong> und was am häufigsten im Müll landet, etwa Brot. So wissen Sie, was Sie seltener kaufen sollten.</p>"
+        },
+        {
+          "title": "Festlegen, was gezählt wird",
+          "text": "<p>Genaue Beträge stammen von <a href=\"kassenbon-scannen-iphone.html\">gescannten Kassenbons</a>. Einkäufe ohne Bon bewertet Shoppie wie in der <a href=\"was-kostet-mein-einkauf.html\">Einkaufsschätzung</a> – im Diagramm sind sie heller, und beim Betrag steht „ca.“. Unter <strong>Einstellungen → Verlauf → Ausgaben in der Statistik</strong> wählen Sie:</p><ul><li><strong>Kassenbons und Schätzung</strong> – Betrag vom Bon, wo es einen gibt, sonst die Schätzung,</li><li><strong>Nur Kassenbons</strong> – nur was auf gescannten Bons steht,</li><li><strong>Nur Schätzung</strong> – jeder Einkauf mit der Schätzung bewertet.</li></ul><p>Die Statistik wird direkt auf dem iPhone berechnet, es wird nichts gesendet.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Warum sehe ich keine Prognose?",
+          "a": "Die Prognose erscheint, sobald Sie mindestens 2 Wochen Verlauf mit abgeschlossenen Einkäufen haben. Bis dahin zeigt das Diagramm nur die bisherigen Ausgaben."
+        },
+        {
+          "q": "Woher weiß Shoppie, was ich ohne Kassenbon ausgegeben habe?",
+          "a": "Es schätzt den Betrag aus Ihren eigenen Preisen, Kassenbon-Preisen und Richtpreisen, wie bei der Einkaufsschätzung. Solche Beträge tragen „ca.“. Für den genauen Betrag scannen Sie den Bon."
+        },
+        {
+          "q": "Kann jemand anderes meine Ausgaben sehen?",
+          "a": "Die Statistik wird auf dem iPhone aus dem Verlauf berechnet, den Ihr Haushalt in iCloud hat. Shoppie hat keinen Server und sammelt nichts über Ihre Ausgaben."
+        }
+      ]
+    }
+  },
+  "updated": "2026-12-10",
+  "new": "1.2"
+}

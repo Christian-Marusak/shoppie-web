@@ -2,7 +2,7 @@
   "id": "statistiky",
   "order": 16,
   "icon": "chart",
-  "updated": "2026-11-30",
+  "updated": "2026-12-10",
   "guides": [
     "historia-nakupov",
     "sken-blocku"
@@ -12,7 +12,10 @@
     "sken-blocku",
     "odhad-nakupu"
   ],
-  "shots": [],
+  "shots": [
+    "27-1",
+    "27-3"
+  ],
   "langs": {
     "sk": {
       "slug": "statistiky-vydavkov-na-nakupy",
@@ -53,6 +56,10 @@
           "q": "Prečo sú štatistiky prázdne?",
           "a": "Štatistiky vznikajú z dokončených nákupov. Po prvom nákupe, ktorý dokončíte, sa začnú zobrazovať."
         }
+      ],
+      "shots_alt": [
+        "Štatistiky za mesiac: počet nákupov, položiek a minuté peniaze, graf útraty s predpokladom",
+        "Časť Spotreba v štatistikách: spotrebované a vyhodené potraviny, podiel vyhodených a ich približná hodnota"
       ]
     },
     "cs": {
@@ -94,6 +101,10 @@
           "q": "Proč jsou statistiky prázdné?",
           "a": "Statistiky vznikají z dokončených nákupů. Po prvním nákupu, který dokončíte, se začnou zobrazovat."
         }
+      ],
+      "shots_alt": [
+        "Statistiky za měsíc: počet nákupů, položek a utracené peníze, graf útraty s předpokladem",
+        "Část Spotřeba ve statistikách: spotřebované a vyhozené potraviny, podíl vyhozených a jejich přibližná hodnota"
       ]
     },
     "en": {
@@ -135,6 +146,10 @@
           "q": "Why are my statistics empty?",
           "a": "Statistics are built from finished trips. They start to show after the first trip you finish."
         }
+      ],
+      "shots_alt": [
+        "Statistics for a month: trips, items and money spent, with a spending chart and forecast",
+        "The Pantry part of statistics: food used up and thrown away, the thrown-away share and its approximate value"
       ]
     },
     "de": {
@@ -176,7 +191,12 @@
           "q": "Warum ist meine Statistik leer?",
           "a": "Die Statistik entsteht aus abgeschlossenen Einkäufen. Nach dem ersten Einkauf, den Sie abschließen, füllt sie sich."
         }
+      ],
+      "shots_alt": [
+        "Statistik für einen Monat: Einkäufe, Artikel und ausgegebenes Geld, dazu ein Ausgabendiagramm mit Prognose",
+        "Der Teil Vorrat in der Statistik: verbrauchte und weggeworfene Lebensmittel, der Anteil weggeworfen und ihr ungefährer Wert"
       ]
     }
-  }
+  },
+  "new": "1.2"
 }

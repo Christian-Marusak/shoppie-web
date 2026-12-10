@@ -1,5 +1,6 @@
 {
   "id": "shoppie-1-2-novinky",
+  "category": "app",
   "date": "2026-12-10",
   "time": "14:47",
   "langs": {
@@ -34,11 +35,11 @@
           "a": "Polohu potrebuje, aby spoznal predajňu. Používa ju len pri otvorenej aplikácii a neukladá ju. Bez polohy funguje tiež, ale použije bežné poradie kategórií a novú predajňu sa nenaučí."
         }
       ],
-      "image_alt": "Ukážky z aplikácie Shoppie: režim v obchode, vernostná karta, recept do zoznamu.",
+      "image_alt": "Ikony noviniek v Shoppie 1.2: hviezdičky, vernostná karta a recept.",
       "image": {
-        "file": "assets/blog/shoppie-1-2-novinky-sk.webp",
-        "thumb": "assets/blog/shoppie-1-2-novinky-sk-640.webp",
-        "share": "assets/blog/shoppie-1-2-novinky-sk.jpg",
+        "file": "assets/blog/shoppie-1-2-novinky.webp",
+        "thumb": "assets/blog/shoppie-1-2-novinky-640.webp",
+        "share": "assets/blog/shoppie-1-2-novinky.jpg",
         "width": 1600,
         "height": 900
       }
@@ -74,11 +75,11 @@
           "a": "Polohu potřebuje, aby poznal prodejnu. Používá ji jen při otevřené aplikaci a neukládá ji. Bez polohy funguje také, ale použije běžné pořadí kategorií a novou prodejnu se nenaučí."
         }
       ],
-      "image_alt": "Ukázky z aplikace Shoppie: režim v obchodě, věrnostní karta, recept do seznamu.",
+      "image_alt": "Ikony novinek v Shoppie 1.2: hvězdičky, věrnostní karta a recept.",
       "image": {
-        "file": "assets/blog/shoppie-1-2-novinky-cs.webp",
-        "thumb": "assets/blog/shoppie-1-2-novinky-cs-640.webp",
-        "share": "assets/blog/shoppie-1-2-novinky-cs.jpg",
+        "file": "assets/blog/shoppie-1-2-novinky.webp",
+        "thumb": "assets/blog/shoppie-1-2-novinky-640.webp",
+        "share": "assets/blog/shoppie-1-2-novinky.jpg",
         "width": 1600,
         "height": 900
       }
@@ -114,11 +115,11 @@
           "a": "It uses your location to recognise the shop, only while the app is open, and never stores it. Without location it still works, but uses the standard category order and can’t learn a new shop."
         }
       ],
-      "image_alt": "Screens from the Shoppie app: store mode, loyalty card, recipe to list.",
+      "image_alt": "Shoppie 1.2 new features icons: sparkles, loyalty card and recipe.",
       "image": {
-        "file": "assets/blog/shoppie-1-2-novinky-en.webp",
-        "thumb": "assets/blog/shoppie-1-2-novinky-en-640.webp",
-        "share": "assets/blog/shoppie-1-2-novinky-en.jpg",
+        "file": "assets/blog/shoppie-1-2-novinky.webp",
+        "thumb": "assets/blog/shoppie-1-2-novinky-640.webp",
+        "share": "assets/blog/shoppie-1-2-novinky.jpg",
         "width": 1600,
         "height": 900
       }
@@ -154,11 +155,11 @@
           "a": "Er nutzt den Standort, um den Laden zu erkennen – nur bei geöffneter App und ohne ihn zu speichern. Ohne Standort funktioniert er auch, nutzt aber die übliche Reihenfolge der Kategorien und lernt keinen neuen Laden."
         }
       ],
-      "image_alt": "Ansichten aus der Shoppie-App: Einkaufsmodus, Kundenkarte, Rezept zur Liste.",
+      "image_alt": "Symbole für die Neuerungen in Shoppie 1.2: Sterne, Kundenkarte und Rezept.",
       "image": {
-        "file": "assets/blog/shoppie-1-2-novinky-de.webp",
-        "thumb": "assets/blog/shoppie-1-2-novinky-de-640.webp",
-        "share": "assets/blog/shoppie-1-2-novinky-de.jpg",
+        "file": "assets/blog/shoppie-1-2-novinky.webp",
+        "thumb": "assets/blog/shoppie-1-2-novinky-640.webp",
+        "share": "assets/blog/shoppie-1-2-novinky.jpg",
         "width": 1600,
         "height": 900
       }

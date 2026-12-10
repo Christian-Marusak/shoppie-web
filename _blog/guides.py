@@ -3,12 +3,19 @@
 Volá ho _blog/build.py (python3 _blog/build.py). Formát návodu:
 {
   "id": "zdielat-zoznam", "order": 7, "group": "family", "updated": "RRRR-MM-DD",
-  "related": ["odobrat-clena"],
+  "related": ["odobrat-clena"],                  # „Súvisiace návody“ (zoznam odkazov)
+  "recommended": ["spotreba", "funkcie:zaruky"],  # voliteľné: blok „Odporúčame“ na konci (karty s popisom), iné ako related.
+                                                 #   id návodu, alebo id funkcie z _funkcie/; „funkcie:<id>“ = vždy funkcia
+                                                 #   (napr. „spotreba“ je návod aj funkcia – bez predpony vyhrá návod)
+  "feature": "rezim-v-obchode",                  # voliteľné: id funkcie z _funkcie/ → odkaz „Viac o funkcii …“
+  "new": "1.2",                                  # voliteľné: štítok „Nové v 1.2“ (návod aj jednotlivý krok)
   "langs": { "sk": { "slug", "old_slugs": [...] (voliteľné – staré adresy, presmerujú sa), "title", "description", "keywords": [...], "summary",
-                     "steps": [{"title", "text" (HTML), "img": "07-1" (voliteľné)}],
-                     "faq": [{"q", "a"}] }, "cs": {...}, "en": {...} }
+                     "steps": [{"title", "text" (HTML), "img": "07-1" (voliteľné), "new": "1.2" (voliteľné)}],
+                     "video": {"url": "https://…", "title": "…"} (voliteľné – len zverejnené video, žiadne vložené skripty),
+                     "faq": [{"q", "a"}] }, "cs": {...}, "en": {...}, "de": {...} }
 }
 Screenshot kroku: assets/navody/<img>-<jazyk>.webp (ak chýba, krok sa zobrazí bez obrázka).
+Kontrola všetkých návodov: python3 _blog/check_guides.py
 """
 import json
 import re
@@ -18,42 +25,51 @@ from pathlib import Path
 import build as b
 
 SRC = b.ROOT / "_navody"
+FEAT_SRC = b.ROOT / "_funkcie"
 IMG = b.ROOT / "assets" / "navody"
 e = b.e
 
 G = {
     "sk": dict(nav="Návody", title="Návody na nákupný zoznam Shoppie pre iPhone", h1="Návody", eyebrow="Krok za krokom",
-               desc="Krátke návody krok za krokom: ako používať nákupný zoznam Shoppie na iPhone – zdieľanie s rodinou, sken bločku, Spotreba, záruky a ďalšie.",
+               desc="Krátke návody krok za krokom: ako používať nákupný zoznam Shoppie na iPhone – režim v obchode, vernostné karty, zdieľanie s rodinou, sken bločku a ďalšie.",
                lead="Krátke návody krok za krokom, ako z aplikácie Shoppie vyťažiť čo najviac.",
                step="Krok", steps="krokov", steps_few="kroky", updated="Aktualizované", summary="Stručne",
                faq="Časté otázky", related="Súvisiace návody", back="Všetky návody",
                shot="Snímka obrazovky", more="Ďalšie otázky nájdete na stránke", support="Podpora",
-               groups={"list": "Nákupný zoznam", "family": "Rodina a domácnosť", "receipts": "Bločky",
-                       "pantry": "Spotreba a pripomienky", "warranties": "Záruky", "other": "Ostatné"}),
+               rec="Odporúčame", kind_guide="Návod", kind_feature="Funkcia", feature_more="Viac o funkcii {name}",
+               video="Pozrite si video", video_note="otvorí sa na stránke, kde je video zverejnené",
+               groups={"list": "Nákupný zoznam", "shop": "V obchode", "family": "Rodina a domácnosť", "receipts": "Bločky",
+                       "money": "Ceny a výdavky", "pantry": "Spotreba a pripomienky", "warranties": "Záruky", "other": "Ostatné"}),
     "cs": dict(nav="Návody", title="Návody k nákupnímu seznamu Shoppie pro iPhone", h1="Návody", eyebrow="Krok za krokem",
-               desc="Krátké návody krok za krokem: jak používat nákupní seznam Shoppie na iPhonu – sdílení s rodinou, sken účtenky, Spotřeba, záruky a další.",
+               desc="Krátké návody krok za krokem: jak používat nákupní seznam Shoppie na iPhonu – režim v obchodě, věrnostní karty, sdílení s rodinou, sken účtenky a další.",
                lead="Krátké návody krok za krokem, jak z aplikace Shoppie vytěžit co nejvíc.",
                step="Krok", steps="kroků", steps_few="kroky", updated="Aktualizováno", summary="Stručně",
                faq="Časté otázky", related="Související návody", back="Všechny návody",
                shot="Snímek obrazovky", more="Další otázky najdete na stránce", support="Podpora",
-               groups={"list": "Nákupní seznam", "family": "Rodina a domácnost", "receipts": "Účtenky",
-                       "pantry": "Spotřeba a připomínky", "warranties": "Záruky", "other": "Ostatní"}),
+               rec="Doporučujeme", kind_guide="Návod", kind_feature="Funkce", feature_more="Více o funkci {name}",
+               video="Podívejte se na video", video_note="otevře se na stránce, kde je video zveřejněné",
+               groups={"list": "Nákupní seznam", "shop": "V obchodě", "family": "Rodina a domácnost", "receipts": "Účtenky",
+                       "money": "Ceny a výdaje", "pantry": "Spotřeba a připomínky", "warranties": "Záruky", "other": "Ostatní"}),
     "en": dict(nav="Guides", title="Shoppie shopping list guides for iPhone", h1="Guides", eyebrow="Step by step",
-               desc="Short step-by-step guides on using the Shoppie shopping list on iPhone – family sharing, receipt scanning, Pantry, warranties and more.",
+               desc="Short step-by-step guides to the Shoppie shopping list on iPhone – store mode, loyalty cards, family sharing, receipt scanning, Pantry and more.",
                lead="Short step-by-step guides to get the most out of Shoppie.",
                step="Step", steps="steps", steps_few="steps", updated="Updated", summary="In short",
                faq="Frequently asked questions", related="Related guides", back="All guides",
                shot="Screenshot", more="More questions are answered on the", support="Support page",
-               groups={"list": "Shopping list", "family": "Family and household", "receipts": "Receipts",
-                       "pantry": "Pantry and reminders", "warranties": "Warranties", "other": "Other"}),
+               rec="Recommended", kind_guide="Guide", kind_feature="Feature", feature_more="More about {name}",
+               video="Watch the video", video_note="opens on the page where the video is published",
+               groups={"list": "Shopping list", "shop": "In the shop", "family": "Family and household", "receipts": "Receipts",
+                       "money": "Prices and spending", "pantry": "Pantry and reminders", "warranties": "Warranties", "other": "Other"}),
     "de": dict(nav="Anleitungen", title="Anleitungen zur Einkaufsliste Shoppie fürs iPhone", h1="Anleitungen", eyebrow="Schritt für Schritt",
-               desc="Anleitungen Schritt für Schritt: So nutzen Sie die Einkaufsliste Shoppie auf dem iPhone – Teilen mit der Familie, Kassenbon-Scan, Vorrat, Garantien und mehr.",
+               desc="Anleitungen Schritt für Schritt zur Einkaufsliste Shoppie auf dem iPhone – Einkaufsmodus, Kundenkarten, Teilen mit der Familie, Kassenbon-Scan und mehr.",
                lead="Kurze Anleitungen Schritt für Schritt, damit Sie das Beste aus Shoppie herausholen.",
                step="Schritt", steps="Schritte", steps_few="Schritte", updated="Aktualisiert am", summary="Kurz gesagt",
                faq="Häufige Fragen", related="Ähnliche Anleitungen", back="Alle Anleitungen",
                shot="Bildschirmfoto", more="Weitere Fragen beantworten wir auf der Seite", support="Hilfe",
-               groups={"list": "Einkaufsliste", "family": "Familie und Haushalt", "receipts": "Kassenbons",
-                       "pantry": "Vorrat und Erinnerungen", "warranties": "Garantien", "other": "Sonstiges"}),
+               rec="Empfehlungen", kind_guide="Anleitung", kind_feature="Funktion", feature_more="Mehr zur Funktion {name}",
+               video="Video ansehen", video_note="öffnet sich auf der Seite, auf der das Video veröffentlicht ist",
+               groups={"list": "Einkaufsliste", "shop": "Im Geschäft", "family": "Familie und Haushalt", "receipts": "Kassenbons",
+                       "money": "Preise und Ausgaben", "pantry": "Vorrat und Erinnerungen", "warranties": "Garantien", "other": "Sonstiges"}),
 }
 NEW = {"sk": "Nové v {v}", "cs": "Nové ve verzi {v}", "en": "New in {v}", "de": "Neu in {v}"}
 
@@ -64,7 +80,7 @@ def new_badge(item, lang):
     return f' <span class="badge-new">{NEW[lang].format(v=v)}</span>' if v else ""
 
 
-GROUP_ORDER = ("list", "family", "receipts", "pantry", "warranties", "other")
+GROUP_ORDER = ("list", "shop", "family", "receipts", "money", "pantry", "warranties", "other")
 ALLOWED = {"p", "ul", "ol", "li", "strong", "em", "a", "br", "kbd"}
 
 
@@ -82,6 +98,32 @@ def load():
         guides.append(g)
     guides.sort(key=lambda g: g["order"])
     return guides
+
+
+_FEATS = None
+
+
+def features():
+    """Funkcie z _funkcie/*.json podľa id (pre odkazy „Viac o funkcii“ a blok „Odporúčame“)."""
+    global _FEATS
+    if _FEATS is None:
+        _FEATS = {}
+        for f in sorted(FEAT_SRC.glob("*.json")):
+            p = json.loads(f.read_text(encoding="utf-8"))
+            _FEATS[p["id"]] = p
+    return _FEATS
+
+
+def resolve_rec(ref, by_id):
+    """Položka z "recommended" → ("guide"|"feature", objekt) alebo None.
+    Bez predpony má prednosť návod (napr. „spotreba“), „funkcie:<id>“ je vždy funkcia."""
+    if ref.startswith("funkcie:"):
+        p = features().get(ref.split(":", 1)[1])
+        return ("feature", p) if p else None
+    if ref in by_id:
+        return "guide", by_id[ref]
+    p = features().get(ref)
+    return ("feature", p) if p else None
 
 
 def url(g, lang):
@@ -128,10 +170,13 @@ def build_guide(g, lang, by_id):
             first_img = first_img or im
             fig = (f'\n          <figure class="howto-shot"><img src="../../{im[0]}" alt="{e(t["shot"])}: {e(s["title"])}" '
                    f'width="{im[1]}" height="{im[2]}" {load}></figure>')
+        # na počítači text a snímka vedľa seba (2 stĺpce), na mobile pod sebou – CSS .howto-step.has-shot
         steps_html.append(f'''
-        <li class="howto-step" id="krok-{i}">
-          <h2><span class="howto-num">{t['step']} {i}</span> {e(s['title'])}{new_badge(s, lang)}</h2>
-          <div class="howto-text">{s['text']}</div>{fig}
+        <li class="howto-step{' has-shot' if im else ''}" id="krok-{i}">
+          <div class="howto-body">
+            <h2><span class="howto-num">{t['step']} {i}</span> {e(s['title'])}{new_badge(s, lang)}</h2>
+            <div class="howto-text">{s['text']}</div>
+          </div>{fig}
         </li>''')
         st = {"@type": "HowToStep", "position": i, "name": s["title"],
               "text": re.sub(r"<[^>]+>", "", s["text"]).strip(), "url": f"{canonical}#krok-{i}"}
@@ -164,6 +209,39 @@ def build_guide(g, lang, by_id):
     if rel:
         lis = "".join(f'<li><a href="{r["langs"][lang]["slug"]}.html">{e(r["langs"][lang]["title"])}</a></li>' for r in rel)
         rel_html = f'\n      <nav class="howto-related" aria-labelledby="rel-h"><h2 id="rel-h">{t["related"]}</h2><ul>{lis}</ul></nav>'
+    rec_html = ""
+    cards = []
+    for ref in g.get("recommended", []):
+        r = resolve_rec(ref, by_id)
+        if not r:
+            print(f"varovanie: {g['id']}: recommended „{ref}“ neexistuje", file=sys.stderr)
+            continue
+        kind, obj = r
+        R = obj["langs"][lang]
+        if kind == "guide":
+            href, name, kl = f"{R['slug']}.html", R["title"], t["kind_guide"]
+        else:
+            href, name, kl = f"../funkcie/{R['slug']}.html", R.get("name") or R["title"], t["kind_feature"]
+        cards.append(f'''
+          <li><a class="card howto-card rec-card" href="{href}"><span class="rec-kind">{kl}</span><h3>{e(name)}</h3><p>{e(R['description'])}</p></a></li>''')
+    if cards:
+        rec_html = (f'\n      <section class="howto-rec" aria-labelledby="rec-h">\n        <h2 id="rec-h">{t["rec"]}</h2>'
+                    f'\n        <ul class="howto-list">{"".join(cards)}\n        </ul>\n      </section>')
+    feat_html = ""
+    fp = features().get(g.get("feature") or "")
+    if g.get("feature") and not fp:
+        print(f"varovanie: {g['id']}: feature „{g['feature']}“ neexistuje", file=sys.stderr)
+    if fp:
+        F = fp["langs"][lang]
+        feat_html = (f'\n      <p class="howto-feature"><a href="../funkcie/{F["slug"]}.html">'
+                     f'{e(t["feature_more"].format(name=F.get("name") or F["title"]))} <span aria-hidden="true">→</span></a></p>')
+    video_html = ""
+    v = L.get("video")
+    if v and v.get("url", "").startswith("https://"):
+        video_html = (f'\n      <p class="howto-video"><a href="{e(v["url"])}" rel="noopener">'
+                      f'<span class="howto-video-icon" aria-hidden="true"></span>'
+                      f'<span><strong>{t["video"]}</strong><span class="howto-video-title">{e(v.get("title", ""))}</span>'
+                      f'<span class="howto-video-note">{t["video_note"]}</span></span></a></p>')
     upd = g.get("updated")
     meta = f'{t["updated"]} <time datetime="{upd}">{b.fmt_date(upd, lang)}</time> · ' if upd else ""
     return b.head(lang, f'{L["title"]} – Shoppie', L["description"], canonical, alternates, "article", extra) + \
@@ -174,9 +252,9 @@ def build_guide(g, lang, by_id):
     <article>
       <h1>{e(L['title'])}{new_badge(g, lang)}</h1>
       <p class="meta">{meta}{n_steps(len(L['steps']), lang)}</p>
-      <aside class="post-summary" aria-label="{t['summary']}"><h2>{t['summary']}</h2><p>{L['summary']}</p></aside>{note_html(lang)}
+      <aside class="post-summary" aria-label="{t['summary']}"><h2>{t['summary']}</h2><p>{L['summary']}</p></aside>{note_html(lang)}{video_html}
       <ol class="howto-steps">{''.join(steps_html)}
-      </ol>{faq_html}{rel_html}
+      </ol>{feat_html}{faq_html}{rel_html}{rec_html}
       <p class="howto-more">{t['more']} <a href="../support.html">{t['support']}</a>.</p>
       <aside class="post-cta">
         {b.cta_logo(lang)}

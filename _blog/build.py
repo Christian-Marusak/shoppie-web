@@ -27,7 +27,7 @@ LANGS = ("sk", "cs", "en", "de")  # jazyky webu
 BLOG_LANGS = ("sk", "cs", "en")  # jazyky, ktoré musí mať každý článok blogu; "de" je voliteľná (len témy vhodné pre DE/AT)
 OG_LANG = {}  # jazyky bez vlastného assets/og-<jazyk>.png (napr. {"xx": "en"})
 BADGE_LANG = {}  # jazyky bez vlastného odznaku assets/badges/app-store-<jazyk>.svg (10. 12. 2026: nemecký od Apple doplnený)
-SHOT_LANG = {"de": "en"}  # snímky aplikácie: aplikácia 1.1 nie je po nemecky, DE stránky ukazujú anglické snímky
+SHOT_LANG = {}  # od 1.2 majú všetky jazyky (aj DE) vlastné snímky aplikácie
 BLOG_EMPTY = set()  # jazyky, v ktorých zatiaľ nie je žiadny zverejnený článok (odkaz Blog sa v nich nezobrazuje); nastaví main()
 TZ = ZoneInfo("Europe/Bratislava")
 AUTHOR = "Christián Marušák"
@@ -134,6 +134,58 @@ T = {
         by="Autor", burger="Menü",
     ),
 }
+
+# Kategórie blogu (pole "category" v článku: reťazec alebo zoznam; prvá je hlavná). Poradie = poradie filtra na zozname.
+CATS = {
+    "app": {"sk": "Aplikácia Shoppie", "cs": "Aplikace Shoppie", "en": "The Shoppie app", "de": "Die App Shoppie"},
+    "storage": {"sk": "Skladovanie a trvanlivosť", "cs": "Skladování a trvanlivost", "en": "Storage and shelf life",
+                "de": "Lagerung und Haltbarkeit"},
+    "holidays": {"sk": "Sviatky", "cs": "Svátky", "en": "Holidays", "de": "Feiertage"},
+    "saving": {"sk": "Šetrenie a nákupy", "cs": "Šetření a nákupy", "en": "Saving and shopping", "de": "Sparen und Einkaufen"},
+}
+T2 = {
+    "sk": dict(all="Všetky", topics="Témy článkov", related="Mohlo by vás zaujímať", table="Tabuľka"),
+    "cs": dict(all="Vše", topics="Témata článků", related="Mohlo by vás zajímat", table="Tabulka"),
+    "en": dict(all="All", topics="Article topics", related="You might also like", table="Table"),
+    "de": dict(all="Alle", topics="Themen", related="Das könnte Sie auch interessieren", table="Tabelle"),
+}
+PUB = []  # zverejnené články (nastaví main) – pre „Mohlo by vás zaujímať“
+HOLIDAY_WORDS = r"vianoc|silvest|velk[aá]-?noc|veľk|easter|christmas|new-year|weihnacht|ostern"
+
+
+def post_cats(p):
+    """Kategórie článku. Pole "category" je voliteľné – ak chýba, odvodí sa:
+    porovnanie aplikácií alebo článok o Shoppie → app; "food": true → storage; inak saving; sviatok v id/slugu → aj holidays."""
+    c = p.get("category")
+    if c:
+        cats = [c] if isinstance(c, str) else list(c)
+        return [x for x in cats if x in CATS] or ["saving"]
+    slug = p["id"] + " " + p["langs"].get("sk", {}).get("slug", "")
+    if p.get("type") == "comparison" or "shoppie" in slug:
+        cats = ["app"]
+    elif p.get("food"):
+        cats = ["storage"]
+    else:
+        cats = ["saving"]
+    if re.search(HOLIDAY_WORDS, slug):
+        cats.insert(0, "holidays")
+    return cats
+
+
+def wrap_tables(body, lang):
+    """Každú tabuľku obalí do posuvného bloku (na mobile sa posúva do strany, tieň ukazuje, že pokračuje).
+    Pri 4 a viac stĺpcoch dostane tabuľka minimálnu šírku (--tw), aby sa text v bunkách nelámal po písmenách."""
+    def rep(m):
+        before = body[:m.start()]
+        h = re.findall(r"<h2[^>]*>(.*?)</h2>", before, flags=re.S)
+        label = T2[lang]["table"] + (": " + re.sub(r"<[^>]+>", "", h[-1]).strip() if h else "")
+        first = re.search(r"<tr>(.*?)</tr>", m.group(0), flags=re.S)
+        cols = len(re.findall(r"<t[hd][\s>]", first.group(1))) if first else 0
+        style = f' style="--tw: {cols * 8}em"' if cols >= 4 else ""
+        return (f'<div class="table-wrap" role="region" aria-label="{e(label)}" tabindex="0"{style}>'
+                f'{m.group(0)}</div>')
+    return re.sub(r"<table[\s>].*?</table>", rep, body, flags=re.S)
+
 
 e = html.escape
 CUR_PAGE = ' aria-current="page"'
@@ -243,14 +295,16 @@ def add_heading_ids(body):
 
 def header(lang, current, alt_links, up):
     t = T[lang]
+    # Vlna 2 (10. 12. 2026): tlačidlo „Stiahnuť“ v mobilnom menu (ct=web-nav-<jazyk>) a na širokej obrazovke (ct=web-head-<jazyk>)
+    get = {"sk": "Stiahnuť", "cs": "Stáhnout", "en": "Download", "de": "Laden"}[lang]
     items = [
         (f"{up or './'}", t["home"], current == "home"),
         (f"{up}funkcie/", t["features"], current == "features"),
         (f"{up or './'}#roadmap", t["roadmap"], False),
         (f"{up}navody/", t["guides"], current == "guides"),
         *([(f"{up}blog/", t["blog"], current == "blog")] if lang not in BLOG_EMPTY else []),
-        (f"{up}support.html", t["support"], False),
-        (f"{up}privacy.html", t["privacy"], False),
+        (f"{up}support.html", t["support"], current == "support"),
+        (f"{up}privacy.html", t["privacy"], current == "privacy"),
     ]
     nav = "".join(
         f'<a href="{h}"{CUR_PAGE if cur else ""}>{e(lbl)}</a>' for h, lbl, cur in items
@@ -265,9 +319,10 @@ def header(lang, current, alt_links, up):
     return f"""<a class="skip" href="#main">{t['skip']}</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="{up}"><img src="{a}assets/{LOGO}" data-xmas="{a}assets/{LOGO_XMAS}" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
+    <a class="brand" href="{up or './'}"><img src="{a}assets/{LOGO}" data-xmas="{a}assets/{LOGO_XMAS}" alt="Shoppie" width="40" height="40"><span aria-hidden="true">Shoppie</span></a>
     <nav class="main-nav" aria-label="{t['menu']}">{nav}</nav>
     <div class="header-end">
+      <a class="nav-get" href="{e(store_link(lang, f'web-head-{lang}'))}">{get}<span class="sr-only"> – {t['badge_alt']}</span></a>
       <nav aria-label="{t['lang_label']}">
         <ul class="lang">
           {langs}
@@ -275,7 +330,10 @@ def header(lang, current, alt_links, up):
       </nav>
       <details class="menu-toggle">
         <summary aria-label="{t['burger']}"><span class="burger" aria-hidden="true"></span></summary>
-        <nav class="menu-panel" aria-label="{t['menu']}" onclick="this.parentNode.open = false">{nav}</nav>
+        <div class="menu-panel" onclick="this.parentNode.open = false">
+          <nav aria-label="{t['menu']}">{nav}</nav>
+          <a class="menu-get" href="{e(store_link(lang, f'web-nav-{lang}'))}"><svg class="menu-get-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg>{t['badge_alt']}</a>
+        </div>
       </details>
     </div>
   </div>
@@ -284,22 +342,55 @@ def header(lang, current, alt_links, up):
 
 def footer(lang, up):
     t = T[lang]
-    blog = f'      <a href="{up}blog/">{t["blog"]}</a> ·\n' if lang not in BLOG_EMPTY else ""
+    # Vlna 2 (10. 12. 2026): päta ako mriežka odkazov s odznakom App Store a sociálnymi sieťami (bez TikToku).
+    # consent.js vkladá tlačidlo „Cookies“ do <li class="footer-cookies"> (inak na koniec .site-footer nav).
+    f = {
+        "sk": dict(app="Aplikácia", help="Pomoc", tips="Tipy a nástroje", legal_h="Súkromie a právne",
+                   new="Novinky v 1.2", write="Napíšte nám", kosik="Index košíka", shelf="Trvanlivosť potravín"),
+        "cs": dict(app="Aplikace", help="Pomoc", tips="Tipy a nástroje", legal_h="Soukromí a právní info",
+                   new="Novinky ve verzi 1.2", write="Napište nám", kosik="Index košíku", shelf="Trvanlivost potravin"),
+        "en": dict(app="App", help="Help", tips="Tips and tools", legal_h="Privacy and legal",
+                   new="What’s new in 1.2", write="Email us", kosik="Basket Index", shelf="Food shelf life"),
+        "de": dict(app="App", help="Hilfe und Kontakt", tips="Tipps und Tools", legal_h="Datenschutz und Recht",
+                   new="Neu in 1.2", write="Schreiben Sie uns", kosik="Warenkorb-Index", shelf="Haltbarkeit von Lebensmitteln"),
+    }[lang]
+    a = "../" + up
+    home = up or "./"
+    shelf = ROOT / lang / "trvanlivost" / "index.html"  # rozcestník trvanlivosti (vlna 2 D) – odkaz, len keď existuje
+
+    def col(title, links):
+        lis = "".join(f'<li><a href="{h}">{e(l)}</a></li>' for h, l in links)
+        return f'\n        <div class="footer-col"><h2 class="footer-h">{e(title)}</h2><ul>{lis}</ul></div>'
+
+    cols = (
+        col(f["app"], [(f"{up}funkcie/", t["features"]), (f"{up}shoppie-1-2.html", f["new"]),
+                       (f"{home}#roadmap", t["roadmap"]), (f"{up}about.html", t["about"])])
+        + col(f["help"], [(f"{up}navody/", t["guides"]), (f"{up}support.html", t["support"]),
+                          (f"{up}accessibility.html", t["a11y"]), (f"mailto:{EMAIL}", f["write"])])
+        + col(f["tips"], [*([(f"{up}blog/", t["blog"])] if lang not in BLOG_EMPTY else []),
+                          (f"{up}nastroje/", t["tools"]), (f"{up}index-kosika/", f["kosik"]),
+                          *([(f"{up}trvanlivost/", f["shelf"])] if shelf.is_file() else [])])
+        + col(f["legal_h"], [(f"{up}privacy.html", t["privacy"]), (f"{up}legal.html", t["legal"])])
+          .replace("</ul></div>", '<li class="footer-cookies"></li></ul></div>')
+    )
+    social = (
+        '<a href="https://www.facebook.com/profile.php?id=61597168731425" rel="me noopener">Facebook</a>'
+        '<a href="https://www.instagram.com/theshoppieapp/" rel="me noopener">Instagram</a>'
+        '<a href="https://www.pinterest.com/shoppieapp/" rel="me noopener">Pinterest</a>'
+    )
     return f"""<footer class="site-footer">
   <div class="wrap">
-    <nav aria-label="Shoppie">
-      <a href="{up}funkcie/">{t['features']}</a> ·
-      <a href="{up}navody/">{t['guides']}</a> ·
-{blog}      <a href="{up}nastroje/">{t['tools']}</a> ·
-      <a href="{up}support.html">{t['support']}</a> ·
-      <a href="{up}privacy.html">{t['privacy']}</a> ·
-      <a href="{up}accessibility.html">{t['a11y']}</a> ·
-      <a href="{up}about.html">{t['about']}</a> ·
-      <a href="{up}legal.html">{t['legal']}</a> ·
-      <a href="mailto:{EMAIL}">{EMAIL}</a>
-    </nav>
-    <p class="footer-social">{t['follow']}: <a href="https://www.facebook.com/profile.php?id=61597168731425" rel="me noopener">Facebook</a> · <a href="https://www.instagram.com/theshoppieapp/" rel="me noopener">Instagram</a> · <a href="https://www.pinterest.com/shoppieapp/" rel="me noopener">Pinterest</a></p>
-    <p>© {date.today().year} {AUTHOR}</p>
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a class="brand" href="{home}"><img src="{a}assets/{LOGO}" data-xmas="{a}assets/{LOGO_XMAS}" alt="" width="40" height="40" loading="lazy">Shoppie</a>
+        <p>{t['cta_p']}</p>
+        {badge(lang, a, f"web-footer-{lang}")}
+        <p class="footer-social"><span>{t['follow']}:</span> {social}</p>
+      </div>
+      <nav class="footer-nav" aria-label="Shoppie">{cols}
+      </nav>
+    </div>
+    <p class="footer-bottom">© {date.today().year} {AUTHOR} · <a href="mailto:{EMAIL}">{EMAIL}</a></p>
   </div>
 </footer>"""
 
@@ -390,7 +481,9 @@ def head(lang, title, desc, canonical, alternates, og_type, extra="", up="../", 
     alts = "\n".join(f'  <link rel="alternate" hreflang="{l}" href="{u}">' for l, u in alternates.items())
     rss = (f'  <link rel="alternate" type="application/rss+xml" title="{e(t["rss"])}" href="{SITE}/{lang}/blog/feed.xml">\n'
            if lang not in BLOG_EMPTY else "")
-    xdef = f'  <link rel="alternate" hreflang="x-default" href="{alternates["sk"]}">\n' if "sk" in alternates else ""
+    # x-default (jazyk pre ostatných návštevníkov) = anglická verzia, ak existuje (rozhodnutie používateľa 10. 12. 2026)
+    xd = alternates.get("en") or alternates.get("sk")
+    xdef = f'  <link rel="alternate" hreflang="x-default" href="{xd}">\n' if xd and len(alternates) > 1 else ""
     preload = "".join(f'  <link rel="preload" href="{a}assets/fonts/{f}" as="font" type="font/woff2" crossorigin>\n'
                       for f in FONTS + FONTS_EXT.get(lang, ()))
     return f"""<!doctype html>
@@ -521,10 +614,32 @@ def post_url(p, lang):
     return f"{SITE}/{lang}/blog/{p['langs'][lang]['slug']}.html"
 
 
+def related_posts(p, lang, n=3):
+    """„Mohlo by vás zaujímať“: najprv články z poľa "related" (voliteľné, zoznam id), potom podľa spoločných kategórií,
+    potom najnovšie. Len zverejnené články v rovnakom jazyku."""
+    pool = [o for o in PUB if o["id"] != p["id"] and lang in o["langs"]]
+    mine = post_cats(p)
+    want = p.get("related") or []
+    order = {o["id"]: i for i, o in enumerate(pool)}  # PUB je zoradený od najnovšieho
+
+    def score(o):
+        if o["id"] in want:
+            return (0, want.index(o["id"]))
+        oc = post_cats(o)
+        shared = len(set(mine) & set(oc)) + (1 if oc[0] == mine[0] else 0) + (1 if bool(o.get("food")) == bool(p.get("food")) else 0)
+        return (1, -shared, order[o["id"]])
+    return sorted(pool, key=score)[:n]
+
+
+def cat_links(p, lang, cls="post-cats"):
+    return (f'<p class="{cls}">' + " ".join(f'<a href="./#cat-{c}">{e(CATS[c][lang])}</a>' for c in post_cats(p)) + "</p>")
+
+
 def build_article(p, lang):
     t = T[lang]
     L = p["langs"][lang]
     body, toc = add_heading_ids(L["body"])
+    body = wrap_tables(body, lang)
     faq = L.get("faq") or []
     total_words = words(L["summary"]) + words(body) + sum(words(q["q"]) + words(q["a"]) for q in faq)
     minutes = max(1, round(total_words / 200))
@@ -544,6 +659,7 @@ def build_article(p, lang):
         "image": f"{SITE}/{post_image(p, lang).get('share') or post_image(p, lang)['file']}" if post_image(p, lang) else f"{SITE}/assets/og-{OG_LANG.get(lang, lang)}.png",
         "mainEntityOfPage": canonical,
         "keywords": ", ".join(L.get("keywords", [])),
+        "articleSection": CATS[post_cats(p)[0]][lang],
         "wordCount": total_words,
     }, {
         "@context": "https://schema.org",
@@ -591,12 +707,23 @@ def build_article(p, lang):
                 f'sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="{e(alt)}" '
                 f'width="{img["width"]}" height="{img["height"]}" fetchpriority="high"></figure>')
     upd = (f' · {t["updated"]} <time datetime="{updated}">{fmt_date(updated, lang)}</time>' if updated else "")
+    rel = related_posts(p, lang)
+    rel_html = ""
+    if rel:
+        cards = "".join(
+            f"""\n        <li class="card post-card">{thumb(o, lang, decorative=True)}
+          <h3><a href="{o['langs'][lang]['slug']}.html">{e(o['langs'][lang]['title'])}</a></h3>
+          <p class="meta">{e(CATS[post_cats(o)[0]][lang])}</p>
+        </li>""" for o in rel)
+        rel_html = (f'\n    <section class="post-related" aria-labelledby="rel-h">\n      <h2 id="rel-h">{T2[lang]["related"]}</h2>'
+                    f'\n      <ul class="post-list">{cards}\n      </ul>\n    </section>')
     return head(lang, f'{L["title"]} – Shoppie', L["description"], canonical, alternates, "article", extra, og=og) + \
         header(lang, "blog", alt_rel, "../") + f"""
 <main id="main" class="page post">
   <div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="../">{t['home']}</a> › <a href="./">{t['blog']}</a></nav>
     <article>
+      {cat_links(p, lang)}
       <h1>{e(L['title'])}</h1>
       <p class="meta">{author_html(lang)} · {t['published']} <time datetime="{p['date']}">{fmt_date(p['date'], lang)}</time>{upd} · {minutes} {t['read']}</p>{hero or ""}
       <aside class="post-summary" aria-label="{t['summary']}"><h2>{t['summary']}</h2><p>{L['summary']}</p></aside>{toc_html}
@@ -608,7 +735,7 @@ def build_article(p, lang):
         <div><h2>{t['cta_h']}</h2><p>{t['cta_p']}</p></div>
         {badge(lang, '../../', 'blog-' + p['id'] + '-' + lang)}
       </aside>
-    </article>
+    </article>{rel_html}
     <p class="post-back"><a href="./">← {t['back']}</a></p>
   </div>
 </main>
@@ -620,14 +747,14 @@ def post_image(p, lang):
     return p["langs"][lang].get("image") or p.get("image")
 
 
-def thumb(p, lang, i=99):
+def thumb(p, lang, i=99, decorative=False):
     """Náhľad na zozname blogu; prvé 2 (i = 0, 1) sú nad zlomom – bez lazy, prvý s fetchpriority="high"."""
     img = post_image(p, lang)
     if not img:
         return ""
     src = img.get("thumb") or img["file"]
     w, h = (640, round(640 * img["height"] / img["width"])) if img.get("thumb") else (img["width"], img["height"])
-    alt = e(p["langs"][lang].get("image_alt", ""))
+    alt = "" if decorative else e(p["langs"][lang].get("image_alt", ""))  # v „Mohlo by vás zaujímať“ stačí nadpis
     load = ' fetchpriority="high"' if i == 0 else "" if i == 1 else ' loading="lazy"'
     return f'\n          <img class="post-thumb" src="../../{src}" alt="{alt}" width="{w}" height="{h}"{load}>'
 
@@ -638,8 +765,8 @@ def build_index(posts, lang):
     alternates = {l: f"{SITE}/{l}/blog/" for l in LANGS}
     alt_rel = {l: f"../../{l}/blog/" for l in LANGS}
     cards = "".join(
-        f"""<li class="card post-card">{thumb(p, lang, i)}
-          <p class="meta"><time datetime="{p['date']}">{fmt_date(p['date'], lang)}</time></p>
+        f"""<li class="card post-card" data-cat="{' '.join(post_cats(p))}">{thumb(p, lang, i)}
+          <p class="meta"><time datetime="{p['date']}">{fmt_date(p['date'], lang)}</time> · <span class="post-cat">{e(CATS[post_cats(p)[0]][lang])}</span></p>
           <h2><a href="{p['langs'][lang]['slug']}.html">{e(p['langs'][lang]['title'])}</a></h2>
           <p>{e(p['langs'][lang]['description'])}</p>
           <span class="post-more" aria-hidden="true">{t['read_more']} →</span>
@@ -650,6 +777,16 @@ def build_index(posts, lang):
         "blogPost": [{"@type": "BlogPosting", "headline": p["langs"][lang]["title"],
                       "datePublished": p["date"], "url": post_url(p, lang)} for p in posts],
     })
+    # Filter tém bez JavaScriptu: odkaz #cat-<id> zvýrazní cieľ (:target) a CSS skryje ostatné články.
+    counts = {c: sum(c in post_cats(p) for p in posts) for c in CATS}
+    used = [c for c in CATS if counts[c]]
+    cats_html = ""
+    if len(used) > 1:
+        targets = "".join(f'<span id="cat-{c}" class="cat-target"></span>' for c in ["all"] + used)
+        chips = f'<li><a class="blog-cat blog-cat-all" href="#cat-all">{T2[lang]["all"]} <span class="blog-cat-n">{len(posts)}</span></a></li>' + "".join(
+            f'<li><a class="blog-cat" data-cat="{c}" href="#cat-{c}">{e(CATS[c][lang])} <span class="blog-cat-n">{counts[c]}</span></a></li>'
+            for c in used)
+        cats_html = f'\n    {targets}\n    <nav class="blog-cats" aria-label="{T2[lang]["topics"]}"><ul>{chips}</ul></nav>'
     if not posts:
         ld += '  <meta name="robots" content="noindex">\n'
         alternates = {lang: canonical}
@@ -661,7 +798,7 @@ def build_index(posts, lang):
   <div class="wrap">
     <p class="eyebrow">{t['blog_eyebrow']}</p>
     <h1>{t['blog']}</h1>
-    <p class="lead">{t['blog_lead']}</p>
+    <p class="lead">{t['blog_lead']}</p>{cats_html}
     <ul class="post-list">{cards}</ul>
     <p class="post-empty">{t['empty']}</p>
   </div>
@@ -743,7 +880,7 @@ def build_sitemap(posts, extra_groups=(), extra_lastmod=None):
     out = []
     for g in groups:
         alts = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{l}" href="{u}"/>' for l, u in g.items())
-        xd = f"{SITE}/en/" if g["sk"] == f"{SITE}/sk/" else g["sk"]  # úvod: x-default = /en/ (zhodne s index.html)
+        xd = g.get("en") or g.get("sk") or next(iter(g.values()))  # x-default = anglická verzia (rozhodnutie 10. 12. 2026)
         alts += f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{xd}"/>'
         for u in g.values():
             lm = f"\n    <lastmod>{lastmod[u]}</lastmod>" if lastmod.get(u) else ""
@@ -783,6 +920,7 @@ def build_llms(posts, guides_mod, features_mod, tools_mod, foods_mod):
     out += [link(p["langs"]["en"]["title"], post_url(p, "en")) for p in posts if "en" in p["langs"]][:30]
     fl = foods_mod.load()
     out += ["", "## Food shelf life", "",
+            link("How long food lasts (all foods by category)", f"{en}/trvanlivost/"),
             link("How long does food last (table of foods)", f"{en}/nastroje/{foods_mod.TOOL['en']}")]
     out += [link(f["langs"]["en"]["title"], foods_mod.url(f, "en")) for f in fl]
     out += ["", "## Tools", "", link("All free tools", f"{en}/nastroje/")]
@@ -823,6 +961,7 @@ def sync_static_blog_links():
 def main():
     posts = load_posts()
     pub = visible(posts)
+    PUB[:] = pub
     BLOG_EMPTY.clear()
     BLOG_EMPTY.update(l for l in LANGS if not any(l in p["langs"] for p in pub))
     for lang in LANGS:

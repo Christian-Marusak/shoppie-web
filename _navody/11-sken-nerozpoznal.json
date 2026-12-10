@@ -3,42 +3,59 @@
   "order": 11,
   "group": "receipts",
   "related": [
-    "sken-blocku"
+    "sken-blocku",
+    "historia-nakupov"
   ],
   "langs": {
     "sk": {
       "slug": "sken-blocku-nefunguje",
       "title": "Čo robiť, keď sken bločku nerozpozná všetko",
-      "description": "Sken bločku v Shoppie nerozpoznal všetky položky? Tipy na lepšiu fotku a ako položky opraviť.",
+      "description": "Sken bločku v Shoppie nerozpoznal všetky položky? Ako opraviť názvy, vybrať produkt pri „Možno niečo iné?“ a urobiť lepšiu fotku.",
       "keywords": [
         "sken bločku nefunguje",
         "aplikácia nerozpozná bloček",
         "lepšia fotka bločku"
       ],
-      "summary": "Na obrazovke s výsledkom môžete názov položky prepísať, položku vynechať, zmeniť jej kategóriu alebo ju zmazať. Najčastejšie však pomôže lepšia fotka: celý bloček v zábere, dobré svetlo a ostrý obraz.",
+      "summary": "Keď sken bločku niečo nerozpozná, položky opravíte priamo na obrazovke s výsledkom: prepíšete názov, pri „Možno niečo iné?“ vyberiete správny produkt, nepotrebné riadky vynecháte. Ak Shoppie nenájde nič, pomôže nová fotka celého bločku na dobrom svetle.",
       "steps": [
         {
-          "title": "Opravte názov",
-          "text": "<p>Ťuknite na názov položky a prepíšte ho, napríklad skratku z bločku na <em>Chlieb</em>.</p>",
+          "title": "Pozrite sa, čo Shoppie prečítal",
+          "text": "<p>Po odfotení bločku (postup je v návode <a href=\"ako-naskenovat-blocek-iphone.html\">Ako naskenovať bloček</a>) Shoppie ukáže obchod, <strong>Dátum</strong>, sumu <strong>Spolu</strong> a počet položiek, napríklad <em>8 položiek</em>. Porovnajte ho s bločkom – ak ich je na papieri 10, dve chýbajú a doplníte ich neskôr ručne.</p><p><strong>Tip:</strong> skontrolujte aj dátum a obchod. Ak Shoppie názov obchodu neprečíta, pole ostane prázdne – dopíšte ho, nech nákup v Histórii nájdete. Pri staršom bločku z galérie nastavte dátum nákupu podľa bločku.</p>"
+        },
+        {
+          "title": "Opravte názov položky",
+          "text": "<p>Ťuknite na názov a prepíšte ho. Z bločku často prídu skratky ako <em>CHL KMIN 500G</em> alebo <em>MLIEKO TRV 1,5%</em> – prepíšte ich na <em>Chlieb</em> a <em>Mlieko</em>, ako ich bežne voláte doma. Tak sa položka správne spáruje so Spotrebou aj s návrhmi.</p>",
           "img": "11-1"
         },
         {
-          "title": "Vynechajte alebo zmeňte kategóriu",
-          "text": "<p>Zelené koliesko pri položke (Zahrnúť do nákupu) ju vynechá z nákupu. Ťuknutím na emoji zmeníte kategóriu, potiahnutím doľava položku zmažete.</p>"
+          "title": "Vyberte inú možnosť pri „Možno niečo iné?“",
+          "text": "<p>Keď si Shoppie nie je istý, čo je na riadku bločku, doplní najpravdepodobnejší produkt a pod ním ukáže <strong>Možno niečo iné?</strong> s 2 až 3 ďalšími možnosťami a s názvom tak, ako je na bločku (novinka vo verzii 1.2). Ťuknite naň a vyberte správny produkt – napríklad namiesto <em>Smotana na varenie</em> zvoľte <em>Kyslá smotana</em>.</p><p>Shoppie si opravu pre daný obchod zapamätá a na ďalšom bločku z neho produkt spozná sám. Opravy sa ukladajú len v tomto iPhone.</p>"
         },
         {
-          "title": "Keď sa nenájde nič",
-          "text": "<p>Ak sa zobrazí <strong>Nenašli sa žiadne produkty</strong>, ťuknite na <strong>Skúsiť znova</strong> – celý bloček v zábere a na dobrom svetle. Chýbajúce položky pridáte do zoznamu ručne.</p>"
+          "title": "Vynechajte, preraďte alebo zmažte riadok",
+          "text": "<p>Nie všetko na bločku je jedlo. Igelitovú tašku či zálohu za fľaše vynecháte ťuknutím na zelené koliesko pri položke (<strong>Zahrnúť do nákupu</strong>) – do nákupu sa neuloží. Ťuknutím na emoji zmeníte kategóriu, napríklad keď <em>Zubná pasta</em> skončí medzi potravinami. Potiahnutím doľava riadok úplne zmažete.</p><p>Cenu ani množstvo na výsledku zmeniť nejde – opravujete názov, kategóriu a to, či sa položka uloží.</p>"
+        },
+        {
+          "title": "Keď sa nenájde nič, odfoťte bloček znova",
+          "text": "<p>Ak sa zobrazí <strong>Nenašli sa žiadne produkty</strong>, ťuknite na <strong>Skúsiť znova</strong>. Najčastejšie pomôže:</p><ul><li>celý bloček v zábere, vyrovnaný, bez ohnutých rohov,</li><li>dobré svetlo bez tieňa od telefónu, ideálne na tmavom stole,</li><li>ostrá fotka – podržte iPhone chvíľu pokojne.</li></ul><p><strong>Častá chyba:</strong> bloček skenovaný až po týždňoch. Termopapier bledne, preto ho skenujte ešte v deň nákupu. Chýbajúce položky pridáte do zoznamu ručne.</p>"
+        },
+        {
+          "title": "Uložte opravený nákup",
+          "text": "<p>Ťuknite na zelenú fajku <strong>✓</strong>. Nákup sa uloží do <a href=\"dokoncit-nakup-historia-nakupov.html\">Histórie nákupov</a> a potraviny sa objavia v <a href=\"datum-spotreby-potravin-aplikacia.html\">Spotrebe</a> s odhadovaným dátumom spotreby. Ceny z bločku Shoppie použije aj v odhade nákupu a v štatistikách.</p>"
         }
       ],
       "faq": [
         {
-          "q": "Dá sa na výsledku zmeniť cena alebo množstvo?",
-          "a": "V aktuálnej verzii nie – dá sa zmeniť názov, kategória a položku vynechať alebo zmazať."
+          "q": "Čo znamená „Možno niečo iné?“ pri bločku?",
+          "a": "Shoppie si pri tom riadku nie je istý. Ťuknite naň a vyberte jednu z 2–3 ponúknutých možností alebo názov tak, ako je na bločku. Opravu si pre daný obchod zapamätá."
         },
         {
-          "q": "Prečo Shoppie nerozpozná vyblednutý bloček?",
-          "a": "Termopapier časom bledne. Bloček skenujte čo najskôr po nákupe."
+          "q": "Dá sa na výsledku zmeniť cena alebo množstvo?",
+          "a": "Nie – dá sa zmeniť názov a kategória, položku vynechať alebo zmazať."
+        },
+        {
+          "q": "Zdieľa sa moja oprava s rodinou?",
+          "a": "Nie. Opravy produktov z bločkov sa ukladajú len v tomto iPhone, nie v iCloude, a so spoločnou domácnosťou sa nezdieľajú."
         },
         {
           "q": "Sken sa nespustí – čo s tým?",
@@ -49,36 +66,52 @@
     "cs": {
       "slug": "sken-uctenky-nefunguje",
       "title": "Co dělat, když sken účtenky nerozpozná vše",
-      "description": "Sken účtenky v Shoppie nerozpoznal všechny položky? Tipy na lepší fotku a jak položky opravit.",
+      "description": "Sken účtenky v Shoppie nerozpoznal všechny položky? Jak opravit názvy, vybrat produkt u „Možná něco jiného?“ a udělat lepší fotku.",
       "keywords": [
         "sken účtenky nefunguje",
         "aplikace nerozpozná účtenku",
         "lepší fotka účtenky"
       ],
-      "summary": "Na obrazovce s výsledkem můžete název položky přepsat, položku vynechat, změnit její kategorii nebo ji smazat. Nejčastěji ale pomůže lepší fotka: celá účtenka v záběru, dobré světlo a ostrý obraz.",
+      "summary": "Když sken účtenky něco nerozpozná, položky opravíte přímo na obrazovce s výsledkem: přepíšete název, u „Možná něco jiného?“ vyberete správný produkt, zbytečné řádky vynecháte. Pokud Shoppie nenajde nic, pomůže nová fotka celé účtenky na dobrém světle.",
       "steps": [
         {
-          "title": "Opravte název",
-          "text": "<p>Klepněte na název položky a přepište ho, například zkratku z účtenky na <em>Chléb</em>.</p>",
+          "title": "Podívejte se, co Shoppie přečetl",
+          "text": "<p>Po vyfocení účtenky (postup je v návodu <a href=\"jak-naskenovat-uctenku-iphone.html\">Jak naskenovat účtenku</a>) Shoppie ukáže obchod, <strong>Datum</strong>, částku <strong>Celkem</strong> a počet položek, například <em>8 položek</em>. Porovnejte ho s účtenkou – pokud je jich na papíře 10, dvě chybí a doplníte je později ručně.</p><p><strong>Tip:</strong> zkontrolujte i datum a obchod. Pokud Shoppie název obchodu nepřečte, pole zůstane prázdné – dopište ho, ať nákup v Historii najdete. U starší účtenky z galerie nastavte datum nákupu podle účtenky.</p>"
+        },
+        {
+          "title": "Opravte název položky",
+          "text": "<p>Klepněte na název a přepište ho. Z účtenky často přijdou zkratky jako <em>CHL KMIN 500G</em> nebo <em>MLEKO TRV 1,5%</em> – přepište je na <em>Chléb</em> a <em>Mléko</em>, jak jim běžně říkáte doma. Tak se položka správně spáruje se Spotřebou i s návrhy.</p>",
           "img": "11-1"
         },
         {
-          "title": "Vynechejte nebo změňte kategorii",
-          "text": "<p>Zelené kolečko u položky (Zahrnout do nákupu) ji vynechá z nákupu. Klepnutím na emoji změníte kategorii, potažením doleva položku smažete.</p>"
+          "title": "Vyberte jinou možnost u „Možná něco jiného?“",
+          "text": "<p>Když si Shoppie není jistý, co je na řádku účtenky, doplní nejpravděpodobnější produkt a pod ním ukáže <strong>Možná něco jiného?</strong> se 2 až 3 dalšími možnostmi a s názvem tak, jak je na účtence (novinka ve verzi 1.2). Klepněte na něj a vyberte správný produkt – například místo <em>Smetana na vaření</em> zvolte <em>Zakysaná smetana</em>.</p><p>Shoppie si opravu pro daný obchod zapamatuje a na další účtence z něj produkt pozná sám. Opravy se ukládají jen v tomto iPhonu.</p>"
         },
         {
-          "title": "Když se nic nenajde",
-          "text": "<p>Pokud se zobrazí <strong>Nenašly se žádné produkty</strong>, klepněte na <strong>Zkusit znovu</strong> – celá účtenka v záběru a na dobrém světle. Chybějící položky přidáte do seznamu ručně.</p>"
+          "title": "Vynechejte, přeřaďte nebo smažte řádek",
+          "text": "<p>Ne všechno na účtence je jídlo. Igelitovou tašku vynecháte klepnutím na zelené kolečko u položky (<strong>Zahrnout do nákupu</strong>) – do nákupu se neuloží. Klepnutím na emoji změníte kategorii, například když <em>Zubní pasta</em> skončí mezi potravinami. Potažením doleva řádek úplně smažete.</p><p>Cenu ani množství na výsledku změnit nejde – opravujete název, kategorii a to, jestli se položka uloží.</p>"
+        },
+        {
+          "title": "Když se nic nenajde, vyfoťte účtenku znovu",
+          "text": "<p>Pokud se zobrazí <strong>Nenašly se žádné produkty</strong>, klepněte na <strong>Zkusit znovu</strong>. Nejčastěji pomůže:</p><ul><li>celá účtenka v záběru, vyrovnaná, bez ohnutých rohů,</li><li>dobré světlo bez stínu od telefonu, ideálně na tmavém stole,</li><li>ostrá fotka – podržte iPhone chvíli v klidu.</li></ul><p><strong>Častá chyba:</strong> účtenka skenovaná až po týdnech. Termopapír bledne, proto ji skenujte ještě v den nákupu. Chybějící položky přidáte do seznamu ručně.</p>"
+        },
+        {
+          "title": "Uložte opravený nákup",
+          "text": "<p>Klepněte na zelenou fajfku <strong>✓</strong>. Nákup se uloží do <a href=\"dokoncit-nakup-historie-nakupu.html\">Historie nákupů</a> a potraviny se objeví ve <a href=\"datum-spotreby-potravin-aplikace.html\">Spotřebě</a> s odhadovaným datem spotřeby. Ceny z účtenky Shoppie použije i v odhadu nákupu a ve statistikách.</p>"
         }
       ],
       "faq": [
         {
-          "q": "Dá se na výsledku změnit cena nebo množství?",
-          "a": "V aktuální verzi ne – dá se změnit název, kategorie a položku vynechat nebo smazat."
+          "q": "Co znamená „Možná něco jiného?“ u účtenky?",
+          "a": "Shoppie si u toho řádku není jistý. Klepněte na něj a vyberte jednu ze 2–3 nabídnutých možností nebo název tak, jak je na účtence. Opravu si pro daný obchod zapamatuje."
         },
         {
-          "q": "Proč Shoppie nerozpozná vybledlou účtenku?",
-          "a": "Termopapír časem bledne. Účtenku skenujte co nejdřív po nákupu."
+          "q": "Dá se na výsledku změnit cena nebo množství?",
+          "a": "Ne – dá se změnit název a kategorie, položku vynechat nebo smazat."
+        },
+        {
+          "q": "Sdílí se moje oprava s rodinou?",
+          "a": "Ne. Opravy produktů z účtenek se ukládají jen v tomto iPhonu, ne v iCloudu, a se společnou domácností se nesdílejí."
         },
         {
           "q": "Sken se nespustí – co s tím?",
@@ -89,36 +122,52 @@
     "en": {
       "slug": "receipt-scan-not-working",
       "title": "What to do when the receipt scan misses something",
-      "description": "Receipt scan in Shoppie didn’t recognise everything? Tips for a better photo and how to correct items.",
+      "description": "Receipt scan in Shoppie missed some items? How to fix names, pick the right product under “Maybe something else?” and take a better photo.",
       "keywords": [
         "receipt scan not working",
         "app can’t read receipt",
         "better receipt photo"
       ],
-      "summary": "On the results screen you can rename an item, leave it out, change its category or delete it. Most often, though, a better photo helps: the whole receipt in frame, good light and a sharp image.",
+      "summary": "When the receipt scan misses something, fix it right on the results screen: rename an item, pick the right product under “Maybe something else?” and leave out lines you don’t need. If Shoppie finds nothing at all, a new photo of the whole receipt in good light usually helps.",
       "steps": [
         {
-          "title": "Fix a name",
-          "text": "<p>Tap an item’s name and edit it, for example turning a receipt abbreviation into <em>Bread</em>.</p>",
+          "title": "Check what Shoppie read",
+          "text": "<p>After you photograph the receipt (see <a href=\"how-to-scan-a-receipt-iphone.html\">how to scan a receipt</a>), Shoppie shows the store, <strong>Date</strong>, <strong>Total</strong> and the number of items, for example <em>8 items</em>. Compare it with the receipt – if the paper lists 10, two are missing and you can add them by hand later.</p><p><strong>Tip:</strong> check the date and store too. If Shoppie can’t read the store name, the field stays empty – type it in so you can find the trip in History. For an older receipt from your photo library, set the purchase date from the receipt.</p>"
+        },
+        {
+          "title": "Fix an item’s name",
+          "text": "<p>Tap the name and edit it. Receipts are full of abbreviations like <em>WHL MLK 2PT</em> or <em>BRD WHT 800G</em> – change them to <em>Milk</em> and <em>Bread</em>, the way you’d say it at home. That way the item matches up properly with Pantry and suggestions.</p>",
           "img": "11-1"
         },
         {
-          "title": "Leave it out or change the category",
-          "text": "<p>The green circle next to an item (Include in purchase) leaves it out. Tap the emoji to change the category, or swipe left to delete it.</p>"
+          "title": "Pick another option under “Maybe something else?”",
+          "text": "<p>When Shoppie isn’t sure what a receipt line is, it fills in the most likely product and shows <strong>Maybe something else?</strong> below it, with 2 or 3 other options and the name as printed on the receipt (new in version 1.2). Tap it and choose the right product – for example <em>Sour cream</em> instead of <em>Cooking cream</em>.</p><p>Shoppie remembers the correction for that shop and recognises the product by itself on your next receipt from there. Corrections are stored only on this iPhone.</p>"
         },
         {
-          "title": "When nothing is found",
-          "text": "<p>If you see <strong>No products found</strong>, tap <strong>Try Again</strong> with the whole receipt in good light. Add any missing items to your list by hand.</p>"
+          "title": "Leave out, recategorise or delete a line",
+          "text": "<p>Not everything on a receipt is food. Leave out a carrier bag or a bottle deposit by tapping the green circle next to it (<strong>Include in purchase</strong>) – it won’t be saved. Tap the emoji to change the category, for example when <em>Toothpaste</em> ends up among groceries. Swipe left to delete the line completely.</p><p>You can’t change the price or quantity on the results – you fix the name, the category and whether the item is saved.</p>"
+        },
+        {
+          "title": "If nothing is found, take a new photo",
+          "text": "<p>If you see <strong>No products found</strong>, tap <strong>Try Again</strong>. What helps most:</p><ul><li>the whole receipt in the frame, flat, with no folded corners,</li><li>good light with no shadow from your phone, ideally on a dark table,</li><li>a sharp photo – hold your iPhone still for a moment.</li></ul><p><strong>Common mistake:</strong> scanning a receipt weeks later. Thermal paper fades, so scan it on the day you shop. Add any missing items to your list by hand.</p>"
+        },
+        {
+          "title": "Save the corrected trip",
+          "text": "<p>Tap the green <strong>✓</strong>. The trip is saved to <a href=\"finish-shopping-shopping-history.html\">shopping history</a> and the food appears in <a href=\"track-food-best-before-dates-app.html\">Pantry</a> with an estimated use-by date. Shoppie also uses the receipt prices in the cost estimate and in statistics.</p>"
         }
       ],
       "faq": [
         {
-          "q": "Can I change the price or quantity on the results?",
-          "a": "Not in the current version – you can change the name and category, or leave an item out or delete it."
+          "q": "What does “Maybe something else?” mean on a receipt?",
+          "a": "Shoppie isn’t sure about that line. Tap it and choose one of the 2–3 suggested options or the name as printed on the receipt. Shoppie remembers the correction for that shop."
         },
         {
-          "q": "Why can’t Shoppie read a faded receipt?",
-          "a": "Thermal paper fades over time. Scan receipts soon after shopping."
+          "q": "Can I change the price or quantity on the results?",
+          "a": "No – you can change the name and category, or leave an item out or delete it."
+        },
+        {
+          "q": "Is my correction shared with my family?",
+          "a": "No. Corrections of products from receipts are stored only on this iPhone, not in iCloud, and aren’t shared with your household."
         },
         {
           "q": "The scan won’t start – what now?",
@@ -135,30 +184,42 @@
         "App liest Kassenbon nicht",
         "besseres Foto vom Kassenbon"
       ],
-      "summary": "Kassenbon-Scan funktioniert nicht wie erwartet? Im Ergebnis können Sie einen Artikel umbenennen, ein anderes Produkt wählen, ihn auslassen, die Kategorie ändern oder ihn löschen. Am häufigsten hilft aber ein besseres Foto: der ganze Kassenbon im Bild, gutes Licht und ein scharfes Bild.",
+      "summary": "Erkennt der Kassenbon-Scan nicht alles, korrigieren Sie die Artikel direkt im Ergebnis: Namen ändern, bei „Vielleicht etwas anderes?“ das richtige Produkt wählen, unnötige Zeilen auslassen. Findet Shoppie gar nichts, hilft ein neues Foto des ganzen Kassenbons bei gutem Licht.",
       "steps": [
         {
+          "title": "Prüfen, was Shoppie gelesen hat",
+          "text": "<p>Nach dem Foto des Kassenbons (siehe <a href=\"kassenbon-scannen-iphone.html\">Kassenbon scannen</a>) zeigt Shoppie das Geschäft, das <strong>Datum</strong>, die <strong>Summe</strong> und die Anzahl der Artikel, zum Beispiel <em>8 Artikel</em>. Vergleichen Sie sie mit dem Bon – stehen dort 10, fehlen zwei, und Sie ergänzen sie später von Hand.</p><p><strong>Tipp:</strong> Prüfen Sie auch Datum und Geschäft. Kann Shoppie den Namen des Geschäfts nicht lesen, bleibt das Feld leer – tragen Sie ihn ein, damit Sie den Einkauf im Verlauf wiederfinden. Bei einem älteren Bon aus der Fotomediathek stellen Sie das Kaufdatum laut Bon ein.</p>"
+        },
+        {
           "title": "Namen korrigieren",
-          "text": "<p>Tippen Sie auf den Namen eines Artikels und ändern Sie ihn, zum Beispiel eine Abkürzung vom Kassenbon in <em>Brot</em>. Steht darunter <strong>Vielleicht etwas anderes?</strong>, tippen Sie darauf und wählen Sie unter <strong>Andere Produkte</strong> das richtige oder den Namen wie auf dem Kassenbon. Shoppie merkt sich das für dieses Geschäft.</p>",
+          "text": "<p>Tippen Sie auf den Namen und ändern Sie ihn. Auf Kassenbons stehen oft Abkürzungen wie <em>H-MILCH 1,5% 1L</em> oder <em>MISCHBR 750G</em> – machen Sie daraus <em>Milch</em> und <em>Brot</em>, so wie Sie es zu Hause nennen. So passt der Artikel zu Vorrat und Vorschlägen.</p>",
           "img": "11-1"
         },
         {
-          "title": "Auslassen oder Kategorie ändern",
-          "text": "<p>Ein Tipp auf den grünen Kreis neben einem Artikel (In den Einkauf übernehmen) lässt ihn aus. Tippen Sie auf das Emoji, um die Kategorie zu ändern, oder wischen Sie nach links, um den Artikel zu löschen.</p>"
+          "title": "Bei „Vielleicht etwas anderes?“ wählen",
+          "text": "<p>Ist sich Shoppie bei einer Zeile nicht sicher, trägt es das wahrscheinlichste Produkt ein und zeigt darunter <strong>Vielleicht etwas anderes?</strong> mit 2 oder 3 anderen Möglichkeiten und dem Namen, wie er auf dem Bon steht (neu in Version 1.2). Tippen Sie darauf und wählen Sie unter <strong>Andere Produkte</strong> das richtige – zum Beispiel <em>Schmand</em> statt <em>Kochsahne</em>.</p><p>Shoppie merkt sich die Korrektur für dieses Geschäft und erkennt das Produkt beim nächsten Bon von dort selbst. Korrekturen werden nur auf diesem iPhone gespeichert.</p>"
         },
         {
-          "title": "Wenn nichts gefunden wird",
-          "text": "<p>Sehen Sie <strong>Keine Produkte gefunden</strong>, tippen Sie auf <strong>Erneut versuchen</strong> – mit dem ganzen Kassenbon bei gutem Licht. Fehlende Artikel fügen Sie von Hand zur Liste hinzu.</p>"
+          "title": "Zeile auslassen, umsortieren oder löschen",
+          "text": "<p>Nicht alles auf dem Bon ist ein Lebensmittel. Tragetasche oder Pfand lassen Sie mit einem Tipp auf den grünen Kreis daneben aus (<strong>In den Einkauf übernehmen</strong>) – sie werden nicht gespeichert. Tippen Sie auf das Emoji, um die Kategorie zu ändern, etwa wenn <em>Zahnpasta</em> bei den Lebensmitteln landet. Nach links wischen löscht die Zeile ganz.</p><p>Preis und Menge lassen sich im Ergebnis nicht ändern – Sie korrigieren Name, Kategorie und ob der Artikel gespeichert wird.</p>"
+        },
+        {
+          "title": "Wird nichts gefunden: neues Foto",
+          "text": "<p>Sehen Sie <strong>Keine Produkte gefunden</strong>, tippen Sie auf <strong>Erneut versuchen</strong>. Am meisten hilft:</p><ul><li>der ganze Kassenbon im Bild, glatt und ohne geknickte Ecken,</li><li>gutes Licht ohne Schatten vom Handy, am besten auf einem dunklen Tisch,</li><li>ein scharfes Foto – halten Sie das iPhone kurz ruhig.</li></ul><p><strong>Häufiger Fehler:</strong> den Bon erst nach Wochen scannen. Thermopapier verblasst, scannen Sie ihn deshalb noch am Einkaufstag. Fehlende Artikel fügen Sie von Hand zur Liste hinzu.</p>"
+        },
+        {
+          "title": "Korrigierten Einkauf speichern",
+          "text": "<p>Tippen Sie auf das grüne <strong>✓</strong>. Der Einkauf landet im <a href=\"einkauf-abschliessen-verlauf.html\">Einkaufsverlauf</a>, und die Lebensmittel erscheinen im <a href=\"ablaufdatum-lebensmittel-app.html\">Vorrat</a> mit geschätztem Ablaufdatum. Die Preise vom Bon nutzt Shoppie auch für die Kostenschätzung und die Statistik.</p>"
         }
       ],
       "faq": [
         {
-          "q": "Kann ich im Ergebnis Preis oder Menge ändern?",
-          "a": "In der aktuellen Version nicht – Sie können Name und Kategorie ändern, einen Artikel auslassen oder löschen."
+          "q": "Was bedeutet „Vielleicht etwas anderes?“ beim Kassenbon?",
+          "a": "Shoppie ist sich bei dieser Zeile nicht sicher. Tippen Sie darauf und wählen Sie eine der 2–3 Möglichkeiten oder den Namen wie auf dem Bon. Shoppie merkt sich die Korrektur für dieses Geschäft."
         },
         {
-          "q": "Warum kann Shoppie einen verblassten Kassenbon nicht lesen?",
-          "a": "Thermopapier verblasst mit der Zeit. Scannen Sie Kassenbons bald nach dem Einkauf."
+          "q": "Kann ich im Ergebnis Preis oder Menge ändern?",
+          "a": "Nein – Sie können Name und Kategorie ändern, einen Artikel auslassen oder löschen."
         },
         {
           "q": "Wird meine Korrektur mit der Familie geteilt?",
@@ -171,5 +232,10 @@
       ]
     }
   },
-  "updated": "2026-11-26"
+  "recommended": [
+    "spotreba",
+    "zaruka"
+  ],
+  "feature": "sken-blocku",
+  "updated": "2026-12-10"
 }

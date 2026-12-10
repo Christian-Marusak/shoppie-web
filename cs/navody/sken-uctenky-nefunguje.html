@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Co dělat, když sken účtenky nerozpozná vše – Shoppie</title>
-  <meta name="description" content="Sken účtenky v Shoppie nerozpoznal všechny položky? Tipy na lepší fotku a jak položky opravit.">
+  <meta name="description" content="Sken účtenky v Shoppie nerozpoznal všechny položky? Jak opravit názvy, vybrat produkt u „Možná něco jiného?“ a udělat lepší fotku.">
   <meta name="author" content="Christián Marušák">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#F2F2F7" media="(prefers-color-scheme: light)">
@@ -13,7 +13,7 @@
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Shoppie">
   <meta property="og:title" content="Co dělat, když sken účtenky nerozpozná vše – Shoppie">
-  <meta property="og:description" content="Sken účtenky v Shoppie nerozpoznal všechny položky? Tipy na lepší fotku a jak položky opravit.">
+  <meta property="og:description" content="Sken účtenky v Shoppie nerozpoznal všechny položky? Jak opravit názvy, vybrat produkt u „Možná něco jiného?“ a udělat lepší fotku.">
   <meta property="og:url" content="https://shoppieapp.eu/cs/navody/sken-uctenky-nefunguje.html">
   <meta property="og:image" content="https://shoppieapp.eu/assets/og-cs.png">
   <meta property="og:image:width" content="1200">
@@ -29,7 +29,7 @@
   <link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/sken-uctenky-nefunguje.html">
   <link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/receipt-scan-not-working.html">
   <link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/kassenbon-scan-funktioniert-nicht.html">
-  <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/sken-blocku-nefunguje.html">
+  <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/en/navody/receipt-scan-not-working.html">
   <link rel="alternate" type="application/rss+xml" title="RSS kanál blogu Shoppie" href="https://shoppieapp.eu/cs/blog/feed.xml">
   <link rel="stylesheet" href="../../assets/style.css">
   <link rel="preload" href="../../assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -41,38 +41,59 @@
   "@context": "https://schema.org",
   "@type": "HowTo",
   "name": "Co dělat, když sken účtenky nerozpozná vše",
-  "description": "Sken účtenky v Shoppie nerozpoznal všechny položky? Tipy na lepší fotku a jak položky opravit.",
+  "description": "Sken účtenky v Shoppie nerozpoznal všechny položky? Jak opravit názvy, vybrat produkt u „Možná něco jiného?“ a udělat lepší fotku.",
   "inLanguage": "cs",
   "step": [
     {
       "@type": "HowToStep",
       "position": 1,
-      "name": "Opravte název",
-      "text": "Klepněte na název položky a přepište ho, například zkratku z účtenky na Chléb.",
-      "url": "https://shoppieapp.eu/cs/navody/sken-uctenky-nefunguje.html#krok-1",
-      "image": "https://shoppieapp.eu/assets/navody/11-1-cs.webp"
+      "name": "Podívejte se, co Shoppie přečetl",
+      "text": "Po vyfocení účtenky (postup je v návodu Jak naskenovat účtenku) Shoppie ukáže obchod, Datum, částku Celkem a počet položek, například 8 položek. Porovnejte ho s účtenkou – pokud je jich na papíře 10, dvě chybí a doplníte je později ručně.Tip: zkontrolujte i datum a obchod. Pokud Shoppie název obchodu nepřečte, pole zůstane prázdné – dopište ho, ať nákup v Historii najdete. U starší účtenky z galerie nastavte datum nákupu podle účtenky.",
+      "url": "https://shoppieapp.eu/cs/navody/sken-uctenky-nefunguje.html#krok-1"
     },
     {
       "@type": "HowToStep",
       "position": 2,
-      "name": "Vynechejte nebo změňte kategorii",
-      "text": "Zelené kolečko u položky (Zahrnout do nákupu) ji vynechá z nákupu. Klepnutím na emoji změníte kategorii, potažením doleva položku smažete.",
-      "url": "https://shoppieapp.eu/cs/navody/sken-uctenky-nefunguje.html#krok-2"
+      "name": "Opravte název položky",
+      "text": "Klepněte na název a přepište ho. Z účtenky často přijdou zkratky jako CHL KMIN 500G nebo MLEKO TRV 1,5% – přepište je na Chléb a Mléko, jak jim běžně říkáte doma. Tak se položka správně spáruje se Spotřebou i s návrhy.",
+      "url": "https://shoppieapp.eu/cs/navody/sken-uctenky-nefunguje.html#krok-2",
+      "image": "https://shoppieapp.eu/assets/navody/11-1-cs.webp"
     },
     {
       "@type": "HowToStep",
       "position": 3,
-      "name": "Když se nic nenajde",
-      "text": "Pokud se zobrazí Nenašly se žádné produkty, klepněte na Zkusit znovu – celá účtenka v záběru a na dobrém světle. Chybějící položky přidáte do seznamu ručně.",
+      "name": "Vyberte jinou možnost u „Možná něco jiného?“",
+      "text": "Když si Shoppie není jistý, co je na řádku účtenky, doplní nejpravděpodobnější produkt a pod ním ukáže Možná něco jiného? se 2 až 3 dalšími možnostmi a s názvem tak, jak je na účtence (novinka ve verzi 1.2). Klepněte na něj a vyberte správný produkt – například místo Smetana na vaření zvolte Zakysaná smetana.Shoppie si opravu pro daný obchod zapamatuje a na další účtence z něj produkt pozná sám. Opravy se ukládají jen v tomto iPhonu.",
       "url": "https://shoppieapp.eu/cs/navody/sken-uctenky-nefunguje.html#krok-3"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Vynechejte, přeřaďte nebo smažte řádek",
+      "text": "Ne všechno na účtence je jídlo. Igelitovou tašku vynecháte klepnutím na zelené kolečko u položky (Zahrnout do nákupu) – do nákupu se neuloží. Klepnutím na emoji změníte kategorii, například když Zubní pasta skončí mezi potravinami. Potažením doleva řádek úplně smažete.Cenu ani množství na výsledku změnit nejde – opravujete název, kategorii a to, jestli se položka uloží.",
+      "url": "https://shoppieapp.eu/cs/navody/sken-uctenky-nefunguje.html#krok-4"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Když se nic nenajde, vyfoťte účtenku znovu",
+      "text": "Pokud se zobrazí Nenašly se žádné produkty, klepněte na Zkusit znovu. Nejčastěji pomůže:celá účtenka v záběru, vyrovnaná, bez ohnutých rohů,dobré světlo bez stínu od telefonu, ideálně na tmavém stole,ostrá fotka – podržte iPhone chvíli v klidu.Častá chyba: účtenka skenovaná až po týdnech. Termopapír bledne, proto ji skenujte ještě v den nákupu. Chybějící položky přidáte do seznamu ručně.",
+      "url": "https://shoppieapp.eu/cs/navody/sken-uctenky-nefunguje.html#krok-5"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Uložte opravený nákup",
+      "text": "Klepněte na zelenou fajfku ✓. Nákup se uloží do Historie nákupů a potraviny se objeví ve Spotřebě s odhadovaným datem spotřeby. Ceny z účtenky Shoppie použije i v odhadu nákupu a ve statistikách.",
+      "url": "https://shoppieapp.eu/cs/navody/sken-uctenky-nefunguje.html#krok-6"
     }
   ],
   "tool": {
     "@type": "HowToTool",
     "name": "iPhone + Shoppie"
   },
-  "datePublished": "2026-11-26",
-  "dateModified": "2026-11-26",
+  "datePublished": "2026-12-10",
+  "dateModified": "2026-12-10",
   "image": "https://shoppieapp.eu/assets/navody/11-1-cs.webp"
 }
   </script>
@@ -109,18 +130,26 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Dá se na výsledku změnit cena nebo množství?",
+      "name": "Co znamená „Možná něco jiného?“ u účtenky?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "V aktuální verzi ne – dá se změnit název, kategorie a položku vynechat nebo smazat."
+        "text": "Shoppie si u toho řádku není jistý. Klepněte na něj a vyberte jednu ze 2–3 nabídnutých možností nebo název tak, jak je na účtence. Opravu si pro daný obchod zapamatuje."
       }
     },
     {
       "@type": "Question",
-      "name": "Proč Shoppie nerozpozná vybledlou účtenku?",
+      "name": "Dá se na výsledku změnit cena nebo množství?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Termopapír časem bledne. Účtenku skenujte co nejdřív po nákupu."
+        "text": "Ne – dá se změnit název a kategorie, položku vynechat nebo smazat."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Sdílí se moje oprava s rodinou?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ne. Opravy produktů z účtenek se ukládají jen v tomto iPhonu, ne v iCloudu, a se společnou domácností se nesdílejí."
       }
     },
     {
@@ -139,9 +168,10 @@
 <a class="skip" href="#main">Přeskočit na obsah</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="../"><img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
+    <a class="brand" href="../"><img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="40" height="40"><span aria-hidden="true">Shoppie</span></a>
     <nav class="main-nav" aria-label="Hlavní menu"><a href="../">Úvod</a><a href="../funkcie/">Funkce</a><a href="../#roadmap">Co chystáme</a><a href="../navody/" aria-current="page">Návody</a><a href="../blog/">Blog</a><a href="../support.html">Podpora</a><a href="../privacy.html">Soukromí</a></nav>
     <div class="header-end">
+      <a class="nav-get" href="https://apps.apple.com/cz/app/id6832107172?l=cs&amp;pt=129726386&amp;ct=web-head-cs&amp;mt=8">Stáhnout<span class="sr-only"> – Stáhnout v App Store</span></a>
       <nav aria-label="Jazyk">
         <ul class="lang">
           <li><a href="../../sk/navody/sken-blocku-nefunguje.html" hreflang="sk" lang="sk" title="Slovenčina"><span aria-hidden="true">SK</span><span class="sr-only">Slovenčina</span></a></li><li><a href="../../cs/navody/sken-uctenky-nefunguje.html" hreflang="cs" lang="cs" title="Čeština" aria-current="true"><span aria-hidden="true">CS</span><span class="sr-only">Čeština</span></a></li><li><a href="../../en/navody/receipt-scan-not-working.html" hreflang="en" lang="en" title="English"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a></li><li><a href="../../de/navody/kassenbon-scan-funktioniert-nicht.html" hreflang="de" lang="de" title="Deutsch"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a></li>
@@ -149,7 +179,10 @@
       </nav>
       <details class="menu-toggle">
         <summary aria-label="Menu"><span class="burger" aria-hidden="true"></span></summary>
-        <nav class="menu-panel" aria-label="Hlavní menu" onclick="this.parentNode.open = false"><a href="../">Úvod</a><a href="../funkcie/">Funkce</a><a href="../#roadmap">Co chystáme</a><a href="../navody/" aria-current="page">Návody</a><a href="../blog/">Blog</a><a href="../support.html">Podpora</a><a href="../privacy.html">Soukromí</a></nav>
+        <div class="menu-panel" onclick="this.parentNode.open = false">
+          <nav aria-label="Hlavní menu"><a href="../">Úvod</a><a href="../funkcie/">Funkce</a><a href="../#roadmap">Co chystáme</a><a href="../navody/" aria-current="page">Návody</a><a href="../blog/">Blog</a><a href="../support.html">Podpora</a><a href="../privacy.html">Soukromí</a></nav>
+          <a class="menu-get" href="https://apps.apple.com/cz/app/id6832107172?l=cs&amp;pt=129726386&amp;ct=web-nav-cs&amp;mt=8"><svg class="menu-get-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg>Stáhnout v App Store</a>
+        </div>
       </details>
     </div>
   </div>
@@ -159,32 +192,65 @@
     <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Úvod</a> › <a href="./">Návody</a> › Účtenky</nav>
     <article>
       <h1>Co dělat, když sken účtenky nerozpozná vše</h1>
-      <p class="meta">Aktualizováno <time datetime="2026-11-26">26. listopadu 2026</time> · 3 kroky</p>
-      <aside class="post-summary" aria-label="Stručně"><h2>Stručně</h2><p>Na obrazovce s výsledkem můžete název položky přepsat, položku vynechat, změnit její kategorii nebo ji smazat. Nejčastěji ale pomůže lepší fotka: celá účtenka v záběru, dobré světlo a ostrý obraz.</p></aside>
+      <p class="meta">Aktualizováno <time datetime="2026-12-10">10. prosince 2026</time> · 6 kroků</p>
+      <aside class="post-summary" aria-label="Stručně"><h2>Stručně</h2><p>Když sken účtenky něco nerozpozná, položky opravíte přímo na obrazovce s výsledkem: přepíšete název, u „Možná něco jiného?“ vyberete správný produkt, zbytečné řádky vynecháte. Pokud Shoppie nenajde nic, pomůže nová fotka celé účtenky na dobrém světle.</p></aside>
       <ol class="howto-steps">
         <li class="howto-step" id="krok-1">
-          <h2><span class="howto-num">Krok 1</span> Opravte název</h2>
-          <div class="howto-text"><p>Klepněte na název položky a přepište ho, například zkratku z účtenky na <em>Chléb</em>.</p></div>
-          <figure class="howto-shot"><img src="../../assets/navody/11-1-cs.webp" alt="Snímek obrazovky: Opravte název" width="600" height="1304" loading="eager" fetchpriority="high"></figure>
+          <div class="howto-body">
+            <h2><span class="howto-num">Krok 1</span> Podívejte se, co Shoppie přečetl</h2>
+            <div class="howto-text"><p>Po vyfocení účtenky (postup je v návodu <a href="jak-naskenovat-uctenku-iphone.html">Jak naskenovat účtenku</a>) Shoppie ukáže obchod, <strong>Datum</strong>, částku <strong>Celkem</strong> a počet položek, například <em>8 položek</em>. Porovnejte ho s účtenkou – pokud je jich na papíře 10, dvě chybí a doplníte je později ručně.</p><p><strong>Tip:</strong> zkontrolujte i datum a obchod. Pokud Shoppie název obchodu nepřečte, pole zůstane prázdné – dopište ho, ať nákup v Historii najdete. U starší účtenky z galerie nastavte datum nákupu podle účtenky.</p></div>
+          </div>
         </li>
-        <li class="howto-step" id="krok-2">
-          <h2><span class="howto-num">Krok 2</span> Vynechejte nebo změňte kategorii</h2>
-          <div class="howto-text"><p>Zelené kolečko u položky (Zahrnout do nákupu) ji vynechá z nákupu. Klepnutím na emoji změníte kategorii, potažením doleva položku smažete.</p></div>
+        <li class="howto-step has-shot" id="krok-2">
+          <div class="howto-body">
+            <h2><span class="howto-num">Krok 2</span> Opravte název položky</h2>
+            <div class="howto-text"><p>Klepněte na název a přepište ho. Z účtenky často přijdou zkratky jako <em>CHL KMIN 500G</em> nebo <em>MLEKO TRV 1,5%</em> – přepište je na <em>Chléb</em> a <em>Mléko</em>, jak jim běžně říkáte doma. Tak se položka správně spáruje se Spotřebou i s návrhy.</p></div>
+          </div>
+          <figure class="howto-shot"><img src="../../assets/navody/11-1-cs.webp" alt="Snímek obrazovky: Opravte název položky" width="600" height="1304" loading="eager" fetchpriority="high"></figure>
         </li>
         <li class="howto-step" id="krok-3">
-          <h2><span class="howto-num">Krok 3</span> Když se nic nenajde</h2>
-          <div class="howto-text"><p>Pokud se zobrazí <strong>Nenašly se žádné produkty</strong>, klepněte na <strong>Zkusit znovu</strong> – celá účtenka v záběru a na dobrém světle. Chybějící položky přidáte do seznamu ručně.</p></div>
+          <div class="howto-body">
+            <h2><span class="howto-num">Krok 3</span> Vyberte jinou možnost u „Možná něco jiného?“</h2>
+            <div class="howto-text"><p>Když si Shoppie není jistý, co je na řádku účtenky, doplní nejpravděpodobnější produkt a pod ním ukáže <strong>Možná něco jiného?</strong> se 2 až 3 dalšími možnostmi a s názvem tak, jak je na účtence (novinka ve verzi 1.2). Klepněte na něj a vyberte správný produkt – například místo <em>Smetana na vaření</em> zvolte <em>Zakysaná smetana</em>.</p><p>Shoppie si opravu pro daný obchod zapamatuje a na další účtence z něj produkt pozná sám. Opravy se ukládají jen v tomto iPhonu.</p></div>
+          </div>
+        </li>
+        <li class="howto-step" id="krok-4">
+          <div class="howto-body">
+            <h2><span class="howto-num">Krok 4</span> Vynechejte, přeřaďte nebo smažte řádek</h2>
+            <div class="howto-text"><p>Ne všechno na účtence je jídlo. Igelitovou tašku vynecháte klepnutím na zelené kolečko u položky (<strong>Zahrnout do nákupu</strong>) – do nákupu se neuloží. Klepnutím na emoji změníte kategorii, například když <em>Zubní pasta</em> skončí mezi potravinami. Potažením doleva řádek úplně smažete.</p><p>Cenu ani množství na výsledku změnit nejde – opravujete název, kategorii a to, jestli se položka uloží.</p></div>
+          </div>
+        </li>
+        <li class="howto-step" id="krok-5">
+          <div class="howto-body">
+            <h2><span class="howto-num">Krok 5</span> Když se nic nenajde, vyfoťte účtenku znovu</h2>
+            <div class="howto-text"><p>Pokud se zobrazí <strong>Nenašly se žádné produkty</strong>, klepněte na <strong>Zkusit znovu</strong>. Nejčastěji pomůže:</p><ul><li>celá účtenka v záběru, vyrovnaná, bez ohnutých rohů,</li><li>dobré světlo bez stínu od telefonu, ideálně na tmavém stole,</li><li>ostrá fotka – podržte iPhone chvíli v klidu.</li></ul><p><strong>Častá chyba:</strong> účtenka skenovaná až po týdnech. Termopapír bledne, proto ji skenujte ještě v den nákupu. Chybějící položky přidáte do seznamu ručně.</p></div>
+          </div>
+        </li>
+        <li class="howto-step" id="krok-6">
+          <div class="howto-body">
+            <h2><span class="howto-num">Krok 6</span> Uložte opravený nákup</h2>
+            <div class="howto-text"><p>Klepněte na zelenou fajfku <strong>✓</strong>. Nákup se uloží do <a href="dokoncit-nakup-historie-nakupu.html">Historie nákupů</a> a potraviny se objeví ve <a href="datum-spotreby-potravin-aplikace.html">Spotřebě</a> s odhadovaným datem spotřeby. Ceny z účtenky Shoppie použije i v odhadu nákupu a ve statistikách.</p></div>
+          </div>
         </li>
       </ol>
+      <p class="howto-feature"><a href="../funkcie/sken-uctenky.html">Více o funkci Sken účtenky <span aria-hidden="true">→</span></a></p>
       <section class="post-faq" aria-labelledby="faq-h">
         <h2 id="faq-h">Časté otázky</h2>
         <div class="card faq">
-        <details><summary>Dá se na výsledku změnit cena nebo množství?</summary><div class="answer"><p>V aktuální verzi ne – dá se změnit název, kategorie a položku vynechat nebo smazat.</p></div></details>
-        <details><summary>Proč Shoppie nerozpozná vybledlou účtenku?</summary><div class="answer"><p>Termopapír časem bledne. Účtenku skenujte co nejdřív po nákupu.</p></div></details>
+        <details><summary>Co znamená „Možná něco jiného?“ u účtenky?</summary><div class="answer"><p>Shoppie si u toho řádku není jistý. Klepněte na něj a vyberte jednu ze 2–3 nabídnutých možností nebo název tak, jak je na účtence. Opravu si pro daný obchod zapamatuje.</p></div></details>
+        <details><summary>Dá se na výsledku změnit cena nebo množství?</summary><div class="answer"><p>Ne – dá se změnit název a kategorie, položku vynechat nebo smazat.</p></div></details>
+        <details><summary>Sdílí se moje oprava s rodinou?</summary><div class="answer"><p>Ne. Opravy produktů z účtenek se ukládají jen v tomto iPhonu, ne v iCloudu, a se společnou domácností se nesdílejí.</p></div></details>
         <details><summary>Sken se nespustí – co s tím?</summary><div class="answer"><p>Povolte přístup k fotoaparátu v Nastavení iPhonu → Aplikace → Shoppie → Fotoaparát.</p></div></details>
         </div>
       </section>
-      <nav class="howto-related" aria-labelledby="rel-h"><h2 id="rel-h">Související návody</h2><ul><li><a href="jak-naskenovat-uctenku-iphone.html">Jak naskenovat účtenku v iPhonu</a></li></ul></nav>
+      <nav class="howto-related" aria-labelledby="rel-h"><h2 id="rel-h">Související návody</h2><ul><li><a href="jak-naskenovat-uctenku-iphone.html">Jak naskenovat účtenku v iPhonu</a></li><li><a href="dokoncit-nakup-historie-nakupu.html">Jak dokončit nákup a najít ho v historii</a></li></ul></nav>
+      <section class="howto-rec" aria-labelledby="rec-h">
+        <h2 id="rec-h">Doporučujeme</h2>
+        <ul class="howto-list">
+          <li><a class="card howto-card rec-card" href="datum-spotreby-potravin-aplikace.html"><span class="rec-kind">Návod</span><h3>Jak sledovat datum spotřeby potravin v iPhonu</h3><p>Jak v Shoppie sledovat datum spotřeby potravin v kartě Spotřeba, opravit odhad podle obalu a označit, co jste snědli a co vyhodili.</p></a></li>
+          <li><a class="card howto-card rec-card" href="ulozit-zaruku-a-uctenku-v-iphonu.html"><span class="rec-kind">Návod</span><h3>Jak uložit záruku i s fotkou účtenky</h3><p>Jak v Shoppie uložit záruku na zboží i s fotkou účtenky na jednom místě a dostat připomínku před koncem záruky.</p></a></li>
+        </ul>
+      </section>
       <p class="howto-more">Další otázky najdete na stránce <a href="../support.html">Podpora</a>.</p>
       <aside class="post-cta">
         <img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="Logo aplikace Shoppie" width="64" height="64">
@@ -197,20 +263,21 @@
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <nav aria-label="Shoppie">
-      <a href="../funkcie/">Funkce</a> ·
-      <a href="../navody/">Návody</a> ·
-      <a href="../blog/">Blog</a> ·
-      <a href="../nastroje/">Nástroje</a> ·
-      <a href="../support.html">Podpora</a> ·
-      <a href="../privacy.html">Soukromí</a> ·
-      <a href="../accessibility.html">Přístupnost</a> ·
-      <a href="../about.html">O Shoppie</a> ·
-      <a href="../legal.html">Právní upozornění</a> ·
-      <a href="mailto:christianm@outlook.sk">christianm@outlook.sk</a>
-    </nav>
-    <p class="footer-social">Sledujte nás: <a href="https://www.facebook.com/profile.php?id=61597168731425" rel="me noopener">Facebook</a> · <a href="https://www.instagram.com/theshoppieapp/" rel="me noopener">Instagram</a> · <a href="https://www.pinterest.com/shoppieapp/" rel="me noopener">Pinterest</a></p>
-    <p>© 2026 Christián Marušák</p>
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a class="brand" href="../"><img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="" width="40" height="40" loading="lazy">Shoppie</a>
+        <p>Nákupní seznam pro iPhone, který se učí. Zdarma, bez reklam a bez registrace.</p>
+        <a class="store-badge" href="https://apps.apple.com/cz/app/id6832107172?l=cs&amp;pt=129726386&amp;ct=web-footer-cs&amp;mt=8"><img src="../../assets/badges/app-store-cs.svg" alt="Stáhnout v App Store" width="162" height="54"></a>
+        <p class="footer-social"><span>Sledujte nás:</span> <a href="https://www.facebook.com/profile.php?id=61597168731425" rel="me noopener">Facebook</a><a href="https://www.instagram.com/theshoppieapp/" rel="me noopener">Instagram</a><a href="https://www.pinterest.com/shoppieapp/" rel="me noopener">Pinterest</a></p>
+      </div>
+      <nav class="footer-nav" aria-label="Shoppie">
+        <div class="footer-col"><h2 class="footer-h">Aplikace</h2><ul><li><a href="../funkcie/">Funkce</a></li><li><a href="../shoppie-1-2.html">Novinky ve verzi 1.2</a></li><li><a href="../#roadmap">Co chystáme</a></li><li><a href="../about.html">O Shoppie</a></li></ul></div>
+        <div class="footer-col"><h2 class="footer-h">Pomoc</h2><ul><li><a href="../navody/">Návody</a></li><li><a href="../support.html">Podpora</a></li><li><a href="../accessibility.html">Přístupnost</a></li><li><a href="mailto:christianm@outlook.sk">Napište nám</a></li></ul></div>
+        <div class="footer-col"><h2 class="footer-h">Tipy a nástroje</h2><ul><li><a href="../blog/">Blog</a></li><li><a href="../nastroje/">Nástroje</a></li><li><a href="../index-kosika/">Index košíku</a></li></ul></div>
+        <div class="footer-col"><h2 class="footer-h">Soukromí a právní info</h2><ul><li><a href="../privacy.html">Soukromí</a></li><li><a href="../legal.html">Právní upozornění</a></li><li class="footer-cookies"></li></ul></div>
+      </nav>
+    </div>
+    <p class="footer-bottom">© 2026 Christián Marušák · <a href="mailto:christianm@outlook.sk">christianm@outlook.sk</a></p>
   </div>
 </footer>
 </body>

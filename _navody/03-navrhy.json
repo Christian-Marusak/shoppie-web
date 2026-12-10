@@ -10,32 +10,40 @@
     "sk": {
       "slug": "navrhy-co-dochadza",
       "title": "Ako Shoppie navrhuje, čo vám dochádza",
-      "description": "Ako fungujú návrhy v aplikácii Shoppie: učí sa z vašich nákupov a sám navrhne, čo asi treba kúpiť.",
+      "description": "Ako fungujú návrhy v Shoppie: aplikácia sa učí z vašich nákupov a pod zoznamom navrhne, čo vám asi dochádza. Pridáte ich jedným ťuknutím.",
       "keywords": [
         "aplikácia, ktorá pripomenie, čo kúpiť",
         "návrhy nákupu",
         "čo mi dochádza"
       ],
-      "summary": "Shoppie sa učí z vašich dokončených nákupov. Keď sa blíži čas, keď zvyčajne niečo kupujete, zobrazí to hore v zozname v časti „Možno ti chýba“. Jednou položkou alebo všetkými naraz ich pridáte do zoznamu.",
+      "summary": "Shoppie sa učí z vašich dokončených nákupov. Keď sa blíži čas, keď zvyčajne niečo kupujete, ukáže to pod položkami v riadku „Možno ti chýba“. Jednu vec pridáte ťuknutím na jej bublinu, všetky naraz tlačidlom Pridať všetko.",
       "steps": [
         {
-          "title": "Nakupujte ako zvyčajne",
-          "text": "<p>Návrhy vznikajú z vašich <strong>dokončených nákupov</strong>. Po niekoľkých nákupoch Shoppie vie, čo a ako často kupujete.</p>"
+          "title": "Nakupujte a nákupy dokončujte",
+          "text": "<p>Návrhy vznikajú z vašich <strong>dokončených nákupov</strong> v Histórii. Po nákupe preto vždy ťuknite na <strong>Dokončiť</strong> (<a href=\"dokoncit-nakup-historia-nakupov.html\">ako dokončiť nákup</a>).</p><p>Po niekoľkých nákupoch Shoppie vie, čo a ako často kupujete. Ak napríklad kupujete rožky každé dva-tri dni a kávu raz za dva týždne, všimne si to a pripomenie ich v správnej chvíli.</p>"
         },
         {
-          "title": "Pozrite si návrhy",
-          "text": "<p>Hore v zozname sa zobrazí riadok <strong>„Možno ti chýba“</strong> s vecami, ktoré vám asi dochádzajú.</p>",
+          "title": "Nájdite riadok „Možno ti chýba“",
+          "text": "<p>Návrhy sú <strong>pod položkami</strong>, ktoré ešte treba kúpiť, a nad časťou <strong>V košíku</strong>. Pri dlhšom zozname sa k nim dostanete posunutím nadol. V riadku <strong>„Možno ti chýba“</strong> sú veci, ktoré vám asi dochádzajú, napríklad rožky, káva a šunka.</p><p>Vo verzii 1.2 sa návrhy presunuli spod hlavičky pod zoznam, aby vám pri nakupovaní nezavadzali.</p>",
           "img": "03-1"
         },
         {
-          "title": "Pridajte ich do zoznamu",
-          "text": "<p>Ťuknite na <strong>+</strong> pri jednej položke, alebo na <strong>Pridať všetko</strong>, ak chcete pridať všetky návrhy naraz.</p>"
+          "title": "Pridajte, čo naozaj potrebujete",
+          "text": "<p>Ťuknite na bublinu s <strong>+</strong> pri jednej veci, napríklad <em>Káva +</em>, a pridá sa do zoznamu. Ak chcete všetky návrhy naraz, ťuknite vpravo na <strong>Pridať všetko</strong>.</p><p>Návrh, ktorý nepotrebujete (kávy máte ešte plnú špajzu), jednoducho nechajte tak. Zoznam sa nezmení.</p><p><strong>Tip:</strong> Keď je nad zoznamom rozsvietený štítok, pridané návrhy dostanú tento štítok. Viac v návode <a href=\"stitky-na-nakupnom-zozname.html\">štítky na nákupnom zozname</a>.</p>"
+        },
+        {
+          "title": "Na pevný rytmus použite pravidelné položky",
+          "text": "<p>Návrhy sú odhad podľa vašich zvykov. Ak niečo kupujete presne podľa kalendára, napríklad tablety do umývačky každých 6 týždňov, nastavte si radšej <a href=\"pravidelne-nakupy-opakovane-polozky.html\">pravidelnú položku</a>. Tá sa do zoznamu pridá sama v zvolený deň.</p><p>Na veci, ktoré kupujete stále, sa hodí aj <a href=\"kolesko-oblubenych-rychle-pridavanie.html\">koliesko obľúbených</a>.</p>"
         }
       ],
       "faq": [
         {
           "q": "Prečo mi Shoppie nič nenavrhuje?",
           "a": "Návrhy potrebujú niekoľko dokončených nákupov. Nakupujte ako zvyčajne a nákup na konci dokončite – návrhy sa začnú objavovať samy."
+        },
+        {
+          "q": "Kde sú návrhy v novej verzii?",
+          "a": "Vo verzii 1.2 sú pod položkami, ktoré treba kúpiť, nad časťou V košíku. Pri dlhom zozname posuňte zoznam nadol."
         },
         {
           "q": "Posiela Shoppie moje nákupy niekam na server?",
@@ -46,32 +54,40 @@
     "cs": {
       "slug": "navrhy-co-dochazi",
       "title": "Jak Shoppie navrhuje, co vám dochází",
-      "description": "Jak fungují návrhy v aplikaci Shoppie: učí se z vašich nákupů a sám navrhne, co asi koupit.",
+      "description": "Jak fungují návrhy v Shoppie: aplikace se učí z vašich nákupů a pod seznamem navrhne, co vám asi dochází. Přidáte je jedním klepnutím.",
       "keywords": [
         "aplikace, která připomene, co koupit",
         "návrhy nákupu",
         "co mi dochází"
       ],
-      "summary": "Shoppie se učí z vašich dokončených nákupů. Když se blíží čas, kdy obvykle něco kupujete, zobrazí to nahoře v seznamu v části „Možná ti chybí“. Jednou položkou nebo všemi najednou je přidáte do seznamu.",
+      "summary": "Shoppie se učí z vašich dokončených nákupů. Když se blíží doba, kdy obvykle něco kupujete, ukáže to pod položkami v řádku „Možná ti chybí“. Jednu věc přidáte klepnutím na její bublinu, všechny najednou tlačítkem Přidat vše.",
       "steps": [
         {
-          "title": "Nakupujte jako obvykle",
-          "text": "<p>Návrhy vznikají z vašich <strong>dokončených nákupů</strong>. Po několika nákupech Shoppie ví, co a jak často kupujete.</p>"
+          "title": "Nakupujte a nákupy dokončujte",
+          "text": "<p>Návrhy vznikají z vašich <strong>dokončených nákupů</strong> v Historii. Po nákupu proto vždy klepněte na <strong>Dokončit</strong> (<a href=\"dokoncit-nakup-historie-nakupu.html\">jak dokončit nákup</a>).</p><p>Po několika nákupech Shoppie ví, co a jak často kupujete. Když například kupujete rohlíky každé dva tři dny a kávu jednou za dva týdny, všimne si toho a připomene je ve správnou chvíli.</p>"
         },
         {
-          "title": "Podívejte se na návrhy",
-          "text": "<p>Nahoře v seznamu se zobrazí řádek <strong>„Možná ti chybí“</strong> s věcmi, které vám asi docházejí.</p>",
+          "title": "Najděte řádek „Možná ti chybí“",
+          "text": "<p>Návrhy jsou <strong>pod položkami</strong>, které ještě musíte koupit, a nad částí <strong>V košíku</strong>. U delšího seznamu se k nim dostanete posunutím dolů. V řádku <strong>„Možná ti chybí“</strong> jsou věci, které vám asi docházejí, například rohlíky, káva a šunka.</p><p>Ve verzi 1.2 se návrhy přesunuly zpod hlavičky pod seznam, aby vám při nakupování nepřekážely.</p>",
           "img": "03-1"
         },
         {
-          "title": "Přidejte je do seznamu",
-          "text": "<p>Klepněte na <strong>+</strong> u jedné položky, nebo na <strong>Přidat vše</strong>, pokud chcete přidat všechny návrhy najednou.</p>"
+          "title": "Přidejte, co opravdu potřebujete",
+          "text": "<p>Klepněte na bublinu s <strong>+</strong> u jedné věci, například <em>Káva +</em>, a přidá se do seznamu. Pokud chcete všechny návrhy najednou, klepněte vpravo na <strong>Přidat vše</strong>.</p><p>Návrh, který nepotřebujete (kávy máte ještě plnou spíž), prostě nechte být. Seznam se nezmění.</p><p><strong>Tip:</strong> Když je nad seznamem rozsvícený štítek, přidané návrhy dostanou tento štítek. Víc v návodu <a href=\"stitky-na-nakupnim-seznamu.html\">štítky na nákupním seznamu</a>.</p>"
+        },
+        {
+          "title": "Na pevný rytmus použijte pravidelné položky",
+          "text": "<p>Návrhy jsou odhad podle vašich zvyků. Pokud něco kupujete přesně podle kalendáře, například tablety do myčky každých 6 týdnů, nastavte si raději <a href=\"pravidelne-nakupy-opakovane-polozky.html\">pravidelnou položku</a>. Ta se do seznamu přidá sama ve zvolený den.</p><p>Na věci, které kupujete pořád, se hodí i <a href=\"kolecko-oblibenych-rychle-pridavani.html\">kolečko oblíbených</a>.</p>"
         }
       ],
       "faq": [
         {
           "q": "Proč mi Shoppie nic nenavrhuje?",
           "a": "Návrhy potřebují několik dokončených nákupů. Nakupujte jako obvykle a nákup na konci dokončete – návrhy se začnou objevovat samy."
+        },
+        {
+          "q": "Kde jsou návrhy v nové verzi?",
+          "a": "Ve verzi 1.2 jsou pod položkami, které je potřeba koupit, nad částí V košíku. U dlouhého seznamu posuňte seznam dolů."
         },
         {
           "q": "Posílá Shoppie moje nákupy někam na server?",
@@ -82,62 +98,74 @@
     "en": {
       "slug": "suggestions-what-you-are-running-out-of",
       "title": "How Shoppie suggests what you’re running out of",
-      "description": "How suggestions work in Shoppie: it learns from your shopping and suggests what you probably need to buy.",
+      "description": "How suggestions work in Shoppie: the app learns from your shopping and, below your list, suggests what you’re probably running out of.",
       "keywords": [
         "app that reminds you what to buy",
         "shopping suggestions",
         "what am I running out of"
       ],
-      "summary": "Shoppie learns from your finished shopping trips. When it’s about time you usually buy something, it shows up at the top of your list under “You might need”. Add them one by one or all at once.",
+      "summary": "Shoppie learns from your finished shopping trips. When it’s about time you usually buy something, it shows it below your items in the “You might need” row. Tap a bubble to add one item, or Add All to add every suggestion at once.",
       "steps": [
         {
-          "title": "Shop as usual",
-          "text": "<p>Suggestions come from your <strong>finished shopping trips</strong>. After a few trips, Shoppie knows what you buy and how often.</p>"
+          "title": "Shop and finish your trips",
+          "text": "<p>Suggestions come from your <strong>finished shopping trips</strong> in History. So after shopping, always tap <strong>Finish</strong> (<a href=\"finish-shopping-shopping-history.html\">how to finish shopping</a>).</p><p>After a few trips, Shoppie knows what you buy and how often. If you buy bread rolls every two or three days and coffee once a fortnight, it notices and reminds you at the right moment.</p>"
         },
         {
-          "title": "See the suggestions",
-          "text": "<p>At the top of your list you’ll see <strong>“You might need”</strong> with things you’re probably running out of.</p>",
+          "title": "Find the “You might need” row",
+          "text": "<p>Suggestions sit <strong>below the items</strong> you still need to buy, above <strong>In Cart</strong>. On a long list, scroll down to reach them. The <strong>“You might need”</strong> row shows things you’re probably running out of, for example bread rolls, coffee and ham.</p><p>In version 1.2 the suggestions moved from the top to below the list, so they don’t get in the way while you shop.</p>",
           "img": "03-1"
         },
         {
-          "title": "Add them to your list",
-          "text": "<p>Tap <strong>+</strong> next to an item, or <strong>Add All</strong> to add every suggestion at once.</p>"
+          "title": "Add what you really need",
+          "text": "<p>Tap the bubble with <strong>+</strong> next to one item, for example <em>Coffee +</em>, and it’s added to your list. To add all suggestions at once, tap <strong>Add All</strong> on the right.</p><p>Don’t need a suggestion (the cupboard is full of coffee)? Just leave it. Your list stays as it is.</p><p><strong>Tip:</strong> If a tag is lit above the list, suggestions you add get that tag. More in <a href=\"how-to-use-tags-on-shopping-list.html\">how to use tags on your shopping list</a>.</p>"
+        },
+        {
+          "title": "For a fixed rhythm, use recurring items",
+          "text": "<p>Suggestions are a guess based on your habits. If you buy something strictly by the calendar, such as dishwasher tablets every 6 weeks, set up a <a href=\"regular-items-repeat-purchases.html\">recurring item</a> instead. It’s added to your list by itself on the chosen day.</p><p>For things you buy all the time, the <a href=\"quick-add-wheel-favourites.html\">favourites wheel</a> is handy too.</p>"
         }
       ],
       "faq": [
         {
           "q": "Why doesn’t Shoppie suggest anything?",
-          "a": "Suggestions need a few finished shopping trips. Shop as usual and finish each trip – suggestions will start to appear."
+          "a": "Suggestions need a few finished shopping trips. Shop as usual and finish each trip – suggestions will start appearing on their own."
+        },
+        {
+          "q": "Where are suggestions in the new version?",
+          "a": "In version 1.2 they are below the items you still need to buy, above In Cart. On a long list, scroll down."
         },
         {
           "q": "Does Shoppie send my shopping to a server?",
-          "a": "No. Suggestions are calculated on your iPhone and nothing is sent anywhere."
+          "a": "No. Suggestions are worked out on your iPhone and nothing is sent anywhere."
         }
       ]
     },
     "de": {
       "slug": "vorschlaege-was-fehlt",
       "title": "Einkaufsvorschläge: Wie Shoppie erkennt, was Ihnen ausgeht",
-      "description": "So funktionieren Einkaufsvorschläge in Shoppie: Die App lernt aus Ihren Einkäufen und schlägt vor, was Sie wahrscheinlich bald kaufen müssen.",
+      "description": "So funktionieren Einkaufsvorschläge in Shoppie: Die App lernt aus Ihren Einkäufen und zeigt unter der Liste, was Ihnen wahrscheinlich ausgeht.",
       "keywords": [
         "Einkaufsvorschläge",
         "App erinnert, was man kaufen muss",
         "was fehlt im Haushalt"
       ],
-      "summary": "Shoppie lernt aus Ihren abgeschlossenen Einkäufen und macht daraus Einkaufsvorschläge: Wenn Sie etwas üblicherweise bald wieder kaufen, erscheint es oben in Ihrer Liste. Sie können die Vorschläge einzeln oder alle auf einmal hinzufügen.",
+      "summary": "Shoppie lernt aus Ihren abgeschlossenen Einkäufen und macht daraus Einkaufsvorschläge: Wenn Sie etwas üblicherweise bald wieder kaufen, erscheint es unter Ihren Artikeln in der Zeile „Vielleicht brauchst du“. Einzeln tippen Sie auf eine Blase, alle auf einmal mit Alle hinzufügen.",
       "steps": [
         {
-          "title": "Wie gewohnt einkaufen",
-          "text": "<p>Die Vorschläge entstehen aus Ihren <strong>abgeschlossenen Einkäufen</strong>. Nach ein paar Einkäufen weiß Shoppie, was Sie kaufen und wie oft.</p>"
+          "title": "Einkaufen und Einkäufe abschließen",
+          "text": "<p>Die Vorschläge entstehen aus Ihren <strong>abgeschlossenen Einkäufen</strong> im Verlauf. Tippen Sie nach dem Einkauf deshalb immer auf <strong>Abschließen</strong> (<a href=\"einkauf-abschliessen-verlauf.html\">Einkauf abschließen</a>).</p><p>Nach ein paar Einkäufen weiß Shoppie, was Sie kaufen und wie oft. Kaufen Sie zum Beispiel alle zwei, drei Tage Brötchen und alle zwei Wochen Kaffee, merkt Shoppie das und erinnert Sie im richtigen Moment.</p>"
         },
         {
-          "title": "Vorschläge ansehen",
-          "text": "<p>Oben in Ihrer Liste sehen Sie einen Abschnitt mit Vorschlägen: Dinge, die Ihnen wahrscheinlich bald ausgehen.</p>",
+          "title": "Die Zeile „Vielleicht brauchst du“ finden",
+          "text": "<p>Die Vorschläge stehen <strong>unter den Artikeln</strong>, die Sie noch kaufen müssen, und über <strong>Im Korb</strong>. Bei einer langen Liste scrollen Sie nach unten. In der Zeile <strong>„Vielleicht brauchst du“</strong> stehen Dinge, die Ihnen wahrscheinlich ausgehen, etwa Brötchen, Kaffee und Schinken.</p><p>In Version 1.2 sind die Vorschläge von oben unter die Liste gewandert, damit sie beim Einkaufen nicht stören.</p>",
           "img": "03-1"
         },
         {
-          "title": "Zur Liste hinzufügen",
-          "text": "<p>Tippen Sie auf <strong>+</strong> neben einem Artikel oder auf <strong>Alle hinzufügen</strong>, um alle Vorschläge auf einmal zu übernehmen.</p>"
+          "title": "Hinzufügen, was Sie wirklich brauchen",
+          "text": "<p>Tippen Sie auf die Blase mit <strong>+</strong> bei einem Artikel, zum Beispiel <em>Kaffee +</em>, und er kommt auf die Liste. Alle Vorschläge auf einmal übernehmen Sie rechts mit <strong>Alle hinzufügen</strong>.</p><p>Brauchen Sie einen Vorschlag nicht (der Schrank ist noch voll Kaffee), lassen Sie ihn einfach stehen. Ihre Liste bleibt, wie sie ist.</p><p><strong>Tipp:</strong> Leuchtet über der Liste ein Tag, bekommen hinzugefügte Vorschläge diesen Tag. Mehr in <a href=\"tags-auf-der-einkaufsliste.html\">Tags auf der Einkaufsliste</a>.</p>"
+        },
+        {
+          "title": "Für einen festen Rhythmus: regelmäßige Artikel",
+          "text": "<p>Vorschläge sind eine Schätzung nach Ihren Gewohnheiten. Kaufen Sie etwas genau nach Kalender, etwa Spülmaschinentabs alle 6 Wochen, richten Sie besser einen <a href=\"regelmaessige-artikel.html\">regelmäßigen Artikel</a> ein. Er kommt am gewählten Tag von selbst auf die Liste.</p><p>Für Dinge, die Sie ständig kaufen, ist auch das <a href=\"schnellauswahl-rad-favoriten.html\">Schnellauswahl-Rad</a> praktisch.</p>"
         }
       ],
       "faq": [
@@ -146,11 +174,21 @@
           "a": "Für Vorschläge braucht Shoppie ein paar abgeschlossene Einkäufe. Kaufen Sie wie gewohnt ein und schließen Sie jeden Einkauf ab – dann erscheinen die Vorschläge von selbst. So geht’s: <a href=\"einkauf-abschliessen-verlauf.html\">Einkauf abschließen</a>."
         },
         {
+          "q": "Wo sind die Vorschläge in der neuen Version?",
+          "a": "In Version 1.2 stehen sie unter den Artikeln, die Sie noch kaufen müssen, über Im Korb. Bei einer langen Liste scrollen Sie nach unten."
+        },
+        {
           "q": "Schickt Shoppie meine Einkäufe an einen Server?",
           "a": "Nein. Die Vorschläge werden auf Ihrem iPhone berechnet, nichts wird irgendwohin gesendet."
         }
       ]
     }
   },
-  "updated": "2026-11-26"
+  "recommended": [
+    "pravidelne-nakupy",
+    "kolesko-oblubenych",
+    "sken-blocku"
+  ],
+  "feature": "navrhy-kolesko",
+  "updated": "2026-12-10"
 }

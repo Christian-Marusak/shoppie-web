@@ -1,0 +1,227 @@
+{
+  "id": "pridat-vernostnu-kartu",
+  "order": 22,
+  "group": "shop",
+  "related": [
+    "spustit-rezim-v-obchode",
+    "zdielat-zoznam"
+  ],
+  "recommended": [
+    "nakup-na-zamknutej-obrazovke",
+    "sken-blocku",
+    "funkcie:sukromie"
+  ],
+  "feature": "vernostne-karty",
+  "langs": {
+    "sk": {
+      "slug": "pridat-vernostne-karty-do-mobilu",
+      "title": "Ako pridať vernostné karty do mobilu, aj z Klarny",
+      "description": "Ako pridať vernostnú kartu do Shoppie z fotky, snímky obrazovky alebo číslom, preniesť viac kariet naraz z Klarny či Stocard a ukázať kartu pri pokladni.",
+      "keywords": [
+        "vernostné karty v mobile",
+        "ako pridať vernostnú kartu do iphonu",
+        "preniesť karty z klarny",
+        "stocard karty preniesť"
+      ],
+      "summary": "Vernostné karty máte v Shoppie v Nastavenia → Vernostné karty. Ťuknite na Pridať kartu a kartu naskenujte, pridajte z fotky či snímky obrazovky, alebo prepíšte číslo. Karty z Klarny alebo Stocard prenesiete naraz cez Importovať zo snímok obrazovky. Pri pokladni kartu otvoríte na celú obrazovku a v režime v obchode sa ponúkne sama. Karty má celá domácnosť.",
+      "steps": [
+        {
+          "title": "Otvorte Vernostné karty",
+          "img": "22-1",
+          "text": "<p>V karte <strong>Nastavenia</strong> ťuknite na <strong>Vernostné karty</strong>. Uvidíte všetky karty domácnosti – napríklad kartu pekárne, supermarketu, drogérie či lekárne – každú s číslom. Pod kartami je tlačidlo <strong>Pridať kartu</strong> a ešte nižšie zoznam obchodov s logami: 51 obchodov zo Slovenska, Česka, Rakúska, Nemecka, Maďarska a Poľska, aj Payback.</p>"
+        },
+        {
+          "title": "Pridajte kartu",
+          "img": "22-2",
+          "text": "<p>Ťuknite na <strong>Pridať kartu</strong> (alebo rovno na obchod v zozname obchodov). V okne <strong>Nová karta</strong> vyberte, ako ju pridáte:</p><ul><li><strong>Naskenovať kartu</strong> – namierte fotoaparát na čiarový alebo QR kód na plastovej karte,</li><li><strong>Z fotky alebo snímky obrazovky</strong> – napríklad snímka karty z e-mailu alebo z aplikácie obchodu,</li><li><strong>Zadať číslo</strong> – keď je kód poškodený, prepíšte číslo pod ním.</li></ul><p>Druh kódu a často aj obchod Shoppie spozná sám, inak obchod vyberiete raz. Ak má rodina dve karty toho istého obchodu, vyplňte nepovinné pole <strong>Čia je karta</strong>, napríklad „mamina“. Uložte zelenou fajkou ✓. Kód sa číta priamo v iPhone.</p>"
+        },
+        {
+          "title": "Preneste viac kariet naraz z inej aplikácie",
+          "img": "22-3",
+          "text": "<p>Aplikácie ako Klarna alebo Stocard neponúkajú spôsob, ako karty preniesť inam. Stačia však snímky obrazovky:</p><ol><li>V druhej aplikácii otvárajte jednu kartu po druhej a pri každej urobte snímku obrazovky.</li><li>V Shoppie v <strong>Nastavenia → Vernostné karty</strong> zvoľte <strong>Importovať zo snímok obrazovky</strong>.</li><li>V okne <strong>Import kariet</strong> ťuknite na <strong>Vybrať snímky</strong> a označte všetky naraz.</li><li>Skontrolujte nájdené karty a ťuknite na <strong>Pridať (N)</strong> – N je počet kariet.</li></ol><p>Snímky potom môžete z Fotiek vymazať.</p>"
+        },
+        {
+          "title": "Ukážte kartu pri pokladni",
+          "img": "22-4",
+          "text": "<p>Kartu otvoríte ťuknutím na ňu v <strong>Nastavenia → Vernostné karty</strong>. Ukáže sa na celú obrazovku s čiarovým kódom a číslom, aby ju pokladňa ľahko načítala. Zavriete ju zelenou fajkou ✓.</p><p>Ešte rýchlejšie to ide v obchode: keď <a href=\"ako-pouzivat-rezim-v-obchode.html\">režim v obchode</a> spozná predajňu, na ktorú máte kartu, nad zoznamom sa ukáže tlačidlo <strong>Ukázať kartu …</strong> a karta sa otvorí s plným jasom. Funguje to, keď je zapnutý prepínač <strong>Karta v obchode</strong> navrchu Vernostných kariet.</p>"
+        },
+        {
+          "title": "Karty pre celú domácnosť a vymazanie",
+          "text": "<p>Vernostné karty má celá domácnosť, rovnako ako zoznam: kartu pridá jeden a ostatní ju majú tiež (<a href=\"zdielat-nakupny-zoznam-s-rodinou-iphone.html\">ako zdieľať zoznam s rodinou</a>). Prepínač Karta v obchode si každý nastaví na svojom iPhone. Kartu, ktorú už nepotrebujete, potiahnite doľava a ťuknite na <strong>Vymazať</strong>.</p><p>Shoppie nie je prepojené s vernostnými programami obchodov a nezbiera body – kartu len uloží a ukáže pri pokladni. Číslo karty je v iPhone a vo vašom iCloude, nám ani obchodom sa nič neposiela.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ako preniesť vernostné karty z Klarny alebo Stocard?",
+          "a": "Klarna ani Stocard export kariet nemajú. Urobte si v nich snímku obrazovky každej karty a v Shoppie zvoľte Nastavenia → Vernostné karty → Importovať zo snímok obrazovky. Vyberte všetky snímky naraz a ťuknite na Pridať."
+        },
+        {
+          "q": "Zbiera Shoppie body za nákupy?",
+          "a": "Nie. Shoppie nie je partnerom obchodov ani prepojené s ich vernostnými programami. Kartu len ukáže pri pokladni, body vám pripíše obchod ako pri plastovej karte."
+        },
+        {
+          "q": "Čo ak môj obchod nie je v zozname?",
+          "a": "Kartu pridáte aj tak – z fotky, snímky obrazovky alebo zadaním čísla. Zoznam 51 obchodov s logami len uľahčuje výber."
+        }
+      ]
+    },
+    "cs": {
+      "slug": "pridat-vernostni-karty-do-mobilu",
+      "title": "Jak přidat věrnostní karty do mobilu, i z Klarny",
+      "description": "Jak přidat věrnostní kartu do Shoppie z fotky, snímku obrazovky nebo číslem, přenést víc karet najednou z Klarny či Stocard a ukázat kartu u pokladny.",
+      "keywords": [
+        "věrnostní karty v mobilu",
+        "jak přidat věrnostní kartu do iphonu",
+        "přenést karty z klarny",
+        "stocard karty přenést"
+      ],
+      "summary": "Věrnostní karty máte v Shoppie v Nastavení → Věrnostní karty. Klepněte na Přidat kartu a kartu naskenujte, přidejte z fotky či snímku obrazovky, nebo přepište číslo. Karty z Klarny nebo Stocard přenesete najednou přes Importovat ze snímků obrazovky. U pokladny kartu otevřete na celou obrazovku a v režimu v obchodě se nabídne sama. Karty má celá domácnost.",
+      "steps": [
+        {
+          "title": "Otevřete Věrnostní karty",
+          "img": "22-1",
+          "text": "<p>V kartě <strong>Nastavení</strong> klepněte na <strong>Věrnostní karty</strong>. Uvidíte všechny karty domácnosti – třeba kartu pekárny, supermarketu, drogerie nebo lékárny – každou s číslem. Pod kartami je tlačítko <strong>Přidat kartu</strong> a ještě níž seznam obchodů s logy: 51 obchodů z Česka, Slovenska, Rakouska, Německa, Maďarska a Polska, i Payback.</p>"
+        },
+        {
+          "title": "Přidejte kartu",
+          "img": "22-2",
+          "text": "<p>Klepněte na <strong>Přidat kartu</strong> (nebo rovnou na obchod v seznamu obchodů). V okně <strong>Nová karta</strong> vyberte, jak ji přidáte:</p><ul><li><strong>Naskenovat kartu</strong> – namiřte fotoaparát na čárový nebo QR kód na plastové kartě,</li><li><strong>Z fotky nebo snímku obrazovky</strong> – například snímek karty z e-mailu nebo z aplikace obchodu,</li><li><strong>Zadat číslo</strong> – když je kód poškozený, přepište číslo pod ním.</li></ul><p>Druh kódu a často i obchod Shoppie pozná sám, jinak obchod vyberete jednou. Pokud má rodina dvě karty stejného obchodu, vyplňte nepovinné pole <strong>Čí je karta</strong>, třeba „mamky“. Uložte zelenou fajfkou ✓. Kód se čte přímo v iPhonu.</p>"
+        },
+        {
+          "title": "Přeneste víc karet najednou z jiné aplikace",
+          "img": "22-3",
+          "text": "<p>Aplikace jako Klarna nebo Stocard nenabízejí způsob, jak karty přenést jinam. Stačí ale snímky obrazovky:</p><ol><li>Ve druhé aplikaci otevírejte jednu kartu po druhé a u každé udělejte snímek obrazovky.</li><li>V Shoppie v <strong>Nastavení → Věrnostní karty</strong> zvolte <strong>Importovat ze snímků obrazovky</strong>.</li><li>V okně <strong>Import karet</strong> klepněte na <strong>Vybrat snímky</strong> a označte všechny najednou.</li><li>Zkontrolujte nalezené karty a klepněte na <strong>Přidat (N)</strong> – N je počet karet.</li></ol><p>Snímky pak můžete z Fotek smazat.</p>"
+        },
+        {
+          "title": "Ukažte kartu u pokladny",
+          "img": "22-4",
+          "text": "<p>Kartu otevřete klepnutím na ni v <strong>Nastavení → Věrnostní karty</strong>. Ukáže se na celou obrazovku s čárovým kódem a číslem, aby ji pokladna snadno načetla. Zavřete ji zelenou fajfkou ✓.</p><p>Ještě rychlejší je to v obchodě: když <a href=\"jak-pouzivat-rezim-v-obchode.html\">režim v obchodě</a> pozná prodejnu, na kterou máte kartu, nad seznamem se objeví tlačítko <strong>Ukázat kartu …</strong> a karta se otevře s plným jasem. Funguje to, když je zapnutý přepínač <strong>Karta v obchodě</strong> nahoře ve Věrnostních kartách.</p>"
+        },
+        {
+          "title": "Karty pro celou domácnost a smazání",
+          "text": "<p>Věrnostní karty má celá domácnost, stejně jako seznam: kartu přidá jeden a ostatní ji mají také (<a href=\"sdilet-nakupni-seznam-s-rodinou-iphone.html\">jak sdílet seznam s rodinou</a>). Přepínač Karta v obchodě si každý nastaví na svém iPhonu. Kartu, kterou už nepotřebujete, přetáhněte doleva a klepněte na <strong>Smazat</strong>.</p><p>Shoppie není propojené s věrnostními programy obchodů a nesbírá body – kartu jen uloží a ukáže u pokladny. Číslo karty je v iPhonu a ve vašem iCloudu, nám ani obchodům se nic neposílá.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Jak přenést věrnostní karty z Klarny nebo Stocard?",
+          "a": "Klarna ani Stocard export karet nemají. Udělejte si v nich snímek obrazovky každé karty a v Shoppie zvolte Nastavení → Věrnostní karty → Importovat ze snímků obrazovky. Vyberte všechny snímky najednou a klepněte na Přidat."
+        },
+        {
+          "q": "Sbírá Shoppie body za nákupy?",
+          "a": "Ne. Shoppie není partnerem obchodů ani propojené s jejich věrnostními programy. Kartu jen ukáže u pokladny, body vám připíše obchod jako u plastové karty."
+        },
+        {
+          "q": "Co když můj obchod není v seznamu?",
+          "a": "Kartu přidáte i tak – z fotky, snímku obrazovky nebo zadáním čísla. Seznam 51 obchodů s logy jen usnadňuje výběr."
+        }
+      ]
+    },
+    "en": {
+      "slug": "how-to-add-loyalty-cards-to-shoppie",
+      "title": "How to add loyalty cards to Shoppie, even from Klarna",
+      "description": "How to add a loyalty card to Shoppie from a photo, a screenshot or its number, move many cards at once from Klarna or Stocard, and show a card at the till.",
+      "keywords": [
+        "loyalty cards on iphone",
+        "how to add a loyalty card to iphone",
+        "move cards from klarna",
+        "stocard alternative"
+      ],
+      "summary": "Your loyalty cards live in Shoppie under Settings → Loyalty Cards. Tap Add Card, then scan the card, add it from a photo or screenshot, or type the number. Cards from Klarna or Stocard come over in one go with Import from Screenshots. At the till you open a card full screen, and in store mode Shoppie offers it by itself. The whole household shares the cards.",
+      "steps": [
+        {
+          "title": "Open Loyalty Cards",
+          "img": "22-1",
+          "text": "<p>In the <strong>Settings</strong> tab, tap <strong>Loyalty Cards</strong>. You see all of your household's cards – a bakery, supermarket, drugstore or pharmacy card, for example – each with its number. Below them is <strong>Add Card</strong>, and further down a list of shops with logos: 51 shops from Slovakia, Czechia, Austria, Germany, Hungary and Poland, plus Payback.</p>"
+        },
+        {
+          "title": "Add a card",
+          "img": "22-2",
+          "text": "<p>Tap <strong>Add Card</strong> (or tap a shop straight in the list of shops). In <strong>New Card</strong>, choose how to add it:</p><ul><li><strong>Scan the Card</strong> – point the camera at the barcode or QR code on the plastic card,</li><li><strong>From a Photo or Screenshot</strong> – such as a screenshot of the card from an email or the shop's app,</li><li><strong>Type the Number</strong> – if the code is worn, type the number printed under it.</li></ul><p>Shoppie recognises the type of code, and often the shop too; if not, you pick the shop once. If your family has two cards for the same shop, fill in the optional <strong>Whose card</strong> field, say “Mum's”. Save with the green tick ✓. The code is read on your iPhone.</p>"
+        },
+        {
+          "title": "Move many cards at once from another app",
+          "img": "22-3",
+          "text": "<p>Apps like Klarna or Stocard offer no way to move your cards elsewhere. Screenshots do the job:</p><ol><li>In the other app, open one card after another and take a screenshot of each.</li><li>In Shoppie, go to <strong>Settings → Loyalty Cards</strong> and choose <strong>Import from Screenshots</strong>.</li><li>In <strong>Import Cards</strong>, tap <strong>Choose Screenshots</strong> and select them all at once.</li><li>Check the cards found and tap <strong>Add (N)</strong> – N is the number of cards.</li></ol><p>Afterwards you can delete the screenshots from Photos.</p>"
+        },
+        {
+          "title": "Show the card at the till",
+          "img": "22-4",
+          "text": "<p>Tap a card in <strong>Settings → Loyalty Cards</strong> to open it full screen with its barcode and number, so the till can scan it easily. Close it with the green tick ✓.</p><p>In the shop it's even quicker: when <a href=\"how-to-use-store-mode.html\">store mode</a> recognises a shop you have a card for, a <strong>Show … Card</strong> button appears above your list and the card opens at full brightness. This works while the <strong>Card in the shop</strong> switch at the top of Loyalty Cards is on.</p>"
+        },
+        {
+          "title": "Cards for the whole household, and deleting",
+          "text": "<p>The whole household shares the cards, just like the list: one person adds a card and everyone has it (<a href=\"share-shopping-list-with-family-iphone.html\">how to share your list with family</a>). Everyone sets the Card in the shop switch on their own iPhone. To remove a card you no longer need, swipe it left and tap <strong>Delete</strong>.</p><p>Shoppie isn't linked to any shop's loyalty scheme and doesn't collect points – it just stores the card and shows it at the till. The card number stays on your iPhone and in your iCloud; nothing is sent to us or to the shops.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "How do I move loyalty cards from Klarna or Stocard?",
+          "a": "Neither Klarna nor Stocard can export cards. Take a screenshot of each card there, then in Shoppie choose Settings → Loyalty Cards → Import from Screenshots, select all the screenshots at once and tap Add."
+        },
+        {
+          "q": "Does Shoppie collect points for my shopping?",
+          "a": "No. Shoppie isn't a partner of any shop or linked to their loyalty schemes. It just shows the card at the till, and the shop credits your points as it would with the plastic card."
+        },
+        {
+          "q": "What if my shop isn't on the list?",
+          "a": "You can still add the card – from a photo, a screenshot or by typing the number. The list of 51 shops with logos just makes picking quicker."
+        }
+      ]
+    },
+    "de": {
+      "slug": "kundenkarten-aufs-handy-uebertragen",
+      "title": "Kundenkarten aufs Handy übertragen – auch aus Klarna",
+      "description": "So speichern Sie Kundenkarten in Shoppie per Foto, Bildschirmfoto oder Nummer, holen alle Karten aus Klarna oder Stocard und zeigen sie an der Kasse.",
+      "keywords": [
+        "Kundenkarten aufs Handy",
+        "Kundenkarte auf dem iPhone speichern",
+        "Karten aus Klarna übertragen",
+        "Stocard Alternative"
+      ],
+      "summary": "Ihre Kundenkarten finden Sie in Shoppie unter Einstellungen → Kundenkarten. Tippen Sie auf Karte hinzufügen und scannen Sie die Karte, nehmen Sie sie aus einem Foto oder Bildschirmfoto oder geben Sie die Nummer ein. Karten aus Klarna oder Stocard übernehmen Sie auf einmal mit Aus Bildschirmfotos importieren. An der Kasse öffnen Sie die Karte bildschirmfüllend, im Einkaufsmodus bietet Shoppie sie selbst an. Die Karten hat der ganze Haushalt.",
+      "steps": [
+        {
+          "title": "Kundenkarten öffnen",
+          "img": "22-1",
+          "text": "<p>Tippen Sie im Tab <strong>Einstellungen</strong> auf <strong>Kundenkarten</strong>. Sie sehen alle Karten Ihres Haushalts – etwa von Bäckerei, Supermarkt, Drogerie oder Apotheke – jeweils mit Nummer. Darunter steht <strong>Karte hinzufügen</strong> und weiter unten eine Liste von Geschäften mit Logo: 51 Geschäfte aus Deutschland, Österreich, der Slowakei, Tschechien, Ungarn und Polen, dazu Payback.</p>"
+        },
+        {
+          "title": "Karte hinzufügen",
+          "img": "22-2",
+          "text": "<p>Tippen Sie auf <strong>Karte hinzufügen</strong> (oder direkt auf ein Geschäft in der Liste). Wählen Sie unter <strong>Neue Karte</strong>, wie Sie die Karte hinzufügen:</p><ul><li><strong>Karte scannen</strong> – halten Sie die Kamera auf den Strich- oder QR-Code der Plastikkarte,</li><li><strong>Aus Foto oder Bildschirmfoto</strong> – etwa ein Bildschirmfoto der Karte aus einer E-Mail oder der App des Geschäfts,</li><li><strong>Nummer eingeben</strong> – wenn der Code abgenutzt ist, tippen Sie die Nummer darunter ab.</li></ul><p>Die Art des Codes und oft auch das Geschäft erkennt Shoppie selbst, sonst wählen Sie das Geschäft einmal aus. Hat Ihre Familie zwei Karten desselben Geschäfts, füllen Sie das freiwillige Feld <strong>Wessen Karte</strong> aus, etwa „Mama“. Speichern Sie mit dem grünen Haken ✓. Der Code wird direkt auf dem iPhone gelesen.</p>"
+        },
+        {
+          "title": "Viele Karten auf einmal aus einer anderen App übernehmen",
+          "img": "22-3",
+          "text": "<p>Apps wie Klarna oder Stocard bieten keinen Weg, Karten woandershin zu übertragen. Bildschirmfotos genügen aber:</p><ol><li>Öffnen Sie in der anderen App eine Karte nach der anderen und machen Sie von jeder ein Bildschirmfoto.</li><li>Wählen Sie in Shoppie unter <strong>Einstellungen → Kundenkarten</strong> die Option <strong>Aus Bildschirmfotos importieren</strong>.</li><li>Tippen Sie unter <strong>Karten importieren</strong> auf <strong>Bildschirmfotos auswählen</strong> und markieren Sie alle auf einmal.</li><li>Prüfen Sie die gefundenen Karten und tippen Sie auf <strong>Hinzufügen (N)</strong> – N ist die Zahl der Karten.</li></ol><p>Die Bildschirmfotos können Sie danach aus Fotos löschen.</p>"
+        },
+        {
+          "title": "Karte an der Kasse zeigen",
+          "img": "22-4",
+          "text": "<p>Tippen Sie unter <strong>Einstellungen → Kundenkarten</strong> auf eine Karte. Sie erscheint bildschirmfüllend mit Strichcode und Nummer, damit die Kasse sie leicht liest. Schließen Sie sie mit dem grünen Haken ✓.</p><p>Im Geschäft geht es noch schneller: Erkennt der <a href=\"einkaufsmodus-verwenden.html\">Einkaufsmodus</a> ein Geschäft, für das Sie eine Karte haben, erscheint über der Liste die Taste <strong>…-Karte zeigen</strong>, und die Karte öffnet sich mit voller Helligkeit. Das klappt, wenn oben in den Kundenkarten der Schalter <strong>Karte im Geschäft</strong> an ist.</p>"
+        },
+        {
+          "title": "Karten für den ganzen Haushalt und löschen",
+          "text": "<p>Die Kundenkarten hat der ganze Haushalt, genau wie die Liste: Einer fügt eine Karte hinzu, alle anderen haben sie auch (<a href=\"einkaufsliste-mit-familie-teilen-iphone.html\">Einkaufsliste mit der Familie teilen</a>). Den Schalter Karte im Geschäft stellt jeder auf seinem iPhone ein. Eine Karte, die Sie nicht mehr brauchen, wischen Sie nach links und tippen auf <strong>Löschen</strong>.</p><p>Shoppie ist mit keinem Bonusprogramm verbunden und sammelt keine Punkte – es speichert die Karte nur und zeigt sie an der Kasse. Die Kartennummer bleibt auf dem iPhone und in Ihrer iCloud; an uns oder die Geschäfte wird nichts gesendet.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Wie übertrage ich Kundenkarten aus Klarna oder Stocard?",
+          "a": "Klarna und Stocard können Karten nicht exportieren. Machen Sie dort von jeder Karte ein Bildschirmfoto und wählen Sie in Shoppie Einstellungen → Kundenkarten → Aus Bildschirmfotos importieren. Wählen Sie alle Bildschirmfotos auf einmal aus und tippen Sie auf Hinzufügen."
+        },
+        {
+          "q": "Sammelt Shoppie Punkte für meine Einkäufe?",
+          "a": "Nein. Shoppie ist kein Partner der Geschäfte und mit ihren Bonusprogrammen nicht verbunden. Es zeigt die Karte nur an der Kasse; die Punkte schreibt Ihnen das Geschäft gut wie bei der Plastikkarte."
+        },
+        {
+          "q": "Was, wenn mein Geschäft nicht in der Liste steht?",
+          "a": "Sie können die Karte trotzdem hinzufügen – per Foto, Bildschirmfoto oder Nummer. Die Liste mit 51 Geschäften und Logos erleichtert nur die Auswahl."
+        }
+      ]
+    }
+  },
+  "updated": "2026-12-10",
+  "new": "1.2"
+}

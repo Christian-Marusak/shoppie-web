@@ -11,28 +11,40 @@
     "sk": {
       "slug": "ako-naskenovat-blocek-iphone",
       "title": "Ako naskenovať bloček v iPhone",
-      "description": "Ako v Shoppie naskenovať bloček z nákupu: produkty, ceny aj zľavy priamo v iPhone, aj bez internetu.",
+      "description": "Ako v Shoppie naskenovať bloček z nákupu: produkty, ceny aj zľavy sa prečítajú priamo v iPhone, aj bez internetu, a potraviny idú do Spotreby.",
       "keywords": [
         "skenovanie bločkov",
         "naskenovať bloček iPhone",
         "aplikácia na bločky"
       ],
-      "summary": "Ťuknite na ikonu skenovania, odfoťte bloček alebo ho vyberte z fotiek a Shoppie rozpozná produkty aj ceny vrátane zliav. Text sa číta priamo v iPhone, takže sken funguje aj bez internetu a nič sa nikam neposiela.",
+      "summary": "V karte Zoznam ťuknite vpravo hore na ikonu Skenovať bloček, odfoťte bloček alebo ho vyberte z galérie. Shoppie prečíta obchod, dátum, sumu a produkty s cenami vrátane zliav. Skontrolujte ich a uložte fajkou – nákup pôjde do Histórie a potraviny do Spotreby. Všetko prebieha v iPhone, aj offline.",
       "steps": [
         {
           "title": "Ťuknite na Skenovať bloček",
-          "text": "<p>V karte Zoznam ťuknite vpravo hore na ikonu <strong>Skenovať bloček</strong> (vedľa ⋯).</p>",
+          "text": "<p>V karte <strong>Zoznam</strong> sú vpravo hore tri tlačidlá. Prvé z nich, ikona papiera v rámčeku, je <strong>Skenovať bloček</strong> (vedľa príboru na recept a ⋯).</p>",
           "img": "10-1"
         },
         {
-          "title": "Odfoťte bloček",
-          "text": "<p>Vyberte <strong>Odfotiť</strong> alebo <strong>Vybrať z galérie</strong>. Bloček vyrovnajte a odfoťte celý.</p>",
+          "title": "Odfoťte bloček alebo ho vyberte z galérie",
+          "text": "<p>Vyberte <strong>Odfotiť</strong>, ak máte bloček v ruke, alebo <strong>Vybrať z galérie</strong>, ak ste si ho už odfotili.</p><p><strong>Tip na dobrú fotku:</strong> bloček položte na rovný tmavší stôl, vyrovnajte ho a odfoťte celý od názvu obchodu po sumu. Pokrčený bloček alebo fotka pri slabom svetle sa číta horšie.</p>",
           "img": "10-2"
         },
         {
-          "title": "Skontrolujte a uložte",
-          "text": "<p>Shoppie ukáže obchod, dátum, sumu a položky s cenami. Skontrolujte názvy a ťuknite na zelenú fajku <strong>✓</strong> (Uložiť). Nákup sa uloží do Histórie a potraviny do Spotreby. Prepínačom <strong>Odstrániť kúpené položky zo zoznamu</strong> si zoznam rovno vyčistíte.</p>",
+          "title": "Skontrolujte obchod, dátum a sumu",
+          "text": "<p>Shoppie ukáže obchod, <strong>Dátum</strong>, sumu <strong>Spolu</strong> a zoznam produktov s cenami. Skratky z bločku premení na zrozumiteľné názvy – napríklad z <em>MLIEKO POLOTUC 1,5% 1L</em> urobí <strong>Mlieko</strong> za 0,99 €. Zľavy z bločku sa započítajú do ceny.</p><p>Ak skenujete starší bloček z galérie, skontrolujte dátum a podľa potreby ho upravte.</p>",
           "img": "10-3"
+        },
+        {
+          "title": "Opravte neisté položky",
+          "text": "<p>Keď si Shoppie pri riadku nie je istý, pod položkou ponúkne <strong>Možno niečo iné?</strong> s 2–3 pravdepodobnými produktmi (novinka vo verzii 1.2). Vyberte správny alebo názov prepíšte. Opravu si Shoppie pre daný obchod zapamätá (len v tomto iPhone), takže nabudúce to už rozpozná sám.</p><p>Čo robiť, keď sken niečo vynechá, nájdete v návode <a href=\"sken-blocku-nefunguje.html\">sken bločku nerozpoznal všetko</a>.</p>"
+        },
+        {
+          "title": "Uložte a vyčistite zoznam",
+          "text": "<p>Ťuknite na zelenú fajku <strong>✓</strong> vpravo hore. Nákup sa uloží do <a href=\"dokoncit-nakup-historia-nakupov.html\">Histórie</a> a potraviny do <a href=\"datum-spotreby-potravin-aplikacia.html\">Spotreby</a> s odhadovaným dátumom spotreby.</p><p>Zapnite <strong>Odstrániť kúpené položky zo zoznamu</strong> a kúpené veci zo zoznamu zmiznú. Ak ste kúpili mlieko a chlieb, ale zemiaky nie, zemiaky na zozname ostanú.</p>"
+        },
+        {
+          "title": "Čo vám bloček prinesie ďalej",
+          "text": "<p>Ceny z bločkov spresnia <a href=\"kolko-bude-stat-nakup-odhad-ceny.html\">orientačný odhad nákupu</a> pod zoznamom aj <a href=\"statistiky-nakupov-predpoklad-utraty.html\">štatistiky výdavkov</a>. Ráno vám Shoppie <a href=\"pripomienka-datumu-spotreby.html\">pripomenie</a>, ktoré potraviny treba zjesť ako prvé.</p><p><strong>Tip:</strong> Pri elektronike bloček uložte aj do Záruk – pozrite si návod <a href=\"ulozit-zaruku-a-blocek-v-iphone.html\">ako uložiť záruku aj s fotkou bločku</a>.</p>"
         }
       ],
       "faq": [
@@ -43,34 +55,50 @@
         {
           "q": "Prečo sú niektoré názvy skratky?",
           "a": "Bločky používajú skratky. Na iPhonoch bez Apple Intelligence môžu niektoré ostať tak, ako sú na bločku – pred uložením ich preto skontrolujte."
+        },
+        {
+          "q": "Čo znamená „Možno niečo iné?“",
+          "a": "Shoppie si pri riadku nie je istý, napríklad pri skratke. Doplní najpravdepodobnejší produkt a ponúkne 2–3 iné možnosti aj názov z bločku. Opravu si pre daný obchod zapamätá, len v tomto iPhone. Viac: <a href=\"../funkcie/sken-blocku.html\">Sken bločku</a>."
         }
       ]
     },
     "cs": {
       "slug": "jak-naskenovat-uctenku-iphone",
       "title": "Jak naskenovat účtenku v iPhonu",
-      "description": "Jak v Shoppie naskenovat účtenku z nákupu: produkty, ceny i slevy přímo v iPhonu, i bez internetu.",
+      "description": "Jak v Shoppie naskenovat účtenku z nákupu: produkty, ceny i slevy se přečtou přímo v iPhonu, i bez internetu, a potraviny jdou do Spotřeby.",
       "keywords": [
         "skenování účtenek",
         "naskenovat účtenku iPhone",
         "aplikace na účtenky"
       ],
-      "summary": "Klepněte na ikonu skenování, vyfoťte účtenku nebo ji vyberte z fotek a Shoppie rozpozná produkty i ceny včetně slev. Text se čte přímo v iPhonu, takže sken funguje i bez internetu a nic se nikam neposílá.",
+      "summary": "V kartě Seznam klepněte vpravo nahoře na ikonu Skenovat účtenku, vyfoťte účtenku nebo ji vyberte z galerie. Shoppie přečte obchod, datum, částku a produkty s cenami včetně slev. Zkontrolujte je a uložte fajfkou – nákup půjde do Historie a potraviny do Spotřeby. Vše probíhá v iPhonu, i offline.",
       "steps": [
         {
           "title": "Klepněte na Skenovat účtenku",
-          "text": "<p>V kartě Seznam klepněte vpravo nahoře na ikonu <strong>Skenovat účtenku</strong> (vedle ⋯).</p>",
+          "text": "<p>V kartě <strong>Seznam</strong> jsou vpravo nahoře tři tlačítka. První z nich, ikona papíru v rámečku, je <strong>Skenovat účtenku</strong> (vedle příboru na recept a ⋯).</p>",
           "img": "10-1"
         },
         {
-          "title": "Vyfoťte účtenku",
-          "text": "<p>Vyberte <strong>Vyfotit</strong> nebo <strong>Vybrat z galerie</strong>. Účtenku vyrovnejte a vyfoťte celou.</p>",
+          "title": "Vyfoťte účtenku nebo ji vyberte z galerie",
+          "text": "<p>Vyberte <strong>Vyfotit</strong>, pokud máte účtenku v ruce, nebo <strong>Vybrat z galerie</strong>, pokud jste ji už vyfotili.</p><p><strong>Tip na dobrou fotku:</strong> účtenku položte na rovný tmavší stůl, vyrovnejte ji a vyfoťte celou od názvu obchodu po částku. Zmačkaná účtenka nebo fotka při slabém světle se čte hůř.</p>",
           "img": "10-2"
         },
         {
-          "title": "Zkontrolujte a uložte",
-          "text": "<p>Shoppie ukáže obchod, datum, částku a položky s cenami. Zkontrolujte názvy a klepněte na zelenou fajfku <strong>✓</strong> (Uložit). Nákup se uloží do Historie a potraviny do Spotřeby. Přepínačem <strong>Odstranit koupené položky ze seznamu</strong> si seznam rovnou vyčistíte.</p>",
+          "title": "Zkontrolujte obchod, datum a částku",
+          "text": "<p>Shoppie ukáže obchod, datum, celkovou částku a seznam produktů s cenami. Zkratky z účtenky převede na srozumitelné názvy – například z <em>MLEKO POLOTUC 1,5% 1L</em> udělá <strong>Mléko</strong> za 21,90 Kč. Slevy z účtenky se započítají do ceny.</p><p>Pokud skenujete starší účtenku z galerie, zkontrolujte datum a podle potřeby ho upravte.</p>",
           "img": "10-3"
+        },
+        {
+          "title": "Opravte nejisté položky",
+          "text": "<p>Když si Shoppie u řádku není jistý, pod položkou nabídne <strong>Možná něco jiného?</strong> se 2–3 pravděpodobnými produkty (novinka ve verzi 1.2). Vyberte správný nebo název přepište. Opravu si Shoppie pro daný obchod zapamatuje (jen v tomto iPhonu), takže příště to pozná sám.</p><p>Co dělat, když sken něco vynechá, najdete v návodu <a href=\"sken-uctenky-nefunguje.html\">sken účtenky nerozpoznal vše</a>.</p>"
+        },
+        {
+          "title": "Uložte a vyčistěte seznam",
+          "text": "<p>Klepněte na zelenou fajfku <strong>✓</strong> vpravo nahoře. Nákup se uloží do <a href=\"dokoncit-nakup-historie-nakupu.html\">Historie</a> a potraviny do <a href=\"datum-spotreby-potravin-aplikace.html\">Spotřeby</a> s odhadovaným datem spotřeby.</p><p>Zapněte <strong>Odstranit koupené položky ze seznamu</strong> a koupené věci ze seznamu zmizí. Pokud jste koupili mléko a rohlíky, ale brambory ne, brambory v seznamu zůstanou.</p>"
+        },
+        {
+          "title": "Co vám účtenka přinese dál",
+          "text": "<p>Ceny z účtenek zpřesní <a href=\"kolik-bude-stat-nakup-odhad-ceny.html\">orientační odhad nákupu</a> pod seznamem i <a href=\"statistiky-nakupu-predpoklad-utraty.html\">statistiky výdajů</a>. Ráno vám Shoppie <a href=\"pripominka-data-spotreby.html\">připomene</a>, které potraviny je potřeba sníst jako první.</p><p><strong>Tip:</strong> U elektroniky uložte účtenku i do Záruk – podívejte se na návod <a href=\"ulozit-zaruku-a-uctenku-v-iphonu.html\">jak uložit záruku i s fotkou účtenky</a>.</p>"
         }
       ],
       "faq": [
@@ -81,34 +109,50 @@
         {
           "q": "Proč jsou některé názvy zkratky?",
           "a": "Účtenky používají zkratky. Na iPhonech bez Apple Intelligence mohou některé zůstat tak, jak jsou na účtence – před uložením je proto zkontrolujte."
+        },
+        {
+          "q": "Co znamená „Možná něco jiného?“",
+          "a": "Shoppie si u řádku není jistý, například u zkratky. Doplní nejpravděpodobnější produkt a nabídne 2–3 jiné možnosti i název z účtenky. Opravu si pro daný obchod zapamatuje, jen v tomto iPhonu. Více: <a href=\"../funkcie/sken-uctenky.html\">Sken účtenky</a>."
         }
       ]
     },
     "en": {
       "slug": "how-to-scan-a-receipt-iphone",
       "title": "How to scan a receipt on iPhone",
-      "description": "How to scan a shopping receipt with Shoppie: products, prices and discounts right on your iPhone, even offline.",
+      "description": "How to scan a shopping receipt with Shoppie: products, prices and discounts are read right on your iPhone, even offline, and food goes to Pantry.",
       "keywords": [
         "receipt scanning",
         "scan receipt iPhone",
         "receipt scanner app"
       ],
-      "summary": "Tap the scan icon, take a photo of the receipt or pick it from your photos, and Shoppie recognises the products and prices, including discounts. The text is read on your iPhone, so it works offline and nothing is sent anywhere.",
+      "summary": "On the List tab, tap the Scan Receipt icon at the top right, then photograph the receipt or pick it from your photos. Shoppie reads the store, date, total and products with prices, including discounts. Check them and save with the tick – the trip goes to History and the food to Pantry. All on your iPhone, even offline.",
       "steps": [
         {
           "title": "Tap Scan Receipt",
-          "text": "<p>On the List tab, tap the <strong>Scan Receipt</strong> icon at the top right (next to ⋯).</p>",
+          "text": "<p>On the <strong>List</strong> tab there are three buttons at the top right. The first one, a page in a frame, is <strong>Scan Receipt</strong> (next to the knife and fork for recipes and ⋯).</p>",
           "img": "10-1"
         },
         {
-          "title": "Photograph the receipt",
-          "text": "<p>Choose <strong>Take Photo</strong> or <strong>Choose from Library</strong>. Flatten the receipt and photograph all of it.</p>",
+          "title": "Take a photo or choose one",
+          "text": "<p>Choose <strong>Take Photo</strong> if you have the receipt in your hand, or <strong>Choose from Library</strong> if you’ve already photographed it.</p><p><strong>Tip for a good photo:</strong> lay the receipt flat on a darker table, smooth it out and capture all of it, from the shop name down to the total. Crumpled receipts and dim light are harder to read.</p>",
           "img": "10-2"
         },
         {
-          "title": "Check and save",
-          "text": "<p>Shoppie shows the store, date, total and items with prices. Check the names and tap the green <strong>✓</strong> (Save). The trip goes to History and the food to Pantry. Turn on <strong>Remove bought items from the list</strong> to clear your list at the same time.</p>",
+          "title": "Check the store, date and total",
+          "text": "<p>Shoppie shows the store, date, total and a list of products with prices. It turns receipt abbreviations into readable names – for example <em>SEMI SKMD MILK 1L</em> becomes <strong>Milk</strong>. Discounts on the receipt are included in the price.</p><p>If you’re scanning an older receipt from your photos, check the date and change it if needed.</p>",
           "img": "10-3"
+        },
+        {
+          "title": "Fix uncertain items",
+          "text": "<p>When Shoppie isn’t sure about a line, it offers <strong>Maybe something else?</strong> below the item, with 2–3 likely products (new in version 1.2). Pick the right one or rename it. Shoppie remembers the fix for that shop (on this iPhone only), so next time it gets it right by itself.</p><p>If the scan misses something, see <a href=\"receipt-scan-not-working.html\">what to do when the receipt scan doesn’t recognise everything</a>.</p>"
+        },
+        {
+          "title": "Save and clear your list",
+          "text": "<p>Tap the green <strong>✓</strong> at the top right. The trip is saved to <a href=\"finish-shopping-shopping-history.html\">History</a> and the food goes to <a href=\"track-food-best-before-dates-app.html\">Pantry</a> with an estimated best-before date.</p><p>Turn on <strong>Remove bought items from the list</strong> and the things you bought disappear from your list. If you bought milk and bread but no potatoes, the potatoes stay on the list.</p>"
+        },
+        {
+          "title": "What the receipt does next",
+          "text": "<p>Prices from receipts make the <a href=\"how-much-will-my-shopping-cost.html\">rough cost estimate</a> below your list more accurate and feed your <a href=\"shopping-statistics-spending-forecast.html\">spending statistics</a>. In the morning, Shoppie <a href=\"best-before-reminder.html\">reminds you</a> which food to eat first.</p><p><strong>Tip:</strong> for electronics, save the receipt in Warranties too – see <a href=\"save-warranty-and-receipt-on-iphone.html\">how to save a warranty with a photo of the receipt</a>.</p>"
         }
       ],
       "faq": [
@@ -119,34 +163,50 @@
         {
           "q": "Why are some names abbreviated?",
           "a": "Receipts use abbreviations. On iPhones without Apple Intelligence some may stay as printed, so check them before saving."
+        },
+        {
+          "q": "What does “Maybe something else?” mean?",
+          "a": "Shoppie isn’t sure about a line, for example an abbreviation. It fills in the most likely product and offers 2–3 alternatives plus the name as printed. It remembers your fix for that shop, on this iPhone only. More: <a href=\"../funkcie/receipt-scanner.html\">Receipt scanner</a>."
         }
       ]
     },
     "de": {
       "slug": "kassenbon-scannen-iphone",
       "title": "Kassenbon mit dem iPhone scannen – so geht’s",
-      "description": "Kassenbon scannen mit Shoppie: Produkte, Preise und Rabatte werden direkt auf Ihrem iPhone erkannt, auch ohne Internet.",
+      "description": "Kassenbon scannen mit Shoppie: Produkte, Preise und Rabatte werden direkt auf dem iPhone erkannt, auch offline, und Lebensmittel kommen in den Vorrat.",
       "keywords": [
         "Kassenbon scannen",
         "Kassenbon scannen iPhone",
         "Kassenbon Scanner App"
       ],
-      "summary": "Kassenbon scannen geht so: Tippen Sie auf das Scan-Symbol und fotografieren Sie den Bon oder wählen Sie ihn aus Ihren Fotos. Shoppie erkennt Produkte und Preise samt Rabatten. Der Text wird auf Ihrem iPhone gelesen, es funktioniert also offline und nichts wird irgendwohin gesendet.",
+      "summary": "Kassenbon scannen geht so: Tippen Sie im Tab Liste oben rechts auf Kassenbon scannen und fotografieren Sie den Bon oder wählen ihn aus Ihren Fotos. Shoppie erkennt Geschäft, Datum, Summe und Produkte samt Rabatten. Prüfen und mit ✓ speichern – der Einkauf kommt in den Verlauf, Lebensmittel in den Vorrat. Alles offline auf dem iPhone.",
       "steps": [
         {
           "title": "Auf Kassenbon scannen tippen",
-          "text": "<p>Tippen Sie im Tab Liste oben rechts auf das Symbol <strong>Kassenbon scannen</strong> (neben ⋯).</p>",
+          "text": "<p>Im Tab <strong>Liste</strong> sehen Sie oben rechts drei Tasten. Die erste, ein Blatt im Rahmen, ist <strong>Kassenbon scannen</strong> (neben dem Besteck für Rezepte und ⋯).</p>",
           "img": "10-1"
         },
         {
-          "title": "Kassenbon fotografieren",
-          "text": "<p>Wählen Sie <strong>Foto aufnehmen</strong> oder <strong>Aus Fotos auswählen</strong>. Legen Sie den Kassenbon glatt hin und fotografieren Sie ihn vollständig.</p>",
+          "title": "Kassenbon fotografieren oder auswählen",
+          "text": "<p>Wählen Sie <strong>Foto aufnehmen</strong>, wenn Sie den Bon in der Hand haben, oder <strong>Aus Fotos auswählen</strong>, wenn Sie ihn schon fotografiert haben.</p><p><strong>Tipp für ein gutes Foto:</strong> Legen Sie den Bon glatt auf einen eher dunklen Tisch und fotografieren Sie ihn vollständig, vom Namen des Geschäfts bis zur Summe. Zerknitterte Bons und schwaches Licht lesen sich schlechter.</p>",
           "img": "10-2"
         },
         {
-          "title": "Prüfen und speichern",
-          "text": "<p>Shoppie zeigt Geschäft, Datum, Summe und die Artikel mit Preisen. Ist sich Shoppie bei einer Zeile nicht sicher, steht darunter <strong>Vielleicht etwas anderes?</strong> – tippen Sie darauf und wählen Sie das richtige Produkt. Prüfen Sie die Namen und tippen Sie auf das grüne <strong>✓</strong> (Speichern). Der Einkauf kommt in den Verlauf, die Lebensmittel in den Vorrat. Schalten Sie <strong>Gekaufte Artikel von der Liste entfernen</strong> ein, um Ihre Liste gleichzeitig zu leeren.</p>",
+          "title": "Geschäft, Datum und Summe prüfen",
+          "text": "<p>Shoppie zeigt Geschäft, Datum, Summe und die Produkte mit Preisen. Abkürzungen vom Bon werden zu verständlichen Namen – aus <em>H-MILCH 1,5% 1L</em> wird zum Beispiel <strong>Milch</strong> für 0,99 €. Rabatte auf dem Bon werden in den Preis eingerechnet.</p><p>Scannen Sie einen älteren Bon aus Ihren Fotos, prüfen Sie das Datum und ändern Sie es bei Bedarf.</p>",
           "img": "10-3"
+        },
+        {
+          "title": "Unsichere Artikel korrigieren",
+          "text": "<p>Ist sich Shoppie bei einer Zeile nicht sicher, steht darunter <strong>Vielleicht etwas anderes?</strong> mit 2 bis 3 wahrscheinlichen Produkten (neu in Version 1.2). Wählen Sie das richtige oder ändern Sie den Namen. Shoppie merkt sich die Korrektur für dieses Geschäft (nur auf diesem iPhone) und erkennt den Artikel beim nächsten Mal selbst.</p><p>Was zu tun ist, wenn der Scan etwas auslässt, lesen Sie unter <a href=\"kassenbon-scan-funktioniert-nicht.html\">Kassenbon-Scan erkennt nicht alles</a>.</p>"
+        },
+        {
+          "title": "Speichern und Liste leeren",
+          "text": "<p>Tippen Sie oben rechts auf das grüne <strong>✓</strong>. Der Einkauf kommt in den <a href=\"einkauf-abschliessen-verlauf.html\">Verlauf</a>, die Lebensmittel mit geschätztem Haltbarkeitsdatum in den <a href=\"ablaufdatum-lebensmittel-app.html\">Vorrat</a>.</p><p>Schalten Sie <strong>Gekaufte Artikel von der Liste entfernen</strong> ein, verschwinden die gekauften Artikel von der Liste. Haben Sie Milch und Brot gekauft, aber keine Kartoffeln, bleiben die Kartoffeln stehen.</p>"
+        },
+        {
+          "title": "Was der Kassenbon noch bringt",
+          "text": "<p>Preise von Kassenbons machen die <a href=\"was-kostet-mein-einkauf.html\">ungefähre Einkaufsschätzung</a> unter der Liste genauer und fließen in die <a href=\"einkaufsstatistik-prognose.html\">Ausgaben-Statistik</a> ein. Morgens <a href=\"erinnerung-ablaufdatum.html\">erinnert Sie Shoppie</a>, welche Lebensmittel zuerst gegessen werden sollten.</p><p><strong>Tipp:</strong> Bei Elektronik speichern Sie den Bon auch unter Garantien – siehe <a href=\"garantie-und-kassenbon-speichern.html\">Garantie mit Foto des Kassenbons speichern</a>.</p>"
         }
       ],
       "faq": [
@@ -165,5 +225,10 @@
       ]
     }
   },
-  "updated": "2026-11-26"
+  "recommended": [
+    "zaruka",
+    "ranna-pripomienka"
+  ],
+  "feature": "sken-blocku",
+  "updated": "2026-12-10"
 }

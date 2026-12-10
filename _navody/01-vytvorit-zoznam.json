@@ -11,35 +11,43 @@
     "sk": {
       "slug": "ako-vytvorit-nakupny-zoznam-iphone",
       "title": "Ako vytvoriť nákupný zoznam na iPhone",
-      "description": "Návod krok za krokom: ako v aplikácii Shoppie vytvoriť nákupný zoznam na iPhone, pridať položky aj množstvo.",
+      "description": "Návod krok za krokom: ako v Shoppie vytvoriť nákupný zoznam na iPhone, pridať položky s množstvom, štítkom a poznámkou a odškrtávať ich v obchode.",
       "keywords": [
         "nákupný zoznam iPhone",
         "aplikácia na nákupný zoznam",
         "ako vytvoriť nákupný zoznam"
       ],
-      "summary": "V Shoppie je nákupný zoznam pripravený hneď po spustení. Ťuknite na zelené tlačidlo +, napíšte, čo chcete kúpiť, a položka sa pridá aj s kategóriou. Množstvo nastavíte tlačidlami − a + pri položke.",
+      "summary": "V Shoppie je nákupný zoznam pripravený hneď po spustení, bez registrácie. Ťuknite na zelené tlačidlo +, napíšte napríklad „zemiaky“, nastavte 2 kg a potvrďte. Kategóriu Shoppie doplní sám. V obchode ťuknutím na krúžok položku odškrtnete.",
       "steps": [
         {
           "title": "Otvorte nákupný zoznam",
-          "text": "<p>Po spustení Shoppie ste rovno v karte <strong>Zoznam</strong>. Netreba nič zakladať ani sa registrovať.</p>",
+          "text": "<p>Po spustení Shoppie ste rovno v karte <strong>Zoznam</strong>. Netreba nič zakladať ani sa registrovať. Hore vidíte názov zoznamu (🛒 Potraviny), koľko je v ňom položiek a koľko z nich už je odškrtnutých.</p><p>Vpravo hore sú tri tlačidlá: skenovanie bločku, recept (príbor) a ponuka <strong>⋯</strong>. Na pridávanie vecí ich zatiaľ nepotrebujete.</p>",
           "img": "01-1"
         },
         {
           "title": "Ťuknite na +",
-          "text": "<p>Ťuknite na zelené tlačidlo <strong>+</strong> dole. Otvorí sa okno <strong>Pridať položku</strong>.</p>"
+          "text": "<p>Ťuknite na zelené tlačidlo <strong>+</strong> dole. Otvorí sa okno <strong>Pridať položku</strong> a hneď môžete písať.</p><p><strong>Tip:</strong> Keď tlačidlo + namiesto ťuknutia <strong>podržíte</strong>, otvorí sa <a href=\"kolesko-oblubenych-rychle-pridavanie.html\">koliesko obľúbených</a> s vecami, ktoré kupujete najčastejšie. Pridáte ich jedným pohybom prsta.</p>"
         },
         {
           "title": "Napíšte názov a množstvo",
-          "text": "<p>Do poľa <strong>Názov</strong> napíšte, čo chcete kúpiť, napríklad <em>citróny</em>. Množstvo nastavíte zelenými tlačidlami − a + a vyberiete jednotku (ks, bal, kg, g, l, ml). Kategóriu Shoppie pri bežných produktoch doplní sám.</p>",
+          "text": "<p>Do poľa <strong>Názov</strong> napíšte, čo chcete kúpiť, napríklad <em>citróny</em>. Množstvo nastavíte zelenými tlačidlami − a + a vyberiete jednotku: <strong>ks</strong>, <strong>bal</strong>, <strong>kg</strong>, <strong>g</strong>, <strong>l</strong> alebo <strong>ml</strong>.</p><p>Príklad: pre <em>2 kg zemiakov</em> napíšte „zemiaky“, ťuknite na <strong>kg</strong> a tlačidlom + nastavte 2. Pre mlieko zvoľte <strong>l</strong>, pre maslo <strong>ks</strong>.</p><p>Shoppie pozná asi 540 bežných produktov a kategóriu im doplní sám – citróny pôjdu do Ovocie a zelenina, chlieb do Pečivo. Pri niečom nezvyčajnom kategóriu vyberte ručne.</p>",
           "img": "01-2"
         },
         {
+          "title": "Pridajte štítok alebo poznámku (nemusíte)",
+          "text": "<p>Vo formulári je aj časť <strong>Štítok</strong>. Veci ňou označíte, napríklad <em>Drogéria</em> alebo <em>Vianoce</em>, a neskôr nad zoznamom zobrazíte len ich (novinka vo verzii 1.2). Ako na to, nájdete v návode <a href=\"stitky-na-nakupnom-zozname.html\">štítky na nákupnom zozname</a>.</p><p>Do <strong>Poznámky</strong> si napíšte, na čom vám záleží, napríklad značku alebo „bez laktózy“. Poznámka sa ukáže v zozname pod názvom položky. Poradie častí formulára si zmeníte v <strong>Nastavenia → Vzhľad</strong>.</p>"
+        },
+        {
           "title": "Potvrďte",
-          "text": "<p>Ťuknite na zelenú fajku <strong>✓</strong> vpravo hore, alebo stlačte Enter na klávesnici. Položka je v zozname.</p>"
+          "text": "<p>Ťuknite na zelenú fajku <strong>✓</strong> vpravo hore, alebo stlačte Enter na klávesnici. Položka je v zozname.</p><p>Takto za minútu pridáte celý nákup: mlieko, chlieb, 10 vajec, 1 kg banánov a 500 g kuracích pŕs. Množstvo neskôr zmeníte aj priamo v zozname tlačidlami − a + pri položke.</p><p><strong>Tip:</strong> Pod položkami sa po pár nákupoch objaví riadok „Možno ti chýba“ s vecami, ktoré vám asi dochádzajú. Viac v návode <a href=\"navrhy-co-dochadza.html\">ako Shoppie navrhuje, čo vám dochádza</a>.</p>"
         },
         {
           "title": "V obchode položky odškrtávajte",
-          "text": "<p>Keď vec vložíte do košíka, ťuknite na krúžok pri položke. Presunie sa do časti <strong>V košíku</strong>.</p>"
+          "text": "<p>Keď vec vložíte do košíka, ťuknite na krúžok pri položke. Presunie sa dole do časti <strong>V košíku</strong>, takže hore vám ostane len to, čo ešte treba nájsť.</p><p><strong>Tip:</strong> V potravinách môžete spustiť režim v obchode: zoznam sa zoradí podľa oddelení predajne a riadky sa zväčšia (novinka vo verzii 1.2). Pozrite si návod <a href=\"ako-pouzivat-rezim-v-obchode.html\">ako používať režim v obchode</a>.</p><p>Pod zoznamom vidíte aj orientačný odhad, koľko nákup asi bude stáť, napríklad „Odhad: asi 27 €“ (novinka vo verzii 1.2). Ako funguje a ako zadáte vlastnú cenu, opisuje návod <a href=\"kolko-bude-stat-nakup-odhad-ceny.html\">Koľko bude stáť nákup</a>.</p><p>Po nákupe ťuknite na <strong>Dokončiť</strong>. Odškrtnuté veci sa uložia do histórie – pozrite si návod <a href=\"dokoncit-nakup-historia-nakupov.html\">ako dokončiť nákup</a>.</p>"
+        },
+        {
+          "title": "Vymažte viac položiek naraz",
+          "text": "<p>Pridali ste omylom viac vecí alebo chcete zoznam vyčistiť? Ťuknite na <strong>⋯</strong> → <strong>Vybrať</strong>, označte položky (pomôže aj <strong>Vybrať všetko</strong>) a dole ťuknite na <strong>Vymazať vybrané</strong>. Vymazanie potvrďte (novinka vo verzii 1.2).</p><p>Podrobný postup: <a href=\"vymazat-viac-poloziek-naraz.html\">Ako vymazať viac položiek zo zoznamu naraz</a>.</p>"
         }
       ],
       "faq": [
@@ -50,41 +58,57 @@
         {
           "q": "Musím sa registrovať?",
           "a": "Nie. Shoppie nepotrebuje účet. Údaje sú vo vašom iPhone a vo vašom súkromnom iCloude."
+        },
+        {
+          "q": "Môžem mať viac nákupných zoznamov?",
+          "a": "Od verzie 1.2 má Shoppie jeden zoznam pre celú domácnosť a veci rozdelíte štítkami, napríklad Drogéria alebo Vianoce. Jedným ťuknutím nad zoznamom potom vidíte len ich."
+        },
+        {
+          "q": "Uvidí môj zoznam aj rodina?",
+          "a": "Áno, ak si nastavíte spoločnú domácnosť cez iCloud. Postup je v návode <a href=\"zdielat-nakupny-zoznam-s-rodinou-iphone.html\">ako zdieľať nákupný zoznam s rodinou</a>."
         }
       ]
     },
     "cs": {
       "slug": "jak-vytvorit-nakupni-seznam-iphone",
       "title": "Jak vytvořit nákupní seznam na iPhonu",
-      "description": "Návod krok za krokem: jak v aplikaci Shoppie vytvořit nákupní seznam na iPhonu, přidat položky i množství.",
+      "description": "Návod krok za krokem: jak v Shoppie vytvořit nákupní seznam na iPhonu, přidat položky s množstvím, štítkem a poznámkou a odškrtávat je v obchodě.",
       "keywords": [
         "nákupní seznam iPhone",
         "aplikace na nákupní seznam",
         "jak vytvořit nákupní seznam"
       ],
-      "summary": "V Shoppie je nákupní seznam připravený hned po spuštění. Klepněte na zelené tlačítko +, napište, co chcete koupit, a položka se přidá i s kategorií. Množství nastavíte tlačítky − a + u položky.",
+      "summary": "V Shoppie je nákupní seznam připravený hned po spuštění, bez registrace. Klepněte na zelené tlačítko +, napište třeba „brambory“, nastavte 2 kg a potvrďte. Kategorii Shoppie doplní sám. V obchodě klepnutím na kroužek položku odškrtnete.",
       "steps": [
         {
           "title": "Otevřete nákupní seznam",
-          "text": "<p>Po spuštění Shoppie jste rovnou v kartě <strong>Seznam</strong>. Nic nemusíte zakládat ani se registrovat.</p>",
+          "text": "<p>Po spuštění Shoppie jste rovnou v kartě <strong>Seznam</strong>. Nic nemusíte zakládat ani se registrovat. Nahoře vidíte název seznamu (🛒 Potraviny), kolik v něm je položek a kolik z nich už je odškrtnutých.</p><p>Vpravo nahoře jsou tři tlačítka: skenování účtenky, recept (příbor) a nabídka <strong>⋯</strong>. Na přidávání věcí je zatím nepotřebujete.</p>",
           "img": "01-1"
         },
         {
           "title": "Klepněte na +",
-          "text": "<p>Klepněte na zelené tlačítko <strong>+</strong> dole. Otevře se okno <strong>Přidat položku</strong>.</p>"
+          "text": "<p>Klepněte na zelené tlačítko <strong>+</strong> dole. Otevře se okno <strong>Přidat položku</strong> a hned můžete psát.</p><p><strong>Tip:</strong> Když tlačítko + místo klepnutí <strong>podržíte</strong>, otevře se <a href=\"kolecko-oblibenych-rychle-pridavani.html\">kolečko oblíbených</a> s věcmi, které kupujete nejčastěji. Přidáte je jedním pohybem prstu.</p>"
         },
         {
           "title": "Napište název a množství",
-          "text": "<p>Do pole <strong>Název</strong> napište, co chcete koupit, například <em>citrony</em>. Množství nastavíte zelenými tlačítky − a + a vyberete jednotku (ks, bal, kg, g, l, ml). Kategorii Shoppie u běžných produktů doplní sám.</p>",
+          "text": "<p>Do pole <strong>Název</strong> napište, co chcete koupit, například <em>citrony</em>. Množství nastavíte zelenými tlačítky − a + a vyberete jednotku: <strong>ks</strong>, <strong>bal</strong>, <strong>kg</strong>, <strong>g</strong>, <strong>l</strong> nebo <strong>ml</strong>.</p><p>Příklad: pro <em>2 kg brambor</em> napište „brambory“, klepněte na <strong>kg</strong> a tlačítkem + nastavte 2. Pro mléko zvolte <strong>l</strong>, pro rohlíky <strong>ks</strong>.</p><p>Shoppie zná asi 540 běžných produktů a kategorii jim doplní sám – citrony půjdou do Ovoce a zelenina, chléb do Pečivo. U něčeho neobvyklého kategorii vyberte ručně.</p>",
           "img": "01-2"
         },
         {
+          "title": "Přidejte štítek nebo poznámku (nemusíte)",
+          "text": "<p>Ve formuláři je i část <strong>Štítek</strong>. Věci jím označíte, například <em>Drogerie</em> nebo <em>Vánoce</em>, a později nad seznamem zobrazíte jen je (novinka ve verzi 1.2). Jak na to, najdete v návodu <a href=\"stitky-na-nakupnim-seznamu.html\">štítky na nákupním seznamu</a>.</p><p>Do <strong>Poznámky</strong> si napište, na čem vám záleží, například značku nebo „bez laktózy“. Poznámka se zobrazí v seznamu pod názvem položky. Pořadí částí formuláře si změníte v <strong>Nastavení → Vzhled</strong>.</p>"
+        },
+        {
           "title": "Potvrďte",
-          "text": "<p>Klepněte na zelenou fajfku <strong>✓</strong> vpravo nahoře, nebo stiskněte Enter na klávesnici. Položka je v seznamu.</p>"
+          "text": "<p>Klepněte na zelenou fajfku <strong>✓</strong> vpravo nahoře, nebo stiskněte Enter na klávesnici. Položka je v seznamu.</p><p>Takhle za minutu přidáte celý nákup: mléko, 10 rohlíků, 10 vajec, 1 kg banánů a 500 g kuřecích prsou. Množství později změníte i přímo v seznamu tlačítky − a + u položky.</p><p><strong>Tip:</strong> Pod položkami se po pár nákupech objeví řádek „Možná ti chybí“ s věcmi, které vám asi docházejí. Víc v návodu <a href=\"navrhy-co-dochazi.html\">jak Shoppie navrhuje, co vám dochází</a>.</p>"
         },
         {
           "title": "V obchodě položky odškrtávejte",
-          "text": "<p>Když věc vložíte do košíku, klepněte na kroužek u položky. Přesune se do části <strong>V košíku</strong>.</p>"
+          "text": "<p>Když věc vložíte do košíku, klepněte na kroužek u položky. Přesune se dolů do části <strong>V košíku</strong>, takže nahoře vám zůstane jen to, co ještě musíte najít.</p><p><strong>Tip:</strong> V potravinách můžete spustit režim v obchodě: seznam se seřadí podle oddělení prodejny a řádky se zvětší (novinka ve verzi 1.2). Podívejte se na návod <a href=\"jak-pouzivat-rezim-v-obchode.html\">jak používat režim v obchodě</a>.</p><p>Pod seznamem vidíte i orientační odhad, kolik nákup asi bude stát, například „asi 950 Kč“ (novinka ve verzi 1.2). Jak funguje a jak zadáte vlastní cenu, popisuje návod <a href=\"kolik-bude-stat-nakup-odhad-ceny.html\">Kolik bude stát nákup</a>.</p><p>Po nákupu klepněte na <strong>Dokončit</strong>. Odškrtnuté věci se uloží do historie – podívejte se na návod <a href=\"dokoncit-nakup-historie-nakupu.html\">jak dokončit nákup</a>.</p>"
+        },
+        {
+          "title": "Smažte víc položek najednou",
+          "text": "<p>Přidali jste omylem víc věcí nebo chcete seznam vyčistit? Klepněte na <strong>⋯</strong> → <strong>Vybrat</strong>, označte položky (pomůže i <strong>Vybrat vše</strong>) a dole klepněte na <strong>Smazat vybrané</strong>. Smazání potvrďte (novinka ve verzi 1.2).</p><p>Podrobný postup: <a href=\"smazat-vice-polozek-najednou.html\">Jak smazat více položek ze seznamu najednou</a>.</p>"
         }
       ],
       "faq": [
@@ -95,41 +119,57 @@
         {
           "q": "Musím se registrovat?",
           "a": "Ne. Shoppie nepotřebuje účet. Data jsou ve vašem iPhonu a ve vašem soukromém iCloudu."
+        },
+        {
+          "q": "Můžu mít víc nákupních seznamů?",
+          "a": "Od verze 1.2 má Shoppie jeden seznam pro celou domácnost a věci rozdělíte štítky, například Drogerie nebo Vánoce. Jedním klepnutím nad seznamem pak vidíte jen je."
+        },
+        {
+          "q": "Uvidí můj seznam i rodina?",
+          "a": "Ano, pokud si nastavíte společnou domácnost přes iCloud. Postup je v návodu <a href=\"sdilet-nakupni-seznam-s-rodinou-iphone.html\">jak sdílet nákupní seznam s rodinou</a>."
         }
       ]
     },
     "en": {
       "slug": "how-to-make-a-shopping-list-on-iphone",
       "title": "How to make a shopping list on iPhone",
-      "description": "Step-by-step guide: how to create a shopping list on iPhone with Shoppie and add items and quantities.",
+      "description": "Step-by-step guide: how to make a shopping list on iPhone with Shoppie, add items with quantity, tag and note, and tick them off in the shop.",
       "keywords": [
         "shopping list iPhone",
         "shopping list app",
         "how to make a shopping list"
       ],
-      "summary": "Shoppie has a shopping list ready as soon as you open it. Tap the green + button, type what you need, and the item is added with its category. Change the quantity with the − and + buttons next to the item.",
+      "summary": "Shoppie has a shopping list ready as soon as you open it, with no sign-up. Tap the green + button, type “potatoes”, set 2 kg and confirm. Shoppie fills in the category for you. In the shop, tap the circle next to an item to tick it off.",
       "steps": [
         {
           "title": "Open your shopping list",
-          "text": "<p>When you open Shoppie, you start on the <strong>List</strong> tab. Nothing to set up and no sign-up.</p>",
+          "text": "<p>When you open Shoppie, you start on the <strong>List</strong> tab. Nothing to set up and no sign-up. At the top you see the list name with a 🛒 cart, how many items it has and how many are already ticked off.</p><p>Top right are three buttons: receipt scanning, recipe (knife and fork) and the <strong>⋯</strong> menu. You don’t need them to add items.</p>",
           "img": "01-1"
         },
         {
           "title": "Tap +",
-          "text": "<p>Tap the green <strong>+</strong> button at the bottom. The <strong>Add Item</strong> sheet opens.</p>"
+          "text": "<p>Tap the green <strong>+</strong> button at the bottom. The <strong>Add Item</strong> sheet opens and you can start typing.</p><p><strong>Tip:</strong> If you <strong>touch and hold</strong> the + button instead, the <a href=\"quick-add-wheel-favourites.html\">favourites wheel</a> opens with the things you buy most often. You add them with a single slide of your finger.</p>"
         },
         {
           "title": "Type the name and quantity",
-          "text": "<p>In <strong>Name</strong>, type what you need, for example <em>lemons</em>. Set the quantity with the green − and + buttons and pick a unit (pcs, pack, kg, g, l, ml). For common products, Shoppie fills in the category for you.</p>",
+          "text": "<p>In <strong>Name</strong>, type what you need, for example <em>lemons</em>. Set the quantity with the green − and + buttons and pick a unit: <strong>pcs</strong>, <strong>pack</strong>, <strong>kg</strong>, <strong>g</strong>, <strong>l</strong> or <strong>ml</strong>.</p><p>Example: for <em>2 kg of potatoes</em>, type “potatoes”, tap <strong>kg</strong> and press + until it shows 2. For milk choose <strong>l</strong>, for butter <strong>pcs</strong>.</p><p>Shoppie knows about 540 common products and picks the category for you – lemons go to fruit and vegetables, bread to bakery. For anything unusual, choose the category yourself.</p>",
           "img": "01-2"
         },
         {
+          "title": "Add a tag or a note (optional)",
+          "text": "<p>The form also has a <strong>Tag</strong> section. Use it to mark items, for example <em>Drugstore</em> or <em>Christmas</em>, and later show only those items above the list (new in version 1.2). See <a href=\"how-to-use-tags-on-shopping-list.html\">how to use tags on your shopping list</a>.</p><p>In <strong>Note</strong>, write what matters to you, such as a brand or “lactose-free”. The note shows in your list under the item’s name. You can change the order of the form sections in <strong>Settings → Appearance → Item Form</strong>.</p>"
+        },
+        {
           "title": "Confirm",
-          "text": "<p>Tap the green <strong>✓</strong> at the top right, or press Return on the keyboard. The item is on your list.</p>"
+          "text": "<p>Tap the green <strong>✓</strong> at the top right, or press Return on the keyboard. The item is on your list.</p><p>This way you add a whole shop in a minute: milk, bread, 10 eggs, 1 kg of bananas and 500 g of chicken breast. You can change quantities later right in the list with the − and + buttons next to each item.</p><p><strong>Tip:</strong> After a few shopping trips, a “You might need” row appears below your items with things you’re probably running out of. More in <a href=\"suggestions-what-you-are-running-out-of.html\">how Shoppie suggests what you’re running out of</a>.</p>"
         },
         {
           "title": "Tick items off in the shop",
-          "text": "<p>When something is in your basket, tap the circle next to it. It moves to <strong>In Cart</strong>.</p>"
+          "text": "<p>When something is in your basket, tap the circle next to it. It moves down to <strong>In Cart</strong>, so only what you still need to find stays at the top.</p><p><strong>Tip:</strong> In the supermarket you can start store mode: the list is sorted by the shop’s aisles and the rows get bigger (new in version 1.2). See <a href=\"how-to-use-store-mode.html\">how to use store mode</a>.</p><p>Below the list you also see a rough estimate of what the shop will cost, for example “about €27” (new in version 1.2). How it works and how to enter your own price: <a href=\"how-much-will-my-shopping-cost.html\">how much will my shopping cost</a>.</p><p>When you’re done, tap <strong>Finish</strong>. Ticked items are saved to your history – see <a href=\"finish-shopping-shopping-history.html\">how to finish shopping</a>.</p>"
+        },
+        {
+          "title": "Delete several items at once",
+          "text": "<p>Added too much by mistake or want a clean list? Tap <strong>⋯</strong> → <strong>Select</strong>, mark the items (<strong>Select All</strong> helps too) and tap <strong>Delete Selected</strong> at the bottom. Confirm the deletion (new in version 1.2).</p><p>Step by step: <a href=\"delete-several-items-at-once.html\">How to delete several items from your list at once</a>.</p>"
         }
       ],
       "faq": [
@@ -140,41 +180,57 @@
         {
           "q": "Do I need an account?",
           "a": "No. Shoppie doesn’t need an account. Your data stays on your iPhone and in your private iCloud."
+        },
+        {
+          "q": "Can I have more than one shopping list?",
+          "a": "Since version 1.2, Shoppie has one list for the whole household, and you split it with tags such as Drugstore or Christmas. One tap above the list shows only those items."
+        },
+        {
+          "q": "Will my family see my list?",
+          "a": "Yes, if you set up a shared household through iCloud. See <a href=\"share-shopping-list-with-family-iphone.html\">how to share a shopping list with your family</a>."
         }
       ]
     },
     "de": {
       "slug": "einkaufsliste-erstellen-iphone",
       "title": "Einkaufsliste auf dem iPhone erstellen – so geht’s",
-      "description": "Schritt für Schritt: So können Sie mit Shoppie auf dem iPhone eine Einkaufsliste erstellen und Artikel und Mengen hinzufügen.",
+      "description": "Schritt für Schritt: So erstellen Sie mit Shoppie eine Einkaufsliste auf dem iPhone, mit Menge, Tag und Notiz, und haken Artikel im Geschäft ab.",
       "keywords": [
         "Einkaufsliste erstellen",
         "Einkaufsliste iPhone",
         "Einkaufslisten-App"
       ],
-      "summary": "Eine Einkaufsliste erstellen müssen Sie in Shoppie nicht erst: Sie ist bereit, sobald Sie die App öffnen. Tippen Sie auf die grüne Taste +, geben Sie ein, was Sie brauchen, und der Artikel landet samt Kategorie auf der Liste. Die Menge ändern Sie mit den Tasten − und + neben dem Artikel.",
+      "summary": "Eine Einkaufsliste erstellen müssen Sie in Shoppie nicht erst: Sie ist bereit, sobald Sie die App öffnen – ohne Anmeldung. Tippen Sie auf die grüne Taste +, geben Sie etwa „Kartoffeln“ ein, stellen Sie 2 kg ein und bestätigen Sie. Die Kategorie wählt Shoppie selbst.",
       "steps": [
         {
           "title": "Einkaufsliste öffnen",
-          "text": "<p>Wenn Sie Shoppie öffnen, sind Sie direkt im Tab <strong>Liste</strong>. Sie müssen nichts einrichten und sich nicht anmelden.</p>",
+          "text": "<p>Wenn Sie Shoppie öffnen, sind Sie direkt im Tab <strong>Liste</strong>. Sie müssen nichts einrichten und sich nicht anmelden. Oben sehen Sie den Namen der Liste (🛒 Lebensmittel), wie viele Artikel darauf stehen und wie viele schon abgehakt sind.</p><p>Oben rechts gibt es drei Tasten: Kassenbon scannen, Rezept (Besteck) und das Menü <strong>⋯</strong>. Zum Hinzufügen brauchen Sie sie nicht.</p>",
           "img": "01-1"
         },
         {
           "title": "Auf + tippen",
-          "text": "<p>Tippen Sie unten auf die grüne Taste <strong>+</strong>. Das Fenster <strong>Artikel hinzufügen</strong> öffnet sich.</p>"
+          "text": "<p>Tippen Sie unten auf die grüne Taste <strong>+</strong>. Das Fenster <strong>Artikel hinzufügen</strong> öffnet sich, und Sie können gleich schreiben.</p><p><strong>Tipp:</strong> Halten Sie die Taste + gedrückt, statt nur zu tippen, öffnet sich das <a href=\"schnellauswahl-rad-favoriten.html\">Schnellauswahl-Rad</a> mit den Dingen, die Sie am häufigsten kaufen. Sie fügen sie mit einer einzigen Fingerbewegung hinzu.</p>"
         },
         {
           "title": "Name und Menge eingeben",
-          "text": "<p>Geben Sie bei <strong>Name</strong> ein, was Sie brauchen, zum Beispiel <em>Zitronen</em>. Die Menge stellen Sie mit den grünen Tasten − und + ein und wählen eine Einheit (Stk., Pck., kg, g, l, ml). Bei gängigen Produkten wählt Shoppie die Kategorie selbst.</p>",
+          "text": "<p>Geben Sie bei <strong>Name</strong> ein, was Sie brauchen, zum Beispiel <em>Zitronen</em>. Die Menge stellen Sie mit den grünen Tasten − und + ein und wählen eine Einheit: <strong>Stk.</strong>, <strong>Pck.</strong>, <strong>kg</strong>, <strong>g</strong>, <strong>l</strong> oder <strong>ml</strong>.</p><p>Beispiel: Für <em>2 kg Kartoffeln</em> schreiben Sie „Kartoffeln“, tippen auf <strong>kg</strong> und stellen mit + die 2 ein. Für Milch wählen Sie <strong>l</strong>, für Brezeln <strong>Stk.</strong></p><p>Shoppie kennt etwa 540 gängige Produkte und wählt die Kategorie selbst – Zitronen landen etwa bei Obst &amp; Gemüse, Milch bei Milch &amp; Eier. Bei Ungewöhnlichem wählen Sie die Kategorie selbst.</p>",
           "img": "01-2"
         },
         {
+          "title": "Tag oder Notiz hinzufügen (optional)",
+          "text": "<p>Im Formular gibt es auch den Abschnitt <strong>Tag</strong>. Damit markieren Sie Artikel, zum Beispiel <em>Drogerie</em> oder <em>Weihnachten</em>, und zeigen später über der Liste nur diese an (neu in Version 1.2). Wie das geht, lesen Sie in <a href=\"tags-auf-der-einkaufsliste.html\">Tags auf der Einkaufsliste</a>.</p><p>In die <strong>Notiz</strong> schreiben Sie, worauf es Ihnen ankommt, etwa eine Marke oder „laktosefrei“. Die Notiz erscheint in der Liste unter dem Namen des Artikels. Die Reihenfolge der Abschnitte im Formular ändern Sie unter <strong>Einstellungen → Erscheinungsbild</strong>.</p>"
+        },
+        {
           "title": "Bestätigen",
-          "text": "<p>Tippen Sie oben rechts auf das grüne <strong>✓</strong> oder drücken Sie auf der Tastatur die Eingabetaste. Der Artikel steht auf Ihrer Liste.</p>"
+          "text": "<p>Tippen Sie oben rechts auf das grüne <strong>✓</strong> oder drücken Sie auf der Tastatur die Eingabetaste. Der Artikel steht auf Ihrer Liste.</p><p>So haben Sie in einer Minute den ganzen Einkauf beisammen: Milch, Brot, 10 Eier, 1 kg Bananen und 500 g Hähnchenbrust. Die Menge ändern Sie später auch direkt in der Liste mit − und + neben dem Artikel.</p><p><strong>Tipp:</strong> Nach ein paar Einkäufen erscheint unter Ihren Artikeln die Zeile „Vielleicht brauchst du“ mit Dingen, die Ihnen wahrscheinlich ausgehen. Mehr in <a href=\"vorschlaege-was-fehlt.html\">Einkaufsvorschläge: Wie Shoppie erkennt, was Ihnen ausgeht</a>.</p>"
         },
         {
           "title": "Im Geschäft abhaken",
-          "text": "<p>Liegt etwas im Einkaufswagen, tippen Sie auf den Kreis daneben. Der Artikel wandert zu <strong>Im Korb</strong>.</p>"
+          "text": "<p>Liegt etwas im Einkaufswagen, tippen Sie auf den Kreis daneben. Der Artikel wandert nach unten zu <strong>Im Korb</strong>, oben bleibt nur, was Sie noch suchen müssen.</p><p><strong>Tipp:</strong> Im Supermarkt können Sie den Einkaufsmodus starten: Die Liste wird nach den Abteilungen des Geschäfts sortiert, und die Zeilen werden größer (neu in Version 1.2). Siehe <a href=\"einkaufsmodus-verwenden.html\">Einkaufsmodus verwenden</a>.</p><p>Unter der Liste sehen Sie außerdem eine grobe Schätzung, was der Einkauf ungefähr kostet, zum Beispiel „Schätzung: ca. 48 €“ (neu in Version 1.2). Wie sie funktioniert und wie Sie eigene Preise eintragen, steht in der Anleitung <a href=\"was-kostet-mein-einkauf.html\">Was kostet mein Einkauf?</a>.</p><p>Nach dem Einkauf tippen Sie auf <strong>Abschließen</strong>. Abgehakte Artikel werden im Verlauf gespeichert – siehe <a href=\"einkauf-abschliessen-verlauf.html\">Einkauf abschließen</a>.</p>"
+        },
+        {
+          "title": "Mehrere Artikel auf einmal löschen",
+          "text": "<p>Versehentlich zu viel hinzugefügt oder soll die Liste leer werden? Tippen Sie auf <strong>⋯</strong> → <strong>Auswählen</strong>, markieren Sie die Artikel (auch <strong>Alle auswählen</strong> hilft) und tippen Sie unten auf <strong>Auswahl löschen</strong>. Bestätigen Sie das Löschen (neu in Version 1.2).</p><p>Schritt für Schritt: <a href=\"mehrere-artikel-loeschen.html\">Mehrere Artikel auf einmal von der Liste löschen</a>.</p>"
         }
       ],
       "faq": [
@@ -185,9 +241,23 @@
         {
           "q": "Brauche ich ein Konto?",
           "a": "Nein. Shoppie braucht kein Konto. Ihre Daten bleiben auf Ihrem iPhone und in Ihrer privaten iCloud. Mehr dazu: <a href=\"../funkcie/einkaufsliste-ohne-anmeldung.html\">Einkaufsliste ohne Anmeldung</a>."
+        },
+        {
+          "q": "Kann ich mehrere Einkaufslisten haben?",
+          "a": "Seit Version 1.2 hat Shoppie eine Liste für den ganzen Haushalt, und Sie teilen sie mit Tags auf, etwa Drogerie oder Weihnachten. Ein Tipp über der Liste zeigt dann nur diese Artikel."
+        },
+        {
+          "q": "Sieht meine Familie meine Liste?",
+          "a": "Ja, wenn Sie über iCloud einen gemeinsamen Haushalt einrichten. So geht’s: <a href=\"einkaufsliste-mit-familie-teilen-iphone.html\">Einkaufsliste mit der Familie teilen</a>."
         }
       ]
     }
   },
-  "updated": "2026-12-01"
+  "recommended": [
+    "historia-nakupov",
+    "zdielat-zoznam",
+    "spustit-rezim-v-obchode"
+  ],
+  "feature": "nakupny-zoznam",
+  "updated": "2026-12-10"
 }

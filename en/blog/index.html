@@ -29,7 +29,7 @@
   <link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/blog/">
   <link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/blog/">
   <link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/blog/">
-  <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/blog/">
+  <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/en/blog/">
   <link rel="alternate" type="application/rss+xml" title="Shoppie blog RSS feed" href="https://shoppieapp.eu/en/blog/feed.xml">
   <link rel="stylesheet" href="../../assets/style.css">
   <link rel="preload" href="../../assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -286,9 +286,10 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="../"><img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
+    <a class="brand" href="../"><img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="40" height="40"><span aria-hidden="true">Shoppie</span></a>
     <nav class="main-nav" aria-label="Main menu"><a href="../">Home</a><a href="../funkcie/">Features</a><a href="../#roadmap">What’s coming</a><a href="../navody/">Guides</a><a href="../blog/" aria-current="page">Blog</a><a href="../support.html">Support</a><a href="../privacy.html">Privacy</a></nav>
     <div class="header-end">
+      <a class="nav-get" href="https://apps.apple.com/sk/app/id6832107172?pt=129726386&amp;ct=web-head-en&amp;mt=8">Download<span class="sr-only"> – Download on the App Store</span></a>
       <nav aria-label="Language">
         <ul class="lang">
           <li><a href="../../sk/blog/" hreflang="sk" lang="sk" title="Slovenčina"><span aria-hidden="true">SK</span><span class="sr-only">Slovenčina</span></a></li><li><a href="../../cs/blog/" hreflang="cs" lang="cs" title="Čeština"><span aria-hidden="true">CS</span><span class="sr-only">Čeština</span></a></li><li><a href="../../en/blog/" hreflang="en" lang="en" title="English" aria-current="true"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a></li><li><a href="../../de/blog/" hreflang="de" lang="de" title="Deutsch"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a></li>
@@ -296,7 +297,10 @@
       </nav>
       <details class="menu-toggle">
         <summary aria-label="Menu"><span class="burger" aria-hidden="true"></span></summary>
-        <nav class="menu-panel" aria-label="Main menu" onclick="this.parentNode.open = false"><a href="../">Home</a><a href="../funkcie/">Features</a><a href="../#roadmap">What’s coming</a><a href="../navody/">Guides</a><a href="../blog/" aria-current="page">Blog</a><a href="../support.html">Support</a><a href="../privacy.html">Privacy</a></nav>
+        <div class="menu-panel" onclick="this.parentNode.open = false">
+          <nav aria-label="Main menu"><a href="../">Home</a><a href="../funkcie/">Features</a><a href="../#roadmap">What’s coming</a><a href="../navody/">Guides</a><a href="../blog/" aria-current="page">Blog</a><a href="../support.html">Support</a><a href="../privacy.html">Privacy</a></nav>
+          <a class="menu-get" href="https://apps.apple.com/sk/app/id6832107172?pt=129726386&amp;ct=web-nav-en&amp;mt=8"><svg class="menu-get-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg>Download on the App Store</a>
+        </div>
       </details>
     </div>
   </div>
@@ -306,237 +310,239 @@
     <p class="eyebrow">Shopping and household tips</p>
     <h1>Blog</h1>
     <p class="lead">Tips on grocery shopping, saving money and wasting less food. New articles regularly.</p>
-    <ul class="post-list"><li class="card post-card">
-          <img class="post-thumb" src="../../assets/blog/nakupny-zoznam-pre-seniorov-en-640.webp" alt="Screens from the Shoppie app: shopping on the lock screen, shopping list, store mode." width="640" height="360" fetchpriority="high">
-          <p class="meta"><time datetime="2026-12-10">10 December 2026</time></p>
+    <span id="cat-all" class="cat-target"></span><span id="cat-app" class="cat-target"></span><span id="cat-storage" class="cat-target"></span><span id="cat-holidays" class="cat-target"></span><span id="cat-saving" class="cat-target"></span>
+    <nav class="blog-cats" aria-label="Article topics"><ul><li><a class="blog-cat blog-cat-all" href="#cat-all">All <span class="blog-cat-n">39</span></a></li><li><a class="blog-cat" data-cat="app" href="#cat-app">The Shoppie app <span class="blog-cat-n">11</span></a></li><li><a class="blog-cat" data-cat="storage" href="#cat-storage">Storage and shelf life <span class="blog-cat-n">13</span></a></li><li><a class="blog-cat" data-cat="holidays" href="#cat-holidays">Holidays <span class="blog-cat-n">15</span></a></li><li><a class="blog-cat" data-cat="saving" href="#cat-saving">Saving and shopping <span class="blog-cat-n">16</span></a></li></ul></nav>
+    <ul class="post-list"><li class="card post-card" data-cat="app">
+          <img class="post-thumb" src="../../assets/blog/nakupny-zoznam-pre-seniorov-640.webp" alt="Shopping list for seniors icons: accessibility, family and lock." width="640" height="360" fetchpriority="high">
+          <p class="meta"><time datetime="2026-12-10">10 December 2026</time> · <span class="post-cat">The Shoppie app</span></p>
           <h2><a href="grocery-list-app-for-seniors.html">Grocery List App for Seniors: Set Up an iPhone for Your Parents</a></h2>
           <p>Grocery list app for seniors on iPhone: larger and bold text, dictation, VoiceOver and a shared list that family can add items to from anywhere.</p>
           <span class="post-more" aria-hidden="true">Read the article →</span>
-        </li><li class="card post-card">
-          <img class="post-thumb" src="../../assets/blog/spolocny-nakupny-zoznam-en-640.webp" alt="Screens from the Shoppie app: shopping list, favourites wheel, History." width="640" height="360">
-          <p class="meta"><time datetime="2026-12-10">10 December 2026</time></p>
+        </li><li class="card post-card" data-cat="app">
+          <img class="post-thumb" src="../../assets/blog/spolocny-nakupny-zoznam-640.webp" alt="Shared shopping list icons: family, shopping cart and notification." width="640" height="360">
+          <p class="meta"><time datetime="2026-12-10">10 December 2026</time> · <span class="post-cat">The Shoppie app</span></p>
           <h2><a href="shared-grocery-list-app.html">Shared Grocery List App or Paper? 4 Ways for Couples and Families</a></h2>
           <p>Shared grocery list app, Apple Reminders, a group chat or paper? Compare 4 ways to shop together, plus 5 simple rules so nobody buys the same thing twice.</p>
           <span class="post-more" aria-hidden="true">Read the article →</span>
-        </li><li class="card post-card">
-          <img class="post-thumb" src="../../assets/blog/sledovat-vydavky-na-potraviny-en-640.webp" alt="Screens from the Shoppie app: History, receipt scan." width="640" height="360" loading="lazy">
-          <p class="meta"><time datetime="2026-12-10">10 December 2026</time></p>
+        </li><li class="card post-card" data-cat="saving app">
+          <img class="post-thumb" src="../../assets/blog/sledovat-vydavky-na-potraviny-640.webp" alt="Grocery spending icons: chart, euro and receipt." width="640" height="360" loading="lazy">
+          <p class="meta"><time datetime="2026-12-10">10 December 2026</time> · <span class="post-cat">Saving and shopping</span></p>
           <h2><a href="track-grocery-spending.html">How to track grocery spending: 4 methods compared</a></h2>
           <p>How to track grocery spending: a notebook, a spreadsheet, your banking categories or scanning receipts. Pros, cons and what to compare with.</p>
           <span class="post-more" aria-hidden="true">Read the article →</span>
-        </li><li class="card post-card">
-          <img class="post-thumb" src="../../assets/blog/vyblednuty-blocek-en-640.webp" alt="Screens from the Shoppie app: receipt scan, History." width="640" height="360" loading="lazy">
-          <p class="meta"><time datetime="2026-12-10">10 December 2026</time></p>
+        </li><li class="card post-card" data-cat="saving">
+          <img class="post-thumb" src="../../assets/blog/vyblednuty-blocek-640.webp" alt="Faded receipt icons: receipt, history and euro." width="640" height="360" loading="lazy">
+          <p class="meta"><time datetime="2026-12-10">10 December 2026</time> · <span class="post-cat">Saving and shopping</span></p>
           <h2><a href="faded-receipt-what-to-do.html">Faded receipt? How to save it and still make a claim</a></h2>
           <p>A faded receipt doesn&#x27;t have to end your claim. Why receipt paper fades, how to store receipts, and what else can prove your purchase.</p>
           <span class="post-more" aria-hidden="true">Read the article →</span>
-        </li><li class="card post-card">
-          <img class="post-thumb" src="../../assets/blog/nakupny-zoznam-drogeria-en-640.webp" alt="Screens from the Shoppie app: regular items, shopping list, favourites wheel." width="640" height="360" loading="lazy">
-          <p class="meta"><time datetime="2026-12-10">10 December 2026</time></p>
+        </li><li class="card post-card" data-cat="saving">
+          <img class="post-thumb" src="../../assets/blog/nakupny-zoznam-drogeria-640.webp" alt="Toiletries shopping list icons: pump bottle, repeat and tag." width="640" height="360" loading="lazy">
+          <p class="meta"><time datetime="2026-12-10">10 December 2026</time> · <span class="post-cat">Saving and shopping</span></p>
           <h2><a href="household-essentials-list.html">Household essentials list: what to buy and how often (table)</a></h2>
           <p>A household essentials list by category, a table of how often to restock, and how to work out how long a pack of detergent lasts. Plus regular restocking.</p>
           <span class="post-more" aria-hidden="true">Read the article →</span>
-        </li><li class="card post-card">
-          <img class="post-thumb" src="../../assets/blog/prehlad-potravin-doma-en-640.webp" alt="Screens from the Shoppie app: Pantry, receipt scan, shopping list." width="640" height="360" loading="lazy">
-          <p class="meta"><time datetime="2026-12-10">10 December 2026</time></p>
+        </li><li class="card post-card" data-cat="storage app">
+          <img class="post-thumb" src="../../assets/blog/prehlad-potravin-doma-640.webp" alt="Food-at-home overview icons: storage jar, reminder and check mark." width="640" height="360" loading="lazy">
+          <p class="meta"><time datetime="2026-12-10">10 December 2026</time> · <span class="post-cat">Storage and shelf life</span></p>
           <h2><a href="track-food-expiration-dates-app.html">App to track food expiration dates – or a simple fridge list?</a></h2>
           <p>An app to track food expiration dates, a fridge list or a marker pen? Four ways to know what you have at home, plus the first in, first out rule.</p>
           <span class="post-more" aria-hidden="true">Read the article →</span>
-        </li><li class="card post-card">
-          <img class="post-thumb" src="../../assets/blog/nakupny-zoznam-z-receptu-en-640.webp" alt="Screens from the Shoppie app: recipe to list, shopping list, store mode." width="640" height="360" loading="lazy">
-          <p class="meta"><time datetime="2026-12-10">10 December 2026</time></p>
+        </li><li class="card post-card" data-cat="saving app">
+          <img class="post-thumb" src="../../assets/blog/nakupny-zoznam-z-receptu-640.webp" alt="Recipe-to-shopping-list icons: steaming bowl, note and shopping cart." width="640" height="360" loading="lazy">
+          <p class="meta"><time datetime="2026-12-10">10 December 2026</time> · <span class="post-cat">Saving and shopping</span></p>
           <h2><a href="recipe-to-grocery-list.html">Recipe to grocery list: scale servings and plan the week</a></h2>
           <p>Turn any recipe to grocery list in minutes: from a website, a cookbook or Grandma&#x27;s card. A table for scaling servings and how to combine recipes.</p>
           <span class="post-more" aria-hidden="true">Read the article →</span>
-        </li><li class="card post-card">
-          <img class="post-thumb" src="../../assets/blog/nakupny-zoznam-podla-oddeleni-en-640.webp" alt="Screens from the Shoppie app: store mode, shopping list, shopping on the lock screen." width="640" height="360" loading="lazy">
-          <p class="meta"><time datetime="2026-12-10">10 December 2026</time></p>
+        </li><li class="card post-card" data-cat="saving app">
+          <img class="post-thumb" src="../../assets/blog/nakupny-zoznam-podla-oddeleni-640.webp" alt="Icons for a shopping list sorted by aisle: store, shopping cart and ticked item." width="640" height="360" loading="lazy">
+          <p class="meta"><time datetime="2026-12-10">10 December 2026</time> · <span class="post-cat">Saving and shopping</span></p>
           <h2><a href="grocery-list-sorted-by-aisle.html">Grocery list sorted by aisle: shop faster, buy less extra</a></h2>
           <p>A grocery list sorted by aisle saves time and cuts impulse buys. The typical supermarket aisle order, a paper template and how to do it on iPhone.</p>
           <span class="post-more" aria-hidden="true">Read the article →</span>
-        </li><li class="card post-card">
-          <img class="post-thumb" src="../../assets/blog/nakupny-zoznam-bez-reklam-en-640.webp" alt="Screens from the Shoppie app: shopping list, favourites wheel, receipt scan." width="640" height="360" loading="lazy">
-          <p class="meta"><time datetime="2026-12-10">10 December 2026</time></p>
+        </li><li class="card post-card" data-cat="app">
+          <img class="post-thumb" src="../../assets/blog/nakupny-zoznam-bez-reklam-640.webp" alt="Ad-free shopping list icons: shield with a tick, check mark and lock." width="640" height="360" loading="lazy">
+          <p class="meta"><time datetime="2026-12-10">10 December 2026</time> · <span class="post-cat">The Shoppie app</span></p>
           <h2><a href="grocery-list-app-without-ads.html">Grocery list app without ads: how to check the App Store</a></h2>
           <p>Find a grocery list app without ads or tracking: how to read App Store privacy labels, turn off app tracking on iPhone, and a checklist.</p>
           <span class="post-more" aria-hidden="true">Read the article →</span>
-        </li><li class="card post-card">
-          <img class="post-thumb" src="../../assets/blog/nakupny-zoznam-v-pripomienkach-en-640.webp" alt="Screens from the Shoppie app: shopping list, store mode, favourites wheel." width="640" height="360" loading="lazy">
-          <p class="meta"><time datetime="2026-12-10">10 December 2026</time></p>
+        </li><li class="card post-card" data-cat="app">
+          <img class="post-thumb" src="../../assets/blog/nakupny-zoznam-v-pripomienkach-640.webp" alt="Icons for a shopping list in Reminders: ticked item, family and lists." width="640" height="360" loading="lazy">
+          <p class="meta"><time datetime="2026-12-10">10 December 2026</time> · <span class="post-cat">The Shoppie app</span></p>
           <h2><a href="grocery-list-in-reminders-iphone.html">Grocery list in Reminders on iPhone: setup, sharing, fixes</a></h2>
           <p>How to make a grocery list in Reminders on iPhone, share it with family, fix wrong categories, and when a dedicated grocery app is worth it.</p>
           <span class="post-more" aria-hidden="true">Read the article →</span>
-        </li><li class="card post-card">
-          <img class="post-thumb" src="../../assets/blog/aplikacia-na-vernostne-karty-en-640.webp" alt="Screens from the Shoppie app: loyalty card, store mode." width="640" height="360" loading="lazy">
-          <p class="meta"><time datetime="2026-12-10">10 December 2026</time></p>
+        </li><li class="card post-card" data-cat="app saving">
+          <img class="post-thumb" src="../../assets/blog/aplikacia-na-vernostne-karty-640.webp" alt="Loyalty cards on your phone icons: card, store and phone." width="640" height="360" loading="lazy">
+          <p class="meta"><time datetime="2026-12-10">10 December 2026</time> · <span class="post-cat">The Shoppie app</span></p>
           <h2><a href="add-loyalty-cards-to-iphone.html">How to add loyalty cards to iPhone: 4 options compared</a></h2>
           <p>How to add loyalty cards to iPhone: Apple Wallet, shop apps, Klarna and Shoppie compared, plus how to move all your cards to your phone in 5 minutes.</p>
           <span class="post-more" aria-hidden="true">Read the article →</span>
-        </li><li class="card post-card">
+        </li><li class="card post-card" data-cat="holidays">
           <img class="post-thumb" src="../../assets/blog/raclette-kolko-syra-na-osobu-640.webp" alt="Raclette grill on a table with melted cheese, small potatoes, gherkins and vegetables" width="640" height="357" loading="lazy">
-          <p class="meta"><time datetime="2026-12-10">10 December 2026</time></p>
+          <p class="meta"><time datetime="2026-12-10">10 December 2026</time> · <span class="post-cat">Holidays</span></p>
           <h2><a href="how-much-raclette-cheese-per-person.html">How much raclette cheese per person? Table and shopping list</a></h2>
           <p>How much raclette cheese per person, plus potatoes and meat: a table for 4, 6 and 8 people, a shopping list and how to cook raw meat safely.</p>
           <span class="post-more" aria-hidden="true">Read the article →</span>
-        </li><li class="card post-card">
-          <img class="post-thumb" src="../../assets/blog/shoppie-1-2-novinky-en-640.webp" alt="Screens from the Shoppie app: store mode, loyalty card, recipe to list." width="640" height="360" loading="lazy">
-          <p class="meta"><time datetime="2026-12-10">10 December 2026</time></p>
+        </li><li class="card post-card" data-cat="app">
+          <img class="post-thumb" src="../../assets/blog/shoppie-1-2-novinky-640.webp" alt="Shoppie 1.2 new features icons: sparkles, loyalty card and recipe." width="640" height="360" loading="lazy">
+          <p class="meta"><time datetime="2026-12-10">10 December 2026</time> · <span class="post-cat">The Shoppie app</span></p>
           <h2><a href="whats-new-in-shoppie-1-2.html">Shoppie 1.2: what’s new in the iPhone shopping list app</a></h2>
           <p>Shoppie 1.2 adds tags, Store mode, loyalty cards, recipe to list and spending statistics. An overview of what’s new and where to find it in the app.</p>
           <span class="post-more" aria-hidden="true">Read the article →</span>
-        </li><li class="card post-card">
+        </li><li class="card post-card" data-cat="storage">
           <img class="post-thumb" src="../../assets/blog/ako-skladovat-chlieb-640.webp" alt="A loaf of bread and cut slices on a wooden board next to a wooden bread bin and a paper bag in a winter kitchen." width="640" height="357" loading="lazy">
-          <p class="meta"><time datetime="2026-12-10">10 December 2026</time></p>
+          <p class="meta"><time datetime="2026-12-10">10 December 2026</time> · <span class="post-cat">Storage and shelf life</span></p>
           <h2><a href="how-to-store-bread.html">How to Store Bread: Freezer Yes, Fridge No (Table by Type)</a></h2>
           <p>How to store bread so it does not go stale or mouldy: shelf life by bread type, freezing in slices, mouldy bread rules and how much to buy for Christmas.</p>
           <span class="post-more" aria-hidden="true">Read the article →</span>
-        </li><li class="card post-card">
+        </li><li class="card post-card" data-cat="saving holidays">
           <img class="post-thumb" src="../../assets/blog/nakupny-zoznam-na-chatu-640.webp" alt="Cool bag, loaf of bread, potatoes, apples and pasta packs on a wooden table in a mountain cabin" width="640" height="357" loading="lazy">
-          <p class="meta"><time datetime="2026-12-09">9 December 2026</time></p>
+          <p class="meta"><time datetime="2026-12-09">9 December 2026</time> · <span class="post-cat">Saving and shopping</span></p>
           <h2><a href="cabin-trip-grocery-list.html">Cabin Trip Grocery List: 6 People, 3 Days, With Quantities</a></h2>
           <p>A cabin trip grocery list for 6 people and 3 days: how much food per person, what cabins lack, how to transport food and how to split the bill.</p>
           <span class="post-more" aria-hidden="true">Read the article →</span>
-        </li><li class="card post-card">
+        </li><li class="card post-card" data-cat="storage">
           <img class="post-thumb" src="../../assets/blog/ako-skladovat-zemiaky-640.webp" alt="Potatoes in a wooden crate and a paper sack on a shelf in a dark cellar" width="640" height="357" loading="lazy">
-          <p class="meta"><time datetime="2026-12-09">9 December 2026</time></p>
+          <p class="meta"><time datetime="2026-12-09">9 December 2026</time> · <span class="post-cat">Storage and shelf life</span></p>
           <h2><a href="how-to-store-potatoes.html">How to Store Potatoes in Winter Without a Cellar</a></h2>
           <p>How to store potatoes without a cellar: where to keep them at home, balconies in winter, why not the fridge and what to do with green or sprouted potatoes.</p>
           <span class="post-more" aria-hidden="true">Read the article →</span>
-        </li><li class="card post-card">
+        </li><li class="card post-card" data-cat="saving">
           <img class="post-thumb" src="../../assets/blog/shrinkflacia-640.webp" alt="Two paper-wrapped chocolate bars, a linen pouch and a vintage kitchen scale on a wooden table" width="640" height="357" loading="lazy">
-          <p class="meta"><time datetime="2026-12-08">8 December 2026</time></p>
+          <p class="meta"><time datetime="2026-12-08">8 December 2026</time> · <span class="post-cat">Saving and shopping</span></p>
           <h2><a href="shrinkflation-how-to-spot.html">Shrinkflation: how to spot it using the unit price</a></h2>
           <p>Shrinkflation means a smaller pack for the same price. Learn to spot it on the price tag, calculate the real price rise and see which countries ban it.</p>
           <span class="post-more" aria-hidden="true">Read the article →</span>
-        </li><li class="card post-card">
+        </li><li class="card post-card" data-cat="storage holidays">
           <img class="post-thumb" src="../../assets/blog/ako-dlho-vydrzi-jedlo-v-chladnicke-640.webp" alt="Covered glass containers with Christmas dinner leftovers in a fridge" width="640" height="357" loading="lazy">
-          <p class="meta"><time datetime="2026-12-08">8 December 2026</time></p>
+          <p class="meta"><time datetime="2026-12-08">8 December 2026</time> · <span class="post-cat">Storage and shelf life</span></p>
           <h2><a href="how-long-do-leftovers-last-in-the-fridge.html">How Long Do Leftovers Last in the Fridge? Christmas 2026 Guide</a></h2>
           <p>How long do leftovers last in the fridge according to EU food agencies: Christmas 2026 eat-by table, the 2-hour rule, reheating and freezing.</p>
           <span class="post-more" aria-hidden="true">Read the article →</span>
-        </li><li class="card post-card">
+        </li><li class="card post-card" data-cat="saving storage">
           <img class="post-thumb" src="../../assets/blog/nudzove-zasoby-potravin-640.webp" alt="Pantry shelf with jars of beans and nuts, bottles of water, cartons of UHT milk, a tin opener and a torch" width="640" height="357" loading="lazy">
-          <p class="meta"><time datetime="2026-12-07">7 December 2026</time></p>
+          <p class="meta"><time datetime="2026-12-07">7 December 2026</time> · <span class="post-cat">Saving and shopping</span></p>
           <h2><a href="72-hour-emergency-food-supply-list.html">72-Hour Emergency Food Supply List: What to Buy and How Much</a></h2>
           <p>A 72-hour emergency food supply list with quantities: how much water per person, no-cook food for a power cut and how to rotate it without waste.</p>
           <span class="post-more" aria-hidden="true">Read the article →</span>
-        </li><li class="card post-card">
+        </li><li class="card post-card" data-cat="holidays">
           <img class="post-thumb" src="../../assets/blog/kacica-na-vianoce-640.webp" alt="Whole roast duck with crisp skin on a baking tray, next to a bowl of red cabbage and apples" width="640" height="357" loading="lazy">
-          <p class="meta"><time datetime="2026-12-07">7 December 2026</time></p>
+          <p class="meta"><time datetime="2026-12-07">7 December 2026</time> · <span class="post-cat">Holidays</span></p>
           <h2><a href="how-much-duck-per-person.html">How Much Duck per Person? Christmas Duck and Goose Guide</a></h2>
           <p>How much duck per person: 0.6 kg with sides, a size table for 2–10 guests, when to thaw for Christmas 2026 and the safe core temperature.</p>
           <span class="post-more" aria-hidden="true">Read the article →</span>
-        </li><li class="card post-card">
+        </li><li class="card post-card" data-cat="saving">
           <img class="post-thumb" src="../../assets/blog/metoda-obalok-na-potraviny-640.webp" alt="Paper envelope with banknotes and a receipt on a kitchen table next to a basket of groceries" width="640" height="357" loading="lazy">
-          <p class="meta"><time datetime="2026-12-06">6 December 2026</time></p>
+          <p class="meta"><time datetime="2026-12-06">6 December 2026</time> · <span class="post-cat">Saving and shopping</span></p>
           <h2><a href="cash-envelope-method-for-groceries.html">Cash envelope method for groceries: weekly amounts</a></h2>
           <p>The cash envelope method for groceries step by step: how much to put in a weekly envelope, why not monthly, and how to make it work when you pay by card.</p>
           <span class="post-more" aria-hidden="true">Read the article →</span>
-        </li><li class="card post-card">
+        </li><li class="card post-card" data-cat="storage">
           <img class="post-thumb" src="../../assets/blog/ako-rozmrazit-maso-640.webp" alt="Frozen meat in a sealed bag in a bowl of cold water and a piece of meat on a tray in the fridge" width="640" height="357" loading="lazy">
-          <p class="meta"><time datetime="2026-12-06">6 December 2026</time></p>
+          <p class="meta"><time datetime="2026-12-06">6 December 2026</time> · <span class="post-cat">Storage and shelf life</span></p>
           <h2><a href="how-to-defrost-meat.html">How to Defrost Meat: Thawing Times by Weight and Safety Rules</a></h2>
           <p>How to defrost meat safely: fridge and cold-water thawing times by weight, refreezing rules and a Christmas 2026 thawing plan.</p>
           <span class="post-more" aria-hidden="true">Read the article →</span>
-        </li><li class="card post-card">
+        </li><li class="card post-card" data-cat="storage">
           <img class="post-thumb" src="../../assets/blog/ako-dlho-vydrzia-vajcia-640.webp" alt="Brown eggs in a cardboard carton and a bowl of cold water for a freshness test on a wooden kitchen table" width="640" height="357" loading="lazy">
-          <p class="meta"><time datetime="2026-12-05">5 December 2026</time></p>
+          <p class="meta"><time datetime="2026-12-05">5 December 2026</time> · <span class="post-cat">Storage and shelf life</span></p>
           <h2><a href="how-long-do-eggs-last.html">How Long Do Eggs Last? The Carton Date and the 28-Day Rule</a></h2>
           <p>How long do eggs last? Work out an egg&#x27;s age from the carton date, when to be careful with raw egg, what the shell code means and how to store whites.</p>
           <span class="post-more" aria-hidden="true">Read the article →</span>
-        </li><li class="card post-card">
+        </li><li class="card post-card" data-cat="holidays">
           <img class="post-thumb" src="../../assets/blog/jedlo-na-silvestra-640.webp" alt="Tray of open sandwiches and canapés with glasses of sparkling wine and bowls of nuts on a festive table" width="640" height="357" loading="lazy">
-          <p class="meta"><time datetime="2026-12-05">5 December 2026</time></p>
+          <p class="meta"><time datetime="2026-12-05">5 December 2026</time> · <span class="post-cat">Holidays</span></p>
           <h2><a href="how-much-party-food-per-person.html">How much party food per person? New Year&#x27;s Eve guide</a></h2>
           <p>How much party food per person: open sandwiches, canapés and sparkling wine, a shopping list for 10 guests and a New Year&#x27;s Eve shopping timeline.</p>
           <span class="post-more" aria-hidden="true">Read the article →</span>
-        </li><li class="card post-card">
+        </li><li class="card post-card" data-cat="holidays saving">
           <img class="post-thumb" src="../../assets/blog/vratenie-darceka-640.webp" alt="Wrapped Christmas presents and a cardboard parcel on a table next to a Christmas tree." width="640" height="357" loading="lazy">
-          <p class="meta"><time datetime="2026-12-04">4 December 2026</time></p>
+          <p class="meta"><time datetime="2026-12-04">4 December 2026</time> · <span class="post-cat">Holidays</span></p>
           <h2><a href="how-to-return-a-christmas-gift.html">How to return a Christmas gift: EU deadlines and rules 2026</a></h2>
           <p>How to return a Christmas gift in the EU: when the 14-day rule applies, why online deadlines often end before Christmas, and what shops owe you.</p>
           <span class="post-more" aria-hidden="true">Read the article →</span>
-        </li><li class="card post-card">
+        </li><li class="card post-card" data-cat="saving">
           <img class="post-thumb" src="../../assets/blog/jedalnicek-na-tyzden-640.webp" alt="Kitchen table with a week&#x27;s ingredients: whole chicken, potatoes, carrots, onions, peppers, eggs, quark, pasta and bread." width="640" height="357" loading="lazy">
-          <p class="meta"><time datetime="2026-12-04">4 December 2026</time></p>
+          <p class="meta"><time datetime="2026-12-04">4 December 2026</time> · <span class="post-cat">Saving and shopping</span></p>
           <h2><a href="weekly-meal-plan-family-of-4.html">Weekly meal plan for a family of 4: 7 meals from one shop</a></h2>
           <p>A weekly meal plan for a family of 4: 7 hot meals, a shopping list with quantities and the cost at official Slovak and Czech prices.</p>
           <span class="post-more" aria-hidden="true">Read the article →</span>
-        </li><li class="card post-card">
+        </li><li class="card post-card" data-cat="saving">
           <img class="post-thumb" src="../../assets/blog/ako-spoznat-falosnu-zlavu-640.webp" alt="Supermarket shelf with blank price labels next to coffee, chocolate advent calendars and laundry detergent." width="640" height="357" loading="lazy">
-          <p class="meta"><time datetime="2026-12-03">3 December 2026</time></p>
+          <p class="meta"><time datetime="2026-12-03">3 December 2026</time> · <span class="post-cat">Saving and shopping</span></p>
           <h2><a href="how-to-spot-fake-discounts.html">How to Spot Fake Discounts: the EU 30-Day Price Rule</a></h2>
           <p>How to spot fake discounts in EU shops and online: what the price label must show, how to work out the real discount, and what inspectors found.</p>
           <span class="post-more" aria-hidden="true">Read the article →</span>
-        </li><li class="card post-card">
+        </li><li class="card post-card" data-cat="holidays storage">
           <img class="post-thumb" src="../../assets/blog/co-zamrazit-vopred-na-vianoce-640.webp" alt="Cabbage soup in flat freezer bags, raw breaded cutlets on a lined tray and a wrapped sweet loaf ready for the freezer" width="640" height="357" loading="lazy">
-          <p class="meta"><time datetime="2026-12-03">3 December 2026</time></p>
+          <p class="meta"><time datetime="2026-12-03">3 December 2026</time> · <span class="post-cat">Holidays</span></p>
           <h2><a href="what-christmas-food-can-you-freeze-ahead.html">What Christmas Food Can You Freeze Ahead? Table and Timeline</a></h2>
           <p>What Christmas food can you freeze ahead: soups, breaded cutlets, bread. A freezer-time table, a two-weekend plan and safe thawing and refreezing rules.</p>
           <span class="post-more" aria-hidden="true">Read the article →</span>
-        </li><li class="card post-card">
+        </li><li class="card post-card" data-cat="storage">
           <img class="post-thumb" src="../../assets/blog/datum-minimalnej-trvanlivosti-640.webp" alt="Kitchen shelf with dry foods, tins, eggs and yoghurt pots ready for a date check." width="640" height="357" loading="lazy">
-          <p class="meta"><time datetime="2026-12-02">2 December 2026</time></p>
+          <p class="meta"><time datetime="2026-12-02">2 December 2026</time> · <span class="post-cat">Storage and shelf life</span></p>
           <h2><a href="best-before-vs-use-by.html">Best before vs use by: what you can still eat after the date</a></h2>
           <p>Best before vs use by explained: what is safe to eat after the date, when to bin food, why eggs are the exception and how shops sell past-date food.</p>
           <span class="post-more" aria-hidden="true">Read the article →</span>
-        </li><li class="card post-card">
+        </li><li class="card post-card" data-cat="holidays storage">
           <img class="post-thumb" src="../../assets/blog/zemiakovy-salat-na-vianoce-640.webp" alt="A bowl of homemade potato salad with carrots, peas and pickles on a wooden kitchen table." width="640" height="357" loading="lazy">
-          <p class="meta"><time datetime="2026-12-02">2 December 2026</time></p>
+          <p class="meta"><time datetime="2026-12-02">2 December 2026</time> · <span class="post-cat">Holidays</span></p>
           <h2><a href="how-much-potato-salad-per-person.html">How much potato salad per person (and how long it lasts)</a></h2>
           <p>How much potato salad per person: an ingredient table for 4 to 12 servings, a make-ahead timeline and how long it lasts in the fridge.</p>
           <span class="post-more" aria-hidden="true">Read the article →</span>
-        </li><li class="card post-card">
+        </li><li class="card post-card" data-cat="holidays">
           <img class="post-thumb" src="../../assets/blog/nakupny-zoznam-vianocne-pecenie-640.webp" alt="A paper bag of flour, butter, eggs, ground nuts, honey, coconut and icing sugar on a wooden table, ready for Christmas baking." width="640" height="357" loading="lazy">
-          <p class="meta"><time datetime="2026-12-01">1 December 2026</time></p>
+          <p class="meta"><time datetime="2026-12-01">1 December 2026</time> · <span class="post-cat">Holidays</span></p>
           <h2><a href="christmas-baking-shopping-list.html">Christmas baking shopping list: exact amounts for 5 cookies</a></h2>
           <p>A Christmas baking shopping list with exact amounts for 5 classic cookies, what to check in your pantry first, and 2026 butter and nut prices.</p>
           <span class="post-more" aria-hidden="true">Read the article →</span>
-        </li><li class="card post-card">
+        </li><li class="card post-card" data-cat="holidays storage">
           <img class="post-thumb" src="../../assets/blog/vianocny-kapor-640.webp" alt="Fresh carp portions in a glass bowl on a wooden board in a kitchen, with lemon, parsley and salt beside them." width="640" height="357" loading="lazy">
-          <p class="meta"><time datetime="2026-12-01">1 December 2026</time></p>
+          <p class="meta"><time datetime="2026-12-01">1 December 2026</time> · <span class="post-cat">Holidays</span></p>
           <h2><a href="christmas-carp-when-to-buy-how-to-store.html">Christmas carp: when to buy it and how to store it safely</a></h2>
           <p>Christmas carp: when to buy it, how long it keeps in the fridge and freezer, why not in the bath, and what it costs in 2026. With a table and a timeline.</p>
           <span class="post-more" aria-hidden="true">Read the article →</span>
-        </li><li class="card post-card">
+        </li><li class="card post-card" data-cat="saving">
           <img class="post-thumb" src="../../assets/blog/kolko-minie-rodina-na-jedlo-640.webp" alt="Kitchen table with a week&#x27;s groceries: bread, milk, eggs, vegetables, fruit and paper receipts." width="640" height="357" loading="lazy">
-          <p class="meta"><time datetime="2026-11-30">30 November 2026</time></p>
+          <p class="meta"><time datetime="2026-11-30">30 November 2026</time> · <span class="post-cat">Saving and shopping</span></p>
           <h2><a href="how-much-does-a-family-spend-on-food-per-month.html">How Much Does a Family Spend on Food per Month? 2026 Data</a></h2>
           <p>A family of four spends about €450 a month on food in Slovakia and CZK 13,400 in Czechia (2025 official data). A table for 1–5 people and how to work out yours.</p>
           <span class="post-more" aria-hidden="true">Read the article →</span>
-        </li><li class="card post-card">
+        </li><li class="card post-card" data-cat="app">
           <img class="post-thumb" src="../../assets/blog/porovnanie-aplikacii-nakupny-zoznam-640.webp" alt="A hand carrying a shopping bag with vegetables and bread in a kitchen" width="640" height="357" loading="lazy">
-          <p class="meta"><time datetime="2026-11-30">30 November 2026</time></p>
+          <p class="meta"><time datetime="2026-11-30">30 November 2026</time> · <span class="post-cat">The Shoppie app</span></p>
           <h2><a href="best-shopping-list-apps.html">Best grocery list app 2026: 9 shopping list apps compared</a></h2>
           <p>What is the best grocery list app? We compare 9 shopping list apps on price, ads, family sharing, iPhone and Android, and privacy.</p>
           <span class="post-more" aria-hidden="true">Read the article →</span>
-        </li><li class="card post-card">
+        </li><li class="card post-card" data-cat="holidays">
           <img class="post-thumb" src="../../assets/blog/otvaracie-hodiny-vianoce-2026-640.webp" alt="Kitchen counter with paper bags full of groceries, bread, vegetables and a fir sprig in soft winter morning light." width="640" height="357" loading="lazy">
-          <p class="meta"><time datetime="2026-11-30">30 November 2026</time></p>
+          <p class="meta"><time datetime="2026-11-30">30 November 2026</time> · <span class="post-cat">Holidays</span></p>
           <h2><a href="christmas-shop-opening-hours-2026.html">Christmas shop opening hours 2026: when to buy food</a></h2>
           <p>Christmas shop opening hours 2026 in Slovakia and Czechia: which days shops are closed, where you can still buy food and how to plan your grocery shop.</p>
           <span class="post-more" aria-hidden="true">Read the article →</span>
-        </li><li class="card post-card">
+        </li><li class="card post-card" data-cat="holidays storage">
           <img class="post-thumb" src="../../assets/blog/upratat-chladnicku-pred-vianocami-640.webp" alt="A clean, half-open fridge with neatly arranged jars, cheeses, vegetables and glass containers in a cosy kitchen." width="640" height="357" loading="lazy">
-          <p class="meta"><time datetime="2026-11-27">27 November 2026</time></p>
+          <p class="meta"><time datetime="2026-11-27">27 November 2026</time> · <span class="post-cat">Holidays</span></p>
           <h2><a href="make-room-in-the-fridge-for-christmas.html">How to make room in the fridge for Christmas food</a></h2>
           <p>How to make room in the fridge for Christmas: what to eat up and throw out, what to move to the freezer or a cool spot, and how to pack it safely.</p>
           <span class="post-more" aria-hidden="true">Read the article →</span>
-        </li><li class="card post-card">
+        </li><li class="card post-card" data-cat="holidays saving">
           <img class="post-thumb" src="../../assets/blog/usetrit-na-vianocnom-nakupe-640.webp" alt="Kitchen table with a canvas bag, flour, nuts, potatoes and Christmas ingredients laid out for planning the food shop" width="640" height="357" loading="lazy">
-          <p class="meta"><time datetime="2026-11-25">25 November 2026</time></p>
+          <p class="meta"><time datetime="2026-11-25">25 November 2026</time> · <span class="post-cat">Holidays</span></p>
           <h2><a href="how-to-save-money-on-christmas-food.html">How to save money on Christmas food: practical tips</a></h2>
           <p>How to save money on Christmas food: set a budget, plan the menu, check what you have, use offers wisely and buy at the right time, with fewer leftovers.</p>
           <span class="post-more" aria-hidden="true">Read the article →</span>
-        </li><li class="card post-card">
+        </li><li class="card post-card" data-cat="holidays storage">
           <img class="post-thumb" src="../../assets/blog/skladovanie-vianocnych-kolacov-640.webp" alt="Tin boxes of Christmas cookies layered with baking paper: jam-filled linzer cookies, vanilla crescents and gingerbread" width="640" height="357" loading="lazy">
-          <p class="meta"><time datetime="2026-11-25">25 November 2026</time></p>
+          <p class="meta"><time datetime="2026-11-25">25 November 2026</time> · <span class="post-cat">Holidays</span></p>
           <h2><a href="how-to-store-christmas-cookies.html">How to store Christmas cookies so they last until the holidays</a></h2>
           <p>How to store Christmas cookies: which to bake first, where to keep them, which ones freeze well and how to handle cream-filled treats so nothing goes to waste.</p>
           <span class="post-more" aria-hidden="true">Read the article →</span>
-        </li><li class="card post-card">
+        </li><li class="card post-card" data-cat="holidays saving">
           <img class="post-thumb" src="../../assets/blog/vianocny-nakupny-zoznam-640.webp" alt="A paper grocery bag with flour, butter, eggs, walnuts and tangerines on a wooden table with fir branches and fairy lights" width="640" height="357" loading="lazy">
-          <p class="meta"><time datetime="2026-11-23">23 November 2026</time></p>
+          <p class="meta"><time datetime="2026-11-23">23 November 2026</time> · <span class="post-cat">Holidays</span></p>
           <h2><a href="christmas-food-shopping-list.html">Christmas food shopping list: how to plan it and waste less</a></h2>
           <p>How to make a Christmas food shopping list, when to buy what, and how to waste less food over the holidays. A 6-step plan with a shopping timeline.</p>
           <span class="post-more" aria-hidden="true">Read the article →</span>
@@ -546,20 +552,21 @@
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <nav aria-label="Shoppie">
-      <a href="../funkcie/">Features</a> ·
-      <a href="../navody/">Guides</a> ·
-      <a href="../blog/">Blog</a> ·
-      <a href="../nastroje/">Tools</a> ·
-      <a href="../support.html">Support</a> ·
-      <a href="../privacy.html">Privacy</a> ·
-      <a href="../accessibility.html">Accessibility</a> ·
-      <a href="../about.html">About</a> ·
-      <a href="../legal.html">Legal notice</a> ·
-      <a href="mailto:christianm@outlook.sk">christianm@outlook.sk</a>
-    </nav>
-    <p class="footer-social">Follow us: <a href="https://www.facebook.com/profile.php?id=61597168731425" rel="me noopener">Facebook</a> · <a href="https://www.instagram.com/theshoppieapp/" rel="me noopener">Instagram</a> · <a href="https://www.pinterest.com/shoppieapp/" rel="me noopener">Pinterest</a></p>
-    <p>© 2026 Christián Marušák</p>
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a class="brand" href="../"><img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="" width="40" height="40" loading="lazy">Shoppie</a>
+        <p>The iPhone shopping list that learns. Free, no ads and no sign-up.</p>
+        <a class="store-badge" href="https://apps.apple.com/sk/app/id6832107172?pt=129726386&amp;ct=web-footer-en&amp;mt=8"><img src="../../assets/badges/app-store-en.svg" alt="Download on the App Store" width="162" height="54"></a>
+        <p class="footer-social"><span>Follow us:</span> <a href="https://www.facebook.com/profile.php?id=61597168731425" rel="me noopener">Facebook</a><a href="https://www.instagram.com/theshoppieapp/" rel="me noopener">Instagram</a><a href="https://www.pinterest.com/shoppieapp/" rel="me noopener">Pinterest</a></p>
+      </div>
+      <nav class="footer-nav" aria-label="Shoppie">
+        <div class="footer-col"><h2 class="footer-h">App</h2><ul><li><a href="../funkcie/">Features</a></li><li><a href="../shoppie-1-2.html">What’s new in 1.2</a></li><li><a href="../#roadmap">What’s coming</a></li><li><a href="../about.html">About</a></li></ul></div>
+        <div class="footer-col"><h2 class="footer-h">Help</h2><ul><li><a href="../navody/">Guides</a></li><li><a href="../support.html">Support</a></li><li><a href="../accessibility.html">Accessibility</a></li><li><a href="mailto:christianm@outlook.sk">Email us</a></li></ul></div>
+        <div class="footer-col"><h2 class="footer-h">Tips and tools</h2><ul><li><a href="../blog/">Blog</a></li><li><a href="../nastroje/">Tools</a></li><li><a href="../index-kosika/">Basket Index</a></li></ul></div>
+        <div class="footer-col"><h2 class="footer-h">Privacy and legal</h2><ul><li><a href="../privacy.html">Privacy</a></li><li><a href="../legal.html">Legal notice</a></li><li class="footer-cookies"></li></ul></div>
+      </nav>
+    </div>
+    <p class="footer-bottom">© 2026 Christián Marušák · <a href="mailto:christianm@outlook.sk">christianm@outlook.sk</a></p>
   </div>
 </footer>
 </body>

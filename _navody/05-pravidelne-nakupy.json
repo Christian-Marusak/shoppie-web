@@ -10,27 +10,35 @@
     "sk": {
       "slug": "pravidelne-nakupy-opakovane-polozky",
       "title": "Ako nastaviť pravidelné nákupy",
-      "description": "Ako v Shoppie nastaviť pravidelné položky – napríklad kávu každé 2 týždne –, ktoré sa samy pridajú do nákupného zoznamu.",
+      "description": "Ako v Shoppie nastaviť pravidelné položky – napríklad kávu každé 2 týždne alebo toaletný papier raz za mesiac –, ktoré sa samy pridajú do zoznamu.",
       "keywords": [
         "pravidelné nákupy",
         "opakované položky v nákupnom zozname",
         "pripomienka nákupu"
       ],
-      "summary": "Pri veciach, ktoré kupujete pravidelne, nastavíte, ako často ich kupujete. Shoppie ich potom v zvolený deň sám pridá do nákupného zoznamu.",
+      "summary": "Pri veciach, ktoré kupujete pravidelne, nastavíte, ako často ich kupujete, napríklad kávu každé 2 týždne. Shoppie ich v zvolený deň sám pridá do nákupného zoznamu, keď aplikáciu otvoríte. Nájdete ich v karte Zoznam pod ⋯ → Pravidelné položky.",
       "steps": [
         {
           "title": "Otvorte pravidelné položky",
-          "text": "<p>V karte Zoznam ťuknite vpravo hore na <strong>⋯</strong> a vyberte <strong>Pravidelné položky</strong>. Alebo podržte položku v zozname a zvoľte <strong>Pridávať pravidelne</strong>.</p>",
+          "text": "<p>V karte Zoznam ťuknite vpravo hore na <strong>⋯</strong> a vyberte <strong>Pravidelné položky</strong>. Uvidíte prehľad všetkých pravidelných vecí: čo, koľko, ako často a kedy sa pridajú najbližšie – napríklad <em>Káva, 1 bal, každé 2 týždne, 15. 12.</em></p>",
           "img": "05-1"
         },
         {
+          "title": "Pridajte pravidelnú položku",
+          "text": "<p>Ťuknite vpravo hore na <strong>+</strong>. Do poľa <strong>Názov</strong> napíšte vec, napríklad <em>Káva</em>, a v časti <strong>Množstvo</strong> nastavte 1 bal.</p><p>Rýchlejšie to ide priamo zo zoznamu: <strong>podržte</strong> položku, ktorú už v zozname máte, a zvoľte <strong>Pridávať pravidelne</strong>.</p>"
+        },
+        {
           "title": "Nastavte, ako často",
-          "text": "<p>Ťuknite na <strong>+</strong> (Pridať pravidelnú položku), zadajte položku, zapnite <strong>Opakovať</strong> a nastavte napríklad <em>každé 2 týždne</em> (Dni / Týždne / Mesiace). V riadku <strong>Nabudúce</strong> vidíte, kedy sa pridá.</p>",
+          "text": "<p>V časti <strong>Kedy</strong> zapnite <strong>Opakovať</strong>, tlačidlami − a + nastavte číslo a vyberte <strong>Dni</strong>, <strong>Týždne</strong> alebo <strong>Mesiace</strong>. V riadku <strong>Nabudúce</strong> vyberiete deň, kedy sa vec pridá prvý raz. Potom sa to opakuje samo. Uložte zelenou fajkou ✓.</p><p>Príklady z bežnej domácnosti:</p><ul><li>káva – každé 2 týždne,</li><li>toaletný papier – každý mesiac,</li><li>tablety do umývačky – každých 6 týždňov,</li><li>krmivo pre psa – každé 3 týždne.</li></ul>",
           "img": "05-2"
         },
         {
           "title": "Shoppie ju pridá sám",
-          "text": "<p>V zvolený deň sa položka objaví v nákupnom zozname. Pozastaviť ju môžete potiahnutím doprava.</p>"
+          "text": "<p>V zvolený deň sa vec objaví v nákupnom zozname, keď otvoríte Shoppie. Nič nemusíte písať ani si pamätať.</p><p>Ak tam vec z minula ešte čaká (kávu ste minule nekúpili), druhý raz sa nepridá, len sa jej <strong>zvýši množstvo</strong> – napríklad z 1 bal na 2 bal. Pri nákupe teda hneď vidíte, že vám chýba viac.</p>"
+        },
+        {
+          "title": "Pozastavte alebo upravte",
+          "text": "<p>Idete na dva týždne k moru? V prehľade pravidelných položiek vec <strong>potiahnite doprava</strong> a pozastavte ju. Kým je pozastavená, do zoznamu sa nepridáva.</p><p><strong>Tip:</strong> Pravidelné položky sa zdieľajú so <a href=\"zdielat-nakupny-zoznam-s-rodinou-iphone.html\">spoločnou domácnosťou</a>. Stačí ich nastaviť raz a zoznam uvidí celá rodina.</p><p>Pravidelné položky sa hodia na veci s pevným rytmom. Na ostatné nákupy vám Shoppie ponúkne <a href=\"navrhy-co-dochadza.html\">návrhy „Možno ti chýba“</a>.</p>"
         }
       ],
       "faq": [
@@ -39,109 +47,145 @@
           "a": "Áno. Pravidelné položky sa zdieľajú s domácnosťou, takže sa objavia v zozname všetkým členom."
         },
         {
+          "q": "Čo ak vec z minula ešte v zozname je?",
+          "a": "Nepridá sa druhýkrát. Shoppie jej len zvýši množstvo, napríklad z 1 balenia na 2."
+        },
+        {
           "q": "Dá sa funkcia vypnúť?",
-          "a": "Áno, v Nastavenia → Zoznam a nákup → Pravidelné položky."
+          "a": "Áno, v Nastavenia → Zoznam a nákup → Pravidelné položky. Viac o funkcii: <a href=\"../funkcie/pravidelne-nakupy.html\">pravidelné nákupy</a>."
         }
       ]
     },
     "cs": {
       "slug": "pravidelne-nakupy-opakovane-polozky",
       "title": "Jak nastavit pravidelné nákupy",
-      "description": "Jak v Shoppie nastavit pravidelné položky – například kávu každé 2 týdny –, které se samy přidají do nákupního seznamu.",
+      "description": "Jak v Shoppie nastavit pravidelné položky – například kávu každé 2 týdny nebo toaletní papír jednou za měsíc –, které se samy přidají do seznamu.",
       "keywords": [
         "pravidelné nákupy",
         "opakované položky v nákupním seznamu",
         "připomínka nákupu"
       ],
-      "summary": "U věcí, které kupujete pravidelně, nastavíte, jak často je kupujete. Shoppie je pak ve zvolený den sám přidá do nákupního seznamu.",
+      "summary": "U věcí, které kupujete pravidelně, nastavíte, jak často je kupujete, například kávu každé 2 týdny. Shoppie je ve zvolený den sám přidá do nákupního seznamu, když aplikaci otevřete. Najdete je v kartě Seznam pod ⋯ → Pravidelné položky.",
       "steps": [
         {
           "title": "Otevřete pravidelné položky",
-          "text": "<p>V kartě Seznam klepněte vpravo nahoře na <strong>⋯</strong> a vyberte <strong>Pravidelné položky</strong>. Nebo podržte položku v seznamu a zvolte <strong>Přidávat pravidelně</strong>.</p>",
+          "text": "<p>V kartě Seznam klepněte vpravo nahoře na <strong>⋯</strong> a vyberte <strong>Pravidelné položky</strong>. Uvidíte přehled všech pravidelných věcí: co, kolik, jak často a kdy se přidají nejbližší – například <em>Káva, 1 bal, každé 2 týdny, 15. 12.</em></p>",
           "img": "05-1"
         },
         {
+          "title": "Přidejte pravidelnou položku",
+          "text": "<p>Klepněte vpravo nahoře na <strong>+</strong>. Do pole <strong>Název</strong> napište věc, například <em>Káva</em>, a v části <strong>Množství</strong> nastavte 1 bal.</p><p>Rychleji to jde přímo ze seznamu: <strong>podržte</strong> položku, kterou už v seznamu máte, a zvolte <strong>Přidávat pravidelně</strong>.</p>"
+        },
+        {
           "title": "Nastavte, jak často",
-          "text": "<p>Klepněte na <strong>+</strong> (Přidat pravidelnou položku), zadejte položku, zapněte <strong>Opakovat</strong> a nastavte například <em>každé 2 týdny</em> (Dny / Týdny / Měsíce). V řádku <strong>Příště</strong> vidíte, kdy se přidá.</p>",
+          "text": "<p>V části <strong>Kdy</strong> zapněte <strong>Opakovat</strong>, tlačítky − a + nastavte číslo a vyberte <strong>Dny</strong>, <strong>Týdny</strong> nebo <strong>Měsíce</strong>. V řádku <strong>Příště</strong> vyberete den, kdy se věc přidá poprvé. Pak se to opakuje samo. Uložte zelenou fajfkou ✓.</p><p>Příklady z běžné domácnosti:</p><ul><li>káva – každé 2 týdny,</li><li>toaletní papír – každý měsíc,</li><li>tablety do myčky – každých 6 týdnů,</li><li>granule pro psa – každé 3 týdny.</li></ul>",
           "img": "05-2"
         },
         {
           "title": "Shoppie ji přidá sám",
-          "text": "<p>Ve zvolený den se položka objeví v nákupním seznamu. Pozastavit ji můžete potažením doprava.</p>"
+          "text": "<p>Ve zvolený den se věc objeví v nákupním seznamu, když otevřete Shoppie. Nic nemusíte psát ani si pamatovat.</p><p>Pokud tam věc z minula ještě čeká (kávu jste minule nekoupili), podruhé se nepřidá, jen se jí <strong>zvýší množství</strong> – například z 1 bal na 2 bal. Při nákupu tak hned vidíte, že vám chybí víc.</p>"
+        },
+        {
+          "title": "Pozastavte nebo upravte",
+          "text": "<p>Jedete na dva týdny k moři? V přehledu pravidelných položek věc <strong>přetáhněte doprava</strong> a pozastavte ji. Dokud je pozastavená, do seznamu se nepřidává.</p><p><strong>Tip:</strong> Pravidelné položky se sdílejí se <a href=\"sdilet-nakupni-seznam-s-rodinou-iphone.html\">společnou domácností</a>. Stačí je nastavit jednou a seznam uvidí celá rodina.</p><p>Pravidelné položky se hodí na věci s pevným rytmem. Na ostatní nákupy vám Shoppie nabídne <a href=\"navrhy-co-dochazi.html\">návrhy „Možná ti chybí“</a>.</p>"
         }
       ],
       "faq": [
         {
           "q": "Přidají se pravidelné položky i rodině?",
-          "a": "Ano. Pravidelné položky se sdílí s domácností, takže se objeví v seznamu všem členům."
+          "a": "Ano. Pravidelné položky se sdílejí s domácností, takže se objeví v seznamu všem členům."
+        },
+        {
+          "q": "Co když věc z minula ještě v seznamu je?",
+          "a": "Nepřidá se podruhé. Shoppie jí jen zvýší množství, například z 1 balení na 2."
         },
         {
           "q": "Dá se funkce vypnout?",
-          "a": "Ano, v Nastavení → Seznam a nákup → Pravidelné položky."
+          "a": "Ano, v Nastavení → Seznam a nákup → Pravidelné položky. Víc o funkci: <a href=\"../funkcie/pravidelne-nakupy.html\">pravidelné nákupy</a>."
         }
       ]
     },
     "en": {
       "slug": "regular-items-repeat-purchases",
-      "title": "How to set up regular items",
-      "description": "How to set up regular items in Shoppie – such as coffee every 2 weeks – that are added to your shopping list automatically.",
+      "title": "How to set up recurring items",
+      "description": "How to set up recurring items in Shoppie – such as coffee every 2 weeks or toilet paper once a month – that are added to your shopping list automatically.",
       "keywords": [
         "regular items shopping list",
         "repeat purchases",
         "recurring shopping list items"
       ],
-      "summary": "For things you buy regularly, set how often you buy them. Shoppie then adds them to your shopping list on the chosen day.",
+      "summary": "For things you buy regularly, set how often you buy them, for example coffee every 2 weeks. On the chosen day, Shoppie adds them to your shopping list by itself when you open the app. You’ll find them on the List tab under ⋯ → Regular Items.",
       "steps": [
         {
           "title": "Open Regular Items",
-          "text": "<p>On the List tab, tap <strong>⋯</strong> at the top right and choose <strong>Regular Items</strong>. Or touch and hold an item on your list and choose <strong>Add Regularly</strong>.</p>",
+          "text": "<p>On the List tab, tap <strong>⋯</strong> at the top right and choose <strong>Regular Items</strong>. You see an overview of all your recurring items: what, how much, how often and when each is added next – for example <em>Coffee, 1 pack, every 2 weeks, 15 Dec</em>.</p>",
           "img": "05-1"
         },
         {
+          "title": "Add a recurring item",
+          "text": "<p>Tap <strong>+</strong> at the top right. In <strong>Name</strong>, type the item, for example <em>Coffee</em>, and set 1 pack under <strong>Quantity</strong>.</p><p>It’s quicker straight from your list: <strong>touch and hold</strong> an item that’s already there and choose <strong>Add Regularly</strong>.</p>"
+        },
+        {
           "title": "Set how often",
-          "text": "<p>Tap <strong>+</strong> (Add Regular Item), enter the item, turn on <strong>Repeat</strong> and set, for example, <em>every 2 weeks</em> (Days / Weeks / Months). <strong>Next time</strong> shows when it will be added.</p>",
+          "text": "<p>Under <strong>When</strong>, turn on <strong>Repeat</strong>, set the number with − and + and choose <strong>Days</strong>, <strong>Weeks</strong> or <strong>Months</strong>. In <strong>Next time</strong>, pick the day it’s added first. After that it repeats by itself. Save with the green ✓.</p><p>Examples from an ordinary household:</p><ul><li>coffee – every 2 weeks,</li><li>toilet paper – every month,</li><li>dishwasher tablets – every 6 weeks,</li><li>dog food – every 3 weeks.</li></ul>",
           "img": "05-2"
         },
         {
           "title": "Shoppie adds it for you",
-          "text": "<p>On the chosen day, the item appears on your list. Swipe right to pause it.</p>"
+          "text": "<p>On the chosen day, the item appears on your shopping list when you open Shoppie. Nothing to type or remember.</p><p>If the item from last time is still waiting on the list (you didn’t buy coffee last time), it isn’t added twice – its <strong>quantity goes up</strong> instead, for example from 1 pack to 2. In the shop you see right away that you need more.</p>"
+        },
+        {
+          "title": "Pause or change it",
+          "text": "<p>Off to the seaside for two weeks? In the Regular Items overview, <strong>swipe the item right</strong> to pause it. While it’s paused, it isn’t added to your list.</p><p><strong>Tip:</strong> Recurring items are shared with your <a href=\"share-shopping-list-with-family-iphone.html\">household</a>. Set them up once and the whole family sees them on the list.</p><p>Recurring items suit things with a fixed rhythm. For everything else, Shoppie offers <a href=\"suggestions-what-you-are-running-out-of.html\">“You might need” suggestions</a>.</p>"
         }
       ],
       "faq": [
         {
-          "q": "Are regular items added for my family too?",
-          "a": "Yes. Regular items are shared with your household, so they appear on everyone’s list."
+          "q": "Are recurring items added for my family too?",
+          "a": "Yes. Recurring items are shared with your household, so they appear on everyone’s list."
+        },
+        {
+          "q": "What if the item from last time is still on the list?",
+          "a": "It isn’t added again. Shoppie just raises the quantity, for example from 1 pack to 2."
         },
         {
           "q": "Can I turn the feature off?",
-          "a": "Yes, in Settings → List &amp; Shopping → Regular Items."
+          "a": "Yes, in Settings → List &amp; Shopping → Regular Items. More about the feature: <a href=\"../funkcie/recurring-shopping-list.html\">recurring shopping list</a>."
         }
       ]
     },
     "de": {
       "slug": "regelmaessige-artikel",
       "title": "Regelmäßige Artikel einrichten: automatisch auf die Liste",
-      "description": "So richten Sie in Shoppie regelmäßige Artikel ein – etwa Kaffee alle 2 Wochen –, die automatisch auf Ihre Einkaufsliste kommen.",
+      "description": "So richten Sie in Shoppie regelmäßige Artikel ein – etwa Kaffee alle 2 Wochen oder Toilettenpapier einmal im Monat –, die von selbst auf die Liste kommen.",
       "keywords": [
         "regelmäßige Artikel",
         "wiederkehrende Einkäufe",
         "Einkaufsliste automatisch"
       ],
-      "summary": "Für regelmäßige Artikel legen Sie fest, wie oft Sie sie kaufen. Shoppie setzt sie dann am gewählten Tag von selbst auf Ihre Einkaufsliste.",
+      "summary": "Für Artikel, die Sie regelmäßig kaufen, legen Sie fest, wie oft Sie sie kaufen, etwa Kaffee alle 2 Wochen. Am gewählten Tag setzt Shoppie sie von selbst auf Ihre Einkaufsliste, sobald Sie die App öffnen. Sie finden sie im Tab Liste unter ⋯ → Regelmäßige Artikel.",
       "steps": [
         {
           "title": "Regelmäßige Artikel öffnen",
-          "text": "<p>Tippen Sie im Tab Liste oben rechts auf <strong>⋯</strong> und wählen Sie <strong>Regelmäßige Artikel</strong>. Oder halten Sie einen Artikel auf der Liste gedrückt und wählen Sie <strong>Regelmäßig hinzufügen</strong>.</p>",
+          "text": "<p>Tippen Sie im Tab Liste oben rechts auf <strong>⋯</strong> und wählen Sie <strong>Regelmäßige Artikel</strong>. Sie sehen alle regelmäßigen Artikel im Überblick: was, wie viel, wie oft und wann sie als Nächstes kommen – zum Beispiel <em>Kaffee, 1 Pck., alle 2 Wochen, 15.12.</em></p>",
           "img": "05-1"
         },
         {
+          "title": "Regelmäßigen Artikel hinzufügen",
+          "text": "<p>Tippen Sie oben rechts auf <strong>+</strong>. Geben Sie bei <strong>Name</strong> den Artikel ein, etwa <em>Kaffee</em>, und stellen Sie unter <strong>Menge</strong> 1 Pck. ein.</p><p>Schneller geht es direkt aus der Liste: <strong>Halten</strong> Sie einen Artikel gedrückt, der schon darauf steht, und wählen Sie <strong>Regelmäßig hinzufügen</strong>.</p>"
+        },
+        {
           "title": "Festlegen, wie oft",
-          "text": "<p>Tippen Sie auf <strong>+</strong> (Regelmäßigen Artikel hinzufügen), geben Sie den Artikel ein, schalten Sie <strong>Wiederholen</strong> ein und stellen Sie zum Beispiel <em>alle 2 Wochen</em> ein (Tage / Wochen / Monate). Unter <strong>Wann</strong> sehen Sie, an welchem Tag er hinzugefügt wird.</p>",
+          "text": "<p>Schalten Sie unter <strong>Wann</strong> die Option <strong>Wiederholen</strong> ein, stellen Sie mit − und + die Zahl ein und wählen Sie <strong>Tage</strong>, <strong>Wochen</strong> oder <strong>Monate</strong>. Bei <strong>Nächstes Mal</strong> wählen Sie den Tag, an dem der Artikel zum ersten Mal kommt. Danach wiederholt es sich von selbst. Speichern Sie mit dem grünen ✓.</p><p>Beispiele aus einem ganz normalen Haushalt:</p><ul><li>Kaffee – alle 2 Wochen,</li><li>Toilettenpapier – jeden Monat,</li><li>Spülmaschinentabs – alle 6 Wochen,</li><li>Hundefutter – alle 3 Wochen.</li></ul>",
           "img": "05-2"
         },
         {
           "title": "Shoppie fügt ihn hinzu",
-          "text": "<p>Am gewählten Tag erscheint der Artikel auf Ihrer Liste. Wischen Sie ihn in der Übersicht nach rechts, um ihn zu <strong>pausieren</strong>.</p>"
+          "text": "<p>Am gewählten Tag erscheint der Artikel auf Ihrer Liste, sobald Sie Shoppie öffnen. Sie müssen nichts tippen und an nichts denken.</p><p>Wartet der Artikel vom letzten Mal noch auf der Liste (der Kaffee wurde nicht gekauft), kommt er nicht doppelt – stattdessen <strong>erhöht sich die Menge</strong>, etwa von 1 Pck. auf 2 Pck. So sehen Sie im Geschäft sofort, dass Sie mehr brauchen.</p>"
+        },
+        {
+          "title": "Pausieren oder ändern",
+          "text": "<p>Zwei Wochen Urlaub? Wischen Sie den Artikel in der Übersicht der regelmäßigen Artikel <strong>nach rechts</strong>, um ihn zu pausieren. Solange er pausiert ist, kommt er nicht auf die Liste.</p><p><strong>Tipp:</strong> Regelmäßige Artikel werden mit Ihrem <a href=\"einkaufsliste-mit-familie-teilen-iphone.html\">Haushalt geteilt</a>. Einmal eingerichtet, sieht sie die ganze Familie auf der Liste.</p><p>Regelmäßige Artikel passen für Dinge mit festem Rhythmus. Für alles andere bietet Shoppie <a href=\"vorschlaege-was-fehlt.html\">Vorschläge „Vielleicht brauchst du“</a>.</p>"
         }
       ],
       "faq": [
@@ -150,11 +194,21 @@
           "a": "Ja. Regelmäßige Artikel werden mit Ihrem Haushalt geteilt und erscheinen auf der Liste aller Mitglieder."
         },
         {
+          "q": "Was, wenn der Artikel vom letzten Mal noch auf der Liste steht?",
+          "a": "Er kommt nicht doppelt. Shoppie erhöht nur die Menge, etwa von 1 Packung auf 2."
+        },
+        {
           "q": "Kann ich die Funktion ausschalten?",
           "a": "Ja, in Einstellungen → Liste &amp; Einkauf → <strong>Regelmäßige Artikel</strong>. Beim Ausschalten wird nichts gelöscht. Mehr dazu: <a href=\"../funkcie/regelmaessige-einkaeufe.html\">Regelmäßige Einkäufe</a>."
         }
       ]
     }
   },
-  "updated": "2026-11-26"
+  "recommended": [
+    "zdielat-zoznam",
+    "stitky-na-zozname",
+    "kolesko-oblubenych"
+  ],
+  "feature": "pravidelne-nakupy",
+  "updated": "2026-12-10"
 }

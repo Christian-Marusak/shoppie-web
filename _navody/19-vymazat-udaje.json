@@ -4,141 +4,226 @@
   "group": "other",
   "related": [
     "odobrat-clena",
-    "zmenit-jazyk"
+    "spotreba"
   ],
+  "recommended": [
+    "historia-nakupov",
+    "zaruka"
+  ],
+  "feature": "sukromie",
   "langs": {
     "sk": {
       "slug": "vymazat-udaje-shoppie-icloud",
       "title": "Ako vymazať svoje údaje zo Shoppie a z iCloudu",
-      "description": "Ako v Shoppie vymazať históriu nákupov a Spotrebu a ako odstrániť všetky údaje aplikácie z iPhonu aj z iCloudu.",
+      "description": "Ako v Shoppie vymazať históriu nákupov, Spotrebu, vlastné ceny či vernostné karty a ako odstrániť všetky údaje z iPhonu aj z iCloudu.",
       "keywords": [
         "vymazať údaje aplikácie iCloud",
         "vymazať históriu nákupov",
         "spravovať úložisko iCloud"
       ],
-      "summary": "Históriu nákupov a Spotrebu vymažete v Nastavenia → História a Nastavenia → Spotreba. Všetky údaje Shoppie z iCloudu odstránite v Nastaveniach iPhonu → [vaše meno] → iCloud → Spravovať úložisko → Shoppie. Shoppie o vás nič nezbiera, takže všetky údaje máte pod kontrolou vy.",
+      "summary": "Históriu nákupov vymažete v Nastavenia → História, Spotrebu v Nastavenia → Spotreba. Všetky údaje Shoppie z iCloudu odstránite v Nastaveniach iPhonu → [vaše meno] → iCloud → Spravovať úložisko → Shoppie. Shoppie o vás nič nezbiera, údaje máte pod kontrolou vy.",
       "steps": [
         {
-          "title": "Vymažte históriu alebo Spotrebu",
-          "text": "<p>V karte <strong>Nastavenia</strong> ťuknite na <strong>História</strong> → <strong>Vymazať históriu nákupov</strong>, alebo na <strong>Spotreba</strong> → <strong>Vymazať spotrebu</strong>.</p>",
+          "title": "Vedzte, kde sú vaše údaje",
+          "text": "<p>Shoppie nemá účty ani server. Zoznam, štítky, História, Spotreba, pravidelné položky, záruky, vlastné ceny aj vernostné karty sú len vo vašom iPhone a vo vašom súkromnom iCloude. Preto ich aj mažete len vy – v aplikácii alebo v Nastaveniach iPhonu.</p>"
+        },
+        {
+          "title": "Vymažte históriu nákupov",
+          "text": "<p>V karte <strong>Nastavenia</strong> ťuknite na <strong>História</strong> a dole na červené <strong>Vymazať históriu nákupov</strong>.</p>",
           "img": "19-1"
         },
         {
           "title": "Potvrďte",
-          "text": "<p>Potvrďte <strong>Vymazať</strong>. Pri histórii sa vymažú aj návrhy naučené z nej, pri Spotrebe aj pripomienky. Nedá sa to vrátiť späť. Zoznam, štítky, pravidelné položky a záruky sa tu nemažú – tie zmažete priamo v aplikácii. Vlastnú cenu odstránite v <strong>Odhade nákupu</strong>, vernostnú kartu v <strong>Nastavenia → Vernostné karty</strong> (potiahnite kartu doľava → <strong>Vymazať</strong>).</p>",
+          "text": "<p>Potvrďte <strong>Vymazať</strong>. Vymažú sa minulé nákupy aj <a href=\"navrhy-co-dochadza.html\">návrhy</a> naučené z nich – Shoppie sa bude učiť odznova. Nedá sa to vrátiť späť.</p>",
           "img": "19-2"
         },
         {
-          "title": "Vymažte údaje v iCloude",
-          "text": "<p>Všetko ostatné odstránite v <strong>Nastaveniach iPhonu → [vaše meno] → iCloud → Spravovať úložisko → Shoppie</strong>. Zmazaním aplikácie sa odstránia údaje uložené v iPhone.</p>"
+          "title": "Vymažte Spotrebu",
+          "text": "<p>V <strong>Nastavenia → Spotreba</strong> ťuknite na <strong>Vymazať spotrebu</strong> a potvrďte. Zmiznú všetky potraviny v Spotrebe aj ich ranné <a href=\"pripomienka-datumu-spotreby.html\">pripomienky</a>.</p><p>Ak chcete odstrániť len pár vecí, napríklad zjedený jogurt a vyhodený šalát, v karte Spotreba ťuknite na <strong>••• → Vybrať</strong>, označte ich a ťuknite na <strong>Vymazať vybrané</strong> (novinka vo verzii 1.2).</p><p>Podrobný postup: <a href=\"vymazat-viac-poloziek-naraz.html\">Ako vymazať viac položiek zo zoznamu naraz</a>.</p>"
+        },
+        {
+          "title": "Zmažte ostatné priamo v aplikácii",
+          "text": "<p>Zoznam, štítky, pravidelné položky a záruky sa v Nastaveniach nemažú. Zmažete ich tam, kde sú: položky v zozname, pravidelné položky v ⋯ → Pravidelné položky, záruky v karte Záruky.</p><p>Vlastnú cenu odstránite v <strong>Odhade nákupu</strong>, <a href=\"pridat-vernostne-karty-do-mobilu.html\">vernostnú kartu</a> v <strong>Nastavenia → Vernostné karty</strong> (potiahnite kartu doľava → <strong>Vymazať</strong>). Obe funkcie sú novinka vo verzii 1.2.</p>"
+        },
+        {
+          "title": "Odstráňte všetko z iCloudu",
+          "text": "<p>Všetky údaje naraz odstránite v <strong>Nastaveniach iPhonu → [vaše meno] → iCloud → Spravovať úložisko → Shoppie</strong>. Zmazaním aplikácie sa odstránia údaje uložené v iPhone.</p><p><strong>Častá chyba:</strong> zmazať len aplikáciu. Kópia v iCloude tým nezmizne. Ak ste v <a href=\"zdielat-nakupny-zoznam-s-rodinou-iphone.html\">spoločnej domácnosti</a>, pozrite si najprv návod <a href=\"odobrat-clena-opustit-domacnost.html\">ako opustiť domácnosť</a>.</p>"
         }
       ],
       "faq": [
         {
           "q": "Máte o mne nejaké údaje?",
-          "a": "Nie. Shoppie nezbiera žiadne údaje a nemá server. Všetko je len vo vašom iPhone a vo vašom súkromnom iCloude."
+          "a": "Nie. Shoppie nezbiera žiadne údaje a nemá server. Všetko je len vo vašom iPhone a vo vašom súkromnom iCloude. Viac v <a href=\"../privacy.html\">zásadách ochrany súkromia</a>."
+        },
+        {
+          "q": "Dá sa vymazaná história obnoviť?",
+          "a": "Nie. Vymazanie histórie aj Spotreby sa nedá vrátiť späť."
+        },
+        {
+          "q": "Zmaže sa vymazaním histórie aj môj zoznam?",
+          "a": "Nie. Zoznam, štítky, pravidelné položky a záruky ostanú. Vymažú sa len minulé nákupy a návrhy naučené z nich."
         }
       ]
     },
     "cs": {
       "slug": "smazat-data-shoppie-icloud",
       "title": "Jak smazat svá data ze Shoppie a z iCloudu",
-      "description": "Jak v Shoppie smazat historii nákupů a Spotřebu a jak odstranit všechna data aplikace z iPhonu i z iCloudu.",
+      "description": "Jak v Shoppie smazat historii nákupů, Spotřebu, vlastní ceny či věrnostní karty a jak odstranit všechna data z iPhonu i z iCloudu.",
       "keywords": [
         "smazat data aplikace iCloud",
         "smazat historii nákupů",
         "spravovat úložiště iCloud"
       ],
-      "summary": "Historii nákupů a Spotřebu smažete v Nastavení → Historie a Nastavení → Spotřeba. Všechna data Shoppie z iCloudu odstraníte v Nastavení iPhonu → [vaše jméno] → iCloud → Spravovat úložiště → Shoppie. Shoppie o vás nic nesbírá, takže všechna data máte pod kontrolou vy.",
+      "summary": "Historii nákupů smažete v Nastavení → Historie, Spotřebu v Nastavení → Spotřeba. Všechna data Shoppie z iCloudu odstraníte v Nastavení iPhonu → [vaše jméno] → iCloud → Spravovat úložiště → Shoppie. Shoppie o vás nic nesbírá, data máte pod kontrolou vy.",
       "steps": [
         {
-          "title": "Smažte historii nebo Spotřebu",
-          "text": "<p>V kartě <strong>Nastavení</strong> klepněte na <strong>Historie</strong> → <strong>Smazat historii nákupů</strong>, nebo na <strong>Spotřeba</strong> → <strong>Smazat spotřebu</strong>.</p>",
+          "title": "Vězte, kde jsou vaše data",
+          "text": "<p>Shoppie nemá účty ani server. Seznam, štítky, Historie, Spotřeba, pravidelné položky, záruky, vlastní ceny i věrnostní karty jsou jen ve vašem iPhonu a ve vašem soukromém iCloudu. Proto je také mažete jen vy – v aplikaci nebo v Nastavení iPhonu.</p>"
+        },
+        {
+          "title": "Smažte historii nákupů",
+          "text": "<p>V kartě <strong>Nastavení</strong> klepněte na <strong>Historie</strong> a dole na červené <strong>Smazat historii nákupů</strong>.</p>",
           "img": "19-1"
         },
         {
           "title": "Potvrďte",
-          "text": "<p>Potvrďte <strong>Smazat</strong>. U historie se smažou i návrhy naučené z ní, u Spotřeby i připomínky. Nelze to vrátit zpět. Seznam, štítky, pravidelné položky a záruky se tu nemažou – ty smažete přímo v aplikaci. Vlastní cenu odstraníte v <strong>Odhadu nákupu</strong>, věrnostní kartu v <strong>Nastavení → Věrnostní karty</strong> (přetáhněte kartu doleva → <strong>Smazat</strong>).</p>",
+          "text": "<p>Potvrďte <strong>Smazat</strong>. Smažou se minulé nákupy i <a href=\"navrhy-co-dochazi.html\">návrhy</a> naučené z nich – Shoppie se bude učit znovu. Nelze to vrátit zpět.</p>",
           "img": "19-2"
         },
         {
-          "title": "Smažte data v iCloudu",
-          "text": "<p>Vše ostatní odstraníte v <strong>Nastavení iPhonu → [vaše jméno] → iCloud → Spravovat úložiště → Shoppie</strong>. Smazáním aplikace se odstraní data uložená v iPhonu.</p>"
+          "title": "Smažte Spotřebu",
+          "text": "<p>V <strong>Nastavení → Spotřeba</strong> klepněte na <strong>Smazat spotřebu</strong> a potvrďte. Zmizí všechny potraviny ve Spotřebě i jejich ranní <a href=\"pripominka-data-spotreby.html\">připomínky</a>.</p><p>Pokud chcete odstranit jen pár věcí, třeba snědený jogurt a vyhozený salát, klepněte v kartě Spotřeba na <strong>••• → Vybrat</strong>, označte je a klepněte na <strong>Smazat vybrané</strong> (novinka ve verzi 1.2).</p><p>Podrobný postup: <a href=\"smazat-vice-polozek-najednou.html\">Jak smazat více položek ze seznamu najednou</a>.</p>"
+        },
+        {
+          "title": "Ostatní smažte přímo v aplikaci",
+          "text": "<p>Seznam, štítky, pravidelné položky a záruky se v Nastavení nemažou. Smažete je tam, kde jsou: položky v seznamu, pravidelné položky v ⋯ → Pravidelné položky, záruky v kartě Záruky.</p><p>Vlastní cenu odstraníte v <strong>Odhadu nákupu</strong>, <a href=\"pridat-vernostni-karty-do-mobilu.html\">věrnostní kartu</a> v <strong>Nastavení → Věrnostní karty</strong> (přetáhněte kartu doleva → <strong>Smazat</strong>). Obě funkce jsou novinka ve verzi 1.2.</p>"
+        },
+        {
+          "title": "Odstraňte vše z iCloudu",
+          "text": "<p>Všechna data najednou odstraníte v <strong>Nastavení iPhonu → [vaše jméno] → iCloud → Spravovat úložiště → Shoppie</strong>. Smazáním aplikace se odstraní data uložená v iPhonu.</p><p><strong>Častá chyba:</strong> smazat jen aplikaci. Kopie v iCloudu tím nezmizí. Pokud jste ve <a href=\"sdilet-nakupni-seznam-s-rodinou-iphone.html\">společné domácnosti</a>, podívejte se nejdřív na návod <a href=\"odebrat-clena-opustit-domacnost.html\">jak opustit domácnost</a>.</p>"
         }
       ],
       "faq": [
         {
           "q": "Máte o mně nějaká data?",
-          "a": "Ne. Shoppie nesbírá žádná data a nemá server. Vše je jen ve vašem iPhonu a ve vašem soukromém iCloudu."
+          "a": "Ne. Shoppie nesbírá žádná data a nemá server. Vše je jen ve vašem iPhonu a ve vašem soukromém iCloudu. Více v <a href=\"../privacy.html\">zásadách ochrany soukromí</a>."
+        },
+        {
+          "q": "Dá se smazaná historie obnovit?",
+          "a": "Ne. Smazání historie i Spotřeby nelze vrátit zpět."
+        },
+        {
+          "q": "Smaže se smazáním historie i můj seznam?",
+          "a": "Ne. Seznam, štítky, pravidelné položky a záruky zůstanou. Smažou se jen minulé nákupy a návrhy naučené z nich."
         }
       ]
     },
     "en": {
       "slug": "delete-shoppie-data-icloud",
       "title": "How to delete your Shoppie data from the app and iCloud",
-      "description": "How to clear your shopping history and Pantry in Shoppie, and how to remove all of the app’s data from your iPhone and iCloud.",
+      "description": "How to clear your shopping history, Pantry, own prices or loyalty cards in Shoppie, and how to remove all its data from iPhone and iCloud.",
       "keywords": [
         "delete app data iCloud",
         "clear shopping history",
         "manage iCloud storage"
       ],
-      "summary": "Clear your shopping history and Pantry in Settings → History and Settings → Pantry. Remove all Shoppie data from iCloud in iPhone Settings → [your name] → iCloud → Manage Storage → Shoppie. Shoppie collects nothing about you, so you’re in full control of your data.",
+      "summary": "Clear your shopping history in Settings → History and Pantry in Settings → Pantry. Remove all Shoppie data from iCloud in iPhone Settings → [your name] → iCloud → Manage Storage → Shoppie. Shoppie collects nothing about you, so you’re in full control of your data.",
       "steps": [
         {
-          "title": "Clear history or Pantry",
-          "text": "<p>On the <strong>Settings</strong> tab, tap <strong>History</strong> → <strong>Clear Shopping History</strong>, or <strong>Pantry</strong> → <strong>Clear Pantry</strong>.</p>",
+          "title": "Know where your data lives",
+          "text": "<p>Shoppie has no accounts and no server. Your list, tags, History, Pantry, recurring items, warranties, own prices and loyalty cards are only on your iPhone and in your private iCloud. So only you can delete them – in the app or in iPhone Settings.</p>"
+        },
+        {
+          "title": "Clear your shopping history",
+          "text": "<p>On the <strong>Settings</strong> tab, tap <strong>History</strong>, then the red <strong>Clear Shopping History</strong> at the bottom.</p>",
           "img": "19-1"
         },
         {
           "title": "Confirm",
-          "text": "<p>Confirm with <strong>Delete</strong>. Clearing history also removes the suggestions learned from it; clearing Pantry also removes its reminders. This can’t be undone. The list, tags, regular items and warranties aren’t deleted here – delete those directly in the app. Remove your own prices in the <strong>Shopping estimate</strong>, and a loyalty card in <strong>Settings → Loyalty Cards</strong> (swipe the card left → <strong>Delete</strong>).</p>",
+          "text": "<p>Confirm with <strong>Delete</strong>. Past shopping trips go, and so do the <a href=\"suggestions-what-you-are-running-out-of.html\">suggestions</a> learned from them – Shoppie starts learning again. This can’t be undone.</p>",
           "img": "19-2"
         },
         {
-          "title": "Delete data in iCloud",
-          "text": "<p>Remove everything else in <strong>iPhone Settings → [your name] → iCloud → Manage Storage → Shoppie</strong>. Deleting the app removes the data stored on your iPhone.</p>"
+          "title": "Clear Pantry",
+          "text": "<p>In <strong>Settings → Pantry</strong>, tap <strong>Clear Pantry</strong> and confirm. All food in Pantry disappears, along with its morning <a href=\"best-before-reminder.html\">reminders</a>.</p><p>To remove just a few things, such as a yoghurt you ate and a salad you threw away, tap <strong>••• → Select</strong> on the Pantry tab, mark them and tap <strong>Delete Selected</strong> (new in version 1.2).</p><p>Step by step: <a href=\"delete-several-items-at-once.html\">How to delete several items from your list at once</a>.</p>"
+        },
+        {
+          "title": "Delete everything else in the app",
+          "text": "<p>Your list, tags, recurring items and warranties aren’t deleted in Settings. Delete them where they are: items on the list, recurring items under ⋯ → Regular Items, warranties on the Warranties tab.</p><p>Remove your own prices in the <strong>Shopping estimate</strong>, and a <a href=\"how-to-add-loyalty-cards-to-shoppie.html\">loyalty card</a> in <strong>Settings → Loyalty Cards</strong> (swipe the card left → <strong>Delete</strong>). Both are new in version 1.2.</p>"
+        },
+        {
+          "title": "Remove everything from iCloud",
+          "text": "<p>Remove all data at once in <strong>iPhone Settings → [your name] → iCloud → Manage Storage → Shoppie</strong>. Deleting the app removes the data stored on your iPhone.</p><p><strong>Common mistake:</strong> deleting only the app. That doesn’t remove the copy in iCloud. If you’re in a <a href=\"share-shopping-list-with-family-iphone.html\">shared household</a>, read <a href=\"remove-member-leave-household.html\">how to leave a household</a> first.</p>"
         }
       ],
       "faq": [
         {
           "q": "Do you hold any data about me?",
-          "a": "No. Shoppie collects no data and has no server. Everything stays on your iPhone and in your private iCloud."
+          "a": "No. Shoppie collects no data and has no server. Everything stays on your iPhone and in your private iCloud. More in our <a href=\"../privacy.html\">privacy policy</a>."
+        },
+        {
+          "q": "Can I restore a cleared history?",
+          "a": "No. Clearing history or Pantry can’t be undone."
+        },
+        {
+          "q": "Does clearing history delete my list too?",
+          "a": "No. Your list, tags, recurring items and warranties stay. Only past shopping trips and the suggestions learned from them are deleted."
         }
       ]
     },
     "de": {
       "slug": "shoppie-daten-loeschen-icloud",
       "title": "Shoppie-Daten löschen: in der App und in iCloud",
-      "description": "So können Sie Shoppie-Daten löschen: Einkaufsverlauf und Vorrat in der App sowie alle Daten der App auf Ihrem iPhone und in iCloud.",
+      "description": "So können Sie Shoppie-Daten löschen: Verlauf, Vorrat, eigene Preise oder Kundenkarten in der App sowie alle Daten auf dem iPhone und in iCloud.",
       "keywords": [
         "Shoppie-Daten löschen",
         "App-Daten löschen iCloud",
         "Einkaufsverlauf löschen"
       ],
-      "summary": "So können Sie Shoppie-Daten löschen: Einkaufsverlauf und Vorrat leeren Sie in Einstellungen → Verlauf und Einstellungen → Vorrat. Alle App-Daten von Shoppie in iCloud löschen Sie in den iPhone-Einstellungen → [Ihr Name] → iCloud → Speicher verwalten → Shoppie. Shoppie sammelt nichts über Sie, Ihre Daten haben Sie also selbst in der Hand.",
+      "summary": "Den Einkaufsverlauf löschen Sie unter Einstellungen → Verlauf, den Vorrat unter Einstellungen → Vorrat. Alle Daten von Shoppie in iCloud entfernen Sie in den iPhone-Einstellungen → [Ihr Name] → iCloud → Speicher verwalten → Shoppie. Shoppie sammelt nichts über Sie, Ihre Daten haben Sie selbst in der Hand.",
       "steps": [
         {
-          "title": "Verlauf oder Vorrat leeren",
-          "text": "<p>Tippen Sie im Tab <strong>Einstellungen</strong> auf <strong>Verlauf</strong> → <strong>Einkaufsverlauf löschen</strong> oder auf <strong>Vorrat</strong> → <strong>Vorrat leeren</strong>.</p>",
+          "title": "Wissen, wo Ihre Daten liegen",
+          "text": "<p>Shoppie hat weder Konten noch Server. Liste, Tags, Verlauf, Vorrat, regelmäßige Artikel, Garantien, eigene Preise und Kundenkarten liegen nur auf Ihrem iPhone und in Ihrer privaten iCloud. Deshalb löschen nur Sie sie – in der App oder in den iPhone-Einstellungen.</p>"
+        },
+        {
+          "title": "Einkaufsverlauf löschen",
+          "text": "<p>Tippen Sie im Tab <strong>Einstellungen</strong> auf <strong>Verlauf</strong> und unten auf das rote <strong>Einkaufsverlauf löschen</strong>.</p>",
           "img": "19-1"
         },
         {
           "title": "Bestätigen",
-          "text": "<p>Bestätigen Sie mit <strong>Löschen</strong>. Mit dem Verlauf verschwinden auch die daraus gelernten Vorschläge, mit dem Vorrat auch seine Erinnerungen. Das kann nicht rückgängig gemacht werden. Die Liste, Tags, regelmäßige Artikel und Garantien werden hier nicht gelöscht – die löschen Sie direkt in der App. Eigene Preise entfernen Sie in der <strong>Einkaufsschätzung</strong>, eine Kundenkarte in <strong>Einstellungen → Kundenkarten</strong> (Karte nach links wischen → <strong>Löschen</strong>).</p>",
+          "text": "<p>Bestätigen Sie mit <strong>Löschen</strong>. Die bisherigen Einkäufe verschwinden und mit ihnen die daraus gelernten <a href=\"vorschlaege-was-fehlt.html\">Vorschläge</a> – Shoppie lernt von vorn. Das kann nicht rückgängig gemacht werden.</p>",
           "img": "19-2"
         },
         {
-          "title": "Daten in iCloud löschen",
-          "text": "<p>Alles andere entfernen Sie in <strong>Einstellungen → [Ihr Name] → iCloud → Speicher verwalten → Shoppie</strong>. Wenn Sie die App löschen, verschwinden die Daten auf Ihrem iPhone.</p>"
+          "title": "Vorrat leeren",
+          "text": "<p>Tippen Sie in <strong>Einstellungen → Vorrat</strong> auf <strong>Vorrat leeren</strong> und bestätigen Sie. Alle Lebensmittel im Vorrat verschwinden, ebenso ihre morgendlichen <a href=\"erinnerung-ablaufdatum.html\">Erinnerungen</a>.</p><p>Möchten Sie nur ein paar Dinge entfernen, etwa den gegessenen Joghurt und den weggeworfenen Salat, tippen Sie im Tab Vorrat auf <strong>••• → Auswählen</strong>, markieren Sie sie und tippen Sie auf <strong>Auswahl löschen</strong> (neu in Version 1.2).</p><p>Schritt für Schritt: <a href=\"mehrere-artikel-loeschen.html\">Mehrere Artikel auf einmal von der Liste löschen</a>.</p>"
+        },
+        {
+          "title": "Alles andere direkt in der App löschen",
+          "text": "<p>Liste, Tags, regelmäßige Artikel und Garantien werden in den Einstellungen nicht gelöscht. Sie löschen sie dort, wo sie sind: Artikel auf der Liste, regelmäßige Artikel unter ⋯ → Regelmäßige Artikel, Garantien im Tab Garantien.</p><p>Eigene Preise entfernen Sie in der <strong>Einkaufsschätzung</strong>, eine <a href=\"kundenkarten-aufs-handy-uebertragen.html\">Kundenkarte</a> in <strong>Einstellungen → Kundenkarten</strong> (Karte nach links wischen → <strong>Löschen</strong>). Beides ist neu in Version 1.2.</p>"
+        },
+        {
+          "title": "Alles aus iCloud entfernen",
+          "text": "<p>Alle Daten auf einmal entfernen Sie in <strong>Einstellungen → [Ihr Name] → iCloud → Speicher verwalten → Shoppie</strong>. Wenn Sie die App löschen, verschwinden die Daten auf Ihrem iPhone.</p><p><strong>Häufiger Fehler:</strong> nur die App löschen. Die Kopie in iCloud bleibt dabei bestehen. Sind Sie in einem <a href=\"einkaufsliste-mit-familie-teilen-iphone.html\">gemeinsamen Haushalt</a>, lesen Sie zuerst <a href=\"mitglied-entfernen-haushalt-verlassen.html\">wie Sie einen Haushalt verlassen</a>.</p>"
         }
       ],
       "faq": [
         {
           "q": "Haben Sie Daten über mich?",
           "a": "Nein. Shoppie sammelt keine Daten und hat keinen Server. Alles bleibt auf Ihrem iPhone und in Ihrer privaten iCloud. Mehr dazu in der <a href=\"../privacy.html\">Datenschutzerklärung</a>."
+        },
+        {
+          "q": "Kann ich einen gelöschten Verlauf wiederherstellen?",
+          "a": "Nein. Das Löschen von Verlauf und Vorrat kann nicht rückgängig gemacht werden."
+        },
+        {
+          "q": "Wird mit dem Verlauf auch meine Liste gelöscht?",
+          "a": "Nein. Liste, Tags, regelmäßige Artikel und Garantien bleiben. Gelöscht werden nur die bisherigen Einkäufe und die daraus gelernten Vorschläge."
         }
       ]
     }
   },
-  "updated": "2026-12-01"
+  "updated": "2026-12-10"
 }

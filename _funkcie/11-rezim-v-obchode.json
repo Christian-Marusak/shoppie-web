@@ -2,7 +2,7 @@
   "id": "rezim-v-obchode",
   "order": 11,
   "icon": "store",
-  "updated": "2026-11-29",
+  "updated": "2026-12-10",
   "guides": [
     "historia-nakupov"
   ],
@@ -11,7 +11,10 @@
     "vernostne-karty",
     "spolocna-domacnost"
   ],
-  "shots": [],
+  "shots": [
+    "21-1",
+    "21-2"
+  ],
   "langs": {
     "sk": {
       "slug": "rezim-v-obchode",
@@ -48,6 +51,10 @@
           "q": "Funguje režim v obchode bez povolenia polohy?",
           "a": "Áno, spustí sa pri prvej odškrtnutej položke. Bez polohy sa však nenaučí nové predajne."
         }
+      ],
+      "shots_alt": [
+        "Ponuka „Spustiť režim v obchode“ nad nákupným zoznamom, keď je iPhone pri obchode Supermarket",
+        "Zapnutý režim v obchode: hore počet zostávajúcich položiek a názov obchodu, pod tým väčšie riadky zoznamu"
       ]
     },
     "cs": {
@@ -85,6 +92,10 @@
           "q": "Funguje režim v obchodě bez oprávnění k poloze?",
           "a": "Ano, spustí se při první odškrtnuté položce. Bez polohy se ale nenaučí nové prodejny."
         }
+      ],
+      "shots_alt": [
+        "Nabídka „Spustit režim v obchodě“ nad nákupním seznamem, když je iPhone u obchodu Supermarket",
+        "Zapnutý režim v obchodě: nahoře počet zbývajících položek a název obchodu, pod tím větší řádky seznamu"
       ]
     },
     "en": {
@@ -122,6 +133,10 @@
           "q": "Does Store mode work without location access?",
           "a": "Yes, it starts with the first item you tick off. Without location, though, it can't learn new stores."
         }
+      ],
+      "shots_alt": [
+        "The “Start Store Mode” offer above the shopping list when the iPhone is at the Supermarket store",
+        "Store mode turned on: the number of items left and the store name at the top, with larger list rows below"
       ]
     },
     "de": {
@@ -159,7 +174,12 @@
           "q": "Funktioniert der Einkaufsmodus ohne Standortfreigabe?",
           "a": "Ja, er startet beim ersten abgehakten Artikel. Ohne Standort lernt er aber keine neuen Geschäfte."
         }
+      ],
+      "shots_alt": [
+        "Das Angebot „Einkaufsmodus starten“ über der Einkaufsliste, wenn das iPhone beim Geschäft Supermarkt ist",
+        "Eingeschalteter Einkaufsmodus: oben die Zahl der restlichen Artikel und das Geschäft, darunter größere Zeilen"
       ]
     }
-  }
+  },
+  "new": "1.2"
 }

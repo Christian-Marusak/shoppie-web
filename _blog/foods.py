@@ -9,6 +9,8 @@ Formát:
                      "summary" (priama odpoveď, max. 60 slov), "body" (HTML, aspoň 3× h2, tabuľka časov), "faq": [{"q","a"}] },
              "cs": {...}, "en": {...} }
 }
+Voliteľne "group": "meat" | "dairy" | "cooked" | "veg" (sekcia na rozcestníku /<jazyk>/trvanlivost/; ak chýba, použije sa GROUP_OF
+podľa id, inak "cooked"). Rozcestník (index.html) generuje build_hub().
 Pravidlá: vykanie, žiadne vymyslené čísla – lehoty a teploty len zo zdrojov EÚ (EFSA, Ruokavirasto, BfR, FSAI, AGES, EUR-Lex,
 bezpecnostpotravin.cz…), nikdy USDA/FDA/UK; kde EÚ číslo nedáva, „podľa dátumu na obale“. Každá stránka musí mať vlastný užitočný obsah
 (ako skladovať, ako spoznať pokazené, mrazenie) – žiadne šablónové vety bez obsahu.
@@ -38,6 +40,76 @@ S = {
                sources="Quellen", updated="Aktualisiert am", more="Weitere Lebensmittel", all="Alle Lebensmittel in der Tabelle",
                note="Die Zeiten gelten für einen Kühlschrank mit höchstens 5 °C (ideal sind etwa 4 °C) und einen Gefrierschrank mit −18 °C. Ein Verbrauchsdatum („zu verbrauchen bis“) auf der Verpackung geht immer vor."),
 }
+
+
+GROUPS = {  # sekcie rozcestníka v tomto poradí
+    "meat": {"sk": "Mäso, ryby a údeniny", "cs": "Maso, ryby a uzeniny", "en": "Meat, fish and sausages", "de": "Fleisch, Fisch und Wurst"},
+    "dairy": {"sk": "Vajcia a mliečne výrobky", "cs": "Vejce a mléčné výrobky", "en": "Eggs and dairy", "de": "Eier und Milchprodukte"},
+    "cooked": {"sk": "Uvarené jedlá a prílohy", "cs": "Uvařená jídla a přílohy", "en": "Cooked food and sides", "de": "Gekochtes und Beilagen"},
+    "veg": {"sk": "Zelenina a huby", "cs": "Zelenina a houby", "en": "Vegetables and mushrooms", "de": "Gemüse und Pilze"},
+}
+GROUP_OF = {"vajcia": "dairy", "maslo": "dairy", "kuracie-maso": "meat", "maso": "meat", "ryba-kapor": "meat",
+            "parky-klobasy": "meat", "varena-ryza": "cooked", "polievka-gulas": "cooked", "cestoviny": "cooked", "huby": "veg"}
+HUB = {
+    "sk": dict(h1="Ako dlho vydržia potraviny", title="Ako dlho vydržia potraviny v chladničke a mrazničke",
+               desc="Ako dlho vydrží mäso, ryba, vajcia, maslo či uvarená ryža v chladničke a v mrazničke. Prehľad podľa odporúčaní úradov EÚ.",
+               eyebrow="Trvanlivosť potravín",
+               lead="Koľko dní vydrží mäso alebo uvarená ryža v chladničke a koľko mesiacov v mrazničke? Pri každej potravine nájdete "
+                    "tabuľku časov, ako ju skladovať a ako spoznať, že sa pokazila. Vychádzame z odporúčaní európskych úradov pre bezpečnosť potravín.",
+               tool="Hľadáte rýchlu odpoveď pre inú potravinu? V nástroji <a href=\"../nastroje/{tool}\">Ako dlho vydrží potravina</a> "
+                    "vyhľadáte desiatky potravín naraz.", read="Čítať"),
+    "cs": dict(h1="Jak dlouho vydrží potraviny", title="Jak dlouho vydrží potraviny v lednici a mrazáku",
+               desc="Jak dlouho vydrží maso, ryba, vejce, máslo nebo vařená rýže v lednici a v mrazáku. Přehled podle doporučení úřadů EU.",
+               eyebrow="Trvanlivost potravin",
+               lead="Kolik dní vydrží maso nebo vařená rýže v lednici a kolik měsíců v mrazáku? U každé potraviny najdete "
+                    "tabulku časů, jak ji skladovat a jak poznat, že se zkazila. Vycházíme z doporučení evropských úřadů pro bezpečnost potravin.",
+               tool="Hledáte rychlou odpověď pro jinou potravinu? V nástroji <a href=\"../nastroje/{tool}\">Jak dlouho vydrží potravina</a> "
+                    "vyhledáte desítky potravin najednou.", read="Číst"),
+    "en": dict(h1="How long food lasts", title="How long food lasts in the fridge and freezer",
+               desc="How long meat, fish, eggs, butter and cooked rice last in the fridge and freezer. A guide based on EU food safety advice.",
+               eyebrow="Food shelf life",
+               lead="How many days do meat or cooked rice keep in the fridge, and how many months in the freezer? For each food you will find "
+                    "a table of times, how to store it and how to tell it has gone off. We follow the advice of European food safety authorities.",
+               tool="Need a quick answer for another food? The <a href=\"../nastroje/{tool}\">How long does food last</a> tool "
+                    "lets you search dozens of foods at once.", read="Read"),
+    "de": dict(h1="Wie lange Lebensmittel halten", title="Wie lange Lebensmittel im Kühlschrank und Gefrierschrank halten",
+               desc="Wie lange Fleisch, Fisch, Eier, Butter und gekochter Reis im Kühlschrank und Gefrierschrank halten. Übersicht nach Empfehlungen von EU-Behörden.",
+               eyebrow="Haltbarkeit von Lebensmitteln",
+               lead="Wie viele Tage halten Fleisch oder gekochter Reis im Kühlschrank und wie viele Monate im Gefrierschrank? Zu jedem Lebensmittel "
+                    "finden Sie eine Tabelle mit Zeiten, Tipps zur Lagerung und woran Sie erkennen, dass es verdorben ist. Grundlage sind Empfehlungen "
+                    "europäischer Behörden für Lebensmittelsicherheit.",
+               tool="Sie suchen eine schnelle Antwort für ein anderes Lebensmittel? Im Tool <a href=\"../nastroje/{tool}\">Wie lange halten Lebensmittel</a> "
+                    "finden Sie Dutzende Lebensmittel auf einen Blick.", read="Lesen"),
+}
+# Výzva na stiahnutie prispôsobená trvanlivosti (stránky potravín a rozcestník)
+CTA = {
+    "sk": ("Shoppie vám pripomenie, čo treba zjesť", "Kúpené potraviny sa v Shoppie objavia v Spotrebe s odhadovaným dátumom spotreby "
+           "a ráno vám aplikácia pripomenie, čo treba zjesť. Zadarmo, bez reklám a bez registrácie."),
+    "cs": ("Shoppie vám připomene, co je potřeba sníst", "Koupené potraviny se v Shoppie objeví ve Spotřebě s odhadovaným datem spotřeby "
+           "a ráno vám aplikace připomene, co je potřeba sníst. Zdarma, bez reklam a bez registrace."),
+    "en": ("Shoppie reminds you what to eat first", "Food you buy appears in Shoppie’s Pantry with an estimated use-by date, "
+           "and each morning the app reminds you what to eat first. Free, no ads, no sign-up."),
+    "de": ("Shoppie erinnert Sie, was zuerst gegessen werden sollte", "Gekaufte Lebensmittel erscheinen in Shoppie im Vorrat mit einem "
+           "geschätzten Ablaufdatum, und morgens erinnert Sie die App daran, was Sie zuerst essen sollten. Kostenlos, ohne Werbung und ohne Anmeldung."),
+}
+
+
+def group(p):
+    g = p.get("group") or GROUP_OF.get(p["id"], "cooked")
+    return g if g in GROUPS else "cooked"
+
+
+def hub_url(lang):
+    return f"{b.SITE}/{lang}/trvanlivost/"
+
+
+def cta(lang, campaign):
+    h, txt = CTA[lang]
+    return f"""<aside class="post-cta">
+        {b.cta_logo(lang)}
+        <div><h2>{h}</h2><p>{txt}</p></div>
+        {b.badge(lang, '../../', campaign)}
+      </aside>"""
 
 
 def load():
@@ -89,6 +161,7 @@ def build_page(p, lang, items):
     alternates = {l: url(p, l) for l in b.LANGS}
     alt_rel = {l: f"../../{l}/trvanlivost/{p['langs'][l]['slug']}.html" for l in b.LANGS}
     body, _ = b.add_heading_ids(L["body"])
+    body = b.wrap_tables(body, lang)
     tool_url = f"{b.SITE}/{lang}/nastroje/{TOOL[lang]}"
     ld = [
         {"@context": "https://schema.org", "@type": "Article", "headline": L["title"], "description": L["description"],
@@ -96,9 +169,8 @@ def build_page(p, lang, items):
          "author": b.author_ld(lang), "publisher": {"@id": b.ORG_ID}},
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": b.T[lang]["home"], "item": f"{b.SITE}/{lang}/"},
-            {"@type": "ListItem", "position": 2, "name": t["tools"], "item": f"{b.SITE}/{lang}/nastroje/"},
-            {"@type": "ListItem", "position": 3, "name": t["tool"], "item": tool_url},
-            {"@type": "ListItem", "position": 4, "name": L["name"], "item": canonical}]},
+            {"@type": "ListItem", "position": 2, "name": HUB[lang]["h1"], "item": hub_url(lang)},
+            {"@type": "ListItem", "position": 3, "name": L["name"], "item": canonical}]},
         {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": q["q"], "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"<[^>]+>", "", q["a"])}}
             for q in L["faq"]]},
@@ -114,7 +186,7 @@ def build_page(p, lang, items):
                   "".join(b.jsonld(x) for x in ld)) + b.header(lang, "tools", alt_rel, "../") + f"""
 <main id="main" class="page post">
   <div class="wrap">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="../">{b.T[lang]['home']}</a> › <a href="../nastroje/">{t['tools']}</a> › <a href="../nastroje/{TOOL[lang]}">{t['tool']}</a></nav>
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../">{b.T[lang]['home']}</a> › <a href="./">{HUB[lang]['h1']}</a></nav>
     <article>
       <h1>{e(L['title'])}</h1>
       {meta}
@@ -129,14 +201,55 @@ def build_page(p, lang, items):
         </div>
       </section>
       <section class="post-body"><h2>{t['sources']}</h2><ul>{src}</ul></section>{b.food_note(lang, "../", upd)}
-      <aside class="post-cta">
-        {b.cta_logo(lang)}
-        <div><h2>{b.T[lang]['cta_h']}</h2><p>{b.T[lang]['cta_p']}</p></div>
-        {b.badge(lang, '../../', 'trvanlivost-' + p['id'] + '-' + lang)}
-      </aside>
+      {cta(lang, 'trvanlivost-' + p['id'] + '-' + lang)}
     </article>
     <section class="tool-others"><h2>{t['more']}</h2><ul>{others}</ul>
-      <p><a href="../nastroje/{TOOL[lang]}">→ {t['all']}</a></p></section>
+      <p><a href="./">→ {HUB[lang]['h1']}</a><br><a href="../nastroje/{TOOL[lang]}">→ {t['all']}</a></p></section>
+  </div>
+</main>
+""" + b.footer(lang, "../") + "\n</body>\n</html>\n"
+
+
+def build_hub(items, lang):
+    h = HUB[lang]
+    canonical = hub_url(lang)
+    alternates = {l: hub_url(l) for l in b.LANGS}
+    alt_rel = {l: f"../../{l}/trvanlivost/" for l in b.LANGS}
+    sections = ""
+    for g, names in GROUPS.items():
+        gi = [p for p in items if group(p) == g]
+        if not gi:
+            continue
+        cards = "".join(f"""
+        <li><a class="card howto-card" href="{p['langs'][lang]['slug']}.html"><h3>{e(p['langs'][lang]['name'])}</h3><p>{e(p['langs'][lang]['description'])}</p><span class="post-more" aria-hidden="true">{h['read']} →</span></a></li>"""
+                        for p in gi)
+        sections += f"""
+    <section class="food-group" aria-labelledby="g-{g}">
+      <h2 id="g-{g}">{names[lang]}</h2>
+      <ul class="howto-list">{cards}
+      </ul>
+    </section>"""
+    upd = max((p.get("updated") or "" for p in items), default="")
+    ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": h["title"], "description": h["desc"],
+           "inLanguage": lang, "url": canonical, **({"dateModified": upd} if upd else {}),
+           "publisher": {"@id": b.ORG_ID},
+           "mainEntity": {"@type": "ItemList", "numberOfItems": len(items), "itemListElement": [
+               {"@type": "ListItem", "position": i, "url": url(p, lang), "name": p["langs"][lang]["title"]}
+               for i, p in enumerate(sorted(items, key=lambda p: list(GROUPS).index(group(p))), 1)]}},
+          {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+              {"@type": "ListItem", "position": 1, "name": b.T[lang]["home"], "item": f"{b.SITE}/{lang}/"},
+              {"@type": "ListItem", "position": 2, "name": h["h1"], "item": canonical}]}]
+    return b.head(lang, f'{h["title"]} – Shoppie', h["desc"], canonical, alternates, "website",
+                  "".join(b.jsonld(x) for x in ld)) + b.header(lang, "tools", alt_rel, "../") + f"""
+<main id="main" class="page howto-hub food-hub">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../">{b.T[lang]['home']}</a></nav>
+    <p class="eyebrow">{h['eyebrow']}</p>
+    <h1>{h['h1']}</h1>
+    <p class="lead">{h['lead']}</p>
+    <p class="food-hub-tool card">🔎 {h['tool'].format(tool=TOOL[lang])}</p>{sections}
+    <p class="meta">{S[lang]['note']}</p>{b.food_note(lang, "../", upd or None)}
+    {cta(lang, 'trvanlivost-rozcestnik-' + lang)}
   </div>
 </main>
 """ + b.footer(lang, "../") + "\n</body>\n</html>\n"
@@ -152,7 +265,8 @@ def build_all():
     for lang in b.LANGS:
         d = b.ROOT / lang / "trvanlivost"
         d.mkdir(parents=True, exist_ok=True)
-        keep = set()
+        keep = {"index.html"}
+        (d / "index.html").write_text(build_hub(items, lang), encoding="utf-8")
         for p in items:
             name = p["langs"][lang]["slug"] + ".html"
             keep.add(name)
@@ -160,5 +274,9 @@ def build_all():
         for f in d.glob("*.html"):
             if f.name not in keep:
                 f.unlink()
-    groups = [{l: url(p, l) for l in b.LANGS} for p in items]
-    return groups, {url(p, l): p["updated"] for p in items for l in b.LANGS if p.get("updated")}
+    groups = [{l: hub_url(l) for l in b.LANGS}] + [{l: url(p, l) for l in b.LANGS} for p in items]
+    lastmod = {url(p, l): p["updated"] for p in items for l in b.LANGS if p.get("updated")}
+    upd = max((p.get("updated") or "" for p in items), default="")
+    if upd:
+        lastmod.update({hub_url(l): upd for l in b.LANGS})
+    return groups, lastmod

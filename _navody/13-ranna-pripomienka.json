@@ -17,21 +17,29 @@
         "notifikácia dátum spotreby",
         "upozornenie na potraviny"
       ],
-      "summary": "Shoppie vám ráno pošle jednu notifikáciu s potravinami, ktoré treba čoskoro zjesť. V Nastavenia → Spotreba → Pripomienky spotreby si vyberiete, kedy (v deň spotreby alebo 1–7 dní vopred) a v aký čas.",
+      "summary": "Shoppie vám ráno pošle jednu notifikáciu s potravinami, ktoré treba čoskoro zjesť. V Nastavenia → Spotreba zapnite Pripomienky spotreby a vyberte, kedy (v deň spotreby alebo 1–7 dní vopred) a v aký čas. Aby pripomienka sedela, upravte odhadované dátumy podľa obalu.",
       "steps": [
         {
           "title": "Zapnite Pripomienky spotreby",
-          "text": "<p>V karte <strong>Nastavenia</strong> ťuknite na <strong>Spotreba</strong> a v sekcii <strong>Notifikácie</strong> zapnite <strong>Pripomienky spotreby</strong>. Ak sú notifikácie zakázané, ťuknite na <strong>Povoliť notifikácie v Nastaveniach iPhonu</strong>.</p>",
+          "text": "<p>V karte <strong>Nastavenia</strong> ťuknite na <strong>Spotreba</strong> a v sekcii <strong>Notifikácie</strong> zapnite <strong>Pripomienky spotreby</strong>. Ak sú notifikácie pre Shoppie zakázané, ťuknite na <strong>Povoliť notifikácie v Nastaveniach iPhonu</strong> a povoľte ich tam.</p>",
           "img": "13-1"
         },
         {
           "title": "Vyberte, kedy a o koľkej",
-          "text": "<p>V riadku <strong>Pripomenúť</strong> zvoľte <strong>V deň spotreby</strong> alebo 1, 2, 3 či 7 dní vopred (predvolene 1 deň). V riadku <strong>Čas</strong> nastavte hodinu medzi 6:00 a 21:00 (predvolene 9:00).</p>"
+          "text": "<p>V riadku <strong>Pripomenúť</strong> zvoľte <strong>V deň spotreby</strong> alebo 1, 2, 3 či 7 dní vopred (predvolene 1 deň). V riadku <strong>Čas</strong> nastavte hodinu medzi 6:00 a 21:00 (predvolene 9:00).</p><p><strong>Príklad:</strong> ak večeru plánujete ráno pred odchodom do práce, nastavte <em>1 deň vopred</em> o 7:00. Keď vám príde, že kuracie prsia treba zjesť zajtra, stihnete ich dnes večer upiecť alebo zamraziť.</p>"
         },
         {
           "title": "Ráno príde jedna správa",
-          "text": "<p>V nastavený čas dostanete notifikáciu <strong>Čoskoro spotrebuj</strong> s potravinami, ktoré treba zjesť ako prvé.</p>",
+          "text": "<p>V nastavený čas dostanete notifikáciu <strong>Čoskoro spotrebuj</strong> s potravinami, ktoré treba zjesť ako prvé, napríklad mlieko, jogurt a šunku. Je to vždy jedna správa za deň, nie zvlášť pre každú potravinu.</p>",
           "img": "13-2"
+        },
+        {
+          "title": "Nech pripomienka sedí: upravte dátumy",
+          "text": "<p>Pripomienka sa riadi dátumom v <a href=\"datum-spotreby-potravin-aplikacia.html\">Spotrebe</a>. Dátum označený „odhad“ Shoppie len odhadol – ťuknite na potravinu a zmeňte ho podľa obalu. Platí vždy dátum na obale.</p><p><strong>Častá chyba:</strong> zjedené veci ostanú v Spotrebe a pripomienka ich ponúka stále dookola. Po jedle ich potiahnite doprava → <strong>Spotrebované</strong>, alebo si zapnite <a href=\"automaticke-odstranenie-potravin-po-datume.html\">automatické odstránenie po dátume</a>.</p>"
+        },
+        {
+          "title": "Keď pripomienky neprichádzajú",
+          "text": "<p>Skontrolujte tri veci:</p><ul><li>Shoppie má povolené notifikácie (Nastavenia iPhonu → Apky → Shoppie → Notifikácie),</li><li>potravina má dátum spotreby a je v Spotrebe,</li><li>notifikácie neskrýva režim Sústredenie (napríklad Spánok ráno do 7:00).</li></ul><p>Rovnaký čas používa aj pripomienka konca <a href=\"ulozit-zaruku-a-blocek-v-iphone.html\">záruky</a>.</p>"
         }
       ],
       "faq": [
@@ -42,6 +50,10 @@
         {
           "q": "Posiela Shoppie notifikácie cez server?",
           "a": "Nie. Pripomienky si plánuje priamo váš iPhone, žiadne push správy z nášho servera neposielame."
+        },
+        {
+          "q": "Môžem dostať pripomienku viac dní vopred?",
+          "a": "Áno. V riadku Pripomenúť vyberte 2, 3 alebo 7 dní vopred. Hodí sa to napríklad pri mäse, ktoré chcete včas zamraziť."
         }
       ]
     },
@@ -54,21 +66,29 @@
         "oznámení datum spotřeby",
         "upozornění na potraviny"
       ],
-      "summary": "Shoppie vám ráno pošle jedno oznámení s potravinami, které je potřeba brzy sníst. V Nastavení → Spotřeba → Připomínky spotřeby si vyberete, kdy (v den spotřeby nebo 1–7 dní předem) a v kolik hodin.",
+      "summary": "Shoppie vám ráno pošle jedno oznámení s potravinami, které je potřeba brzy sníst. V Nastavení → Spotřeba zapněte Připomínky spotřeby a vyberte, kdy (v den spotřeby nebo 1–7 dní předem) a v kolik. Aby připomínka seděla, upravte odhadovaná data podle obalu.",
       "steps": [
         {
           "title": "Zapněte Připomínky spotřeby",
-          "text": "<p>V kartě <strong>Nastavení</strong> klepněte na <strong>Spotřeba</strong> a v sekci <strong>Oznámení</strong> zapněte <strong>Připomínky spotřeby</strong>. Pokud jsou oznámení zakázaná, klepněte na <strong>Povolit oznámení v Nastavení iPhonu</strong>.</p>",
+          "text": "<p>V kartě <strong>Nastavení</strong> klepněte na <strong>Spotřeba</strong> a v sekci <strong>Oznámení</strong> zapněte <strong>Připomínky spotřeby</strong>. Pokud jsou oznámení pro Shoppie zakázaná, klepněte na <strong>Povolit oznámení v Nastavení iPhonu</strong> a povolte je tam.</p>",
           "img": "13-1"
         },
         {
           "title": "Vyberte, kdy a v kolik",
-          "text": "<p>V řádku <strong>Připomenout</strong> zvolte <strong>V den spotřeby</strong> nebo 1, 2, 3 či 7 dní předem (výchozí 1 den). V řádku <strong>Čas</strong> nastavte hodinu mezi 6:00 a 21:00 (výchozí 9:00).</p>"
+          "text": "<p>V řádku <strong>Připomenout</strong> zvolte <strong>V den spotřeby</strong> nebo 1, 2, 3 či 7 dní předem (výchozí 1 den). V řádku <strong>Čas</strong> nastavte hodinu mezi 6:00 a 21:00 (výchozí 9:00).</p><p><strong>Příklad:</strong> pokud večeři plánujete ráno před odchodem do práce, nastavte <em>1 den předem</em> v 7:00. Když vám přijde, že kuřecí prsa je potřeba sníst zítra, stihnete je dnes večer upéct nebo zamrazit.</p>"
         },
         {
           "title": "Ráno přijde jedna zpráva",
-          "text": "<p>V nastavený čas dostanete oznámení <strong>Brzy spotřebuj</strong> s potravinami, které je potřeba sníst jako první.</p>",
+          "text": "<p>V nastavený čas dostanete oznámení <strong>Brzy spotřebuj</strong> s potravinami, které je potřeba sníst jako první, například mléko, jogurt a šunku. Je to vždy jedna zpráva denně, ne zvlášť pro každou potravinu.</p>",
           "img": "13-2"
+        },
+        {
+          "title": "Ať připomínka sedí: upravte data",
+          "text": "<p>Připomínka se řídí datem ve <a href=\"datum-spotreby-potravin-aplikace.html\">Spotřebě</a>. Datum označené „odhad“ Shoppie jen odhadl – klepněte na potravinu a změňte ho podle obalu. Platí vždy datum na obalu.</p><p><strong>Častá chyba:</strong> snědené věci zůstanou ve Spotřebě a připomínka je nabízí pořád dokola. Po jídle je přetáhněte doprava → <strong>Spotřebováno</strong>, nebo si zapněte <a href=\"automaticke-odstraneni-potravin-po-datu.html\">automatické odstranění po datu</a>.</p>"
+        },
+        {
+          "title": "Když připomínky nechodí",
+          "text": "<p>Zkontrolujte tři věci:</p><ul><li>Shoppie má povolená oznámení (Nastavení iPhonu → Aplikace → Shoppie → Oznámení),</li><li>potravina má datum spotřeby a je ve Spotřebě,</li><li>oznámení neskrývá režim Soustředění (například Spánek ráno do 7:00).</li></ul><p>Stejný čas používá i připomínka konce <a href=\"ulozit-zaruku-a-uctenku-v-iphonu.html\">záruky</a>.</p>"
         }
       ],
       "faq": [
@@ -79,6 +99,10 @@
         {
           "q": "Posílá Shoppie oznámení přes server?",
           "a": "Ne. Připomínky si plánuje přímo váš iPhone, žádné push zprávy z našeho serveru neposíláme."
+        },
+        {
+          "q": "Můžu dostat připomínku víc dní předem?",
+          "a": "Ano. V řádku Připomenout vyberte 2, 3 nebo 7 dní předem. Hodí se to třeba u masa, které chcete včas zamrazit."
         }
       ]
     },
@@ -91,31 +115,43 @@
         "food expiry notification",
         "reminder to eat food"
       ],
-      "summary": "Shoppie sends you one morning notification with food to eat soon. In Settings → Pantry → Use-by reminders, choose when (on the day or 1–7 days before) and at what time.",
+      "summary": "Shoppie sends you one notification in the morning listing food you should eat soon. In Settings → Pantry, turn on Use-by reminders and choose when (on the day or 1–7 days before) and at what time. For accurate reminders, correct estimated dates from the pack.",
       "steps": [
         {
           "title": "Turn on Use-by reminders",
-          "text": "<p>On the <strong>Settings</strong> tab, tap <strong>Pantry</strong> and, under <strong>Notifications</strong>, turn on <strong>Use-by reminders</strong>. If notifications are blocked, tap <strong>Allow notifications in iPhone Settings</strong>.</p>",
+          "text": "<p>On the <strong>Settings</strong> tab, tap <strong>Pantry</strong> and, under <strong>Notifications</strong>, turn on <strong>Use-by reminders</strong>. If notifications are blocked for Shoppie, tap <strong>Allow notifications in iPhone Settings</strong> and allow them there.</p>",
           "img": "13-1"
         },
         {
           "title": "Choose when and what time",
-          "text": "<p>In <strong>Remind me</strong>, choose <strong>On the day</strong> or 1, 2, 3 or 7 days before (default 1 day). In <strong>Time</strong>, pick an hour between 6:00 and 21:00 (default 9:00).</p>"
+          "text": "<p>In <strong>Remind me</strong>, choose <strong>On the day</strong> or 1, 2, 3 or 7 days before (default 1 day). In <strong>Time</strong>, pick an hour between 6:00 and 21:00 (default 9:00).</p><p><strong>Example:</strong> if you plan dinner over breakfast, choose <em>1 day before</em> at 7:00. When it tells you the chicken breasts need eating tomorrow, you still have time to cook or freeze them tonight.</p>"
         },
         {
           "title": "One notification in the morning",
-          "text": "<p>At the chosen time you get a <strong>Use it up soon</strong> notification listing the food to eat first.</p>",
+          "text": "<p>At the chosen time you get a <strong>Use it up soon</strong> notification listing the food to eat first – milk, yoghurt and ham, for example. It’s always one message a day, not one per item.</p>",
           "img": "13-2"
+        },
+        {
+          "title": "Keep reminders accurate: fix the dates",
+          "text": "<p>Reminders follow the dates in <a href=\"track-food-best-before-dates-app.html\">Pantry</a>. A date marked “estimate” is only Shoppie’s guess – tap the food and change it to match the pack. The date on the package always wins.</p><p><strong>Common mistake:</strong> food you’ve eaten stays in Pantry and keeps showing up in reminders. After eating, swipe it right → <strong>Used Up</strong>, or turn on <a href=\"auto-remove-food-after-best-before.html\">auto-remove after the date</a>.</p>"
+        },
+        {
+          "title": "If reminders don’t arrive",
+          "text": "<p>Check three things:</p><ul><li>notifications are allowed for Shoppie (iPhone Settings → Apps → Shoppie → Notifications),</li><li>the food has a use-by date and is in Pantry,</li><li>a Focus (such as Sleep until 7:00) isn’t hiding them.</li></ul><p>The <a href=\"save-warranty-and-receipt-on-iphone.html\">warranty</a> end reminder uses the same time.</p>"
         }
       ],
       "faq": [
         {
           "q": "Why am I not getting reminders?",
-          "a": "Check that notifications are allowed for Shoppie, that the food has a best-before date, and that a Focus mode isn’t hiding them."
+          "a": "Check that notifications are allowed for Shoppie, that the food has a use-by date, and that a Focus isn’t hiding them."
         },
         {
           "q": "Does Shoppie send notifications from a server?",
           "a": "No. Reminders are scheduled by your iPhone itself; we don’t send any push notifications."
+        },
+        {
+          "q": "Can I be reminded several days ahead?",
+          "a": "Yes. In Remind me, choose 2, 3 or 7 days before. That’s handy for meat you want to freeze in time."
         }
       ]
     },
@@ -128,21 +164,29 @@
         "Mitteilung Ablaufdatum Lebensmittel",
         "Erinnerung Lebensmittel verbrauchen"
       ],
-      "summary": "Shoppie schickt Ihnen morgens eine Erinnerung vor dem Ablaufdatum mit den Lebensmitteln, die Sie bald verbrauchen sollten. In Einstellungen → Vorrat → Erinnerungen vor Ablauf wählen Sie, wann (am Ablauftag oder 1 bis 7 Tage vorher) und um welche Uhrzeit.",
+      "summary": "Shoppie schickt Ihnen morgens eine Mitteilung mit den Lebensmitteln, die Sie bald verbrauchen sollten. Schalten Sie unter Einstellungen → Vorrat die Erinnerungen vor Ablauf ein und wählen Sie, wann (am Ablauftag oder 1–7 Tage vorher) und um welche Uhrzeit. Korrigieren Sie geschätzte Daten laut Verpackung.",
       "steps": [
         {
           "title": "Erinnerungen vor Ablauf einschalten",
-          "text": "<p>Tippen Sie im Tab <strong>Einstellungen</strong> auf <strong>Vorrat</strong> und schalten Sie unter <strong>Mitteilungen</strong> die <strong>Erinnerungen vor Ablauf</strong> ein. Sind Mitteilungen blockiert, tippen Sie auf <strong>Mitteilungen in den iPhone-Einstellungen erlauben</strong>.</p>",
+          "text": "<p>Tippen Sie im Tab <strong>Einstellungen</strong> auf <strong>Vorrat</strong> und schalten Sie unter <strong>Mitteilungen</strong> die <strong>Erinnerungen vor Ablauf</strong> ein. Sind Mitteilungen für Shoppie blockiert, tippen Sie auf <strong>Mitteilungen in den iPhone-Einstellungen erlauben</strong> und erlauben Sie sie dort.</p>",
           "img": "13-1"
         },
         {
           "title": "Zeitpunkt und Uhrzeit wählen",
-          "text": "<p>Bei <strong>Erinnern</strong> wählen Sie <strong>Am Ablauftag</strong> oder 1, 2, 3 oder 7 Tage vorher (Standard: 1 Tag). Bei <strong>Uhrzeit</strong> wählen Sie eine Stunde zwischen 6:00 und 21:00 Uhr (Standard: 9:00 Uhr).</p>"
+          "text": "<p>Bei <strong>Erinnern</strong> wählen Sie <strong>Am Ablauftag</strong> oder 1, 2, 3 oder 7 Tage vorher (Standard: 1 Tag). Bei <strong>Uhrzeit</strong> wählen Sie eine Stunde zwischen 6:00 und 21:00 Uhr (Standard: 9:00 Uhr).</p><p><strong>Beispiel:</strong> Planen Sie das Abendessen beim Frühstück, wählen Sie <em>1 Tag vorher</em> um 7:00 Uhr. Erfahren Sie dann, dass die Hähnchenbrust morgen abläuft, können Sie sie heute Abend noch braten oder einfrieren.</p>"
         },
         {
           "title": "Eine Mitteilung am Morgen",
-          "text": "<p>Zur gewählten Uhrzeit erhalten Sie die Mitteilung <strong>Bald verbrauchen</strong> mit den Lebensmitteln, die Sie zuerst essen sollten.</p>",
+          "text": "<p>Zur gewählten Uhrzeit erhalten Sie die Mitteilung <strong>Bald verbrauchen</strong> mit den Lebensmitteln, die zuerst weg müssen – zum Beispiel Milch, Joghurt und Schinken. Es ist immer eine Mitteilung pro Tag, nicht eine pro Lebensmittel.</p>",
           "img": "13-2"
+        },
+        {
+          "title": "Damit die Erinnerung stimmt: Daten anpassen",
+          "text": "<p>Die Erinnerung richtet sich nach dem Datum im <a href=\"ablaufdatum-lebensmittel-app.html\">Vorrat</a>. Ein Datum mit dem Hinweis „geschätzt“ hat Shoppie nur geschätzt – tippen Sie auf das Lebensmittel und ändern Sie es laut Verpackung. Es zählt immer das Datum auf der Verpackung.</p><p><strong>Häufiger Fehler:</strong> Bereits Gegessenes bleibt im Vorrat und taucht immer wieder in der Erinnerung auf. Wischen Sie es nach dem Essen nach rechts → <strong>Verbraucht</strong>, oder schalten Sie das <a href=\"lebensmittel-nach-ablaufdatum-entfernen.html\">automatische Entfernen nach dem Ablaufdatum</a> ein.</p>"
+        },
+        {
+          "title": "Wenn keine Erinnerungen kommen",
+          "text": "<p>Prüfen Sie drei Dinge:</p><ul><li>Mitteilungen für Shoppie sind erlaubt (Einstellungen → Apps → Shoppie → Mitteilungen),</li><li>das Lebensmittel hat ein Ablaufdatum und ist im Vorrat,</li><li>kein Fokus (etwa Schlafen bis 7:00 Uhr) blendet die Mitteilungen aus.</li></ul><p>Dieselbe Uhrzeit nutzt auch die Erinnerung vor dem Ende einer <a href=\"garantie-und-kassenbon-speichern.html\">Garantie</a>.</p>"
         }
       ],
       "faq": [
@@ -153,9 +197,18 @@
         {
           "q": "Schickt Shoppie Mitteilungen von einem Server?",
           "a": "Nein. Die Erinnerungen plant Ihr iPhone selbst, wir senden keine Push-Mitteilungen."
+        },
+        {
+          "q": "Kann ich mehrere Tage vorher erinnert werden?",
+          "a": "Ja. Wählen Sie bei Erinnern 2, 3 oder 7 Tage vorher. Das ist praktisch bei Fleisch, das Sie rechtzeitig einfrieren möchten."
         }
       ]
     }
   },
-  "updated": "2026-11-26"
+  "recommended": [
+    "sken-blocku",
+    "historia-nakupov"
+  ],
+  "feature": "spotreba",
+  "updated": "2026-12-10"
 }

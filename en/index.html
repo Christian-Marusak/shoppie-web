@@ -148,9 +148,10 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="./"><img src="../assets/logo-128.webp" data-xmas="../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
+    <a class="brand" href="./"><img src="../assets/logo-128.webp" data-xmas="../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="40" height="40"><span aria-hidden="true">Shoppie</span></a>
     <nav class="main-nav" aria-label="Main menu"><a href="./" aria-current="page">Home</a><a href="funkcie/">Features</a><a href="./#roadmap">What’s coming</a><a href="navody/">Guides</a><a href="blog/">Blog</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
     <div class="header-end">
+      <a class="nav-get" href="https://apps.apple.com/sk/app/id6832107172?pt=129726386&amp;ct=web-head-en&amp;mt=8">Download<span class="sr-only"> – Download on the App Store</span></a>
       <nav aria-label="Language">
         <ul class="lang">
           <li><a href="../sk/" hreflang="sk" lang="sk" title="Slovenčina"><span aria-hidden="true">SK</span><span class="sr-only">Slovenčina</span></a></li><li><a href="../cs/" hreflang="cs" lang="cs" title="Čeština"><span aria-hidden="true">CS</span><span class="sr-only">Čeština</span></a></li><li><a href="../en/" hreflang="en" lang="en" title="English" aria-current="true"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a></li><li><a href="../de/" hreflang="de" lang="de" title="Deutsch"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a></li>
@@ -158,7 +159,10 @@
       </nav>
       <details class="menu-toggle">
         <summary aria-label="Menu"><span class="burger" aria-hidden="true"></span></summary>
-        <nav class="menu-panel" aria-label="Main menu" onclick="this.parentNode.open = false"><a href="./" aria-current="page">Home</a><a href="funkcie/">Features</a><a href="./#roadmap">What’s coming</a><a href="navody/">Guides</a><a href="blog/">Blog</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+        <div class="menu-panel" onclick="this.parentNode.open = false">
+          <nav aria-label="Main menu"><a href="./" aria-current="page">Home</a><a href="funkcie/">Features</a><a href="./#roadmap">What’s coming</a><a href="navody/">Guides</a><a href="blog/">Blog</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+          <a class="menu-get" href="https://apps.apple.com/sk/app/id6832107172?pt=129726386&amp;ct=web-nav-en&amp;mt=8"><svg class="menu-get-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg>Download on the App Store</a>
+        </div>
       </details>
     </div>
   </div>
@@ -167,15 +171,14 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div class="hero-copy">
-        <p class="hero-brand"><img class="app-icon" src="../assets/logo-128.webp" data-xmas="../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="52" height="52"><span aria-hidden="true">Shoppie</span></p>
         <p class="teaser-pill-wrap"><a class="teaser-pill" href="shoppie-1-2.html"><span class="teaser-dot" aria-hidden="true"></span>What’s new in Shoppie 1.2 <span aria-hidden="true">→</span></a></p>
         <h1>The shopping list that <em>learns</em>.</h1>
         <p class="lede">One list for the whole household that sorts itself by aisle in the store. Suggestions based on your shopping, receipt scanning, loyalty cards and a clear view of what to eat first.</p>
-        <ul class="hero-chips"><li>Free</li><li>No ads</li><li>No sign-up</li><li>For iPhone with iOS 26 or later</li></ul>
         <div class="hero-cta">
           <a class="store-badge" href="https://apps.apple.com/sk/app/id6832107172?pt=129726386&amp;ct=web-home-hero-en&amp;mt=8"><img src="../assets/badges/app-store-en.svg" alt="Download on the App Store" width="162" height="54"></a>
           <p class="hero-links"><a href="support.html">Support</a> <a href="privacy.html">Privacy</a></p>
         </div>
+        <ul class="hero-chips hero-chips-after"><li>Free</li><li>No ads</li><li>No sign-up</li><li>For iPhone with iOS 26 or later</li></ul>
       </div>
       <div class="hero-visual" aria-hidden="true">
         <img class="phone phone-back" src="../assets/navody/12-1-en.webp" alt="Shoppie Pantry list showing foods and days left until expiry" width="600" height="1304">
@@ -183,7 +186,6 @@
       </div>
     </div>
   </section>
-
 
   <section aria-labelledby="shots-h">
     <div class="section-head"><p class="eyebrow">Preview</p><h2 id="shots-h">Take a look</h2></div>
@@ -205,29 +207,34 @@
     <div class="wrap">
       <div class="section-head"><p class="eyebrow">Features</p><h2 id="feat-h">What Shoppie does</h2></div>
       <ul class="features">
-        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#cart"/></svg></span><h3><a href="funkcie/shopping-list-app-for-iphone.html">Quick adding</a></h3><p>Tap + and type what you need. Shoppie knows about 540 common products and sorts them into categories for you. You can add a quantity too.</p></li>
-        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#wheel"/></svg></span><h3><a href="funkcie/shopping-suggestions-and-favourites-wheel.html">Favourites wheel</a></h3><p>Press and hold + and pick what you buy most often from the wheel. You choose what the wheel offers.</p></li>
-        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#sparkles"/></svg></span><h3><a href="funkcie/shopping-suggestions-and-favourites-wheel.html">Knows what you’re running low on</a></h3><p>Shoppie learns from your shopping and suggests what you probably need.</p></li>
+        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#store"/></svg></span><h3><a href="funkcie/store-mode.html">Store mode</a> <span class="badge-new">New in 1.2</span></h3><p>At the shop, your list sorts itself by the store’s aisles, rows get bigger and the screen stays on. The next items also show on your Lock Screen.</p></li>
+        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#lists"/></svg></span><h3><a href="funkcie/shopping-list-tags.html">Tags</a> <span class="badge-new">New in 1.2</span></h3><p>One list for the whole household, with items marked by tags such as 🌱 Garden, 🧴 Toiletries or 👴 Dad. Tap a tag to see only its items.</p></li>
+        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#users"/></svg></span><h3><a href="funkcie/shared-shopping-list.html">Shared household</a></h3><p>Invite your family via iCloud. Everyone sees changes to the list and tags right away. When someone adds items, you get one combined notification.</p></li>
+        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#sparkles"/></svg></span><h3><a href="funkcie/shopping-suggestions-and-favourites-wheel.html">Knows what you’re running low on</a></h3><p>Shoppie learns from your shopping and suggests what you probably need. What you buy most often is on the favourites wheel under the + button.</p></li>
         <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#receipt"/></svg></span><h3><a href="funkcie/receipt-scanner.html">Receipt scanning</a></h3><p>Snap a receipt and Shoppie recognises products and prices, including discounts. Right on your iPhone, even offline.</p></li>
         <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#pantry"/></svg></span><h3><a href="funkcie/food-expiry-tracker.html">Pantry</a></h3><p>Food you buy shows up on its own with a best-before date. Each morning Shoppie reminds you what to eat soon, and it can remove expired food for you.</p></li>
-        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#repeat"/></svg></span><h3><a href="funkcie/recurring-shopping-list.html">Recurring items</a></h3><p>Coffee every 2 weeks, toilet paper every month. They’re added to your list on the day you choose.</p></li>
-        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#shield"/></svg></span><h3><a href="funkcie/warranty-tracker.html">Warranties</a></h3><p>All your warranties in one place, with a photo of the receipt. You get a reminder before a warranty ends.</p></li>
-        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#users"/></svg></span><h3><a href="funkcie/shared-shopping-list.html">Shared household</a></h3><p>Invite your family via iCloud. Everyone sees changes to the list and tags right away.</p></li>
-        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#history"/></svg></span><h3><a href="funkcie/shopping-history.html">Shopping history</a></h3><p>Every shopping trip with the store and number of items. Swipe right to add an item again.</p></li>
-        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#lists"/></svg></span><h3><a href="funkcie/shopping-list-tags.html">Tags</a> <span class="tag-new">New</span></h3><p>One list for the whole household, with items marked by tags such as 🌱 Garden, 🧴 Toiletries or 👴 Dad. Tap a tag to see only its items.</p></li>
-        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#store"/></svg></span><h3><a href="funkcie/store-mode.html">Store mode</a> <span class="tag-new">New</span></h3><p>At the shop, your list sorts itself by the store’s aisles, rows get bigger and the screen stays on. Shoppie learns the order for each store separately.</p></li>
-        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#lock"/></svg></span><h3><a href="funkcie/shopping-list-lock-screen-widget.html">On the Lock Screen</a> <span class="tag-new">New</span></h3><p>While you shop, the next items show on your Lock Screen and in the Dynamic Island, and you can tick them off without unlocking.</p></li>
-        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#card"/></svg></span><h3><a href="funkcie/loyalty-card-app.html">Loyalty cards</a> <span class="tag-new">New</span></h3><p>Keep your shop cards in Shoppie – no extra app needed. Scan them or import them from screenshots, and in the shop the right card is offered for you.</p></li>
-        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#recipe"/></svg></span><h3><a href="funkcie/recipe-to-shopping-list.html">Recipe to list</a> <span class="tag-new">New</span></h3><p>On a recipe page, tap Share → Shoppie. Check the ingredients and add them to your list with one tap.</p></li>
-        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#recipe"/></svg></span><h3><a href="funkcie/recipe-to-shopping-list.html">Recipe from Photo</a> <span class="tag-new">New</span></h3><p>Take a photo of a recipe from a cookbook, even a handwritten one, or choose up to 4 photos from your library. Shoppie reads the ingredients and adds them to your list once you’ve checked them.</p></li>
-        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#euro"/></svg></span><h3><a href="funkcie/grocery-cost-estimate.html">Shopping estimate</a> <span class="tag-new">New</span></h3><p>See roughly what your shop will cost, right under the list. Prices come from your receipts, and you can set your own.</p></li>
-        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#bell"/></svg></span><h3><a href="funkcie/shared-shopping-list.html">Household alerts</a> <span class="tag-new">New</span></h3><p>When someone in your household adds items, you get one combined notification.</p></li>
-        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#widget"/></svg></span><h3><a href="funkcie/shopping-list-lock-screen-widget.html">Widget</a> <span class="tag-new">New</span></h3><p>A small or large widget on your Home Screen. Tick off items without opening the app.</p></li>
-        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#chart"/></svg></span><h3><a href="funkcie/grocery-spending-statistics.html">Spending statistics</a> <span class="tag-new">New</span></h3><p>Trips, items and money spent per month, 3 months or a year, with a chart, stores and a spending forecast. From your receipts, and trips without one are estimated.</p></li>
-        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#note"/></svg></span><h3><a href="funkcie/shopping-list-app-for-iphone.html">Item notes</a> <span class="tag-new">New</span></h3><p>Add the brand or flavour you want, so there are no mix-ups at the shop.</p></li>
-        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#phone"/></svg></span><h3><a href="funkcie/accessible-shopping-list-app.html">Light or dark look</a> <span class="tag-new">New</span></h3><p>In Settings → Appearance, choose Like iPhone, Light or Dark. It applies only to this iPhone.</p></li>
+        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#recipe"/></svg></span><h3><a href="funkcie/recipe-to-shopping-list.html">Recipe from Safari or a photo</a> <span class="badge-new">New in 1.2</span></h3><p>On a recipe page, tap Share → Shoppie, or take a photo of a recipe from a cookbook, even a handwritten one. Check the ingredients and add them to your list.</p></li>
+        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#card"/></svg></span><h3><a href="funkcie/loyalty-card-app.html">Loyalty cards</a> <span class="badge-new">New in 1.2</span></h3><p>Keep your shop cards in Shoppie – no extra app needed. Scan them or import them from screenshots, and in the shop the right card is offered for you.</p></li>
+        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#chart"/></svg></span><h3><a href="funkcie/grocery-spending-statistics.html">Shopping estimate and statistics</a> <span class="badge-new">New in 1.2</span></h3><p>See roughly what your shop will cost, right under the list. Statistics show how much you spend per month or year, and in which stores.</p></li>
       </ul>
-      <p class="features-more"><a href="funkcie/">All features →</a></p>
+      <p class="features-more"><a class="features-all" href="funkcie/">All features →</a></p>
+    </div>
+  </section>
+
+  <section aria-labelledby="priv-h">
+    <div class="wrap privacy-note">
+      <p class="eyebrow">Privacy</p>
+      <h2 id="priv-h">Your data stays yours</h2>
+      <p>Shoppie collects no data. No accounts, no ads, no tracking. Everything stays on your iPhone and in your iCloud.</p>
+      <a href="privacy.html">Privacy Policy</a>
+    </div>
+  </section>
+
+  <section class="get-app get-app-mid" aria-labelledby="get-mid-h">
+    <div class="wrap">
+      <h2 id="get-mid-h">Try Shoppie</h2>
+      <p>Free, no ads and no sign-up. All you need is an iPhone with iOS 26 or later.</p>
+      <a class="store-badge" href="https://apps.apple.com/sk/app/id6832107172?pt=129726386&amp;ct=web-home-mid-en&amp;mt=8"><img src="../assets/badges/app-store-en.svg" alt="Download on the App Store" width="162" height="54"></a>
     </div>
   </section>
 
@@ -264,15 +271,15 @@
     </div>
   </section>
 
-  <section aria-labelledby="priv-h">
-    <div class="wrap privacy-note">
-      <p class="eyebrow">Privacy</p>
-      <h2 id="priv-h">Your data stays yours</h2>
-      <p>Shoppie collects no data. No accounts, no ads, no tracking. Everything stays on your iPhone and in your iCloud.</p>
-      <a href="privacy.html">Privacy Policy</a>
+  <section aria-labelledby="free-h">
+    <div class="wrap">
+      <div class="section-head"><p class="eyebrow">Free on the web</p><h2 id="free-h">Useful even without the app</h2></div>
+      <div class="free-links">
+        <a class="free-card" href="trvanlivost/"><strong>How long food lasts →</strong><span>Meat, fish, eggs, soups and mushrooms – in the fridge, freezer and at room temperature.</span></a>
+        <a class="free-card" href="nastroje/"><strong>Free tools →</strong><span>Food waste calculator, shelf-life table and a shopping list from recipes.</span></a>
+      </div>
     </div>
   </section>
-
   <section class="roadmap" id="roadmap" aria-labelledby="roadmap-h">
     <div class="wrap">
       <div class="section-head"><p class="eyebrow">Roadmap</p><h2 id="roadmap-h">What’s coming</h2></div>
@@ -323,20 +330,21 @@
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <nav aria-label="Shoppie">
-      <a href="funkcie/">Features</a> ·
-      <a href="navody/">Guides</a> ·
-      <a href="blog/">Blog</a> ·
-      <a href="nastroje/">Tools</a> ·
-      <a href="support.html">Support</a> ·
-      <a href="privacy.html">Privacy</a> ·
-      <a href="accessibility.html">Accessibility</a> ·
-      <a href="about.html">About</a> ·
-      <a href="legal.html">Legal notice</a> ·
-      <a href="mailto:christianm@outlook.sk">christianm@outlook.sk</a>
-    </nav>
-    <p class="footer-social">Follow us: <a href="https://www.facebook.com/profile.php?id=61597168731425" rel="me noopener">Facebook</a> · <a href="https://www.instagram.com/theshoppieapp/" rel="me noopener">Instagram</a> · <a href="https://www.pinterest.com/shoppieapp/" rel="me noopener">Pinterest</a></p>
-    <p>© 2026 Christián Marušák</p>
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a class="brand" href="./"><img src="../assets/logo-128.webp" data-xmas="../assets/img/xmas/icon-christmas-128.webp" alt="" width="40" height="40" loading="lazy">Shoppie</a>
+        <p>The iPhone shopping list that learns. Free, no ads and no sign-up.</p>
+        <a class="store-badge" href="https://apps.apple.com/sk/app/id6832107172?pt=129726386&amp;ct=web-footer-en&amp;mt=8"><img src="../assets/badges/app-store-en.svg" alt="Download on the App Store" width="162" height="54"></a>
+        <p class="footer-social"><span>Follow us:</span> <a href="https://www.facebook.com/profile.php?id=61597168731425" rel="me noopener">Facebook</a><a href="https://www.instagram.com/theshoppieapp/" rel="me noopener">Instagram</a><a href="https://www.pinterest.com/shoppieapp/" rel="me noopener">Pinterest</a></p>
+      </div>
+      <nav class="footer-nav" aria-label="Shoppie">
+        <div class="footer-col"><h2 class="footer-h">App</h2><ul><li><a href="funkcie/">Features</a></li><li><a href="shoppie-1-2.html">What’s new in 1.2</a></li><li><a href="./#roadmap">What’s coming</a></li><li><a href="about.html">About</a></li></ul></div>
+        <div class="footer-col"><h2 class="footer-h">Help</h2><ul><li><a href="navody/">Guides</a></li><li><a href="support.html">Support</a></li><li><a href="accessibility.html">Accessibility</a></li><li><a href="mailto:christianm@outlook.sk">Email us</a></li></ul></div>
+        <div class="footer-col"><h2 class="footer-h">Tips and tools</h2><ul><li><a href="blog/">Blog</a></li><li><a href="nastroje/">Tools</a></li><li><a href="index-kosika/">Basket Index</a></li><li><a href="trvanlivost/">Food shelf life</a></li></ul></div>
+        <div class="footer-col"><h2 class="footer-h">Privacy and legal</h2><ul><li><a href="privacy.html">Privacy</a></li><li><a href="legal.html">Legal notice</a></li><li class="footer-cookies"></li></ul></div>
+      </nav>
+    </div>
+    <p class="footer-bottom">© 2026 Christián Marušák · <a href="mailto:christianm@outlook.sk">christianm@outlook.sk</a></p>
   </div>
 </footer>
 </body>

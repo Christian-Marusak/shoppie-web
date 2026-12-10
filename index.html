@@ -28,10 +28,10 @@
   <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/en/">
   <link rel="stylesheet" href="assets/style.css">
   <script>
-    // Presmeruje podľa jazyka prehliadača (predvolene slovenčina). Google sa ako anglický návštevník dostane na /en/,
+    // Presmeruje podľa jazyka prehliadača (predvolene angličtina – zhodne s x-default, rozhodnutie 10. 12. 2026). Google sa ako anglický návštevník dostane na /en/,
     // preto kanonická adresa aj x-default ukazujú na /en/ – inak by Google považoval /en/ za duplikát tejto stránky.
     (function () {
-      var supported = ["sk", "cs", "en", "de"], target = "sk";
+      var supported = ["sk", "cs", "en", "de"], target = "en";
       var langs = navigator.languages || [navigator.language || ""];
       for (var i = 0; i < langs.length; i++) {
         var code = String(langs[i]).toLowerCase().slice(0, 2);

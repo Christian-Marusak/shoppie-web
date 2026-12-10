@@ -5,7 +5,8 @@ Formát:
 {
   "id": "plytvanie-jedlom", "order": 1, "script": "food-waste", "updated": "RRRR-MM-DD",
   "langs": { "sk": { "slug", "name" (na kartu), "title", "description", "h1", "lead",
-                     "how" (HTML – ako nástroj počíta, zdroje), "faq": [{"q", "a"}] }, "cs": {...}, "en": {...} }
+                     "how" (HTML – ako nástroj počíta, zdroje), "faq": [{"q", "a"}],
+                     "cta_h", "cta_p" (voliteľné – výzva na stiahnutie prispôsobená nástroju; inak všeobecná) }, "cs": {...}, "en": {...} }
 }
 """
 import json
@@ -113,7 +114,8 @@ def build_page(t, lang, tools):
         items = foods.load()
         if items:
             lis = "".join(f'<li><a href="../trvanlivost/{f["langs"][lang]["slug"]}.html">{e(f["langs"][lang]["name"])}</a></li>' for f in items)
-            foods_html = f'\n    <section class="tool-others"><h2>{n["detail"]}</h2><ul>{lis}</ul></section>'
+            foods_html = (f'\n    <section class="tool-others"><h2>{n["detail"]}</h2><ul>{lis}</ul>'
+                          f'\n      <p><a href="../trvanlivost/">→ {foods.HUB[lang]["h1"]}</a></p></section>')
     others = [o for o in tools if o["id"] != t["id"]]
     other_html = ""
     if others:
@@ -135,11 +137,11 @@ def build_page(t, lang, tools):
     <p class="tool-private">🔒 {n['private']}</p>
     <section class="post-body tool-how" aria-labelledby="how-h">
       <h2 id="how-h">{n['how']}</h2>
-{L['how']}
+{b.wrap_tables(L['how'], lang)}
     </section>{foods_html}{faq_html(L.get('faq'), lang)}{b.food_note(lang, "../", upd) if t.get("children") == "foods" else ""}
     <aside class="post-cta">
       {b.cta_logo(lang)}
-      <div><h2>{n['cta_h']}</h2><p>{n['cta_p']}</p></div>
+      <div><h2>{L.get('cta_h') or n['cta_h']}</h2><p>{L.get('cta_p') or n['cta_p']}</p></div>
       {b.badge(lang, '../../', 'nastroj-' + t['id'] + '-' + lang)}
     </aside>{other_html}
     <p class="post-back"><a href="./">← {n['all']}</a></p>

@@ -148,9 +148,10 @@
 <a class="skip" href="#main">Preskočiť na obsah</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="./"><img src="../assets/logo-128.webp" data-xmas="../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
+    <a class="brand" href="./"><img src="../assets/logo-128.webp" data-xmas="../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="40" height="40"><span aria-hidden="true">Shoppie</span></a>
     <nav class="main-nav" aria-label="Hlavné menu"><a href="./" aria-current="page">Úvod</a><a href="funkcie/">Funkcie</a><a href="./#roadmap">Čo chystáme</a><a href="navody/">Návody</a><a href="blog/">Blog</a><a href="support.html">Podpora</a><a href="privacy.html">Súkromie</a></nav>
     <div class="header-end">
+      <a class="nav-get" href="https://apps.apple.com/sk/app/id6832107172?l=sk&amp;pt=129726386&amp;ct=web-head-sk&amp;mt=8">Stiahnuť<span class="sr-only"> – Stiahnuť v App Store</span></a>
       <nav aria-label="Jazyk">
         <ul class="lang">
           <li><a href="../sk/" hreflang="sk" lang="sk" title="Slovenčina" aria-current="true"><span aria-hidden="true">SK</span><span class="sr-only">Slovenčina</span></a></li><li><a href="../cs/" hreflang="cs" lang="cs" title="Čeština"><span aria-hidden="true">CS</span><span class="sr-only">Čeština</span></a></li><li><a href="../en/" hreflang="en" lang="en" title="English"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a></li><li><a href="../de/" hreflang="de" lang="de" title="Deutsch"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a></li>
@@ -158,7 +159,10 @@
       </nav>
       <details class="menu-toggle">
         <summary aria-label="Menu"><span class="burger" aria-hidden="true"></span></summary>
-        <nav class="menu-panel" aria-label="Hlavné menu" onclick="this.parentNode.open = false"><a href="./" aria-current="page">Úvod</a><a href="funkcie/">Funkcie</a><a href="./#roadmap">Čo chystáme</a><a href="navody/">Návody</a><a href="blog/">Blog</a><a href="support.html">Podpora</a><a href="privacy.html">Súkromie</a></nav>
+        <div class="menu-panel" onclick="this.parentNode.open = false">
+          <nav aria-label="Hlavné menu"><a href="./" aria-current="page">Úvod</a><a href="funkcie/">Funkcie</a><a href="./#roadmap">Čo chystáme</a><a href="navody/">Návody</a><a href="blog/">Blog</a><a href="support.html">Podpora</a><a href="privacy.html">Súkromie</a></nav>
+          <a class="menu-get" href="https://apps.apple.com/sk/app/id6832107172?l=sk&amp;pt=129726386&amp;ct=web-nav-sk&amp;mt=8"><svg class="menu-get-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg>Stiahnuť v App Store</a>
+        </div>
       </details>
     </div>
   </div>
@@ -167,15 +171,14 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div class="hero-copy">
-        <p class="hero-brand"><img class="app-icon" src="../assets/logo-128.webp" data-xmas="../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="52" height="52"><span aria-hidden="true">Shoppie</span></p>
         <p class="teaser-pill-wrap"><a class="teaser-pill" href="shoppie-1-2.html"><span class="teaser-dot" aria-hidden="true"></span>Novinky v Shoppie 1.2 <span aria-hidden="true">→</span></a></p>
         <h1>Nákupný zoznam, ktorý sa <em>učí</em>.</h1>
         <p class="lede">Jeden zoznam pre celú domácnosť, ktorý sa v obchode zoradí podľa uličiek. Návrhy podľa vašich nákupov, sken bločku, vernostné karty a prehľad o tom, čo treba zjesť.</p>
-        <ul class="hero-chips"><li>Zadarmo</li><li>Bez reklám</li><li>Bez registrácie</li><li>Pre iPhone s iOS 26 a novším</li></ul>
         <div class="hero-cta">
           <a class="store-badge" href="https://apps.apple.com/sk/app/id6832107172?l=sk&amp;pt=129726386&amp;ct=web-home-hero-sk&amp;mt=8"><img src="../assets/badges/app-store-sk.svg" alt="Stiahnuť v App Store" width="162" height="54"></a>
           <p class="hero-links"><a href="support.html">Podpora</a> <a href="privacy.html">Súkromie</a></p>
         </div>
+        <ul class="hero-chips hero-chips-after"><li>Zadarmo</li><li>Bez reklám</li><li>Bez registrácie</li><li>Pre iPhone s iOS 26 a novším</li></ul>
       </div>
       <div class="hero-visual" aria-hidden="true">
         <img class="phone phone-back" src="../assets/navody/12-1-sk.webp" alt="Zoznam Spotreba v Shoppie s potravinami a počtom dní do konca spotreby" width="600" height="1304">
@@ -183,7 +186,6 @@
       </div>
     </div>
   </section>
-
 
   <section aria-labelledby="shots-h">
     <div class="section-head"><p class="eyebrow">Ukážka</p><h2 id="shots-h">Ako to vyzerá</h2></div>
@@ -205,29 +207,34 @@
     <div class="wrap">
       <div class="section-head"><p class="eyebrow">Funkcie</p><h2 id="feat-h">Čo Shoppie vie</h2></div>
       <ul class="features">
-        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#cart"/></svg></span><h3><a href="funkcie/aplikacia-na-nakupny-zoznam.html">Rýchle pridávanie</a></h3><p>Ťuknite na + a napíšte, čo treba. Shoppie pozná asi 540 bežných produktov a sám ich zaradí do kategórie. Pridáte aj množstvo.</p></li>
-        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#wheel"/></svg></span><h3><a href="funkcie/navrhy-a-koliesko-oblubenych.html">Koliesko obľúbených</a></h3><p>Podržte + a vyberte z kolieska, čo kupujete najčastejšie. Čo koliesko ponúka, si nastavíte sami.</p></li>
-        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#sparkles"/></svg></span><h3><a href="funkcie/navrhy-a-koliesko-oblubenych.html">Vie, čo vám dochádza</a></h3><p>Shoppie sa učí z vašich nákupov a navrhne, čo asi treba kúpiť.</p></li>
+        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#store"/></svg></span><h3><a href="funkcie/rezim-v-obchode.html">Režim v obchode</a> <span class="badge-new">Nové v 1.2</span></h3><p>V potravinách sa zoznam zoradí podľa uličiek predajne, riadky sa zväčšia a obrazovka nezhasne. Ďalšie položky vidíte aj na zamknutej obrazovke.</p></li>
+        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#lists"/></svg></span><h3><a href="funkcie/stitky-v-nakupnom-zozname.html">Štítky</a> <span class="badge-new">Nové v 1.2</span></h3><p>Jeden zoznam pre celú domácnosť a veci označené štítkami, napríklad 🌱 Záhrada, 🧴 Drogéria alebo 👴 Otec. Ťuknite na štítok a uvidíte len jeho veci.</p></li>
+        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#users"/></svg></span><h3><a href="funkcie/zdielany-nakupny-zoznam.html">Spoločná domácnosť</a></h3><p>Pozvite rodinu cez iCloud. Zmeny na zozname aj štítky vidia všetci hneď. Keď niekto pridá položky, dostanete jedno spoločné upozornenie.</p></li>
+        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#sparkles"/></svg></span><h3><a href="funkcie/navrhy-a-koliesko-oblubenych.html">Vie, čo vám dochádza</a></h3><p>Shoppie sa učí z vašich nákupov a navrhne, čo asi treba kúpiť. Čo kupujete najčastejšie, máte na koliesku obľúbených pod tlačidlom +.</p></li>
         <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#receipt"/></svg></span><h3><a href="funkcie/sken-blocku.html">Sken bločku</a></h3><p>Odfoťte bloček a Shoppie rozpozná produkty aj ceny vrátane zliav. Priamo v iPhone, aj offline.</p></li>
         <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#pantry"/></svg></span><h3><a href="funkcie/spotreba.html">Spotreba</a></h3><p>Kúpené potraviny sa objavia samy aj s dátumom spotreby. Ráno vám pripomenie, čo treba zjesť, a potraviny po dátume môže sám odstrániť.</p></li>
-        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#repeat"/></svg></span><h3><a href="funkcie/pravidelne-nakupy.html">Pravidelné položky</a></h3><p>Káva každé 2 týždne, papier každý mesiac. V zvolený deň sa pridajú do zoznamu samy.</p></li>
-        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#shield"/></svg></span><h3><a href="funkcie/zaruky.html">Záruky</a></h3><p>Záruky aj s fotkou bločku na jednom mieste. Pred koncom záruky dostanete pripomienku.</p></li>
-        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#users"/></svg></span><h3><a href="funkcie/zdielany-nakupny-zoznam.html">Spoločná domácnosť</a></h3><p>Pozvite rodinu cez iCloud. Zmeny na zozname aj štítky vidia všetci hneď.</p></li>
-        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#history"/></svg></span><h3><a href="funkcie/historia-nakupov.html">História nákupov</a></h3><p>Všetky nákupy s obchodom a počtom položiek. Potiahnutím doprava položku znova pridáte.</p></li>
-        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#lists"/></svg></span><h3><a href="funkcie/stitky-v-nakupnom-zozname.html">Štítky</a> <span class="tag-new">Nové</span></h3><p>Jeden zoznam pre celú domácnosť a veci označené štítkami, napríklad 🌱 Záhrada, 🧴 Drogéria alebo 👴 Otec. Ťuknite na štítok a uvidíte len jeho veci.</p></li>
-        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#store"/></svg></span><h3><a href="funkcie/rezim-v-obchode.html">Režim v obchode</a> <span class="tag-new">Nové</span></h3><p>V potravinách sa zoznam zoradí podľa oddelení predajne, riadky sa zväčšia a obrazovka nezhasne. Poradie sa Shoppie naučí pri každej predajni zvlášť.</p></li>
-        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#lock"/></svg></span><h3><a href="funkcie/nakupny-zoznam-na-zamknutej-obrazovke-widget.html">Na zamknutej obrazovke</a> <span class="tag-new">Nové</span></h3><p>Počas nákupu vidíte ďalšie položky na zamknutej obrazovke aj v Dynamic Island a odškrtnete ich bez odomknutia.</p></li>
-        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#card"/></svg></span><h3><a href="funkcie/vernostne-karty-v-mobile.html">Vernostné karty</a> <span class="tag-new">Nové</span></h3><p>Karty obchodov máte v Shoppie, ďalšiu aplikáciu nepotrebujete. Naskenujete ich alebo načítate zo snímok obrazovky a v obchode sa správna karta ponúkne sama.</p></li>
-        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#recipe"/></svg></span><h3><a href="funkcie/recept-do-nakupneho-zoznamu.html">Recept do zoznamu</a> <span class="tag-new">Nové</span></h3><p>Na stránke s receptom ťuknite na Zdieľať → Shoppie. Suroviny skontrolujete a jedným ťuknutím pridáte na zoznam.</p></li>
-        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#recipe"/></svg></span><h3><a href="funkcie/recept-do-nakupneho-zoznamu.html">Recept z fotky</a> <span class="tag-new">Nové</span></h3><p>Odfoťte recept z kuchárky, aj písaný rukou, alebo vyberte až 4 fotky z galérie. Shoppie prečíta suroviny a po kontrole ich pridá na zoznam.</p></li>
-        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#euro"/></svg></span><h3><a href="funkcie/odhad-ceny-nakupu.html">Odhad nákupu</a> <span class="tag-new">Nové</span></h3><p>Pod zoznamom vidíte, koľko vás nákup asi vyjde. Ceny dopĺňa z vašich bločkov a vlastnú cenu si nastavíte sami.</p></li>
-        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#bell"/></svg></span><h3><a href="funkcie/zdielany-nakupny-zoznam.html">Upozornenia od rodiny</a> <span class="tag-new">Nové</span></h3><p>Keď niekto z domácnosti pridá položky, dostanete jedno spoločné upozornenie.</p></li>
-        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#widget"/></svg></span><h3><a href="funkcie/nakupny-zoznam-na-zamknutej-obrazovke-widget.html">Widget</a> <span class="tag-new">Nové</span></h3><p>Malý alebo veľký widget na ploche. Položky odškrtnete bez otvárania aplikácie.</p></li>
-        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#chart"/></svg></span><h3><a href="funkcie/statistiky-vydavkov-na-nakupy.html">Štatistiky výdavkov</a> <span class="tag-new">Nové</span></h3><p>Nákupy, položky a minuté peniaze za mesiac, 3 mesiace alebo rok, s grafom, obchodmi a predpokladom útraty. Z bločkov, a nákupy bez bločku odhadne.</p></li>
-        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#note"/></svg></span><h3><a href="funkcie/aplikacia-na-nakupny-zoznam.html">Poznámky k položkám</a> <span class="tag-new">Nové</span></h3><p>Pripíšte si značku či príchuť, aby v obchode nevznikol omyl.</p></li>
-        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#phone"/></svg></span><h3><a href="funkcie/pristupny-nakupny-zoznam.html">Svetlý či tmavý vzhľad</a> <span class="tag-new">Nové</span></h3><p>V Nastavenia → Vzhľad vyberiete Podľa iPhonu, Svetlý alebo Tmavý. Platí to len pre tento iPhone.</p></li>
+        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#recipe"/></svg></span><h3><a href="funkcie/recept-do-nakupneho-zoznamu.html">Recept zo Safari aj z fotky</a> <span class="badge-new">Nové v 1.2</span></h3><p>Na stránke s receptom ťuknite na Zdieľať → Shoppie alebo odfoťte recept z kuchárky, aj písaný rukou. Suroviny skontrolujete a pridáte na zoznam.</p></li>
+        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#card"/></svg></span><h3><a href="funkcie/vernostne-karty-v-mobile.html">Vernostné karty</a> <span class="badge-new">Nové v 1.2</span></h3><p>Karty obchodov máte v Shoppie, ďalšiu aplikáciu nepotrebujete. Naskenujete ich alebo načítate zo snímok obrazovky a v obchode sa správna karta ponúkne sama.</p></li>
+        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#chart"/></svg></span><h3><a href="funkcie/statistiky-vydavkov-na-nakupy.html">Odhad nákupu a štatistiky</a> <span class="badge-new">Nové v 1.2</span></h3><p>Pod zoznamom vidíte, koľko vás nákup asi vyjde. Štatistiky ukážu, koľko míňate za mesiac či rok a v ktorých obchodoch.</p></li>
       </ul>
-      <p class="features-more"><a href="funkcie/">Všetky funkcie →</a></p>
+      <p class="features-more"><a class="features-all" href="funkcie/">Všetky funkcie →</a></p>
+    </div>
+  </section>
+
+  <section aria-labelledby="priv-h">
+    <div class="wrap privacy-note">
+      <p class="eyebrow">Súkromie</p>
+      <h2 id="priv-h">Vaše údaje patria len vám</h2>
+      <p>Shoppie nezbiera žiadne údaje. Žiadne účty, reklamy ani sledovanie. Všetko je vo vašom iPhone a vo vašom iCloude.</p>
+      <a href="privacy.html">Ochrana súkromia</a>
+    </div>
+  </section>
+
+  <section class="get-app get-app-mid" aria-labelledby="get-mid-h">
+    <div class="wrap">
+      <h2 id="get-mid-h">Vyskúšajte Shoppie</h2>
+      <p>Zadarmo, bez reklám a bez registrácie. Stačí iPhone s iOS 26 alebo novším.</p>
+      <a class="store-badge" href="https://apps.apple.com/sk/app/id6832107172?l=sk&amp;pt=129726386&amp;ct=web-home-mid-sk&amp;mt=8"><img src="../assets/badges/app-store-sk.svg" alt="Stiahnuť v App Store" width="162" height="54"></a>
     </div>
   </section>
 
@@ -264,15 +271,15 @@
     </div>
   </section>
 
-  <section aria-labelledby="priv-h">
-    <div class="wrap privacy-note">
-      <p class="eyebrow">Súkromie</p>
-      <h2 id="priv-h">Vaše údaje patria len vám</h2>
-      <p>Shoppie nezbiera žiadne údaje. Žiadne účty, reklamy ani sledovanie. Všetko je vo vašom iPhone a vo vašom iCloude.</p>
-      <a href="privacy.html">Ochrana súkromia</a>
+  <section aria-labelledby="free-h">
+    <div class="wrap">
+      <div class="section-head"><p class="eyebrow">Zadarmo na webe</p><h2 id="free-h">Užitočné aj bez aplikácie</h2></div>
+      <div class="free-links">
+        <a class="free-card" href="trvanlivost/"><strong>Ako dlho vydržia potraviny →</strong><span>Mäso, ryby, vajcia, polievky aj huby – v chladničke, mrazničke a pri izbovej teplote.</span></a>
+        <a class="free-card" href="nastroje/"><strong>Nástroje zadarmo →</strong><span>Kalkulačka plytvania, tabuľka trvanlivosti a nákupný zoznam z receptov.</span></a>
+      </div>
     </div>
   </section>
-
   <section class="roadmap" id="roadmap" aria-labelledby="roadmap-h">
     <div class="wrap">
       <div class="section-head"><p class="eyebrow">Plány</p><h2 id="roadmap-h">Čo chystáme</h2></div>
@@ -323,20 +330,21 @@
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <nav aria-label="Shoppie">
-      <a href="funkcie/">Funkcie</a> ·
-      <a href="navody/">Návody</a> ·
-      <a href="blog/">Blog</a> ·
-      <a href="nastroje/">Nástroje</a> ·
-      <a href="support.html">Podpora</a> ·
-      <a href="privacy.html">Súkromie</a> ·
-      <a href="accessibility.html">Prístupnosť</a> ·
-      <a href="about.html">O Shoppie</a> ·
-      <a href="legal.html">Právne upozornenie</a> ·
-      <a href="mailto:christianm@outlook.sk">christianm@outlook.sk</a>
-    </nav>
-    <p class="footer-social">Sledujte nás: <a href="https://www.facebook.com/profile.php?id=61597168731425" rel="me noopener">Facebook</a> · <a href="https://www.instagram.com/theshoppieapp/" rel="me noopener">Instagram</a> · <a href="https://www.pinterest.com/shoppieapp/" rel="me noopener">Pinterest</a></p>
-    <p>© 2026 Christián Marušák</p>
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a class="brand" href="./"><img src="../assets/logo-128.webp" data-xmas="../assets/img/xmas/icon-christmas-128.webp" alt="" width="40" height="40" loading="lazy">Shoppie</a>
+        <p>Nákupný zoznam pre iPhone, ktorý sa učí. Zadarmo, bez reklám a bez registrácie.</p>
+        <a class="store-badge" href="https://apps.apple.com/sk/app/id6832107172?l=sk&amp;pt=129726386&amp;ct=web-footer-sk&amp;mt=8"><img src="../assets/badges/app-store-sk.svg" alt="Stiahnuť v App Store" width="162" height="54"></a>
+        <p class="footer-social"><span>Sledujte nás:</span> <a href="https://www.facebook.com/profile.php?id=61597168731425" rel="me noopener">Facebook</a><a href="https://www.instagram.com/theshoppieapp/" rel="me noopener">Instagram</a><a href="https://www.pinterest.com/shoppieapp/" rel="me noopener">Pinterest</a></p>
+      </div>
+      <nav class="footer-nav" aria-label="Shoppie">
+        <div class="footer-col"><h2 class="footer-h">Aplikácia</h2><ul><li><a href="funkcie/">Funkcie</a></li><li><a href="shoppie-1-2.html">Novinky v 1.2</a></li><li><a href="./#roadmap">Čo chystáme</a></li><li><a href="about.html">O Shoppie</a></li></ul></div>
+        <div class="footer-col"><h2 class="footer-h">Pomoc</h2><ul><li><a href="navody/">Návody</a></li><li><a href="support.html">Podpora</a></li><li><a href="accessibility.html">Prístupnosť</a></li><li><a href="mailto:christianm@outlook.sk">Napíšte nám</a></li></ul></div>
+        <div class="footer-col"><h2 class="footer-h">Tipy a nástroje</h2><ul><li><a href="blog/">Blog</a></li><li><a href="nastroje/">Nástroje</a></li><li><a href="index-kosika/">Index košíka</a></li><li><a href="trvanlivost/">Trvanlivosť potravín</a></li></ul></div>
+        <div class="footer-col"><h2 class="footer-h">Súkromie a právne</h2><ul><li><a href="privacy.html">Súkromie</a></li><li><a href="legal.html">Právne upozornenie</a></li><li class="footer-cookies"></li></ul></div>
+      </nav>
+    </div>
+    <p class="footer-bottom">© 2026 Christián Marušák · <a href="mailto:christianm@outlook.sk">christianm@outlook.sk</a></p>
   </div>
 </footer>
 </body>

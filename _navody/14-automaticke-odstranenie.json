@@ -19,78 +19,138 @@
       "summary": "V Nastavenia → Spotreba → Odstrániť zo Spotreby vyberte, po koľkých dňoch po dátume spotreby má potravina sama zmiznúť (po 1, 2, 3 alebo 7 dňoch), a či sa započíta ako Spotrebované alebo Vyhodené. Predvolene je nastavené Nikdy a nastavenie platí pre celú domácnosť.",
       "steps": [
         {
-          "title": "Otvorte Odstrániť zo Spotreby",
-          "text": "<p>V karte <strong>Nastavenia</strong> v sekcii <strong>Spotreba</strong> ťuknite na <strong>Odstrániť zo Spotreby</strong> a namiesto <strong>Nikdy</strong> vyberte, po koľkých dňoch (po 1, 2, 3 alebo 7 dňoch).</p>",
+          "title": "Kedy sa automatické odstránenie hodí",
+          "text": "<p>V <a href=\"datum-spotreby-potravin-aplikacia.html\">Spotrebe</a> sa časom nazbierajú veci, ktoré ste dávno zjedli, ale zabudli ste ich označiť – jogurt spred dvoch týždňov, chlieb z minulého víkendu. Zoznam je potom dlhý a <a href=\"pripomienka-datumu-spotreby.html\">ranná pripomienka</a> ponúka veci, ktoré už doma nemáte. Automatické odstránenie ich po dátume upratá za vás.</p><p>Predvolene je vypnuté (<strong>Nikdy</strong>), takže bez vášho súhlasu nič nezmizne.</p>"
+        },
+        {
+          "title": "Vyberte, po koľkých dňoch",
+          "text": "<p>V karte <strong>Nastavenia</strong> ťuknite na <strong>Spotreba</strong>. V časti <strong>Po dátume spotreby</strong> ťuknite na <strong>Odstrániť zo Spotreby</strong> a namiesto <strong>Nikdy</strong> vyberte po 1, 2, 3 alebo 7 dňoch.</p><p><strong>Príklad:</strong> pri nastavení <em>po 2 dňoch</em> zmizne mlieko s dátumom 11. 12. zo Spotreby približne 13. 12. Kto doma rád dojedá veci aj chvíľu po dátume (napríklad tvrdý syr), zvolí radšej 7 dní.</p>",
           "img": "14-1"
         },
         {
           "title": "Vyberte, ako sa započíta",
-          "text": "<p>V riadku <strong>Započítať ako</strong> zvoľte <strong>Spotrebované</strong> alebo <strong>Vyhodené</strong>. Riadok sa ukáže, až keď vyberiete počet dní.</p>",
+          "text": "<p>V riadku <strong>Započítať ako</strong> zvoľte <strong>Spotrebované</strong> alebo <strong>Vyhodené</strong>. Riadok sa ukáže, až keď vyberiete počet dní.</p><p>Od toho závisí <a href=\"statistiky-nakupov-predpoklad-utraty.html\">prehľad v štatistikách</a>, koľko jedla zjete a koľko vyhodíte (novinka vo verzii 1.2). Ak veci väčšinou zjete a len ich zabúdate označiť, zvoľte <em>Spotrebované</em>. Ak chcete poctivý obraz o tom, čo končí v koši, zvoľte <em>Vyhodené</em>.</p>",
           "img": "14-2"
+        },
+        {
+          "title": "Najprv opravte odhadované dátumy",
+          "text": "<p>Nastavenie platí aj pri dátumoch, ktoré Shoppie len odhadol. Ak je odhad kratší než dátum na obale, potravina by zmizla skôr, než by mala. Preto pri veciach, ktoré vydržia dlhšie (napríklad trvanlivé mlieko alebo údená klobása), ťuknite v Spotrebe na potravinu a dátum <strong>Spotrebovať do</strong> upravte podľa obalu.</p>"
+        },
+        {
+          "title": "Platí pre celú domácnosť",
+          "text": "<p>Ak máte <a href=\"zdielat-nakupny-zoznam-s-rodinou-iphone.html\">spoločnú domácnosť</a>, nastavenie platí pre všetkých členov – stačí ho zmeniť na jednom iPhone. Vypnete ho rovnako: v <strong>Odstrániť zo Spotreby</strong> vyberte znova <strong>Nikdy</strong>.</p><p>Ak chcete Spotrebu vyčistiť hneď, v karte Spotreba ťuknite na <strong>•••</strong> → <strong>Vybrať</strong> a vymažte viac potravín naraz (novinka vo verzii 1.2).</p><p>Podrobný postup: <a href=\"vymazat-viac-poloziek-naraz.html\">Ako vymazať viac položiek zo zoznamu naraz</a>.</p>"
         }
       ],
       "faq": [
         {
           "q": "Platí nastavenie aj pre rodinu?",
           "a": "Áno. Automatické odstránenie platí pre celú domácnosť. Funguje aj pri odhadovaných dátumoch."
+        },
+        {
+          "q": "Je automatické odstránenie zapnuté hneď po inštalácii?",
+          "a": "Nie. Predvolene je nastavené Nikdy – potraviny po dátume ostanú v Spotrebe, kým ich neoznačíte sami."
+        },
+        {
+          "q": "Aký je rozdiel oproti Vymazať spotrebu?",
+          "a": "Vymazať spotrebu v Nastavenia → Spotreba vymaže celú Spotrebu naraz a nedá sa to vrátiť. Automatické odstránenie postupne odoberá len potraviny po dátume. Viac v návode <a href=\"vymazat-udaje-shoppie-icloud.html\">Ako vymazať údaje</a>."
         }
       ]
     },
     "cs": {
       "slug": "automaticke-odstraneni-potravin-po-datu",
       "title": "Jak zapnout automatické odstranění potravin po datu",
-      "description": "Jak v Shoppie zapnout automatické odstranění potravin po datu spotřeby ze Spotřeby po 1, 2, 3 nebo 7 dnech.",
+      "description": "Jak v Shoppie zapnout automatické odstranění potravin po datu spotřeby ze Spotřeby po 1, 2, 3 nebo 7 dnech a jak se mají započítat.",
       "keywords": [
         "automatické odstranění potravin",
         "potraviny po datu spotřeby",
         "méně plýtvání jídlem"
       ],
-      "summary": "V Nastavení → Spotřeba → Odstranit ze Spotřeby vyberte, po kolika dnech po datu spotřeby má potravina sama zmizet (po 1, 2, 3 nebo 7 dnech), a jestli se započítá jako Spotřebováno, nebo Vyhozeno. Výchozí je Nikdy a nastavení platí pro celou domácnost.",
+      "summary": "V Nastavení → Spotřeba → Odstranit ze Spotřeby vyberte, po kolika dnech po datu spotřeby má potravina sama zmizet (po 1, 2, 3 nebo 7 dnech), a jestli se započítá jako Spotřebováno nebo Vyhozeno. Ve výchozím stavu je nastaveno Nikdy a nastavení platí pro celou domácnost.",
       "steps": [
         {
-          "title": "Otevřete Odstranit ze Spotřeby",
-          "text": "<p>V kartě <strong>Nastavení</strong> v sekci <strong>Spotřeba</strong> klepněte na <strong>Odstranit ze Spotřeby</strong> a místo <strong>Nikdy</strong> vyberte, po kolika dnech (po 1, 2, 3 nebo 7 dnech).</p>",
+          "title": "Kdy se automatické odstranění hodí",
+          "text": "<p>Ve <a href=\"datum-spotreby-potravin-aplikace.html\">Spotřebě</a> se časem nasbírají věci, které jste dávno snědli, ale zapomněli je označit – jogurt před dvěma týdny, chléb z minulého víkendu. Seznam je pak dlouhý a <a href=\"pripominka-data-spotreby.html\">ranní připomínka</a> nabízí věci, které už doma nemáte. Automatické odstranění je po datu uklidí za vás.</p><p>Ve výchozím stavu je vypnuté (<strong>Nikdy</strong>), takže bez vašeho souhlasu nic nezmizí.</p>"
+        },
+        {
+          "title": "Vyberte, po kolika dnech",
+          "text": "<p>V kartě <strong>Nastavení</strong> klepněte na <strong>Spotřeba</strong>. V části <strong>Po datu spotřeby</strong> klepněte na <strong>Odstranit ze Spotřeby</strong> a místo <strong>Nikdy</strong> vyberte po 1, 2, 3 nebo 7 dnech.</p><p><strong>Příklad:</strong> při nastavení <em>po 2 dnech</em> zmizí mléko s datem 11. 12. ze Spotřeby přibližně 13. 12. Kdo doma rád dojídá věci i chvíli po datu (třeba tvrdý sýr), zvolí raději 7 dní.</p>",
           "img": "14-1"
         },
         {
           "title": "Vyberte, jak se započítá",
-          "text": "<p>V řádku <strong>Započítat jako</strong> zvolte <strong>Spotřebováno</strong>, nebo <strong>Vyhozeno</strong>. Řádek se ukáže, až když vyberete počet dní.</p>",
+          "text": "<p>V řádku <strong>Započítat jako</strong> zvolte <strong>Spotřebováno</strong>, nebo <strong>Vyhozeno</strong>. Řádek se ukáže, až když vyberete počet dní.</p><p>Na tom závisí <a href=\"statistiky-nakupu-predpoklad-utraty.html\">přehled ve statistikách</a>, kolik jídla sníte a kolik vyhodíte (novinka ve verzi 1.2). Pokud věci většinou sníte a jen je zapomínáte označit, zvolte <em>Spotřebováno</em>. Pokud chcete poctivý obraz o tom, co končí v koši, zvolte <em>Vyhozeno</em>.</p>",
           "img": "14-2"
+        },
+        {
+          "title": "Nejdřív opravte odhadovaná data",
+          "text": "<p>Nastavení platí i u dat, která Shoppie jen odhadl. Pokud je odhad kratší než datum na obalu, potravina by zmizela dřív, než by měla. Proto u věcí, které vydrží déle (například trvanlivé mléko nebo uzený salám), klepněte ve Spotřebě na potravinu a datum <strong>Spotřebovat do</strong> upravte podle obalu.</p>"
+        },
+        {
+          "title": "Platí pro celou domácnost",
+          "text": "<p>Pokud máte <a href=\"sdilet-nakupni-seznam-s-rodinou-iphone.html\">společnou domácnost</a>, nastavení platí pro všechny členy – stačí ho změnit na jednom iPhonu. Vypnete ho stejně: v <strong>Odstranit ze Spotřeby</strong> vyberte znovu <strong>Nikdy</strong>.</p><p>Pokud chcete Spotřebu vyčistit hned, v kartě Spotřeba klepněte na <strong>•••</strong> → <strong>Vybrat</strong> a smažte víc potravin najednou (novinka ve verzi 1.2).</p><p>Podrobný postup: <a href=\"smazat-vice-polozek-najednou.html\">Jak smazat více položek ze seznamu najednou</a>.</p>"
         }
       ],
       "faq": [
         {
           "q": "Platí nastavení i pro rodinu?",
           "a": "Ano. Automatické odstranění platí pro celou domácnost. Funguje i u odhadovaných dat."
+        },
+        {
+          "q": "Je automatické odstranění zapnuté hned po instalaci?",
+          "a": "Ne. Ve výchozím stavu je nastaveno Nikdy – potraviny po datu zůstanou ve Spotřebě, dokud je neoznačíte sami."
+        },
+        {
+          "q": "Jaký je rozdíl oproti Smazat spotřebu?",
+          "a": "Smazat spotřebu v Nastavení → Spotřeba smaže celou Spotřebu najednou a nedá se to vrátit. Automatické odstranění postupně odebírá jen potraviny po datu. Víc v návodu <a href=\"smazat-data-shoppie-icloud.html\">Jak smazat data</a>."
         }
       ]
     },
     "en": {
       "slug": "auto-remove-food-after-best-before",
       "title": "How to turn on auto-remove for food past its date",
-      "description": "How to have Shoppie remove food from Pantry automatically 1, 2, 3 or 7 days after its best-before date.",
+      "description": "How to have Shoppie remove food from Pantry automatically 1, 2, 3 or 7 days after its use-by date, and whether it counts as eaten.",
       "keywords": [
         "auto remove expired food",
         "food past best before date",
         "reduce food waste"
       ],
-      "summary": "In Settings → Pantry → Remove from Pantry, choose how many days after the use-by date food should disappear on its own (after 1, 2, 3 or 7 days) and whether it counts as Used Up or Thrown Away. The default is Never, and the setting applies to the whole household.",
+      "summary": "In Settings → Pantry → Remove from Pantry, choose how many days after the use-by date food disappears by itself (after 1, 2, 3 or 7 days) and whether it counts as Used Up or Thrown Away. The default is Never, and the setting applies to the whole household.",
       "steps": [
         {
-          "title": "Open Remove from Pantry",
-          "text": "<p>On the <strong>Settings</strong> tab, under <strong>Pantry</strong>, tap <strong>Remove from Pantry</strong> and change <strong>Never</strong> to a number of days (after 1, 2, 3 or 7 days).</p>",
+          "title": "When auto-remove helps",
+          "text": "<p>Over time <a href=\"track-food-best-before-dates-app.html\">Pantry</a> fills up with things you ate long ago but forgot to mark – yoghurt from two weeks back, last weekend’s bread. The list gets long and your <a href=\"best-before-reminder.html\">morning reminder</a> lists food you no longer have. Auto-remove tidies it up for you once the date has passed.</p><p>It’s off by default (<strong>Never</strong>), so nothing disappears without your say-so.</p>"
+        },
+        {
+          "title": "Choose after how many days",
+          "text": "<p>On the <strong>Settings</strong> tab, tap <strong>Pantry</strong>. Under <strong>After the use-by date</strong>, tap <strong>Remove from Pantry</strong> and change <strong>Never</strong> to after 1, 2, 3 or 7 days.</p><p><strong>Example:</strong> with <em>after 2 days</em>, milk dated 11 Dec leaves Pantry around 13 Dec. If your household likes finishing things a little past the date (hard cheese, say), 7 days is the better choice.</p>",
           "img": "14-1"
         },
         {
           "title": "Choose how it counts",
-          "text": "<p>In <strong>Count as</strong>, choose <strong>Used Up</strong> or <strong>Thrown Away</strong>. This row appears once you’ve picked a number of days.</p>",
+          "text": "<p>In <strong>Count as</strong>, choose <strong>Used Up</strong> or <strong>Thrown Away</strong>. This row appears once you’ve picked a number of days.</p><p>It affects the <a href=\"shopping-statistics-spending-forecast.html\">statistics overview</a> of how much food you eat and how much you throw away (new in version 1.2). If you usually eat things and just forget to mark them, pick <em>Used Up</em>. For an honest picture of what ends up in the bin, pick <em>Thrown Away</em>.</p>",
           "img": "14-2"
+        },
+        {
+          "title": "Fix estimated dates first",
+          "text": "<p>The setting also applies to dates Shoppie only estimated. If an estimate is shorter than the date on the pack, food would vanish too early. So for things that keep longer (UHT milk or smoked sausage, for example), tap the food in Pantry and set the <strong>Use by</strong> date from the package.</p>"
+        },
+        {
+          "title": "It applies to the whole household",
+          "text": "<p>If you have a <a href=\"share-shopping-list-with-family-iphone.html\">shared household</a>, the setting applies to every member – change it on one iPhone and you’re done. To turn it off, set <strong>Remove from Pantry</strong> back to <strong>Never</strong>.</p><p>To clear Pantry right now, tap <strong>•••</strong> → <strong>Select</strong> on the Pantry tab and delete several items at once (new in version 1.2).</p><p>Step by step: <a href=\"delete-several-items-at-once.html\">How to delete several items from your list at once</a>.</p>"
         }
       ],
       "faq": [
         {
           "q": "Does the setting apply to my family too?",
           "a": "Yes. Auto-remove applies to the whole household, and it works with estimated dates too."
+        },
+        {
+          "q": "Is auto-remove on straight after installing?",
+          "a": "No. The default is Never – food past its date stays in Pantry until you mark it yourself."
+        },
+        {
+          "q": "How is this different from Clear Pantry?",
+          "a": "Clear Pantry in Settings → Pantry deletes the whole Pantry at once and can’t be undone. Auto-remove only takes out food past its date, bit by bit. More in <a href=\"delete-shoppie-data-icloud.html\">how to delete your data</a>."
         }
       ]
     },
@@ -103,26 +163,51 @@
         "Lebensmittel nach Ablaufdatum",
         "Lebensmittelverschwendung reduzieren"
       ],
-      "summary": "Abgelaufene Lebensmittel automatisch entfernen: In Einstellungen → Vorrat → Aus dem Vorrat entfernen wählen Sie, wie viele Tage nach dem Ablaufdatum Lebensmittel von selbst verschwinden (nach 1, 2, 3 oder 7 Tagen) und ob sie als Verbraucht oder Weggeworfen zählen. Standard ist Nie, und die Einstellung gilt für den ganzen Haushalt.",
+      "summary": "Unter Einstellungen → Vorrat → Aus dem Vorrat entfernen wählen Sie, wie viele Tage nach dem Ablaufdatum Lebensmittel von selbst verschwinden (nach 1, 2, 3 oder 7 Tagen) und ob sie als Verbraucht oder Weggeworfen zählen. Standard ist Nie; die Einstellung gilt für den ganzen Haushalt.",
       "steps": [
         {
-          "title": "Aus dem Vorrat entfernen öffnen",
-          "text": "<p>Tippen Sie im Tab <strong>Einstellungen</strong> auf <strong>Vorrat</strong>. Unter <strong>Nach dem Ablaufdatum</strong> tippen Sie auf <strong>Aus dem Vorrat entfernen</strong> und ändern <strong>Nie</strong> in eine Anzahl Tage (nach 1, 2, 3 oder 7 Tagen).</p>",
+          "title": "Wann das automatische Entfernen hilft",
+          "text": "<p>Im <a href=\"ablaufdatum-lebensmittel-app.html\">Vorrat</a> sammeln sich mit der Zeit Dinge, die Sie längst gegessen, aber nicht markiert haben – der Joghurt von vor zwei Wochen, das Brot vom letzten Wochenende. Die Liste wird lang, und die <a href=\"erinnerung-ablaufdatum.html\">morgendliche Erinnerung</a> nennt Lebensmittel, die gar nicht mehr da sind. Das automatische Entfernen räumt nach dem Ablaufdatum für Sie auf.</p><p>Standardmäßig ist es aus (<strong>Nie</strong>) – ohne Ihr Zutun verschwindet nichts.</p>"
+        },
+        {
+          "title": "Anzahl Tage wählen",
+          "text": "<p>Tippen Sie im Tab <strong>Einstellungen</strong> auf <strong>Vorrat</strong>. Unter <strong>Nach dem Ablaufdatum</strong> tippen Sie auf <strong>Aus dem Vorrat entfernen</strong> und ändern <strong>Nie</strong> in nach 1, 2, 3 oder 7 Tagen.</p><p><strong>Beispiel:</strong> Mit <em>nach 2 Tagen</em> verschwindet Milch mit Datum 11.12. etwa am 13.12. aus dem Vorrat. Wer Lebensmittel gern auch kurz nach dem Mindesthaltbarkeitsdatum noch isst (etwa Hartkäse), wählt besser 7 Tage.</p>",
           "img": "14-1"
         },
         {
           "title": "Festlegen, wie es zählt",
-          "text": "<p>Bei <strong>Zählen als</strong> wählen Sie <strong>Verbraucht</strong> oder <strong>Weggeworfen</strong>. Diese Zeile erscheint, sobald Sie eine Anzahl Tage gewählt haben.</p>",
+          "text": "<p>Bei <strong>Zählen als</strong> wählen Sie <strong>Verbraucht</strong> oder <strong>Weggeworfen</strong>. Diese Zeile erscheint, sobald Sie eine Anzahl Tage gewählt haben.</p><p>Davon hängt die <a href=\"einkaufsstatistik-prognose.html\">Übersicht in der Statistik</a> ab, wie viel Sie essen und wie viel Sie wegwerfen (neu in Version 1.2). Essen Sie die Sachen meist auf und vergessen nur das Markieren, wählen Sie <em>Verbraucht</em>. Möchten Sie ehrlich sehen, was in der Tonne landet, wählen Sie <em>Weggeworfen</em>.</p>",
           "img": "14-2"
+        },
+        {
+          "title": "Zuerst geschätzte Daten korrigieren",
+          "text": "<p>Die Einstellung gilt auch für Daten, die Shoppie nur geschätzt hat. Ist die Schätzung kürzer als das Datum auf der Verpackung, verschwindet das Lebensmittel zu früh. Tippen Sie deshalb bei länger haltbaren Dingen (etwa H-Milch oder Salami) im Vorrat auf das Lebensmittel und stellen Sie <strong>Verbrauchen bis</strong> laut Verpackung ein.</p>"
+        },
+        {
+          "title": "Gilt für den ganzen Haushalt",
+          "text": "<p>Haben Sie einen <a href=\"einkaufsliste-mit-familie-teilen-iphone.html\">gemeinsamen Haushalt</a>, gilt die Einstellung für alle Mitglieder – es reicht, sie auf einem iPhone zu ändern. Zum Ausschalten wählen Sie bei <strong>Aus dem Vorrat entfernen</strong> wieder <strong>Nie</strong>.</p><p>Möchten Sie den Vorrat sofort aufräumen, tippen Sie im Tab Vorrat auf <strong>•••</strong> → <strong>Auswählen</strong> und löschen mehrere Lebensmittel auf einmal (neu in Version 1.2).</p><p>Schritt für Schritt: <a href=\"mehrere-artikel-loeschen.html\">Mehrere Artikel auf einmal von der Liste löschen</a>.</p>"
         }
       ],
       "faq": [
         {
           "q": "Gilt die Einstellung auch für meine Familie?",
           "a": "Ja. Das automatische Entfernen gilt für den ganzen Haushalt und funktioniert auch mit geschätzten Daten."
+        },
+        {
+          "q": "Ist das automatische Entfernen nach der Installation eingeschaltet?",
+          "a": "Nein. Standard ist Nie – abgelaufene Lebensmittel bleiben im Vorrat, bis Sie sie selbst markieren."
+        },
+        {
+          "q": "Was ist der Unterschied zu Vorrat leeren?",
+          "a": "Vorrat leeren unter Einstellungen → Vorrat löscht den ganzen Vorrat auf einmal und lässt sich nicht rückgängig machen. Das automatische Entfernen nimmt nur abgelaufene Lebensmittel nach und nach heraus. Mehr dazu: <a href=\"shoppie-daten-loeschen-icloud.html\">Shoppie-Daten löschen</a>."
         }
       ]
     }
   },
-  "updated": "2026-11-26"
+  "recommended": [
+    "vymazat-udaje",
+    "sken-blocku"
+  ],
+  "feature": "spotreba",
+  "updated": "2026-12-10"
 }

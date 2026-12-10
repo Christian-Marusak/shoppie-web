@@ -29,7 +29,9 @@
           "q": "Môžem jesť potravinu po dátume minimálnej trvanlivosti?",
           "a": "Pri dátume „minimálna trvanlivosť do“ (najlepšie do) je potravina zvyčajne v poriadku aj po ňom, ak ju skladujete správne a vyzerá aj vonia normálne. Pri dátume „spotrebujte do“ ju po dátume nejedzte."
         }
-      ]
+      ],
+      "cta_h": "Shoppie vám pripomenie, čo treba zjesť",
+      "cta_p": "Kúpené potraviny sa v Shoppie objavia v Spotrebe s odhadovaným dátumom spotreby a ráno vám aplikácia pripomenie, čo treba zjesť. Zadarmo, bez reklám a bez registrácie."
     },
     "cs": {
       "slug": "trvanlivost-potravin",
@@ -56,7 +58,9 @@
           "q": "Můžu jíst potravinu po datu minimální trvanlivosti?",
           "a": "U data „minimální trvanlivost do“ je potravina obvykle v pořádku i po něm, pokud ji skladujete správně a vypadá i voní normálně. U data „spotřebujte do“ ji po datu nejezte."
         }
-      ]
+      ],
+      "cta_h": "Shoppie vám připomene, co je potřeba sníst",
+      "cta_p": "Koupené potraviny se v Shoppie objeví ve Spotřebě s odhadovaným datem spotřeby a ráno vám aplikace připomene, co je potřeba sníst. Zdarma, bez reklam a bez registrace."
     },
     "en": {
       "slug": "how-long-does-food-last",
@@ -83,7 +87,9 @@
           "q": "Can I eat food after the best-before date?",
           "a": "Food past its “best before” date is usually fine if stored properly and it looks and smells normal. Do not eat food past its “use by” date."
         }
-      ]
+      ],
+      "cta_h": "Shoppie reminds you what to eat first",
+      "cta_p": "Food you buy appears in Shoppie’s Pantry with an estimated use-by date, and each morning the app reminds you what to eat first. Free, no ads, no sign-up."
     },
     "de": {
       "slug": "wie-lange-halten-lebensmittel",
@@ -110,7 +116,9 @@
           "q": "Kann ich Lebensmittel nach dem Haltbarkeitsdatum noch essen?",
           "a": "Lebensmittel nach dem Haltbarkeitsdatum („mindestens haltbar bis“) sind meist noch in Ordnung, wenn sie richtig gelagert wurden und normal aussehen und riechen. Lebensmittel nach dem Verbrauchsdatum („zu verbrauchen bis“) sollten Sie nicht mehr essen."
         }
-      ]
+      ],
+      "cta_h": "Shoppie erinnert Sie, was zuerst gegessen werden sollte",
+      "cta_p": "Gekaufte Lebensmittel erscheinen in Shoppie im Vorrat mit einem geschätzten Ablaufdatum, und morgens erinnert Sie die App daran, was Sie zuerst essen sollten. Kostenlos, ohne Werbung und ohne Anmeldung."
     }
   },
   "children": "foods"

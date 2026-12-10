@@ -40,7 +40,7 @@
 - [How to add items fast with the favourites wheel](https://shoppieapp.eu/en/navody/quick-add-wheel-favourites.html)
 - [How Shoppie suggests what you’re running out of](https://shoppieapp.eu/en/navody/suggestions-what-you-are-running-out-of.html)
 - [How to use tags on your shopping list](https://shoppieapp.eu/en/navody/how-to-use-tags-on-shopping-list.html)
-- [How to set up regular items](https://shoppieapp.eu/en/navody/regular-items-repeat-purchases.html)
+- [How to set up recurring items](https://shoppieapp.eu/en/navody/regular-items-repeat-purchases.html)
 - [How to finish shopping and find it in your history](https://shoppieapp.eu/en/navody/finish-shopping-shopping-history.html)
 - [How to share a shopping list with your family on iPhone](https://shoppieapp.eu/en/navody/share-shopping-list-with-family-iphone.html)
 - [How to remove a member or leave a household](https://shoppieapp.eu/en/navody/remove-member-leave-household.html)
@@ -56,6 +56,14 @@
 - [Shoppie for everyone: VoiceOver, larger text and Dark Mode](https://shoppieapp.eu/en/navody/accessibility-voiceover-larger-text-dark-mode.html)
 - [How to delete your Shoppie data from the app and iCloud](https://shoppieapp.eu/en/navody/delete-shoppie-data-icloud.html)
 - [How to add a recipe from a photo to your shopping list](https://shoppieapp.eu/en/navody/recipe-from-photo-to-shopping-list.html)
+- [Store mode: how to shop in the order of the aisles](https://shoppieapp.eu/en/navody/how-to-use-store-mode.html)
+- [How to add loyalty cards to Shoppie, even from Klarna](https://shoppieapp.eu/en/navody/how-to-add-loyalty-cards-to-shoppie.html)
+- [How to add a recipe from Safari to your shopping list](https://shoppieapp.eu/en/navody/recipe-from-safari-to-shopping-list.html)
+- [How to tick off groceries on your iPhone Lock Screen](https://shoppieapp.eu/en/navody/shopping-list-on-lock-screen.html)
+- [How to add a shopping list widget to your iPhone](https://shoppieapp.eu/en/navody/shopping-list-widget-iphone.html)
+- [How much will my shopping cost? Estimate and own prices](https://shoppieapp.eu/en/navody/how-much-will-my-shopping-cost.html)
+- [Shopping statistics: what you spend and a forecast](https://shoppieapp.eu/en/navody/shopping-statistics-spending-forecast.html)
+- [How to delete several items from your list at once](https://shoppieapp.eu/en/navody/delete-several-items-at-once.html)
 
 ## Blog
 
@@ -96,6 +104,7 @@
 
 ## Food shelf life
 
+- [How long food lasts (all foods by category)](https://shoppieapp.eu/en/trvanlivost/)
 - [How long does food last (table of foods)](https://shoppieapp.eu/en/nastroje/how-long-does-food-last.html)
 - [How long do eggs last in the fridge (and boiled)](https://shoppieapp.eu/en/trvanlivost/how-long-do-eggs-last.html)
 - [How long does cooked rice last in the fridge and freezer](https://shoppieapp.eu/en/trvanlivost/how-long-does-cooked-rice-last.html)

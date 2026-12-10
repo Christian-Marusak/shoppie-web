@@ -5,12 +5,15 @@ Volá ho _blog/build.py (python3 _blog/build.py). Formát stránky funkcie:
   "id": "sken-blocku", "order": 3, "icon": "receipt" (id ikony z assets/icons.svg), "updated": "RRRR-MM-DD",
   "guides": ["sken-blocku", "sken-nerozpoznal"],      # id návodov z _navody/
   "related": ["spotreba"],                             # id iných funkcií
+  "new": "1.2" (voliteľné) – štítok „Nové v 1.2“ (stránka aj prehľad, prehľad ich dá do skupiny navrch),
+  "improved": "1.2" (voliteľné) – štítok „Vylepšené v 1.2“ pri staršej funkcii s novinkou z 1.2,
   "shots": ["10-3", "12-1"],                           # max. 2 snímky z assets/navody/<id>-<jazyk>.webp
   "langs": { "sk": { "slug", "old_slugs": [...] (voliteľné – staré adresy, presmerujú sa), "name" (krátky názov na kartu), "title", "description", "keywords": [...],
                      "summary", "shots_alt": ["…", "…"], "body" (HTML, h2/h3/p/ul/ol/li/strong/em/a/table…),
                      "faq": [{"q", "a"}] }, "cs": {...}, "en": {...} }
 }
 Pravidlá obsahu: _blog/README.md (vykanie, len funkcie zo zoznamu „Čo Shoppie naozaj vie“).
+Návody: k "guides" sa pridajú aj návody z _navody/, ktoré majú "feature": "<id tejto funkcie>".
 """
 import json
 import re
@@ -31,28 +34,48 @@ F = {
                     "Spotreba s dátumami spotreby, záruky a ďalšie. Zadarmo a bez registrácie.",
                lead="Všetko, čo Shoppie vie – prehľadne na jednom mieste. Ku každej funkcii nájdete aj návody krok za krokom.",
                summary="Stručne", faq="Časté otázky", guides="Návody krok za krokom", related="Súvisiace funkcie",
-               back="Všetky funkcie", more="Zistiť viac", updated="Aktualizované", shot="Snímka obrazovky"),
+               back="Všetky funkcie", more="Zistiť viac", updated="Aktualizované", shot="Snímka obrazovky",
+               g_new="Nové vo verzii {v}", g_new_p="Prehľad všetkých noviniek nájdete na stránke <a href=\"../shoppie-1-2.html\">Shoppie 1.2</a>.",
+               g_rest="Ďalšie funkcie"),
     "cs": dict(eyebrow="Nákupní seznam pro iPhone", h1="Funkce", title="Funkce Shoppie – nákupní seznam pro iPhone",
                desc="Co všechno Shoppie umí: rychlý nákupní seznam, společná domácnost přes iCloud, sken účtenky, "
                     "Spotřeba s daty spotřeby, záruky a další. Zdarma a bez registrace.",
                lead="Vše, co Shoppie umí – přehledně na jednom místě. Ke každé funkci najdete i návody krok za krokem.",
                summary="Stručně", faq="Časté otázky", guides="Návody krok za krokem", related="Související funkce",
-               back="Všechny funkce", more="Zjistit víc", updated="Aktualizováno", shot="Snímek obrazovky"),
+               back="Všechny funkce", more="Zjistit víc", updated="Aktualizováno", shot="Snímek obrazovky",
+               g_new="Nové ve verzi {v}", g_new_p="Přehled všech novinek najdete na stránce <a href=\"../shoppie-1-2.html\">Shoppie 1.2</a>.",
+               g_rest="Další funkce"),
     "en": dict(eyebrow="The iPhone shopping list", h1="Features", title="Shoppie features – the iPhone shopping list",
                desc="Everything Shoppie can do: fast shopping list, shared household via iCloud, receipt scanning, "
                     "Pantry with best-before dates and warranties. Free, no sign-up.",
                lead="Everything Shoppie can do, in one place. Each feature links to step-by-step guides.",
                summary="In short", faq="Frequently asked questions", guides="Step-by-step guides",
                related="Related features", back="All features", more="Learn more", updated="Updated",
-               shot="Screenshot"),
+               shot="Screenshot", g_new="New in version {v}",
+               g_new_p="See everything that’s new on the <a href=\"../shoppie-1-2.html\">Shoppie 1.2</a> page.",
+               g_rest="More features"),
     "de": dict(eyebrow="Die Einkaufsliste fürs iPhone", h1="Funktionen", title="Funktionen von Shoppie – Einkaufsliste fürs iPhone",
                desc="Was Shoppie kann: schnelle Einkaufsliste, gemeinsamer Haushalt per iCloud, Kassenbon-Scan, "
                     "Vorrat mit Haltbarkeitsdaten und Garantien. Gratis, ohne Anmeldung.",
                lead="Alles, was Shoppie kann, übersichtlich an einem Ort. Zu jeder Funktion finden Sie Anleitungen Schritt für Schritt.",
                summary="Kurz gesagt", faq="Häufige Fragen", guides="Anleitungen Schritt für Schritt",
                related="Ähnliche Funktionen", back="Alle Funktionen", more="Mehr erfahren", updated="Aktualisiert am",
-               shot="Bildschirmfoto"),
+               shot="Bildschirmfoto", g_new="Neu in Version {v}",
+               g_new_p="Alle Neuerungen finden Sie auf der Seite <a href=\"../shoppie-1-2.html\">Shoppie 1.2</a>.",
+               g_rest="Weitere Funktionen"),
 }
+# Štítky „Nové v 1.2“ / „Vylepšené v 1.2“ – rovnaký text a trieda .badge-new ako v guides.py (new_badge)
+NEW = {"sk": "Nové v {v}", "cs": "Nové ve verzi {v}", "en": "New in {v}", "de": "Neu in {v}"}
+IMPROVED = {"sk": "Vylepšené v {v}", "cs": "Vylepšeno ve verzi {v}", "en": "Improved in {v}", "de": "Verbessert in {v}"}
+
+
+def new_badge(item, lang):
+    """Štítok pri funkcii (alebo návode) s poľom "new": "1.2"; pri "improved": "1.2" štítok „Vylepšené v 1.2“."""
+    if item.get("new"):
+        return f' <span class="badge-new">{NEW[lang].format(v=item["new"])}</span>'
+    if item.get("improved"):
+        return f' <span class="badge-new badge-upd">{IMPROVED[lang].format(v=item["improved"])}</span>'
+    return ""
 
 
 def validate(f, p):
@@ -134,6 +157,14 @@ def shots_html(p, lang):
          if shot_file(img, lang).is_file()]
 
 
+def feature_guides(p, guides_by_id):
+    """Návody z "guides" (v tomto poradí) + návody, ktoré samy odkazujú na funkciu ("feature": id), podľa poradia."""
+    ids = [g for g in p.get("guides", []) if g in guides_by_id]
+    auto = sorted((g for g in guides_by_id.values() if g.get("feature") == p["id"] and g["id"] not in ids),
+                  key=lambda g: (g.get("order", 999), g["id"]))
+    return [guides_by_id[g] for g in ids] + auto
+
+
 def build_page(p, lang, by_id, guides_by_id):
     t, L = F[lang], p["langs"][lang]
     canonical = url(p, lang)
@@ -164,11 +195,11 @@ def build_page(p, lang, by_id, guides_by_id):
                     for q in faq)
     faq_html = (f'\n      <section class="post-faq" aria-labelledby="faq-h">\n        <h2 id="faq-h">{t["faq"]}</h2>'
                 f'\n        <div class="card faq">{items}\n        </div>\n      </section>')
-    gl = [guides_by_id[g] for g in p.get("guides", []) if g in guides_by_id]
+    gl = feature_guides(p, guides_by_id)
     guides_html = ""
     if gl:
-        lis = "".join(f'<li><a href="../navody/{g["langs"][lang]["slug"]}.html">{e(g["langs"][lang]["title"])}</a></li>'
-                      for g in gl)
+        lis = "".join(f'<li><a href="../navody/{g["langs"][lang]["slug"]}.html">{e(g["langs"][lang]["title"])}</a>'
+                      f'{new_badge(g, lang)}</li>' for g in gl)
         guides_html = f'\n      <nav class="howto-related" aria-labelledby="gd-h"><h2 id="gd-h">{t["guides"]}</h2><ul>{lis}</ul></nav>'
     rel = [by_id[r] for r in p.get("related", []) if r in by_id]
     rel_html = ""
@@ -184,7 +215,7 @@ def build_page(p, lang, by_id, guides_by_id):
   <div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="../">{b.T[lang]['home']}</a> › <a href="./">{t['h1']}</a> › {e(L['name'])}</nav>
     <article>
-      <h1>{e(L['title'])}</h1>{meta}
+      <h1>{e(L['title'])}{new_badge(p, lang)}</h1>{meta}
       <aside class="post-summary" aria-label="{t['summary']}"><h2>{t['summary']}</h2><p>{L['summary']}</p></aside>{shots}
       <div class="post-body">{body}</div>{faq_html}{guides_html}{rel_html}
       <aside class="post-cta">
@@ -204,9 +235,25 @@ def build_hub(feats, lang):
     canonical = f"{b.SITE}/{lang}/funkcie/"
     alternates = {l: f"{b.SITE}/{l}/funkcie/" for l in b.LANGS}
     alt_rel = {l: f"../../{l}/funkcie/" for l in b.LANGS}
-    cards = "".join(f"""
-      <li><a class="card howto-card feature-card" href="{p['langs'][lang]['slug']}.html"><span class="feature-icon" aria-hidden="true"><svg class="ico"><use href="../../assets/icons.svg#{p['icon']}"/></svg></span><h2>{e(p['langs'][lang]['name'])}</h2><p>{e(p['langs'][lang]['description'])}</p><span class="post-more" aria-hidden="true">{t['more']} →</span></a></li>"""
-                    for p in feats)
+    def cards(ps):
+        return "".join(f"""
+        <li><a class="card howto-card feature-card" href="{p['langs'][lang]['slug']}.html"><span class="feature-icon" aria-hidden="true"><svg class="ico"><use href="../../assets/icons.svg#{p['icon']}"/></svg></span><h3>{e(p['langs'][lang]['name'])}{new_badge(p, lang)}</h3><p>{e(p['langs'][lang]['description'])}</p><span class="post-more" aria-hidden="true">{t['more']} →</span></a></li>"""
+                       for p in ps)
+
+    # Skupina „Nové vo verzii 1.2“ navrchu (pokyn používateľa 10. 12. 2026), potom ostatné funkcie
+    versions = sorted({p["new"] for p in feats if p.get("new")}, key=lambda v: [int(x) for x in v.split(".")],
+                      reverse=True)
+    groups = [(f"new-{v.replace('.', '-')}", t["g_new"].format(v=v), t["g_new_p"] if v == "1.2" else "",
+               [p for p in feats if p.get("new") == v]) for v in versions]
+    groups.append(("rest", t["g_rest"], "", [p for p in feats if not p.get("new")]))
+    groups = [g for g in groups if g[3]]
+    feats = [p for g in groups for p in g[3]]  # poradie aj pre ItemList v JSON-LD
+    sections = "".join(f"""
+    <section class="howto-group feature-group{' feature-group-new' if gid.startswith('new') else ''}" aria-labelledby="fg-{gid}">
+      <h2 id="fg-{gid}">{name}</h2>{f'{chr(10)}      <p class="feature-group-note">{note}</p>' if note else ''}
+      <ul class="howto-list feature-list">{cards(ps)}
+      </ul>
+    </section>""" for gid, name, note, ps in groups)
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": t["title"], "description": t["desc"],
            "inLanguage": lang, "url": canonical,
            "mainEntity": {"@type": "ItemList", "itemListElement": [
@@ -221,9 +268,7 @@ def build_hub(feats, lang):
   <div class="wrap">
     <p class="eyebrow">{t['eyebrow']}</p>
     <h1>{t['h1']}</h1>
-    <p class="lead">{t['lead']}</p>
-    <ul class="howto-list feature-list">{cards}
-    </ul>
+    <p class="lead">{t['lead']}</p>{sections}
   </div>
 </main>
 """ + b.footer(lang, "../") + "\n</body>\n</html>\n"

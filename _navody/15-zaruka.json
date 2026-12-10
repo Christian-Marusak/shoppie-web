@@ -17,22 +17,30 @@
         "kde uložiť bloček na záruku",
         "pripomienka konca záruky"
       ],
-      "summary": "Najprv zapnite kartu Záruky (Nastavenia → Záruky). Potom v nej ťuknite na +, vyplňte produkt, obchod, dátum nákupu a dĺžku záruky a pridajte fotku bločku. Shoppie vám mesiac pred koncom záruky pripomenie. Záruky sú súkromné a nezdieľajú sa.",
+      "summary": "Najprv zapnite kartu Záruky (Nastavenia → Záruky). Potom v nej ťuknite na +, vyplňte produkt, obchod, dátum nákupu a dĺžku záruky a pridajte fotku bločku. Shoppie dopočíta koniec záruky a asi mesiac vopred vám ho pripomenie. Záruky sú súkromné a nezdieľajú sa.",
       "steps": [
         {
           "title": "Zapnite kartu Záruky",
-          "text": "<p>Karta je predvolene skrytá. Zapnete ju v <strong>Nastavenia → Záruky</strong> – dole pribudne karta <strong>Záruky</strong>.</p>",
+          "text": "<p>Karta je predvolene skrytá, aby neprekážala tým, ktorí ju nepotrebujú. Zapnete ju v <strong>Nastavenia → Záruky</strong> – dole pribudne karta <strong>Záruky</strong>. Podrobnosti sú v návode <a href=\"skryt-zobrazit-kartu-zaruky.html\">Ako skryť alebo zobraziť kartu Záruky</a>.</p>",
           "img": "15-1"
         },
         {
           "title": "Pridajte záruku",
-          "text": "<p>V karte Záruky ťuknite na <strong>+</strong>. V okne <strong>Nová záruka</strong> vyplňte produkt, <strong>Obchod</strong>, dátum <strong>Kúpené</strong> a dĺžku <strong>Záruka</strong> (v EÚ aspoň 24 mesiacov). Do <strong>Poznámky</strong> si môžete zapísať napríklad sériové číslo.</p>",
+          "text": "<p>V karte Záruky ťuknite na <strong>+</strong>. V okne <strong>Nová záruka</strong> vyplňte, čo ste kúpili a kde – napríklad <em>Umývačka riadu</em> z obchodu <em>Elektro</em>. Nastavte dátum <strong>Kúpené</strong> a dĺžku <strong>Záruka</strong>. Riadok <strong>Koniec</strong> Shoppie dopočíta sám: pri kúpe 10. 12. 2026 a 24 mesiacoch je to 10. decembra 2028.</p><p>V EÚ majú spotrebné produkty záruku aspoň 24 mesiacov. Ak výrobca dáva dlhšiu, nastavte dlhšiu dĺžku.</p>",
           "img": "15-2"
         },
         {
+          "title": "Zapíšte si, čo budete pri reklamácii potrebovať",
+          "text": "<p>Do <strong>Poznámky</strong> si napíšte veci, ktoré inak hľadáte po krabiciach: sériové číslo, predĺženú záruku po registrácii u výrobcu alebo číslo objednávky z e-shopu.</p>"
+        },
+        {
           "title": "Priložte bloček a uložte",
-          "text": "<p>V sekcii <strong>Bloček</strong> zvoľte <strong>Odfotiť</strong> alebo <strong>Vybrať z galérie</strong> a uložte zelenou fajkou ✓. Ťuknutím na fotku ju neskôr zobrazíte na celú obrazovku.</p>",
+          "text": "<p>V sekcii <strong>Bloček</strong> zvoľte <strong>Odfotiť</strong> alebo <strong>Vybrať z galérie</strong> – z galérie pridáte aj snímku obrazovky faktúry z e-shopu. Uložte zelenou fajkou ✓. Ťuknutím na fotku ju neskôr zobrazíte na celú obrazovku.</p><p><strong>Častá chyba:</strong> fotiť bloček až pri reklamácii. Bločky z termopapiera časom vyblednú, preto ho odfoťte ešte v deň nákupu.</p>",
           "img": "15-3"
+        },
+        {
+          "title": "Pred koncom záruky príde pripomienka",
+          "text": "<p>Asi mesiac (30 dní) pred koncom záruky vám Shoppie pošle pripomienku – v rovnakom čase ako <a href=\"pripomienka-datumu-spotreby.html\">pripomienky spotreby</a>. Máte tak čas vyskúšať, či všetko funguje, a prípadnú chybu reklamovať ešte v záruke. Pri reklamácii otvorte záruku a v obchode ukážte fotku bločku na celej obrazovke.</p>"
         }
       ],
       "faq": [
@@ -43,6 +51,10 @@
         {
           "q": "Vidí moje záruky aj rodina?",
           "a": "Nie. Záruky aj ich fotky sú súkromné a so spoločnou domácnosťou sa nezdieľajú. Fotka ostáva len vo vašom iPhone a vo vašom súkromnom iCloude."
+        },
+        {
+          "q": "Ako dlho platí záruka v EÚ?",
+          "a": "Na spotrebný tovar platí v EÚ zákonná záruka aspoň 2 roky. Podrobnosti sa podľa krajiny líšia, preto si pri reklamácii overte pravidlá obchodu a platné predpisy."
         }
       ]
     },
@@ -55,22 +67,30 @@
         "kde uložit účtenku na záruku",
         "připomínka konce záruky"
       ],
-      "summary": "Nejdřív zapněte kartu Záruky (Nastavení → Záruky). Pak v ní klepněte na +, vyplňte produkt, obchod, datum nákupu a délku záruky a přidejte fotku účtenky. Shoppie vám měsíc před koncem záruky připomene. Záruky jsou soukromé a nesdílí se.",
+      "summary": "Nejdřív zapněte kartu Záruky (Nastavení → Záruky). Pak v ní klepněte na +, vyplňte produkt, obchod, datum nákupu a délku záruky a přidejte fotku účtenky. Shoppie dopočítá konec záruky a asi měsíc předem vám ho připomene. Záruky jsou soukromé a nesdílejí se.",
       "steps": [
         {
           "title": "Zapněte kartu Záruky",
-          "text": "<p>Karta je ve výchozím stavu skrytá. Zapnete ji v <strong>Nastavení → Záruky</strong> – dole přibude karta <strong>Záruky</strong>.</p>",
+          "text": "<p>Karta je ve výchozím stavu skrytá, aby nepřekážela těm, kdo ji nepotřebují. Zapnete ji v <strong>Nastavení → Záruky</strong> – dole přibude karta <strong>Záruky</strong>. Podrobnosti jsou v návodu <a href=\"skryt-zobrazit-kartu-zaruky.html\">Jak skrýt nebo zobrazit kartu Záruky</a>.</p>",
           "img": "15-1"
         },
         {
           "title": "Přidejte záruku",
-          "text": "<p>V kartě Záruky klepněte na <strong>+</strong>. V okně <strong>Nová záruka</strong> vyplňte produkt, <strong>Obchod</strong>, datum <strong>Koupeno</strong> a délku <strong>Záruka</strong> (v EU nejméně 24 měsíců). Do <strong>Poznámky</strong> si můžete zapsat například sériové číslo.</p>",
+          "text": "<p>V kartě Záruky klepněte na <strong>+</strong>. V okně <strong>Nová záruka</strong> vyplňte, co jste koupili a kde – například <em>Myčka nádobí</em> z obchodu <em>Elektro</em>. Nastavte datum <strong>Koupeno</strong> a délku <strong>Záruka</strong>. Datum konce záruky Shoppie dopočítá sám: při koupi 10. 12. 2026 a 24 měsících je to 10. prosince 2028.</p><p>V EU mají spotřební výrobky záruku nejméně 24 měsíců. Pokud výrobce dává delší, nastavte delší délku.</p>",
           "img": "15-2"
         },
         {
+          "title": "Zapište si, co budete při reklamaci potřebovat",
+          "text": "<p>Do <strong>Poznámky</strong> si napište věci, které jinak hledáte po krabicích: sériové číslo, prodlouženou záruku po registraci u výrobce nebo číslo objednávky z e-shopu.</p>"
+        },
+        {
           "title": "Přiložte účtenku a uložte",
-          "text": "<p>V sekci <strong>Účtenka</strong> zvolte <strong>Vyfotit</strong> nebo <strong>Vybrat z galerie</strong> a uložte zelenou fajfkou ✓. Klepnutím na fotku ji později zobrazíte na celou obrazovku.</p>",
+          "text": "<p>V sekci <strong>Účtenka</strong> zvolte <strong>Vyfotit</strong> nebo <strong>Vybrat z galerie</strong> – z galerie přidáte i snímek obrazovky faktury z e-shopu. Uložte zelenou fajfkou ✓. Klepnutím na fotku ji později zobrazíte na celou obrazovku.</p><p><strong>Častá chyba:</strong> fotit účtenku až při reklamaci. Účtenky z termopapíru časem vyblednou, proto ji vyfoťte ještě v den nákupu.</p>",
           "img": "15-3"
+        },
+        {
+          "title": "Před koncem záruky přijde připomínka",
+          "text": "<p>Asi měsíc (30 dní) před koncem záruky vám Shoppie pošle připomínku – ve stejném čase jako <a href=\"pripominka-data-spotreby.html\">připomínky spotřeby</a>. Máte tak čas vyzkoušet, jestli vše funguje, a případnou vadu reklamovat ještě v záruce. Při reklamaci otevřete záruku a v obchodě ukažte fotku účtenky na celé obrazovce.</p>"
         }
       ],
       "faq": [
@@ -80,7 +100,11 @@
         },
         {
           "q": "Vidí moje záruky i rodina?",
-          "a": "Ne. Záruky i jejich fotky jsou soukromé a se společnou domácností se nesdílí. Fotka zůstává jen ve vašem iPhonu a ve vašem soukromém iCloudu."
+          "a": "Ne. Záruky i jejich fotky jsou soukromé a se společnou domácností se nesdílejí. Fotka zůstává jen ve vašem iPhonu a ve vašem soukromém iCloudu."
+        },
+        {
+          "q": "Jak dlouho platí záruka v EU?",
+          "a": "Na spotřební zboží platí v EU zákonná záruka nejméně 2 roky. Podrobnosti se podle země liší, proto si při reklamaci ověřte pravidla obchodu a platné předpisy."
         }
       ]
     },
@@ -93,22 +117,30 @@
         "where to keep receipts for warranty",
         "warranty expiry reminder"
       ],
-      "summary": "First turn on the Warranties tab (Settings → Warranties). Then tap +, fill in the product, store, purchase date and warranty length, and add a receipt photo. Shoppie reminds you a month before the warranty ends. Warranties are private and never shared.",
+      "summary": "First turn on the Warranties tab (Settings → Warranties). Then tap +, fill in the product, store, purchase date and warranty length, and add a photo of the receipt. Shoppie works out the end date and reminds you about a month before. Warranties are private and never shared.",
       "steps": [
         {
           "title": "Turn on the Warranties tab",
-          "text": "<p>The tab is hidden by default. Turn it on in <strong>Settings → Warranties</strong> – a <strong>Warranties</strong> tab appears at the bottom.</p>",
+          "text": "<p>The tab is hidden by default so it doesn’t get in the way of people who don’t need it. Turn it on in <strong>Settings → Warranties</strong> – a <strong>Warranties</strong> tab appears at the bottom. Details are in <a href=\"show-hide-warranties-tab.html\">how to show or hide the Warranties tab</a>.</p>",
           "img": "15-1"
         },
         {
           "title": "Add a warranty",
-          "text": "<p>On the Warranties tab, tap <strong>+</strong>. In <strong>New Warranty</strong>, fill in the product, <strong>Store</strong>, <strong>Purchased</strong> date and <strong>Warranty</strong> length (at least 24 months in the EU). Use <strong>Note</strong> for things like a serial number.</p>",
+          "text": "<p>On the Warranties tab, tap <strong>+</strong>. In <strong>New Warranty</strong>, fill in what you bought and where – for example a <em>Dishwasher</em> from <em>Electro</em>. Set the <strong>Purchased</strong> date and the <strong>Warranty</strong> length. Shoppie works out the end date itself: bought on 10 Dec 2026 with 24 months, it ends on 10 December 2028.</p><p>In the EU, consumer products come with at least 24 months of legal guarantee. If the manufacturer gives longer, set the longer length.</p>",
           "img": "15-2"
         },
         {
+          "title": "Note what you’ll need for a claim",
+          "text": "<p>Use <strong>Note</strong> for things you’d otherwise hunt for in boxes: the serial number, an extended warranty after registering with the manufacturer, or an online order number.</p>"
+        },
+        {
           "title": "Attach the receipt and save",
-          "text": "<p>Under <strong>Receipt</strong>, choose <strong>Take Photo</strong> or <strong>Choose from Library</strong> and save with the green ✓. Tap the photo later to see it full screen.</p>",
+          "text": "<p>Under <strong>Receipt</strong>, choose <strong>Take Photo</strong> or <strong>Choose from Library</strong> – from your library you can also add a screenshot of an online invoice. Save with the green ✓. Tap the photo later to see it full screen.</p><p><strong>Common mistake:</strong> photographing the receipt only when something breaks. Thermal-paper receipts fade, so take the photo on the day you buy.</p>",
           "img": "15-3"
+        },
+        {
+          "title": "A reminder before the warranty ends",
+          "text": "<p>About a month (30 days) before the warranty ends, Shoppie sends a reminder – at the same time as your <a href=\"best-before-reminder.html\">use-by reminders</a>. That gives you time to check everything works and report a fault while you’re still covered. When you make a claim, open the warranty and show the receipt photo full screen in the shop.</p>"
         }
       ],
       "faq": [
@@ -119,6 +151,10 @@
         {
           "q": "Can my family see my warranties?",
           "a": "No. Warranties and their photos are private and never shared with your household. The photo stays only on your iPhone and in your private iCloud."
+        },
+        {
+          "q": "How long is the warranty in the EU?",
+          "a": "Consumer goods in the EU have a legal guarantee of at least 2 years. Details vary by country, so check the shop’s terms and local rules when you make a claim."
         }
       ]
     },
@@ -131,22 +167,30 @@
         "Kassenbon für Garantie aufbewahren",
         "Erinnerung Garantieende"
       ],
-      "summary": "So nutzen Sie Shoppie als Garantie-App: Schalten Sie zuerst den Tab Garantien ein (Einstellungen → Garantien). Tippen Sie dann auf +, tragen Sie Produkt, Geschäft, Kaufdatum und Dauer der Garantie ein und fügen Sie ein Foto vom Kassenbon hinzu. Shoppie erinnert Sie einen Monat vor Ende der Garantie. Garantien sind privat und werden nie geteilt.",
+      "summary": "Schalten Sie zuerst den Tab Garantien ein (Einstellungen → Garantien). Tippen Sie dann auf +, tragen Sie Produkt, Geschäft, Kaufdatum und Dauer der Garantie ein und fügen Sie ein Foto vom Kassenbon hinzu. Shoppie berechnet das Ende und erinnert Sie etwa einen Monat vorher. Garantien sind privat.",
       "steps": [
         {
           "title": "Tab Garantien einschalten",
-          "text": "<p>Der Tab ist standardmäßig ausgeblendet. Schalten Sie in <strong>Einstellungen → Garantien</strong> den Schalter <strong>Garantien</strong> ein – unten erscheint der Tab <strong>Garantien</strong>.</p>",
+          "text": "<p>Der Tab ist standardmäßig ausgeblendet, damit er niemanden stört, der ihn nicht braucht. Schalten Sie in <strong>Einstellungen → Garantien</strong> den Schalter <strong>Garantien</strong> ein – unten erscheint der Tab <strong>Garantien</strong>. Details finden Sie in der Anleitung <a href=\"tab-garantien-ein-ausblenden.html\">Tab Garantien ein- und ausblenden</a>.</p>",
           "img": "15-1"
         },
         {
           "title": "Garantie hinzufügen",
-          "text": "<p>Tippen Sie im Tab Garantien auf <strong>+</strong>. Tragen Sie unter <strong>Neue Garantie</strong> das Produkt, das <strong>Geschäft</strong>, das Datum bei <strong>Gekauft</strong> und die Dauer bei <strong>Garantie</strong> ein (gesetzliche Gewährleistung in der EU: mindestens 2 Jahre). Unter <strong>Notiz</strong> notieren Sie zum Beispiel eine Seriennummer.</p>",
+          "text": "<p>Tippen Sie im Tab Garantien auf <strong>+</strong>. Tragen Sie unter <strong>Neue Garantie</strong> ein, was Sie wo gekauft haben – zum Beispiel einen <em>Geschirrspüler</em> aus dem Geschäft <em>Elektro</em>. Stellen Sie das Datum bei <strong>Gekauft</strong> und die Dauer bei <strong>Garantie</strong> ein. Das Enddatum berechnet Shoppie selbst: Gekauft am 10.12.2026 mit 24 Monaten, endet die Garantie am 10. Dezember 2028.</p><p>In der EU gilt für Verbrauchsgüter eine gesetzliche Gewährleistung von mindestens 2 Jahren. Gibt der Hersteller eine längere Garantie, stellen Sie die längere Dauer ein.</p>",
           "img": "15-2"
         },
         {
+          "title": "Notieren, was Sie für eine Reklamation brauchen",
+          "text": "<p>Unter <strong>Notiz</strong> halten Sie fest, was Sie sonst in Kartons suchen: Seriennummer, eine verlängerte Garantie nach Registrierung beim Hersteller oder die Bestellnummer aus dem Onlineshop.</p>"
+        },
+        {
           "title": "Kassenbon anhängen und speichern",
-          "text": "<p>Wählen Sie unter <strong>Kassenbon</strong> die Option <strong>Foto aufnehmen</strong> oder <strong>Aus Fotos auswählen</strong> und speichern Sie mit dem grünen ✓. Tippen Sie später auf das Foto, um es im Vollbild zu sehen.</p>",
+          "text": "<p>Wählen Sie unter <strong>Kassenbon</strong> die Option <strong>Foto aufnehmen</strong> oder <strong>Aus Fotos auswählen</strong> – aus Fotos können Sie auch einen Screenshot einer Online-Rechnung hinzufügen. Speichern Sie mit dem grünen ✓. Tippen Sie später auf das Foto, um es im Vollbild zu sehen.</p><p><strong>Häufiger Fehler:</strong> den Kassenbon erst bei einer Reklamation fotografieren. Thermopapier verblasst, fotografieren Sie ihn deshalb noch am Kauftag.</p>",
           "img": "15-3"
+        },
+        {
+          "title": "Erinnerung vor dem Ende der Garantie",
+          "text": "<p>Etwa einen Monat (30 Tage) vor Ende der Garantie schickt Shoppie eine Erinnerung – zur selben Uhrzeit wie die <a href=\"erinnerung-ablaufdatum.html\">Erinnerungen vor Ablauf</a>. So haben Sie Zeit zu prüfen, ob alles funktioniert, und einen Mangel noch rechtzeitig zu melden. Bei einer Reklamation öffnen Sie die Garantie und zeigen im Geschäft das Foto des Kassenbons im Vollbild.</p>"
         }
       ],
       "faq": [
@@ -157,9 +201,18 @@
         {
           "q": "Sieht meine Familie meine Garantien?",
           "a": "Nein. Garantien und ihre Fotos sind privat und werden nie mit Ihrem Haushalt geteilt. Das Foto bleibt nur auf Ihrem iPhone und in Ihrer privaten iCloud. Mehr dazu: <a href=\"../funkcie/garantien-verwalten.html\">Garantien verwalten</a>."
+        },
+        {
+          "q": "Wie lange gilt die Gewährleistung in der EU?",
+          "a": "Für Verbrauchsgüter gilt in der EU eine gesetzliche Gewährleistung von mindestens 2 Jahren. Details unterscheiden sich je nach Land; prüfen Sie bei einer Reklamation die Bedingungen des Geschäfts und die geltenden Regeln."
         }
       ]
     }
   },
-  "updated": "2026-11-26"
+  "recommended": [
+    "vymazat-udaje",
+    "sken-nerozpoznal"
+  ],
+  "feature": "zaruky",
+  "updated": "2026-12-10"
 }

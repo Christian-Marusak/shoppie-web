@@ -2,37 +2,54 @@
   "id": "recept-z-fotky",
   "order": 20,
   "group": "list",
+  "new": "1.2",
   "related": [
     "stitky-na-zozname",
     "vytvorit-zoznam"
   ],
+  "recommended": [
+    "recept-zo-safari",
+    "kolesko-oblubenych",
+    "navrhy"
+  ],
+  "feature": "recept",
   "langs": {
     "sk": {
       "slug": "recept-z-fotky-do-nakupneho-zoznamu",
       "title": "Ako pridať recept z fotky do nákupného zoznamu",
-      "description": "Ako v Shoppie odfotiť recept z kuchárky, snímku obrazovky alebo recept písaný rukou a suroviny pridať do nákupného zoznamu.",
+      "description": "Ako v Shoppie odfotiť recept z kuchárky, snímku obrazovky alebo recept písaný rukou a suroviny jedným ťuknutím pridať do nákupného zoznamu.",
       "keywords": [
         "recept z fotky",
         "recept z kuchárky do zoznamu",
         "recept písaný rukou"
       ],
-      "summary": "V zozname vpravo hore ťuknite na tlačidlo s príborom Recept z fotky a vyberte Odfotiť alebo Vybrať z galérie (až 4 fotky). Shoppie prečíta suroviny a ukáže ich na kontrolu. Ťuknutím na Pridať (N) ich pridáte na zoznam. Fotka sa číta priamo v iPhone a neukladá sa.",
+      "summary": "V zozname vpravo hore ťuknite na tlačidlo s príborom a vyberte Odfotiť alebo Vybrať z galérie (až 4 fotky). Shoppie prečíta suroviny a ukáže ich na kontrolu. Ťuknutím na Pridať (N) ich pridáte na zoznam. Fotka sa číta priamo v iPhone a neukladá sa.",
       "steps": [
         {
+          "title": "Pripravte si recept",
+          "text": "<p>Recept môže byť strana z kuchárky, snímka obrazovky z Instagramu alebo babkin recept na palacinky písaný rukou. Shoppie z neho vyberie len suroviny, postup vynechá.</p><p><strong>Tip:</strong> Ak chcete mať veci na jedno jedlo pokope, ťuknite pred pridaním nad zoznamom na <a href=\"stitky-na-nakupnom-zozname.html\">štítok</a>, napríklad 🥞 Palacinky alebo 🍲 Guláš. Suroviny ho dostanú automaticky.</p>"
+        },
+        {
           "title": "Ťuknite na tlačidlo s príborom",
-          "text": "<p>V karte <strong>Zoznam</strong> ťuknite vpravo hore na tlačidlo s príborom <strong>Recept z fotky</strong>.</p>"
+          "text": "<p>V karte <strong>Zoznam</strong> ťuknite vpravo hore na tlačidlo s príborom (medzi Skenovať bloček a ⋯). Otvorí sa okno <strong>Recept z fotky</strong>.</p>"
         },
         {
           "title": "Odfoťte recept alebo ho vyberte z galérie",
-          "text": "<p>Ťuknite na <strong>Odfotiť</strong> a nasnímajte stránku s receptom, alebo na <strong>Vybrať z galérie</strong> a vyberte až 4 fotky naraz, napríklad dvojstranu z kuchárky. Funguje to s kuchárkou, snímkou obrazovky aj s receptom písaným rukou.</p>"
+          "text": "<p>Ťuknite na <strong>Odfotiť</strong> a nasnímajte stránku s receptom, alebo na <strong>Vybrať z galérie</strong> a vyberte až 4 fotky naraz – napríklad dvojstranu z kuchárky, kde suroviny pokračujú na ďalšej strane.</p><p>Fotografujte pri dobrom svetle a tak, aby bol celý zoznam surovín na fotke. Rukopis musí byť čitateľný.</p>",
+          "img": "20-1"
         },
         {
           "title": "Skontrolujte suroviny",
-          "text": "<p>Shoppie prečíta suroviny (postup vynechá) a ukáže ich na kontrolu. Množstvo môžete upraviť a riadok, ktorý nechcete, potiahnutím zmažete. Veci, ktoré už na zozname máte, sú vopred neodškrtnuté.</p>"
+          "text": "<p>Shoppie ukáže suroviny na kontrolu. Pod názvom vidíte pôvodný riadok z receptu (napríklad „250 g hladkej múky“), vpravo množstvo na nákup. Pri „1 lyžici cukru“ ponúkne celé balenie, napríklad 1 kg.</p><p>Pridajú sa len zaškrtnuté suroviny. Vajcia a mlieko, ktoré už na zozname máte, sú vopred nezaškrtnuté. Odškrtnite aj to, čo máte doma. Ťuknutím na surovinu ju upravíte.</p>",
+          "img": "20-2"
         },
         {
           "title": "Pridajte ich na zoznam",
-          "text": "<p>Ťuknite na <strong>Pridať (N)</strong> – N je počet vybraných surovín. Keď je nad zoznamom rozsvietený štítok, suroviny ho dostanú. Rovnaká vec sa na zozname nezdvojí.</p>"
+          "text": "<p>Ťuknite na <strong>Pridať (N)</strong> – N je počet zaškrtnutých surovín, na snímke 3: múka, cukor a olej. Rovnaká vec sa na zozname nezdvojí. Keď je nad zoznamom rozsvietený štítok, suroviny ho dostanú.</p>"
+        },
+        {
+          "title": "Recept z webu: Zdieľať → Shoppie",
+          "text": "<p>Recept na webe nemusíte fotiť. V Safari na stránke s receptom ťuknite na <strong>Zdieľať</strong> a vyberte <strong>Shoppie</strong> (novinka vo verzii 1.2). Shoppie prijme stránku, odkaz, text aj obrázok a suroviny ukáže na rovnakú kontrolu. Podrobne to opisuje návod <a href=\"recept-zo-safari-do-nakupneho-zoznamu.html\">Ako pridať recept zo Safari do nákupného zoznamu</a>.</p><p>Shoppie recepty neukladá – je to nákupný zoznam, nie kuchárka. Recept si nechajte tam, odkiaľ ste ho vzali.</p>"
         }
       ],
       "faq": [
@@ -45,37 +62,51 @@
           "a": "Nie. Fotka sa číta priamo v iPhone pomocou Apple Vision, na iPhonoch s Apple Intelligence pomôže model Apple v zariadení. Fotky ani recepty sa neukladajú a nikam neposielajú."
         },
         {
-          "q": "Funguje ešte recept zo Safari?",
-          "a": "Áno. Na stránke s receptom ťuknite na Zdieľať → Shoppie, rovnako ako doteraz."
+          "q": "Dá sa pridať recept zo Safari?",
+          "a": "Áno. Na stránke s receptom ťuknite na Zdieľať → Shoppie a suroviny skontrolujte rovnako ako pri fotke."
+        },
+        {
+          "q": "Prečo niektoré suroviny nie sú zaškrtnuté?",
+          "a": "Veci, ktoré už máte na zozname, Shoppie vopred nezaškrtne, aby ste ich nekúpili dvakrát. Ak ich chcete aj tak pridať, zaškrtnite ich."
         }
       ]
     },
     "cs": {
       "slug": "recept-z-fotky-do-nakupniho-seznamu",
       "title": "Jak přidat recept z fotky do nákupního seznamu",
-      "description": "Jak v Shoppie vyfotit recept z kuchařky, snímek obrazovky nebo recept psaný rukou a suroviny přidat do nákupního seznamu.",
+      "description": "Jak v Shoppie vyfotit recept z kuchařky, snímek obrazovky nebo recept psaný rukou a suroviny jedním klepnutím přidat do nákupního seznamu.",
       "keywords": [
         "recept z fotky",
         "recept z kuchařky do seznamu",
         "recept psaný rukou"
       ],
-      "summary": "V seznamu vpravo nahoře klepněte na tlačítko s příborem Recept z fotky a vyberte Vyfotit nebo Vybrat z galerie (až 4 fotky). Shoppie přečte suroviny a ukáže je ke kontrole. Klepnutím na Přidat (N) je přidáte na seznam. Fotka se čte přímo v iPhonu a neukládá se.",
+      "summary": "V seznamu vpravo nahoře klepněte na tlačítko s příborem a vyberte Vyfotit nebo Vybrat z galerie (až 4 fotky). Shoppie přečte suroviny a ukáže je ke kontrole. Klepnutím na Přidat (N) je přidáte na seznam. Fotka se čte přímo v iPhonu a neukládá se.",
       "steps": [
         {
+          "title": "Připravte si recept",
+          "text": "<p>Recept může být stránka z kuchařky, snímek obrazovky z Instagramu nebo babiččin recept na svíčkovou psaný rukou. Shoppie z něj vybere jen suroviny, postup vynechá.</p><p><strong>Tip:</strong> Pokud chcete mít věci na jedno jídlo pohromadě, klepněte před přidáním nad seznamem na <a href=\"stitky-na-nakupnim-seznamu.html\">štítek</a>, například 🥩 Svíčková nebo 🥞 Palačinky. Suroviny ho dostanou automaticky.</p>"
+        },
+        {
           "title": "Klepněte na tlačítko s příborem",
-          "text": "<p>V kartě <strong>Seznam</strong> klepněte vpravo nahoře na tlačítko s příborem <strong>Recept z fotky</strong>.</p>"
+          "text": "<p>V kartě <strong>Seznam</strong> klepněte vpravo nahoře na tlačítko s příborem (mezi skenováním účtenky a ⋯). Otevře se okno <strong>Recept z fotky</strong>.</p>"
         },
         {
           "title": "Vyfoťte recept nebo ho vyberte z galerie",
-          "text": "<p>Klepněte na <strong>Vyfotit</strong> a vyfoťte stránku s receptem, nebo na <strong>Vybrat z galerie</strong> a vyberte až 4 fotky najednou, například dvojstranu z kuchařky. Funguje to s kuchařkou, snímkem obrazovky i s receptem psaným rukou.</p>"
+          "text": "<p>Klepněte na <strong>Vyfotit</strong> a vyfoťte stránku s receptem, nebo na <strong>Vybrat z galerie</strong> a vyberte až 4 fotky najednou – například dvojstranu z kuchařky, kde suroviny pokračují na další straně.</p><p>Foťte při dobrém světle a tak, aby byl na fotce celý seznam surovin. Rukopis musí být čitelný.</p>",
+          "img": "20-1"
         },
         {
           "title": "Zkontrolujte suroviny",
-          "text": "<p>Shoppie přečte suroviny (postup vynechá) a ukáže je ke kontrole. Množství můžete upravit a řádek, který nechcete, přetažením smažete. Věci, které už na seznamu máte, jsou předem neodškrtnuté.</p>"
+          "text": "<p>Shoppie ukáže suroviny ke kontrole. Pod názvem vidíte původní řádek z receptu (například „250 g hladké mouky“), vpravo množství na nákup. U „1 lžíce cukru“ nabídne celé balení, například 1 kg.</p><p>Přidají se jen zaškrtnuté suroviny. Vejce a mléko, které už na seznamu máte, jsou předem nezaškrtnuté. Odškrtněte i to, co máte doma. Klepnutím na surovinu ji upravíte.</p>",
+          "img": "20-2"
         },
         {
           "title": "Přidejte je na seznam",
-          "text": "<p>Klepněte na <strong>Přidat (N)</strong> – N je počet vybraných surovin. Když je nad seznamem rozsvícený štítek, suroviny ho dostanou. Stejná věc se na seznamu nezdvojí.</p>"
+          "text": "<p>Klepněte na <strong>Přidat (N)</strong> – N je počet zaškrtnutých surovin, na snímku 3: mouka, cukr a olej. Stejná věc se na seznamu nezdvojí. Když je nad seznamem rozsvícený štítek, suroviny ho dostanou.</p>"
+        },
+        {
+          "title": "Recept z webu: Sdílet → Shoppie",
+          "text": "<p>Recept na webu nemusíte fotit. V Safari na stránce s receptem klepněte na <strong>Sdílet</strong> a vyberte <strong>Shoppie</strong> (novinka ve verzi 1.2). Shoppie přijme stránku, odkaz, text i obrázek a suroviny ukáže ke stejné kontrole. Podrobně to popisuje návod <a href=\"recept-ze-safari-do-nakupniho-seznamu.html\">Jak přidat recept ze Safari do nákupního seznamu</a>.</p><p>Shoppie recepty neukládá – je to nákupní seznam, ne kuchařka. Recept si nechte tam, odkud jste ho vzali.</p>"
         }
       ],
       "faq": [
@@ -88,37 +119,51 @@
           "a": "Ne. Fotka se čte přímo v iPhonu pomocí Apple Vision, na iPhonech s Apple Intelligence pomůže model Apple v zařízení. Fotky ani recepty se neukládají a nikam neposílají."
         },
         {
-          "q": "Funguje ještě recept ze Safari?",
-          "a": "Ano. Na stránce s receptem klepněte na Sdílet → Shoppie, stejně jako dosud."
+          "q": "Dá se přidat recept ze Safari?",
+          "a": "Ano. Na stránce s receptem klepněte na Sdílet → Shoppie a suroviny zkontrolujte stejně jako u fotky."
+        },
+        {
+          "q": "Proč některé suroviny nejsou zaškrtnuté?",
+          "a": "Věci, které už máte na seznamu, Shoppie předem nezaškrtne, abyste je nekoupili dvakrát. Pokud je chcete přesto přidat, zaškrtněte je."
         }
       ]
     },
     "en": {
       "slug": "recipe-from-photo-to-shopping-list",
       "title": "How to add a recipe from a photo to your shopping list",
-      "description": "How to photograph a cookbook page, a screenshot or a handwritten recipe in Shoppie and add the ingredients to your shopping list.",
+      "description": "How to photograph a cookbook page, a screenshot or a handwritten recipe in Shoppie and add the ingredients to your shopping list in one tap.",
       "keywords": [
         "recipe from photo",
         "cookbook recipe to shopping list",
         "handwritten recipe"
       ],
-      "summary": "On your list, tap the cutlery button Recipe from Photo at the top right and choose Take Photo or Choose from Library (up to 4 photos). Shoppie reads the ingredients and shows them for review. Tap Add (N) to put them on your list. The photo is read on your iPhone and is not saved.",
+      "summary": "On your list, tap the cutlery button at the top right and choose Take Photo or Choose from Library (up to 4 photos). Shoppie reads the ingredients and shows them for review. Tap Add (N) to put them on your list. The photo is read on your iPhone and is not saved.",
       "steps": [
         {
+          "title": "Get your recipe ready",
+          "text": "<p>A recipe can be a cookbook page, a screenshot from Instagram or your gran’s handwritten pancake recipe. Shoppie picks out just the ingredients and leaves out the method.</p><p><strong>Tip:</strong> To keep everything for one dish together, tap a <a href=\"how-to-use-tags-on-shopping-list.html\">tag</a> above the list before adding, for example 🥞 Pancakes or 🍝 Lasagne. The ingredients get it automatically.</p>"
+        },
+        {
           "title": "Tap the cutlery button",
-          "text": "<p>On the <strong>List</strong> tab, tap the cutlery button <strong>Recipe from Photo</strong> at the top right.</p>"
+          "text": "<p>On the <strong>List</strong> tab, tap the cutlery button at the top right (between the receipt scanner and ⋯). The <strong>Recipe from Photo</strong> sheet opens.</p>"
         },
         {
           "title": "Take a photo or choose one from your library",
-          "text": "<p>Tap <strong>Take Photo</strong> to photograph the recipe page, or <strong>Choose from Library</strong> to pick up to 4 photos at once, such as a two-page spread from a cookbook. It works with a cookbook, a screenshot and a handwritten recipe.</p>"
+          "text": "<p>Tap <strong>Take Photo</strong> to photograph the recipe page, or <strong>Choose from Library</strong> to pick up to 4 photos at once – handy for a two-page spread where the ingredients run onto the next page.</p><p>Take the photo in good light with the whole ingredient list in the frame. Handwriting needs to be legible.</p>",
+          "img": "20-1"
         },
         {
           "title": "Check the ingredients",
-          "text": "<p>Shoppie reads the ingredients (it leaves out the method) and shows them for review. You can change a quantity, and swipe a row to delete it. Things already on your list start unticked.</p>"
+          "text": "<p>Shoppie shows the ingredients for review. Under each name you see the original line from the recipe (such as “250 g plain flour”), and on the right the amount to buy. For “1 tbsp sugar” it suggests a whole pack, such as 1 kg.</p><p>Only ticked ingredients are added. Eggs and milk that are already on your list start unticked. Untick anything you have at home, too. Tap an ingredient to edit it.</p>",
+          "img": "20-2"
         },
         {
           "title": "Add them to your list",
-          "text": "<p>Tap <strong>Add (N)</strong> – N is the number of ingredients selected. If a tag above the list is lit, the ingredients get that tag. The same item is never added twice.</p>"
+          "text": "<p>Tap <strong>Add (N)</strong> – N is the number of ticked ingredients, 3 in the screenshot: flour, sugar and oil. The same item is never added twice. If a tag above the list is lit, the ingredients get that tag.</p>"
+        },
+        {
+          "title": "Recipes from the web: Share → Shoppie",
+          "text": "<p>You don’t need to photograph a recipe on a website. In Safari, on the recipe page, tap <strong>Share</strong> and choose <strong>Shoppie</strong> (new in version 1.2). Shoppie accepts a page, link, text or image and shows the ingredients for the same review. See <a href=\"recipe-from-safari-to-shopping-list.html\">How to add a recipe from Safari to your shopping list</a> for details.</p><p>Shoppie doesn’t save recipes – it’s a shopping list, not a cookbook. Keep the recipe wherever you found it.</p>"
         }
       ],
       "faq": [
@@ -131,37 +176,51 @@
           "a": "No. The photo is read on your iPhone with Apple Vision, and on iPhones with Apple Intelligence Apple’s on-device model helps. Photos and recipes are not saved or sent anywhere."
         },
         {
-          "q": "Does sharing a recipe from Safari still work?",
-          "a": "Yes. On the recipe page, tap Share → Shoppie, just as before."
+          "q": "Can I add a recipe from Safari?",
+          "a": "Yes. On the recipe page, tap Share → Shoppie and review the ingredients just as with a photo."
+        },
+        {
+          "q": "Why are some ingredients unticked?",
+          "a": "Shoppie leaves things that are already on your list unticked, so you don’t buy them twice. If you want them anyway, tick them."
         }
       ]
     },
     "de": {
       "slug": "rezept-vom-foto-zur-einkaufsliste",
       "title": "Rezept vom Foto zur Einkaufsliste hinzufügen",
-      "description": "So fotografieren Sie in Shoppie eine Kochbuchseite, ein Bildschirmfoto oder ein handgeschriebenes Rezept und übernehmen die Zutaten in die Einkaufsliste.",
+      "description": "So fotografieren Sie in Shoppie eine Kochbuchseite, ein Bildschirmfoto oder ein handgeschriebenes Rezept und setzen die Zutaten auf die Einkaufsliste.",
       "keywords": [
         "Rezept vom Foto",
         "Rezept aus dem Kochbuch in die Einkaufsliste",
         "handgeschriebenes Rezept"
       ],
-      "summary": "Tippen Sie auf der Liste oben rechts auf die Taste mit dem Besteck, Rezept vom Foto, und wählen Sie Foto aufnehmen oder Aus Fotos auswählen (bis zu 4 Fotos). Shoppie liest die Zutaten und zeigt sie zur Kontrolle. Mit Hinzufügen (N) kommen sie auf die Liste. Das Foto wird auf dem iPhone gelesen und nicht gespeichert.",
+      "summary": "Tippen Sie auf der Liste oben rechts auf die Taste mit dem Besteck und wählen Sie Foto aufnehmen oder Aus Fotos auswählen (bis zu 4 Fotos). Shoppie liest die Zutaten und zeigt sie zur Kontrolle. Mit Hinzufügen (N) kommen sie auf die Liste. Das Foto wird auf dem iPhone gelesen und nicht gespeichert.",
       "steps": [
         {
+          "title": "Rezept bereitlegen",
+          "text": "<p>Ein Rezept kann eine Kochbuchseite sein, ein Bildschirmfoto von Instagram oder Omas handgeschriebenes Rezept für Pfannkuchen. Shoppie nimmt nur die Zutaten heraus, die Zubereitung lässt es weg.</p><p><strong>Tipp:</strong> Sollen die Zutaten für ein Gericht zusammenbleiben, tippen Sie vor dem Hinzufügen über der Liste auf einen <a href=\"tags-auf-der-einkaufsliste.html\">Tag</a>, etwa 🥞 Pfannkuchen oder 🍲 Gulasch. Die Zutaten bekommen ihn automatisch.</p>"
+        },
+        {
           "title": "Auf die Taste mit dem Besteck tippen",
-          "text": "<p>Tippen Sie im Tab <strong>Liste</strong> oben rechts auf die Taste mit dem Besteck, <strong>Rezept vom Foto</strong>.</p>"
+          "text": "<p>Tippen Sie im Tab <strong>Liste</strong> oben rechts auf die Taste mit dem Besteck (zwischen Kassenbon-Scan und ⋯). Das Fenster <strong>Rezept vom Foto</strong> öffnet sich.</p>"
         },
         {
           "title": "Rezept fotografieren oder aus den Fotos wählen",
-          "text": "<p>Tippen Sie auf <strong>Foto aufnehmen</strong> und fotografieren Sie die Seite mit dem Rezept, oder auf <strong>Aus Fotos auswählen</strong> und wählen Sie bis zu 4 Fotos auf einmal, etwa eine Doppelseite aus dem Kochbuch. Das klappt mit einem Kochbuch, einem Bildschirmfoto und auch mit einem handgeschriebenen Rezept.</p>"
+          "text": "<p>Tippen Sie auf <strong>Foto aufnehmen</strong> und fotografieren Sie die Rezeptseite, oder auf <strong>Aus Fotos auswählen</strong> und wählen Sie bis zu 4 Fotos auf einmal – praktisch bei einer Doppelseite, auf der die Zutaten weitergehen.</p><p>Fotografieren Sie bei gutem Licht und mit der ganzen Zutatenliste im Bild. Handschrift muss lesbar sein.</p>",
+          "img": "20-1"
         },
         {
           "title": "Zutaten prüfen",
-          "text": "<p>Shoppie liest die Zutaten (die Zubereitung lässt es weg) und zeigt sie zur Kontrolle. Sie können die Menge ändern und eine Zeile, die Sie nicht brauchen, durch Wischen löschen. Was schon auf Ihrer Liste steht, ist von Anfang an nicht angehakt.</p>"
+          "text": "<p>Shoppie zeigt die Zutaten zur Kontrolle. Unter dem Namen sehen Sie die ursprüngliche Zeile aus dem Rezept (etwa „250 g Mehl“), rechts die Menge zum Einkaufen. Bei „1 EL Zucker“ schlägt es eine ganze Packung vor, zum Beispiel 1 kg.</p><p>Hinzugefügt werden nur angehakte Zutaten. Eier und Milch, die schon auf Ihrer Liste stehen, sind von Anfang an nicht angehakt. Entfernen Sie auch den Haken bei allem, was Sie zu Hause haben. Mit einem Tippen auf eine Zutat bearbeiten Sie sie.</p>",
+          "img": "20-2"
         },
         {
           "title": "Zur Liste hinzufügen",
-          "text": "<p>Tippen Sie auf <strong>Hinzufügen (N)</strong> – N ist die Zahl der ausgewählten Zutaten. Ist über der Liste ein Tag ausgewählt, bekommen die Zutaten diesen Tag. Derselbe Artikel landet nicht doppelt auf der Liste.</p>"
+          "text": "<p>Tippen Sie auf <strong>Hinzufügen (N)</strong> – N ist die Zahl der angehakten Zutaten, auf dem Bild 3: Mehl, Zucker und Öl. Derselbe Artikel landet nicht doppelt auf der Liste. Ist über der Liste ein Tag ausgewählt, bekommen die Zutaten diesen Tag.</p>"
+        },
+        {
+          "title": "Rezepte aus dem Web: Teilen → Shoppie",
+          "text": "<p>Ein Rezept auf einer Website müssen Sie nicht fotografieren. Tippen Sie in Safari auf der Rezeptseite auf <strong>Teilen</strong> und wählen Sie <strong>Shoppie</strong> (neu in Version 1.2). Shoppie nimmt Seite, Link, Text oder Bild an und zeigt die Zutaten zur selben Kontrolle. Mehr dazu in der Anleitung <a href=\"rezept-aus-safari-zur-einkaufsliste.html\">Rezept aus Safari zur Einkaufsliste hinzufügen</a>.</p><p>Shoppie speichert keine Rezepte – es ist eine Einkaufsliste, kein Kochbuch. Bewahren Sie das Rezept dort auf, wo Sie es gefunden haben.</p>"
         }
       ],
       "faq": [
@@ -174,12 +233,15 @@
           "a": "Nein. Das Foto wird direkt auf dem iPhone mit Apple Vision gelesen, auf iPhones mit Apple Intelligence hilft das Apple-Modell auf dem Gerät. Fotos und Rezepte werden weder gespeichert noch irgendwohin gesendet."
         },
         {
-          "q": "Funktioniert das Teilen aus Safari weiterhin?",
-          "a": "Ja. Tippen Sie auf der Rezeptseite auf Teilen → Shoppie, wie bisher. Mehr dazu: <a href=\"../funkcie/rezept-zur-einkaufsliste.html\">Rezept zur Einkaufsliste</a>."
+          "q": "Kann ich ein Rezept aus Safari hinzufügen?",
+          "a": "Ja. Tippen Sie auf der Rezeptseite auf Teilen → Shoppie und prüfen Sie die Zutaten wie bei einem Foto."
+        },
+        {
+          "q": "Warum sind manche Zutaten nicht angehakt?",
+          "a": "Was schon auf Ihrer Liste steht, hakt Shoppie nicht vorab an, damit Sie es nicht doppelt kaufen. Möchten Sie es trotzdem, setzen Sie den Haken."
         }
       ]
     }
   },
-  "updated": "2026-12-01",
-  "new": "1.2"
+  "updated": "2026-12-10"
 }

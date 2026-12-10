@@ -2,14 +2,17 @@
   "id": "vernostne-karty",
   "order": 12,
   "icon": "card",
-  "updated": "2026-12-01",
+  "updated": "2026-12-10",
   "guides": [],
   "related": [
     "rezim-v-obchode",
     "spolocna-domacnost",
     "sukromie"
   ],
-  "shots": [],
+  "shots": [
+    "22-1",
+    "22-4"
+  ],
   "langs": {
     "sk": {
       "slug": "vernostne-karty-v-mobile",
@@ -46,6 +49,10 @@
           "q": "Zbiera Shoppie body za nákupy?",
           "a": "Nie. Shoppie nie je prepojené s vernostnými programami obchodov. Kartu len ukáže, body vám pripíše obchod ako pri plastovej karte."
         }
+      ],
+      "shots_alt": [
+        "Nastavenia → Vernostné karty: prepínač Karta v obchode, uložené karty obchodov a tlačidlo Pridať kartu",
+        "Vernostná karta otvorená na celú obrazovku s čiarovým kódom a číslom pre pokladňu"
       ]
     },
     "cs": {
@@ -83,6 +90,10 @@
           "q": "Sbírá Shoppie body za nákupy?",
           "a": "Ne. Shoppie není propojené s věrnostními programy obchodů. Kartu jen ukáže, body vám připíše obchod jako u plastové karty."
         }
+      ],
+      "shots_alt": [
+        "Nastavení → Věrnostní karty: přepínač Karta v obchodě, uložené karty obchodů a tlačítko Přidat kartu",
+        "Věrnostní karta otevřená na celou obrazovku s čárovým kódem a číslem pro pokladnu"
       ]
     },
     "en": {
@@ -120,6 +131,10 @@
           "q": "Does Shoppie collect points for me?",
           "a": "No. Shoppie is not connected to shops' loyalty programmes. It just shows the card – the shop adds points as it would with a plastic card."
         }
+      ],
+      "shots_alt": [
+        "Settings → Loyalty Cards: the Card in the shop switch, saved store cards and the Add Card button",
+        "A loyalty card opened full screen with its barcode and number for the checkout"
       ]
     },
     "de": {
@@ -157,7 +172,12 @@
           "q": "Sammelt Shoppie Punkte für mich?",
           "a": "Nein. Shoppie ist nicht mit den Bonusprogrammen der Geschäfte verbunden. Es zeigt nur die Karte – die Punkte schreibt Ihnen das Geschäft gut, wie bei einer Plastikkarte."
         }
+      ],
+      "shots_alt": [
+        "Einstellungen → Kundenkarten: der Schalter Karte im Geschäft, gespeicherte Karten und Karte hinzufügen",
+        "Eine Kundenkarte im Vollbild mit Strichcode und Nummer für die Kasse"
       ]
     }
-  }
+  },
+  "new": "1.2"
 }

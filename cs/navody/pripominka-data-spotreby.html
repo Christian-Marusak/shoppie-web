@@ -29,7 +29,7 @@
   <link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/pripominka-data-spotreby.html">
   <link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/best-before-reminder.html">
   <link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/erinnerung-ablaufdatum.html">
-  <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/pripomienka-datumu-spotreby.html">
+  <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/en/navody/best-before-reminder.html">
   <link rel="alternate" type="application/rss+xml" title="RSS kanál blogu Shoppie" href="https://shoppieapp.eu/cs/blog/feed.xml">
   <link rel="stylesheet" href="../../assets/style.css">
   <link rel="preload" href="../../assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -48,7 +48,7 @@
       "@type": "HowToStep",
       "position": 1,
       "name": "Zapněte Připomínky spotřeby",
-      "text": "V kartě Nastavení klepněte na Spotřeba a v sekci Oznámení zapněte Připomínky spotřeby. Pokud jsou oznámení zakázaná, klepněte na Povolit oznámení v Nastavení iPhonu.",
+      "text": "V kartě Nastavení klepněte na Spotřeba a v sekci Oznámení zapněte Připomínky spotřeby. Pokud jsou oznámení pro Shoppie zakázaná, klepněte na Povolit oznámení v Nastavení iPhonu a povolte je tam.",
       "url": "https://shoppieapp.eu/cs/navody/pripominka-data-spotreby.html#krok-1",
       "image": "https://shoppieapp.eu/assets/navody/13-1-cs.webp"
     },
@@ -56,24 +56,38 @@
       "@type": "HowToStep",
       "position": 2,
       "name": "Vyberte, kdy a v kolik",
-      "text": "V řádku Připomenout zvolte V den spotřeby nebo 1, 2, 3 či 7 dní předem (výchozí 1 den). V řádku Čas nastavte hodinu mezi 6:00 a 21:00 (výchozí 9:00).",
+      "text": "V řádku Připomenout zvolte V den spotřeby nebo 1, 2, 3 či 7 dní předem (výchozí 1 den). V řádku Čas nastavte hodinu mezi 6:00 a 21:00 (výchozí 9:00).Příklad: pokud večeři plánujete ráno před odchodem do práce, nastavte 1 den předem v 7:00. Když vám přijde, že kuřecí prsa je potřeba sníst zítra, stihnete je dnes večer upéct nebo zamrazit.",
       "url": "https://shoppieapp.eu/cs/navody/pripominka-data-spotreby.html#krok-2"
     },
     {
       "@type": "HowToStep",
       "position": 3,
       "name": "Ráno přijde jedna zpráva",
-      "text": "V nastavený čas dostanete oznámení Brzy spotřebuj s potravinami, které je potřeba sníst jako první.",
+      "text": "V nastavený čas dostanete oznámení Brzy spotřebuj s potravinami, které je potřeba sníst jako první, například mléko, jogurt a šunku. Je to vždy jedna zpráva denně, ne zvlášť pro každou potravinu.",
       "url": "https://shoppieapp.eu/cs/navody/pripominka-data-spotreby.html#krok-3",
       "image": "https://shoppieapp.eu/assets/navody/13-2-cs.webp"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Ať připomínka sedí: upravte data",
+      "text": "Připomínka se řídí datem ve Spotřebě. Datum označené „odhad“ Shoppie jen odhadl – klepněte na potravinu a změňte ho podle obalu. Platí vždy datum na obalu.Častá chyba: snědené věci zůstanou ve Spotřebě a připomínka je nabízí pořád dokola. Po jídle je přetáhněte doprava → Spotřebováno, nebo si zapněte automatické odstranění po datu.",
+      "url": "https://shoppieapp.eu/cs/navody/pripominka-data-spotreby.html#krok-4"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Když připomínky nechodí",
+      "text": "Zkontrolujte tři věci:Shoppie má povolená oznámení (Nastavení iPhonu → Aplikace → Shoppie → Oznámení),potravina má datum spotřeby a je ve Spotřebě,oznámení neskrývá režim Soustředění (například Spánek ráno do 7:00).Stejný čas používá i připomínka konce záruky.",
+      "url": "https://shoppieapp.eu/cs/navody/pripominka-data-spotreby.html#krok-5"
     }
   ],
   "tool": {
     "@type": "HowToTool",
     "name": "iPhone + Shoppie"
   },
-  "datePublished": "2026-11-26",
-  "dateModified": "2026-11-26",
+  "datePublished": "2026-12-10",
+  "dateModified": "2026-12-10",
   "image": "https://shoppieapp.eu/assets/navody/13-1-cs.webp"
 }
   </script>
@@ -123,6 +137,14 @@
         "@type": "Answer",
         "text": "Ne. Připomínky si plánuje přímo váš iPhone, žádné push zprávy z našeho serveru neposíláme."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Můžu dostat připomínku víc dní předem?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano. V řádku Připomenout vyberte 2, 3 nebo 7 dní předem. Hodí se to třeba u masa, které chcete včas zamrazit."
+      }
     }
   ]
 }
@@ -132,9 +154,10 @@
 <a class="skip" href="#main">Přeskočit na obsah</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="../"><img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
+    <a class="brand" href="../"><img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="40" height="40"><span aria-hidden="true">Shoppie</span></a>
     <nav class="main-nav" aria-label="Hlavní menu"><a href="../">Úvod</a><a href="../funkcie/">Funkce</a><a href="../#roadmap">Co chystáme</a><a href="../navody/" aria-current="page">Návody</a><a href="../blog/">Blog</a><a href="../support.html">Podpora</a><a href="../privacy.html">Soukromí</a></nav>
     <div class="header-end">
+      <a class="nav-get" href="https://apps.apple.com/cz/app/id6832107172?l=cs&amp;pt=129726386&amp;ct=web-head-cs&amp;mt=8">Stáhnout<span class="sr-only"> – Stáhnout v App Store</span></a>
       <nav aria-label="Jazyk">
         <ul class="lang">
           <li><a href="../../sk/navody/pripomienka-datumu-spotreby.html" hreflang="sk" lang="sk" title="Slovenčina"><span aria-hidden="true">SK</span><span class="sr-only">Slovenčina</span></a></li><li><a href="../../cs/navody/pripominka-data-spotreby.html" hreflang="cs" lang="cs" title="Čeština" aria-current="true"><span aria-hidden="true">CS</span><span class="sr-only">Čeština</span></a></li><li><a href="../../en/navody/best-before-reminder.html" hreflang="en" lang="en" title="English"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a></li><li><a href="../../de/navody/erinnerung-ablaufdatum.html" hreflang="de" lang="de" title="Deutsch"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a></li>
@@ -142,7 +165,10 @@
       </nav>
       <details class="menu-toggle">
         <summary aria-label="Menu"><span class="burger" aria-hidden="true"></span></summary>
-        <nav class="menu-panel" aria-label="Hlavní menu" onclick="this.parentNode.open = false"><a href="../">Úvod</a><a href="../funkcie/">Funkce</a><a href="../#roadmap">Co chystáme</a><a href="../navody/" aria-current="page">Návody</a><a href="../blog/">Blog</a><a href="../support.html">Podpora</a><a href="../privacy.html">Soukromí</a></nav>
+        <div class="menu-panel" onclick="this.parentNode.open = false">
+          <nav aria-label="Hlavní menu"><a href="../">Úvod</a><a href="../funkcie/">Funkce</a><a href="../#roadmap">Co chystáme</a><a href="../navody/" aria-current="page">Návody</a><a href="../blog/">Blog</a><a href="../support.html">Podpora</a><a href="../privacy.html">Soukromí</a></nav>
+          <a class="menu-get" href="https://apps.apple.com/cz/app/id6832107172?l=cs&amp;pt=129726386&amp;ct=web-nav-cs&amp;mt=8"><svg class="menu-get-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg>Stáhnout v App Store</a>
+        </div>
       </details>
     </div>
   </div>
@@ -152,32 +178,59 @@
     <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Úvod</a> › <a href="./">Návody</a> › Spotřeba a připomínky</nav>
     <article>
       <h1>Jak nastavit ranní připomínku, co sníst</h1>
-      <p class="meta">Aktualizováno <time datetime="2026-11-26">26. listopadu 2026</time> · 3 kroky</p>
-      <aside class="post-summary" aria-label="Stručně"><h2>Stručně</h2><p>Shoppie vám ráno pošle jedno oznámení s potravinami, které je potřeba brzy sníst. V Nastavení → Spotřeba → Připomínky spotřeby si vyberete, kdy (v den spotřeby nebo 1–7 dní předem) a v kolik hodin.</p></aside>
+      <p class="meta">Aktualizováno <time datetime="2026-12-10">10. prosince 2026</time> · 5 kroků</p>
+      <aside class="post-summary" aria-label="Stručně"><h2>Stručně</h2><p>Shoppie vám ráno pošle jedno oznámení s potravinami, které je potřeba brzy sníst. V Nastavení → Spotřeba zapněte Připomínky spotřeby a vyberte, kdy (v den spotřeby nebo 1–7 dní předem) a v kolik. Aby připomínka seděla, upravte odhadovaná data podle obalu.</p></aside>
       <ol class="howto-steps">
-        <li class="howto-step" id="krok-1">
-          <h2><span class="howto-num">Krok 1</span> Zapněte Připomínky spotřeby</h2>
-          <div class="howto-text"><p>V kartě <strong>Nastavení</strong> klepněte na <strong>Spotřeba</strong> a v sekci <strong>Oznámení</strong> zapněte <strong>Připomínky spotřeby</strong>. Pokud jsou oznámení zakázaná, klepněte na <strong>Povolit oznámení v Nastavení iPhonu</strong>.</p></div>
+        <li class="howto-step has-shot" id="krok-1">
+          <div class="howto-body">
+            <h2><span class="howto-num">Krok 1</span> Zapněte Připomínky spotřeby</h2>
+            <div class="howto-text"><p>V kartě <strong>Nastavení</strong> klepněte na <strong>Spotřeba</strong> a v sekci <strong>Oznámení</strong> zapněte <strong>Připomínky spotřeby</strong>. Pokud jsou oznámení pro Shoppie zakázaná, klepněte na <strong>Povolit oznámení v Nastavení iPhonu</strong> a povolte je tam.</p></div>
+          </div>
           <figure class="howto-shot"><img src="../../assets/navody/13-1-cs.webp" alt="Snímek obrazovky: Zapněte Připomínky spotřeby" width="600" height="1304" loading="eager" fetchpriority="high"></figure>
         </li>
         <li class="howto-step" id="krok-2">
-          <h2><span class="howto-num">Krok 2</span> Vyberte, kdy a v kolik</h2>
-          <div class="howto-text"><p>V řádku <strong>Připomenout</strong> zvolte <strong>V den spotřeby</strong> nebo 1, 2, 3 či 7 dní předem (výchozí 1 den). V řádku <strong>Čas</strong> nastavte hodinu mezi 6:00 a 21:00 (výchozí 9:00).</p></div>
+          <div class="howto-body">
+            <h2><span class="howto-num">Krok 2</span> Vyberte, kdy a v kolik</h2>
+            <div class="howto-text"><p>V řádku <strong>Připomenout</strong> zvolte <strong>V den spotřeby</strong> nebo 1, 2, 3 či 7 dní předem (výchozí 1 den). V řádku <strong>Čas</strong> nastavte hodinu mezi 6:00 a 21:00 (výchozí 9:00).</p><p><strong>Příklad:</strong> pokud večeři plánujete ráno před odchodem do práce, nastavte <em>1 den předem</em> v 7:00. Když vám přijde, že kuřecí prsa je potřeba sníst zítra, stihnete je dnes večer upéct nebo zamrazit.</p></div>
+          </div>
         </li>
-        <li class="howto-step" id="krok-3">
-          <h2><span class="howto-num">Krok 3</span> Ráno přijde jedna zpráva</h2>
-          <div class="howto-text"><p>V nastavený čas dostanete oznámení <strong>Brzy spotřebuj</strong> s potravinami, které je potřeba sníst jako první.</p></div>
+        <li class="howto-step has-shot" id="krok-3">
+          <div class="howto-body">
+            <h2><span class="howto-num">Krok 3</span> Ráno přijde jedna zpráva</h2>
+            <div class="howto-text"><p>V nastavený čas dostanete oznámení <strong>Brzy spotřebuj</strong> s potravinami, které je potřeba sníst jako první, například mléko, jogurt a šunku. Je to vždy jedna zpráva denně, ne zvlášť pro každou potravinu.</p></div>
+          </div>
           <figure class="howto-shot"><img src="../../assets/navody/13-2-cs.webp" alt="Snímek obrazovky: Ráno přijde jedna zpráva" width="600" height="1304" loading="lazy"></figure>
         </li>
+        <li class="howto-step" id="krok-4">
+          <div class="howto-body">
+            <h2><span class="howto-num">Krok 4</span> Ať připomínka sedí: upravte data</h2>
+            <div class="howto-text"><p>Připomínka se řídí datem ve <a href="datum-spotreby-potravin-aplikace.html">Spotřebě</a>. Datum označené „odhad“ Shoppie jen odhadl – klepněte na potravinu a změňte ho podle obalu. Platí vždy datum na obalu.</p><p><strong>Častá chyba:</strong> snědené věci zůstanou ve Spotřebě a připomínka je nabízí pořád dokola. Po jídle je přetáhněte doprava → <strong>Spotřebováno</strong>, nebo si zapněte <a href="automaticke-odstraneni-potravin-po-datu.html">automatické odstranění po datu</a>.</p></div>
+          </div>
+        </li>
+        <li class="howto-step" id="krok-5">
+          <div class="howto-body">
+            <h2><span class="howto-num">Krok 5</span> Když připomínky nechodí</h2>
+            <div class="howto-text"><p>Zkontrolujte tři věci:</p><ul><li>Shoppie má povolená oznámení (Nastavení iPhonu → Aplikace → Shoppie → Oznámení),</li><li>potravina má datum spotřeby a je ve Spotřebě,</li><li>oznámení neskrývá režim Soustředění (například Spánek ráno do 7:00).</li></ul><p>Stejný čas používá i připomínka konce <a href="ulozit-zaruku-a-uctenku-v-iphonu.html">záruky</a>.</p></div>
+          </div>
+        </li>
       </ol>
+      <p class="howto-feature"><a href="../funkcie/spotreba.html">Více o funkci Spotřeba <span aria-hidden="true">→</span></a></p>
       <section class="post-faq" aria-labelledby="faq-h">
         <h2 id="faq-h">Časté otázky</h2>
         <div class="card faq">
         <details><summary>Proč mi nechodí připomínky?</summary><div class="answer"><p>Zkontrolujte, jestli má Shoppie povolená oznámení, jestli má potravina datum spotřeby a jestli oznámení neskrývá režim Soustředění.</p></div></details>
         <details><summary>Posílá Shoppie oznámení přes server?</summary><div class="answer"><p>Ne. Připomínky si plánuje přímo váš iPhone, žádné push zprávy z našeho serveru neposíláme.</p></div></details>
+        <details><summary>Můžu dostat připomínku víc dní předem?</summary><div class="answer"><p>Ano. V řádku Připomenout vyberte 2, 3 nebo 7 dní předem. Hodí se to třeba u masa, které chcete včas zamrazit.</p></div></details>
         </div>
       </section>
       <nav class="howto-related" aria-labelledby="rel-h"><h2 id="rel-h">Související návody</h2><ul><li><a href="datum-spotreby-potravin-aplikace.html">Jak sledovat datum spotřeby potravin v iPhonu</a></li><li><a href="automaticke-odstraneni-potravin-po-datu.html">Jak zapnout automatické odstranění potravin po datu</a></li><li><a href="ulozit-zaruku-a-uctenku-v-iphonu.html">Jak uložit záruku i s fotkou účtenky</a></li></ul></nav>
+      <section class="howto-rec" aria-labelledby="rec-h">
+        <h2 id="rec-h">Doporučujeme</h2>
+        <ul class="howto-list">
+          <li><a class="card howto-card rec-card" href="jak-naskenovat-uctenku-iphone.html"><span class="rec-kind">Návod</span><h3>Jak naskenovat účtenku v iPhonu</h3><p>Jak v Shoppie naskenovat účtenku z nákupu: produkty, ceny i slevy se přečtou přímo v iPhonu, i bez internetu, a potraviny jdou do Spotřeby.</p></a></li>
+          <li><a class="card howto-card rec-card" href="dokoncit-nakup-historie-nakupu.html"><span class="rec-kind">Návod</span><h3>Jak dokončit nákup a najít ho v historii</h3><p>Jak v Shoppie dokončit nákup, kde najdete historii nákupů s obchodem, částkou a počtem položek a jak starý nákup jedním klepnutím zopakovat.</p></a></li>
+        </ul>
+      </section>
       <p class="howto-more">Další otázky najdete na stránce <a href="../support.html">Podpora</a>.</p>
       <aside class="post-cta">
         <img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="Logo aplikace Shoppie" width="64" height="64">
@@ -190,20 +243,21 @@
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <nav aria-label="Shoppie">
-      <a href="../funkcie/">Funkce</a> ·
-      <a href="../navody/">Návody</a> ·
-      <a href="../blog/">Blog</a> ·
-      <a href="../nastroje/">Nástroje</a> ·
-      <a href="../support.html">Podpora</a> ·
-      <a href="../privacy.html">Soukromí</a> ·
-      <a href="../accessibility.html">Přístupnost</a> ·
-      <a href="../about.html">O Shoppie</a> ·
-      <a href="../legal.html">Právní upozornění</a> ·
-      <a href="mailto:christianm@outlook.sk">christianm@outlook.sk</a>
-    </nav>
-    <p class="footer-social">Sledujte nás: <a href="https://www.facebook.com/profile.php?id=61597168731425" rel="me noopener">Facebook</a> · <a href="https://www.instagram.com/theshoppieapp/" rel="me noopener">Instagram</a> · <a href="https://www.pinterest.com/shoppieapp/" rel="me noopener">Pinterest</a></p>
-    <p>© 2026 Christián Marušák</p>
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a class="brand" href="../"><img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="" width="40" height="40" loading="lazy">Shoppie</a>
+        <p>Nákupní seznam pro iPhone, který se učí. Zdarma, bez reklam a bez registrace.</p>
+        <a class="store-badge" href="https://apps.apple.com/cz/app/id6832107172?l=cs&amp;pt=129726386&amp;ct=web-footer-cs&amp;mt=8"><img src="../../assets/badges/app-store-cs.svg" alt="Stáhnout v App Store" width="162" height="54"></a>
+        <p class="footer-social"><span>Sledujte nás:</span> <a href="https://www.facebook.com/profile.php?id=61597168731425" rel="me noopener">Facebook</a><a href="https://www.instagram.com/theshoppieapp/" rel="me noopener">Instagram</a><a href="https://www.pinterest.com/shoppieapp/" rel="me noopener">Pinterest</a></p>
+      </div>
+      <nav class="footer-nav" aria-label="Shoppie">
+        <div class="footer-col"><h2 class="footer-h">Aplikace</h2><ul><li><a href="../funkcie/">Funkce</a></li><li><a href="../shoppie-1-2.html">Novinky ve verzi 1.2</a></li><li><a href="../#roadmap">Co chystáme</a></li><li><a href="../about.html">O Shoppie</a></li></ul></div>
+        <div class="footer-col"><h2 class="footer-h">Pomoc</h2><ul><li><a href="../navody/">Návody</a></li><li><a href="../support.html">Podpora</a></li><li><a href="../accessibility.html">Přístupnost</a></li><li><a href="mailto:christianm@outlook.sk">Napište nám</a></li></ul></div>
+        <div class="footer-col"><h2 class="footer-h">Tipy a nástroje</h2><ul><li><a href="../blog/">Blog</a></li><li><a href="../nastroje/">Nástroje</a></li><li><a href="../index-kosika/">Index košíku</a></li></ul></div>
+        <div class="footer-col"><h2 class="footer-h">Soukromí a právní info</h2><ul><li><a href="../privacy.html">Soukromí</a></li><li><a href="../legal.html">Právní upozornění</a></li><li class="footer-cookies"></li></ul></div>
+      </nav>
+    </div>
+    <p class="footer-bottom">© 2026 Christián Marušák · <a href="mailto:christianm@outlook.sk">christianm@outlook.sk</a></p>
   </div>
 </footer>
 </body>

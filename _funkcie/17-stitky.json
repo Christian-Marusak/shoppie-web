@@ -2,7 +2,7 @@
   "id": "stitky",
   "order": 17,
   "icon": "lists",
-  "updated": "2026-12-02",
+  "updated": "2026-12-10",
   "guides": [
     "stitky-na-zozname",
     "vytvorit-zoznam",
@@ -14,7 +14,10 @@
     "zoznamy-historia",
     "rezim-v-obchode"
   ],
-  "shots": [],
+  "shots": [
+    "04-1",
+    "04-2"
+  ],
   "langs": {
     "sk": {
       "slug": "stitky-v-nakupnom-zozname",
@@ -51,6 +54,10 @@
           "q": "Prečo musí mať celá domácnosť najnovšiu verziu?",
           "a": "Staršie verzie štítky nepoznajú a mohli by rovnako pomenované veci spojiť do jednej."
         }
+      ],
+      "shots_alt": [
+        "Formulár Pridať položku s časťou Štítok: štítky Otec a Drogéria a tlačidlo Nový štítok",
+        "Rad štítkov nad nákupným zoznamom a položka so štítkom Otec v časti V košíku"
       ]
     },
     "cs": {
@@ -88,6 +95,10 @@
           "q": "Proč musí mít celá domácnost nejnovější verzi?",
           "a": "Starší verze štítky neznají a mohly by stejně pojmenované věci spojit do jedné."
         }
+      ],
+      "shots_alt": [
+        "Formulář Přidat položku s částí Štítek: štítky Táta a Drogerie a tlačítko Nový štítek",
+        "Řada štítků nad nákupním seznamem a položka se štítkem Táta v části V košíku"
       ]
     },
     "en": {
@@ -125,6 +136,10 @@
           "q": "Why does the whole household need the latest version?",
           "a": "Older versions don’t know tags and could merge items with the same name into one."
         }
+      ],
+      "shots_alt": [
+        "The Add Item form with the Tag section: the Dad and Drugstore tags and the New Tag button",
+        "The row of tags above the shopping list and an item tagged Dad in the In Cart section"
       ]
     },
     "de": {
@@ -162,7 +177,12 @@
           "q": "Warum braucht der ganze Haushalt die neueste Version?",
           "a": "Ältere Versionen kennen keine Tags und könnten gleichnamige Artikel zu einem zusammenführen."
         }
+      ],
+      "shots_alt": [
+        "Das Formular Artikel hinzufügen mit dem Abschnitt Tag: die Tags Papa und Drogerie und die Taste Neuer Tag",
+        "Die Reihe der Tags über der Einkaufsliste und ein Artikel mit dem Tag Papa im Abschnitt Im Korb"
       ]
     }
-  }
+  },
+  "new": "1.2"
 }

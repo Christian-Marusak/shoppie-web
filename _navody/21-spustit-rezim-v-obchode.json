@@ -1,0 +1,224 @@
+{
+  "id": "spustit-rezim-v-obchode",
+  "order": 21,
+  "group": "shop",
+  "related": [
+    "pridat-vernostnu-kartu",
+    "nakup-na-zamknutej-obrazovke",
+    "historia-nakupov"
+  ],
+  "recommended": [
+    "odhad-a-vlastna-cena",
+    "zdielat-zoznam",
+    "widget-na-plochu"
+  ],
+  "feature": "rezim-v-obchode",
+  "langs": {
+    "sk": {
+      "slug": "ako-pouzivat-rezim-v-obchode",
+      "title": "Režim v obchode: ako nakupovať podľa oddelení predajne",
+      "description": "Ako v Shoppie spustiť režim v obchode: zoznam sa zoradí podľa oddelení predajne, riadky sa zväčšia a obrazovka nezhasne. Aj nastavenia a riešenie problémov.",
+      "keywords": [
+        "režim v obchode",
+        "nákupný zoznam podľa oddelení",
+        "ako spustiť režim v obchode",
+        "zoznam podľa predajne"
+      ],
+      "summary": "Keď prídete do potravín a otvoríte Shoppie, nad zoznamom sa ukáže tlačidlo Spustiť režim v obchode. Po ťuknutí sa zoznam zoradí podľa oddelení predajne, riadky sa zväčšia a obrazovka nezhasne. Poradie oddelení sa Shoppie naučí pri každej predajni zvlášť. Automatické spustenie a vzdialenosť od obchodu nastavíte v Nastavenia → Zoznam a nákup → Režim v obchode.",
+      "steps": [
+        {
+          "title": "V obchode ťuknite na Spustiť režim v obchode",
+          "img": "21-1",
+          "text": "<p>Otvorte Shoppie, keď už ste v predajni s potravinami. Nad zoznamom sa ukáže riadok s názvom obchodu, napríklad <strong>Si v obchode Supermarket</strong>, a zelené tlačidlo <strong>Spustiť režim v obchode</strong>. Ťuknite naň.</p><p>Aby Shoppie vedel, kde ste, potrebuje polohu <strong>Pri používaní</strong> a zapnutú <strong>Presnú polohu</strong>. Polohu používa len pri otvorenej aplikácii a nikam ju neukladá – obchody v okolí vyhľadajú Apple Mapy. Ak dnes režim nechcete, ponuku zavrite krížikom <strong>×</strong>.</p>"
+        },
+        {
+          "title": "Nakupujte v poradí oddelení",
+          "img": "21-2",
+          "text": "<p>Hore vidíte, koľko vecí ešte ostáva, napríklad <strong>Ostáva 7 z 9</strong>, a pod tým názov predajne. Riadky sú väčšie, takže ich odškrtnete aj s košíkom v druhej ruke, a obrazovka počas nákupu nezhasne.</p><p>Zoznam ide tak, ako idete predajňou: napríklad najprv chlieb, potom banány a paradajky, kuracie prsia a nakoniec mlieko a vajcia. Odškrtnutá položka sa presunie do košíka a navrchu je vždy to, čo vás čaká najbližšie. Ak máte na tento obchod vernostnú kartu, nad zoznamom sa ukáže aj tlačidlo na jej zobrazenie – viac v návode <a href=\"pridat-vernostne-karty-do-mobilu.html\">Ako pridať vernostné karty do mobilu</a>.</p>"
+        },
+        {
+          "title": "Nechajte Shoppie naučiť sa vašu predajňu",
+          "text": "<p>Každá predajňa je usporiadaná inak. Shoppie si všíma, v akom poradí položky odškrtávate, a poradie oddelení si zapamätá pre každú predajňu zvlášť – Supermarket pri dome môže mať pečivo na začiatku, hypermarket na konci. V novej predajni preto potrebuje niekoľko nákupov, dovtedy zoradí zoznam podľa bežného poradia kategórií.</p><p>Ak zoznam <a href=\"zdielat-nakupny-zoznam-s-rodinou-iphone.html\">zdieľate s rodinou</a>, naučené poradie má celá domácnosť. Pomáhajú teda aj nákupy partnera v tom istom obchode.</p>"
+        },
+        {
+          "title": "Dokončite nákup alebo režim ukončite",
+          "text": "<p>Keď máte všetko, ťuknite na <strong>Dokončiť</strong> a potvrďte <strong>Dokončiť nákup</strong>. Nákup sa uloží do Histórie aj s názvom predajne – pozrite si návod <a href=\"dokoncit-nakup-historia-nakupov.html\">Ako dokončiť nákup a nájsť ho v histórii</a>. Ak chcete režim len zavrieť, ťuknite hore na <strong>×</strong>.</p><p>Po ťuknutí na × sa tlačidlo v tom istom obchode 2 hodiny neukáže, po dokončení nákupu 30 minút. Počas nákupu môžete mať ďalšie položky aj <a href=\"nakupny-zoznam-na-zamknutej-obrazovke.html\">na zamknutej obrazovke</a>, takže iPhone netreba stále odomykať.</p>"
+        },
+        {
+          "title": "Nastavte spustenie a vzdialenosť od obchodu",
+          "img": "21-3",
+          "text": "<p>V karte <strong>Nastavenia</strong> ťuknite na <strong>Zoznam a nákup</strong>. V časti <strong>Režim v obchode</strong> nájdete:</p><ul><li>prepínač <strong>Režim v obchode</strong> – ním funkciu úplne vypnete alebo zapnete,</li><li><strong>Spustenie</strong>: <strong>Tlačidlom</strong> (predvolené) alebo <strong>Automaticky</strong> – režim sa spustí sám, keď Shoppie otvoríte v obchode, alebo pri prvej odškrtnutej položke,</li><li><strong>Vzdialenosť od obchodu</strong>: 50, 100, 150 alebo 300 m – pri veľkom hypermarkete s parkoviskom zvoľte 300 m,</li><li><strong>Na zamknutej obrazovke</strong> – ďalšie položky na zamknutej obrazovke a v Dynamic Island počas nákupu.</li></ul>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Prečo sa tlačidlo Spustiť režim v obchode neukáže?",
+          "a": "Skontrolujte, či má Shoppie polohu Pri používaní a zapnutú Presnú polohu, či je na zozname niečo nekúpené a či ste Shoppie otvorili (alebo odomkli iPhone so Shoppie) až v predajni. Obchod musí byť v Apple Mapách vedený ako potraviny a byť v nastavenej vzdialenosti. Po ťuknutí na × sa tlačidlo 2 hodiny neukáže."
+        },
+        {
+          "q": "Funguje režim v obchode bez povolenia polohy?",
+          "a": "Áno. Spustí sa pri prvej odškrtnutej položke, len sa nenaučí nové predajne."
+        },
+        {
+          "q": "Ukladá Shoppie, kde nakupujem?",
+          "a": "Vašu polohu nie. Uloží sa len predajňa s naučeným poradím oddelení – v iPhone a vo vašom iCloude, aby ju mala aj domácnosť. Nám sa nič neposiela."
+        }
+      ]
+    },
+    "cs": {
+      "slug": "jak-pouzivat-rezim-v-obchode",
+      "title": "Režim v obchodě: jak nakupovat podle oddělení prodejny",
+      "description": "Jak v Shoppie spustit režim v obchodě: seznam se seřadí podle oddělení prodejny, řádky se zvětší a obrazovka nezhasne. Také nastavení a řešení potíží.",
+      "keywords": [
+        "režim v obchodě",
+        "nákupní seznam podle oddělení",
+        "jak spustit režim v obchodě",
+        "seznam podle prodejny"
+      ],
+      "summary": "Když přijdete do potravin a otevřete Shoppie, nad seznamem se objeví tlačítko Spustit režim v obchodě. Po klepnutí se seznam seřadí podle oddělení prodejny, řádky se zvětší a obrazovka nezhasne. Pořadí oddělení se Shoppie naučí u každé prodejny zvlášť. Automatické spuštění a vzdálenost od obchodu nastavíte v Nastavení → Seznam a nákup → Režim v obchodě.",
+      "steps": [
+        {
+          "title": "V obchodě klepněte na Spustit režim v obchodě",
+          "img": "21-1",
+          "text": "<p>Otevřete Shoppie, až když jste v prodejně s potravinami. Nad seznamem se objeví řádek s názvem obchodu, například <strong>Jsi v obchodě Supermarket</strong>, a zelené tlačítko <strong>Spustit režim v obchodě</strong>. Klepněte na něj.</p><p>Aby Shoppie věděl, kde jste, potřebuje polohu <strong>Při používání</strong> a zapnutou <strong>Přesnou polohu</strong>. Polohu používá jen při otevřené aplikaci a nikam ji neukládá – obchody v okolí vyhledají Apple Mapy. Pokud dnes režim nechcete, nabídku zavřete křížkem <strong>×</strong>.</p>"
+        },
+        {
+          "title": "Nakupujte v pořadí oddělení",
+          "img": "21-2",
+          "text": "<p>Nahoře vidíte, kolik věcí ještě zbývá, například <strong>Zbývá 7 z 9</strong>, a pod tím název prodejny. Řádky jsou větší, takže je odškrtnete i s košíkem v druhé ruce, a obrazovka během nákupu nezhasne.</p><p>Seznam jde tak, jak procházíte prodejnou: třeba nejdřív chléb, pak banány a rajčata, kuřecí prsa a nakonec mléko a vejce. Odškrtnutá položka se přesune do košíku a nahoře je vždy to, co vás čeká nejblíž. Pokud máte na tento obchod věrnostní kartu, nad seznamem se objeví i tlačítko pro její zobrazení – více v návodu <a href=\"pridat-vernostni-karty-do-mobilu.html\">Jak přidat věrnostní karty do mobilu</a>.</p>"
+        },
+        {
+          "title": "Nechte Shoppie naučit se vaši prodejnu",
+          "text": "<p>Každá prodejna je uspořádaná jinak. Shoppie si všímá, v jakém pořadí položky odškrtáváte, a pořadí oddělení si zapamatuje pro každou prodejnu zvlášť – Supermarket u domu může mít pečivo na začátku, hypermarket na konci. V nové prodejně proto potřebuje několik nákupů, do té doby seřadí seznam podle běžného pořadí kategorií.</p><p>Pokud seznam <a href=\"sdilet-nakupni-seznam-s-rodinou-iphone.html\">sdílíte s rodinou</a>, naučené pořadí má celá domácnost. Pomáhají tedy i nákupy partnera ve stejném obchodě.</p>"
+        },
+        {
+          "title": "Dokončete nákup nebo režim ukončete",
+          "text": "<p>Až máte všechno, klepněte na <strong>Dokončit</strong> a potvrďte <strong>Dokončit nákup</strong>. Nákup se uloží do Historie i s názvem prodejny – viz návod <a href=\"dokoncit-nakup-historie-nakupu.html\">Jak dokončit nákup a najít ho v historii</a>. Pokud chcete režim jen zavřít, klepněte nahoře na <strong>×</strong>.</p><p>Po klepnutí na × se tlačítko ve stejném obchodě 2 hodiny neukáže, po dokončení nákupu 30 minut. Během nákupu můžete mít další položky i <a href=\"nakupni-seznam-na-zamcene-obrazovce.html\">na zamčené obrazovce</a>, takže iPhone nemusíte pořád odemykat.</p>"
+        },
+        {
+          "title": "Nastavte spuštění a vzdálenost od obchodu",
+          "img": "21-3",
+          "text": "<p>V kartě <strong>Nastavení</strong> klepněte na <strong>Seznam a nákup</strong>. V části <strong>Režim v obchodě</strong> najdete:</p><ul><li>přepínač <strong>Režim v obchodě</strong> – jím funkci úplně vypnete nebo zapnete,</li><li><strong>Spuštění</strong>: <strong>Tlačítkem</strong> (výchozí) nebo <strong>Automaticky</strong> – režim se spustí sám, když Shoppie otevřete v obchodě, nebo při první odškrtnuté položce,</li><li><strong>Vzdálenost od obchodu</strong>: 50, 100, 150 nebo 300 m – u velkého hypermarketu s parkovištěm zvolte 300 m,</li><li><strong>Na zamčené obrazovce</strong> – další položky na zamčené obrazovce a v Dynamic Island během nákupu.</li></ul>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Proč se tlačítko Spustit režim v obchodě neukáže?",
+          "a": "Zkontrolujte, jestli má Shoppie polohu Při používání a zapnutou Přesnou polohu, jestli je na seznamu něco nekoupeného a jestli jste Shoppie otevřeli (nebo odemkli iPhone se Shoppie) až v prodejně. Obchod musí být v Apple Mapách veden jako potraviny a být v nastavené vzdálenosti. Po klepnutí na × se tlačítko 2 hodiny neukáže."
+        },
+        {
+          "q": "Funguje režim v obchodě bez povolení polohy?",
+          "a": "Ano. Spustí se při první odškrtnuté položce, jen se nenaučí nové prodejny."
+        },
+        {
+          "q": "Ukládá Shoppie, kde nakupuji?",
+          "a": "Vaši polohu ne. Uloží se jen prodejna s naučeným pořadím oddělení – v iPhonu a ve vašem iCloudu, aby ji měla i domácnost. Nám se nic neposílá."
+        }
+      ]
+    },
+    "en": {
+      "slug": "how-to-use-store-mode",
+      "title": "Store mode: how to shop in the order of the aisles",
+      "description": "How to start store mode in Shoppie: your list is sorted by the shop's aisles, rows get bigger and the screen stays on. Plus the settings and quick fixes.",
+      "keywords": [
+        "store mode",
+        "grocery list sorted by aisle",
+        "how to start store mode",
+        "shopping list by store layout"
+      ],
+      "summary": "When you open Shoppie in a grocery shop, a Start Store Mode button appears above your list. Tap it and the list is sorted by the shop's aisles, rows get bigger and the screen stays on. Shoppie learns the aisle order for each shop separately. Automatic start and the distance from the shop are in Settings → List &amp; Shopping → Store mode.",
+      "steps": [
+        {
+          "title": "In the shop, tap Start Store Mode",
+          "img": "21-1",
+          "text": "<p>Open Shoppie once you are inside a grocery shop. A row with the shop's name appears above your list, for example <strong>You're at Supermarket</strong>, with a green <strong>Start Store Mode</strong> button. Tap it.</p><p>To know where you are, Shoppie needs location access <strong>While Using the App</strong> with <strong>Precise Location</strong> on. It only uses your location while the app is open and never stores it – Apple Maps looks up the shops nearby. Don't want it today? Close the offer with <strong>×</strong>.</p>"
+        },
+        {
+          "title": "Shop in aisle order",
+          "img": "21-2",
+          "text": "<p>At the top you see how many things are left, such as <strong>7 of 9 left</strong>, with the shop's name underneath. Rows are bigger, so you can tick them with a basket in your other hand, and the screen stays on while you shop.</p><p>The list follows your route through the shop: bread first, say, then bananas and tomatoes, chicken breast, and finally milk and eggs. A ticked item moves to the cart, so what's next is always at the top. If you have a loyalty card for this shop, a button to show it appears above the list too – see <a href=\"how-to-add-loyalty-cards-to-shoppie.html\">How to add loyalty cards to Shoppie</a>.</p>"
+        },
+        {
+          "title": "Let Shoppie learn your shop",
+          "text": "<p>Every shop is laid out differently. Shoppie notices the order in which you tick items and remembers the aisle order for each shop separately – the Supermarket round the corner may have bread at the entrance, the big hypermarket at the back. In a new shop it needs a few trips; until then it sorts by the usual category order.</p><p>If you <a href=\"share-shopping-list-with-family-iphone.html\">share your list with family</a>, the whole household gets the learned order, so your partner's trips to the same shop help too.</p>"
+        },
+        {
+          "title": "Finish shopping or close store mode",
+          "text": "<p>Got everything? Tap <strong>Finish</strong> and confirm <strong>Finish Shopping</strong>. The trip is saved to History with the shop's name – see <a href=\"finish-shopping-shopping-history.html\">How to finish shopping and find it in your history</a>. To just close store mode, tap <strong>×</strong> at the top.</p><p>After ×, the button won't show again in the same shop for 2 hours; after finishing a trip, for 30 minutes. While you shop, the next items can also be <a href=\"shopping-list-on-lock-screen.html\">on your Lock Screen</a>, so you don't have to keep unlocking your iPhone.</p>"
+        },
+        {
+          "title": "Choose how it starts and how close you must be",
+          "img": "21-3",
+          "text": "<p>In the <strong>Settings</strong> tab, tap <strong>List &amp; Shopping</strong>. Under <strong>Store mode</strong> you'll find:</p><ul><li>the <strong>Store mode</strong> switch – turns the whole feature on or off,</li><li><strong>Starts</strong>: <strong>Manually</strong> (default, with the button) or <strong>Automatically</strong> – it starts by itself when you open Shoppie in a shop, or when you tick the first item,</li><li><strong>Distance from the shop</strong>: 50, 100, 150 or 300 m – for a large hypermarket with a big car park, pick 300 m,</li><li><strong>On the Lock Screen</strong> – the next items on the Lock Screen and in the Dynamic Island while you shop.</li></ul>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Why doesn't the Start Store Mode button appear?",
+          "a": "Check that Shoppie has location access While Using the App with Precise Location on, that something on your list is still unticked, and that you opened Shoppie (or unlocked your iPhone with Shoppie open) inside the shop. Apple Maps must list the shop as a grocery shop within your chosen distance. After tapping ×, the button stays hidden for 2 hours."
+        },
+        {
+          "q": "Does store mode work without location access?",
+          "a": "Yes. It starts when you tick the first item, but it can't learn new shops."
+        },
+        {
+          "q": "Does Shoppie store where I shop?",
+          "a": "Not your location. It only saves the shop and its learned aisle order, on your iPhone and in your iCloud so your household has it too. Nothing is sent to us."
+        }
+      ]
+    },
+    "de": {
+      "slug": "einkaufsmodus-verwenden",
+      "title": "Einkaufsmodus: in der Reihenfolge der Gänge einkaufen",
+      "description": "So starten Sie in Shoppie den Einkaufsmodus: Die Liste folgt den Gängen im Geschäft, die Zeilen werden größer, der Bildschirm bleibt an. Mit Einstellungen.",
+      "keywords": [
+        "Einkaufsmodus",
+        "Einkaufsliste nach Gängen sortieren",
+        "Einkaufsmodus starten",
+        "Einkaufsliste nach Laden sortieren"
+      ],
+      "summary": "Öffnen Sie Shoppie in einem Lebensmittelgeschäft, erscheint über der Liste die Taste Einkaufsmodus starten. Danach ist die Liste nach den Gängen des Geschäfts sortiert, die Zeilen sind größer und der Bildschirm bleibt an. Die Reihenfolge lernt Shoppie für jedes Geschäft einzeln. Automatischen Start und Entfernung zum Geschäft stellen Sie unter Einstellungen → Liste &amp; Einkauf → Einkaufsmodus ein.",
+      "steps": [
+        {
+          "title": "Im Geschäft auf Einkaufsmodus starten tippen",
+          "img": "21-1",
+          "text": "<p>Öffnen Sie Shoppie, wenn Sie schon im Lebensmittelgeschäft sind. Über der Liste erscheint eine Zeile mit dem Namen des Geschäfts, etwa <strong>Du bist bei Supermarkt</strong>, und die grüne Taste <strong>Einkaufsmodus starten</strong>. Tippen Sie darauf.</p><p>Damit Shoppie weiß, wo Sie sind, braucht die App den Standort <strong>Beim Verwenden der App</strong> und den <strong>Genauen Standort</strong>. Der Standort wird nur bei geöffneter App genutzt und nicht gespeichert – die Geschäfte in der Nähe sucht Apple Karten. Möchten Sie den Modus heute nicht, schließen Sie das Angebot mit <strong>×</strong>.</p>"
+        },
+        {
+          "title": "In der Reihenfolge der Gänge einkaufen",
+          "img": "21-2",
+          "text": "<p>Oben sehen Sie, wie viel noch fehlt, zum Beispiel <strong>Noch 7 von 9</strong>, darunter den Namen des Geschäfts. Die Zeilen sind größer, damit Sie auch mit dem Korb in der anderen Hand abhaken können, und der Bildschirm bleibt beim Einkaufen an.</p><p>Die Liste folgt Ihrem Weg durch den Laden: etwa zuerst Brot, dann Bananen und Tomaten, Hähnchenbrust und am Ende Milch und Eier. Abgehakte Artikel wandern in den Korb, oben steht immer, was als Nächstes kommt. Haben Sie für dieses Geschäft eine Kundenkarte, erscheint über der Liste auch eine Taste, um sie zu zeigen – mehr dazu in <a href=\"kundenkarten-aufs-handy-uebertragen.html\">Kundenkarten aufs Handy übertragen</a>.</p>"
+        },
+        {
+          "title": "Shoppie lernt Ihr Geschäft kennen",
+          "text": "<p>Jedes Geschäft ist anders aufgebaut. Shoppie merkt sich, in welcher Reihenfolge Sie Artikel abhaken, und speichert die Reihenfolge der Gänge für jedes Geschäft einzeln – beim Supermarkt um die Ecke liegt das Brot vielleicht am Eingang, beim großen Verbrauchermarkt ganz hinten. In einem neuen Geschäft braucht Shoppie deshalb ein paar Einkäufe; bis dahin sortiert es nach der üblichen Reihenfolge der Kategorien.</p><p>Wenn Sie die Liste <a href=\"einkaufsliste-mit-familie-teilen-iphone.html\">mit der Familie teilen</a>, hat der ganze Haushalt die gelernte Reihenfolge. Auch die Einkäufe Ihres Partners im selben Geschäft helfen also mit.</p>"
+        },
+        {
+          "title": "Einkauf abschließen oder Modus beenden",
+          "text": "<p>Haben Sie alles, tippen Sie auf <strong>Abschließen</strong> und bestätigen Sie <strong>Einkauf abschließen</strong>. Der Einkauf landet mit dem Namen des Geschäfts im Verlauf – siehe <a href=\"einkauf-abschliessen-verlauf.html\">Einkauf abschließen und im Verlauf finden</a>. Wollen Sie den Modus nur schließen, tippen Sie oben auf <strong>×</strong>.</p><p>Nach × erscheint die Taste im selben Geschäft 2 Stunden lang nicht, nach einem abgeschlossenen Einkauf 30 Minuten lang. Während des Einkaufs können Sie die nächsten Artikel auch <a href=\"einkaufsliste-auf-dem-sperrbildschirm.html\">auf dem Sperrbildschirm</a> sehen und müssen das iPhone nicht ständig entsperren.</p>"
+        },
+        {
+          "title": "Start und Entfernung zum Geschäft einstellen",
+          "img": "21-3",
+          "text": "<p>Tippen Sie im Tab <strong>Einstellungen</strong> auf <strong>Liste &amp; Einkauf</strong>. Im Bereich <strong>Einkaufsmodus</strong> finden Sie:</p><ul><li>den Schalter <strong>Einkaufsmodus</strong> – damit schalten Sie die Funktion ganz ein oder aus,</li><li><strong>Start</strong>: <strong>Manuell</strong> (Standard, mit der Taste) oder <strong>Automatisch</strong> – der Modus startet von selbst, wenn Sie Shoppie im Geschäft öffnen, oder beim ersten abgehakten Artikel,</li><li><strong>Entfernung zum Geschäft</strong>: 50, 100, 150 oder 300 m – bei einem großen Markt mit Parkplatz wählen Sie 300 m,</li><li><strong>Auf dem Sperrbildschirm</strong> – die nächsten Artikel beim Einkaufen auf dem Sperrbildschirm und in der Dynamic Island.</li></ul>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Warum erscheint die Taste Einkaufsmodus starten nicht?",
+          "a": "Prüfen Sie, ob Shoppie den Standort Beim Verwenden der App mit Genauem Standort hat, ob noch etwas auf der Liste offen ist und ob Sie Shoppie erst im Geschäft geöffnet (oder das iPhone mit Shoppie entsperrt) haben. Das Geschäft muss in Apple Karten als Lebensmittelgeschäft geführt sein und in der eingestellten Entfernung liegen. Nach × bleibt die Taste 2 Stunden ausgeblendet."
+        },
+        {
+          "q": "Funktioniert der Einkaufsmodus ohne Standortfreigabe?",
+          "a": "Ja. Er startet beim ersten abgehakten Artikel, lernt dann aber keine neuen Geschäfte."
+        },
+        {
+          "q": "Speichert Shoppie, wo ich einkaufe?",
+          "a": "Ihren Standort nicht. Gespeichert wird nur das Geschäft mit der gelernten Reihenfolge der Gänge – auf dem iPhone und in Ihrer iCloud, damit der Haushalt sie auch hat. An uns wird nichts gesendet."
+        }
+      ]
+    }
+  },
+  "updated": "2026-12-10",
+  "new": "1.2"
+}

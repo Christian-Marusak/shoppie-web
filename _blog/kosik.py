@@ -144,34 +144,49 @@ def month(m, lang, inflected=False):
     return f"{(MONTHS_IN if inflected else MONTHS)[lang][mo - 1]} {y}"
 
 
+def _svg(pts, lang, t, w, h, pl, pr, pt, pb, step, cls, ticks_every=1):
+    """Jeden graf. Na mobile sa ukazuje užšia verzia (väčšie písmo v pomere k šírke), na počítači široká."""
+    lo = min(min(p["sk"], p["cz_eur"]) for p in pts)
+    hi = max(max(p["sk"], p["cz_eur"]) for p in pts)
+    lo, hi = (int(lo // step) * step), (int(hi // step) * step + step)
+    xs = lambda i: pl + i * (w - pl - pr) / (len(pts) - 1)
+    ys = lambda v: pt + (hi - v) * (h - pt - pb) / (hi - lo)
+    grid = ""
+    for v in range(lo, hi + 1, step):
+        grid += f'<line x1="{pl}" x2="{w - pr}" y1="{ys(v):.1f}" y2="{ys(v):.1f}" class="kg-grid"/><text x="{pl - 6}" y="{ys(v) + 4:.1f}" class="kg-ax" text-anchor="end">{v}</text>'
+    labels = ""
+    years = [i for i, p in enumerate(pts) if p["month"].endswith("-01")]
+    for k, i in enumerate(years):
+        if k % ticks_every == 0:
+            labels += f'<text x="{xs(i):.1f}" y="{h - 10}" class="kg-ax" text-anchor="middle">{pts[i]["month"][:4]}</text>'
+    line = lambda k: " ".join(f"{xs(i):.1f},{ys(p[k]):.1f}" for i, p in enumerate(pts))
+    last = len(pts) - 1
+    a, c = pts[last]["sk"], pts[last]["cz_eur"]
+    # hodnoty pri poslednom bode (zaokrúhlené eurá), menšia hodnota pod, väčšia nad čiarou
+    ya, yc = ys(a) + (-9 if a >= c else 18), ys(c) + (-9 if c > a else 18)
+    money = lambda x: f"€{round(x)}" if lang == "en" else f"{round(x)} €"
+    vals = (f'<text x="{xs(last):.1f}" y="{ya:.1f}" class="kg-val kg-val-sk" text-anchor="end">{money(a)}</text>'
+            f'<text x="{xs(last):.1f}" y="{yc:.1f}" class="kg-val kg-val-cz" text-anchor="end">{money(c)}</text>')
+    return f"""<svg class="{cls}" viewBox="0 0 {w} {h}" role="img" aria-label="{e(t['chart_desc'])}">
+        {grid}{labels}
+        <polyline points="{line('sk')}" class="kg-sk"/>
+        <polyline points="{line('cz_eur')}" class="kg-cz"/>
+        <circle cx="{xs(last):.1f}" cy="{ys(a):.1f}" r="4" class="kg-sk-dot"/>
+        <circle cx="{xs(last):.1f}" cy="{ys(c):.1f}" r="4" class="kg-cz-dot"/>
+        {vals}
+      </svg>"""
+
+
 def chart(series, lang, t):
     pts = [s for s in series if s.get("sk") and s.get("cz_eur")]
     if len(pts) < 2:
         return ""
-    w, h, pl, pr, pt, pb = 720, 300, 46, 16, 16, 34
-    lo = min(min(p["sk"], p["cz_eur"]) for p in pts)
-    hi = max(max(p["sk"], p["cz_eur"]) for p in pts)
-    lo, hi = (int(lo // 5) * 5), (int(hi // 5) * 5 + 5)
-    xs = lambda i: pl + i * (w - pl - pr) / (len(pts) - 1)
-    ys = lambda v: pt + (hi - v) * (h - pt - pb) / (hi - lo)
-    grid = ""
-    for v in range(lo, hi + 1, 5):
-        grid += f'<line x1="{pl}" x2="{w - pr}" y1="{ys(v):.1f}" y2="{ys(v):.1f}" class="kg-grid"/><text x="{pl - 6}" y="{ys(v) + 4:.1f}" class="kg-ax" text-anchor="end">{v}</text>'
-    labels = ""
-    for i, p in enumerate(pts):
-        if p["month"].endswith("-01"):
-            labels += f'<text x="{xs(i):.1f}" y="{h - 10}" class="kg-ax" text-anchor="middle">{p["month"][:4]}</text>'
-    line = lambda k: " ".join(f"{xs(i):.1f},{ys(p[k]):.1f}" for i, p in enumerate(pts))
-    last = len(pts) - 1
+    wide = _svg(pts, lang, t, 720, 300, 46, 16, 22, 34, 5, "kg-wide")
+    narrow = _svg(pts, lang, t, 360, 260, 34, 10, 22, 30, 10, "kg-narrow")
     return f"""<figure class="kosik-chart">
       <figcaption>{t['chart']}</figcaption>
-      <svg viewBox="0 0 {w} {h}" role="img" aria-label="{e(t['chart_desc'])}">
-        {grid}{labels}
-        <polyline points="{line('sk')}" class="kg-sk"/>
-        <polyline points="{line('cz_eur')}" class="kg-cz"/>
-        <circle cx="{xs(last):.1f}" cy="{ys(pts[last]['sk']):.1f}" r="4" class="kg-sk-dot"/>
-        <circle cx="{xs(last):.1f}" cy="{ys(pts[last]['cz_eur']):.1f}" r="4" class="kg-cz-dot"/>
-      </svg>
+      {wide}
+      {narrow}
       <p class="kosik-legend"><span class="kg-key kg-key-sk"></span>{t['sk_l']} <span class="kg-key kg-key-cz"></span>{t['cz_l']}</p>
     </figure>"""
 
@@ -228,7 +243,7 @@ def build_page(d, lang):
     {chart(d['series'], lang, t)}
     <section class="post-body">
       <h2>{t['items']}</h2>
-      {table}
+      {b.wrap_tables(table, lang)}
       {movers_html}
       <h2>{t['method']}</h2>
       {t['method_html']}

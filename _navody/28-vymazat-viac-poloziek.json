@@ -1,0 +1,199 @@
+{
+  "id": "vymazat-viac-poloziek",
+  "order": 28,
+  "group": "list",
+  "related": [
+    "vytvorit-zoznam",
+    "stitky-na-zozname"
+  ],
+  "recommended": [
+    "spotreba",
+    "historia-nakupov",
+    "kolesko-oblubenych"
+  ],
+  "feature": "nakupny-zoznam",
+  "langs": {
+    "sk": {
+      "slug": "vymazat-viac-poloziek-naraz",
+      "title": "Ako vymazať viac položiek zo zoznamu naraz",
+      "description": "Ako v Shoppie vymazať viac položiek z nákupného zoznamu naraz: ••• → Vybrať, označiť položky alebo Vybrať všetko a ťuknúť na kôš. Funguje to aj v Spotrebe.",
+      "keywords": [
+        "vymazať viac položiek naraz",
+        "hromadné mazanie nákupný zoznam",
+        "vymazať celý nákupný zoznam",
+        "vybrať viac položiek"
+      ],
+      "summary": "Vpravo hore ťuknite na ••• a vyberte Vybrať. Ťuknutím označte položky, ktoré chcete vymazať (alebo Vybrať všetko), a dole ťuknite na kôš – Vymazať vybrané. Tlačidlom Hotovo výber ukončíte bez mazania. Rovnako vymažete naraz viac potravín v Spotrebe.",
+      "steps": [
+        {
+          "title": "Zapnite výber",
+          "text": "<p>V karte <strong>Zoznam</strong> ťuknite vpravo hore na <strong>•••</strong> a vyberte <strong>Vybrať</strong>. Pri položkách sa objavia prázdne krúžky a hore tlačidlá <strong>Vybrať všetko</strong> a <strong>Hotovo</strong>.</p>"
+        },
+        {
+          "title": "Označte položky",
+          "img": "28-1",
+          "text": "<p>Ťuknite na položky, ktoré chcete vymazať – napríklad chlieb, banány a paradajky, ktoré ste medzitým kúpili inde. Označené položky majú zelenú fajku a sú podfarbené. Ťuknutím na označenú položku výber zrušíte.</p><p>Chcete začať úplne odznova, napríklad po návrate z dovolenky? Ťuknite na <strong>Vybrať všetko</strong>.</p>"
+        },
+        {
+          "title": "Vymažte vybrané",
+          "text": "<p>Dole ťuknite na červený kôš – <strong>Vymazať vybrané</strong>. Označené položky zmiznú zo zoznamu, ostatné ostanú. Ak zoznam zdieľate s rodinou, zmiznú aj u ostatných, preto si výber pred ťuknutím skontrolujte. Ak si to rozmyslíte, ťuknite na <strong>Hotovo</strong> a nič sa nevymaže.</p><p>Kúpené veci nemusíte mazať: keď ich odškrtnete a <a href=\"dokoncit-nakup-historia-nakupov.html\">dokončíte nákup</a>, uložia sa do Histórie a zo zoznamu zmiznú samy.</p>"
+        },
+        {
+          "title": "Rovnako v Spotrebe",
+          "text": "<p>Aj v karte <strong>Spotreba</strong> vymažete viac potravín naraz cez <strong>••• → Vybrať</strong>. Hodí sa to, keď upratujete chladničku. Pri jednotlivých potravinách je však lepšie označiť ich ako spotrebované alebo vyhodené (potiahnutím) – tak budú v štatistikách. Viac v návode <a href=\"datum-spotreby-potravin-aplikacia.html\">Ako sledovať dátum spotreby potravín</a>.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ako vymažem celý nákupný zoznam naraz?",
+          "a": "Ťuknite na ••• → Vybrať, potom na Vybrať všetko a dole na kôš (Vymazať vybrané)."
+        },
+        {
+          "q": "Dá sa vymazať viac potravín aj v Spotrebe?",
+          "a": "Áno, rovnako: v karte Spotreba ťuknite na ••• → Vybrať, označte potraviny a ťuknite na kôš."
+        },
+        {
+          "q": "Vymaže sa položka aj partnerovi?",
+          "a": "Áno, ak máte spoločnú domácnosť. Zoznam je jeden pre všetkých, takže vymazané položky zmiznú každému."
+        }
+      ]
+    },
+    "cs": {
+      "slug": "smazat-vice-polozek-najednou",
+      "title": "Jak smazat více položek ze seznamu najednou",
+      "description": "Jak v Shoppie smazat více položek z nákupního seznamu najednou: ••• → Vybrat, označit položky nebo Vybrat vše a klepnout na koš. Funguje to i ve Spotřebě.",
+      "keywords": [
+        "smazat více položek najednou",
+        "hromadné mazání nákupní seznam",
+        "smazat celý nákupní seznam",
+        "vybrat více položek"
+      ],
+      "summary": "Vpravo nahoře klepněte na ••• a vyberte Vybrat. Klepnutím označte položky, které chcete smazat (nebo Vybrat vše), a dole klepněte na koš – Smazat vybrané. Tlačítkem Hotovo výběr ukončíte bez mazání. Stejně smažete najednou víc potravin ve Spotřebě.",
+      "steps": [
+        {
+          "title": "Zapněte výběr",
+          "text": "<p>V kartě <strong>Seznam</strong> klepněte vpravo nahoře na <strong>•••</strong> a vyberte <strong>Vybrat</strong>. U položek se objeví prázdné kroužky a nahoře tlačítka <strong>Vybrat vše</strong> a <strong>Hotovo</strong>.</p>"
+        },
+        {
+          "title": "Označte položky",
+          "img": "28-1",
+          "text": "<p>Klepněte na položky, které chcete smazat – například chléb, banány a rajčata, které jste mezitím koupili jinde. Označené položky mají zelenou fajfku a jsou podbarvené. Klepnutím na označenou položku výběr zrušíte.</p><p>Chcete začít úplně znovu, třeba po návratu z dovolené? Klepněte na <strong>Vybrat vše</strong>.</p>"
+        },
+        {
+          "title": "Smažte vybrané",
+          "text": "<p>Dole klepněte na červený koš – <strong>Smazat vybrané</strong>. Označené položky zmizí ze seznamu, ostatní zůstanou. Pokud seznam sdílíte s rodinou, zmizí i ostatním, proto si výběr před klepnutím zkontrolujte. Když si to rozmyslíte, klepněte na <strong>Hotovo</strong> a nic se nesmaže.</p><p>Koupené věci mazat nemusíte: když je odškrtnete a <a href=\"dokoncit-nakup-historie-nakupu.html\">dokončíte nákup</a>, uloží se do Historie a ze seznamu zmizí samy.</p>"
+        },
+        {
+          "title": "Stejně ve Spotřebě",
+          "text": "<p>I v kartě <strong>Spotřeba</strong> smažete víc potravin najednou přes <strong>••• → Vybrat</strong>. Hodí se to, když uklízíte lednici. U jednotlivých potravin je ale lepší označit je jako spotřebované nebo vyhozené (přetažením) – tak budou ve statistikách. Více v návodu <a href=\"datum-spotreby-potravin-aplikace.html\">Jak sledovat datum spotřeby potravin</a>.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Jak smažu celý nákupní seznam najednou?",
+          "a": "Klepněte na ••• → Vybrat, pak na Vybrat vše a dole na koš (Smazat vybrané)."
+        },
+        {
+          "q": "Dá se smazat víc potravin i ve Spotřebě?",
+          "a": "Ano, stejně: v kartě Spotřeba klepněte na ••• → Vybrat, označte potraviny a klepněte na koš."
+        },
+        {
+          "q": "Smaže se položka i partnerovi?",
+          "a": "Ano, pokud máte společnou domácnost. Seznam je jeden pro všechny, takže smazané položky zmizí každému."
+        }
+      ]
+    },
+    "en": {
+      "slug": "delete-several-items-at-once",
+      "title": "How to delete several items from your list at once",
+      "description": "How to delete several items from your Shoppie shopping list at once: ••• → Select, mark the items or Select All, then tap the bin. It works in the Pantry too.",
+      "keywords": [
+        "delete multiple items shopping list",
+        "clear shopping list",
+        "delete whole grocery list",
+        "select several items"
+      ],
+      "summary": "Tap ••• at the top right and choose Select. Tap the items you want to delete (or Select All), then tap the bin at the bottom – Delete Selected. Done ends selecting without deleting anything. You delete several foods in the Pantry the same way.",
+      "steps": [
+        {
+          "title": "Start selecting",
+          "text": "<p>On the <strong>List</strong> tab, tap <strong>•••</strong> at the top right and choose <strong>Select</strong>. Empty circles appear next to the items, and <strong>Select All</strong> and <strong>Done</strong> at the top.</p>"
+        },
+        {
+          "title": "Mark the items",
+          "img": "28-1",
+          "text": "<p>Tap the items you want to delete – say bread, bananas and tomatoes you've already bought elsewhere. Marked items get a green tick and a shaded background. Tap a marked item again to unmark it.</p><p>Want a fresh start, after a holiday for example? Tap <strong>Select All</strong>.</p>"
+        },
+        {
+          "title": "Delete the selection",
+          "text": "<p>Tap the red bin at the bottom – <strong>Delete Selected</strong>. The marked items leave the list; everything else stays. If you share the list with family, they disappear for everyone, so check your selection first. Changed your mind? Tap <strong>Done</strong> and nothing is deleted.</p><p>You don't need to delete things you've bought: tick them off and <a href=\"finish-shopping-shopping-history.html\">finish shopping</a>, and they're saved to History and leave the list by themselves.</p>"
+        },
+        {
+          "title": "The same in the Pantry",
+          "text": "<p>On the <strong>Pantry</strong> tab, too, you can delete several foods at once with <strong>••• → Select</strong> – handy when you clear out the fridge. For single foods it's better to mark them as used up or thrown away (by swiping), so they count in your statistics. More in <a href=\"track-food-best-before-dates-app.html\">How to track food best-before dates</a>.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "How do I delete my whole shopping list at once?",
+          "a": "Tap ••• → Select, then Select All, then the bin at the bottom (Delete Selected)."
+        },
+        {
+          "q": "Can I delete several foods in the Pantry too?",
+          "a": "Yes, the same way: on the Pantry tab tap ••• → Select, mark the foods and tap the bin."
+        },
+        {
+          "q": "Is an item deleted for my partner too?",
+          "a": "Yes, if you share a household. There's one list for everyone, so deleted items disappear for all."
+        }
+      ]
+    },
+    "de": {
+      "slug": "mehrere-artikel-loeschen",
+      "title": "Mehrere Artikel auf einmal von der Liste löschen",
+      "description": "So löschen Sie in Shoppie mehrere Artikel auf einmal: ••• → Auswählen, Artikel markieren oder Alle auswählen und auf den Papierkorb tippen. Auch im Vorrat.",
+      "keywords": [
+        "mehrere Artikel löschen",
+        "Einkaufsliste leeren",
+        "ganze Einkaufsliste löschen",
+        "mehrere Artikel auswählen"
+      ],
+      "summary": "Tippen Sie oben rechts auf ••• und wählen Sie Auswählen. Markieren Sie die Artikel, die weg sollen (oder Alle auswählen), und tippen Sie unten auf den Papierkorb – Auswahl löschen. Mit Fertig beenden Sie die Auswahl, ohne etwas zu löschen. Genauso löschen Sie mehrere Lebensmittel im Vorrat.",
+      "steps": [
+        {
+          "title": "Auswahl starten",
+          "text": "<p>Tippen Sie im Tab <strong>Liste</strong> oben rechts auf <strong>•••</strong> und wählen Sie <strong>Auswählen</strong>. Neben den Artikeln erscheinen leere Kreise, oben die Tasten <strong>Alle auswählen</strong> und <strong>Fertig</strong>.</p>"
+        },
+        {
+          "title": "Artikel markieren",
+          "img": "28-1",
+          "text": "<p>Tippen Sie auf die Artikel, die Sie löschen möchten – etwa Brot, Bananen und Tomaten, die Sie inzwischen woanders gekauft haben. Markierte Artikel haben einen grünen Haken und sind grau hinterlegt. Ein weiterer Tipp hebt die Markierung auf.</p><p>Möchten Sie ganz neu anfangen, zum Beispiel nach dem Urlaub? Tippen Sie auf <strong>Alle auswählen</strong>.</p>"
+        },
+        {
+          "title": "Auswahl löschen",
+          "text": "<p>Tippen Sie unten auf den roten Papierkorb – <strong>Auswahl löschen</strong>. Die markierten Artikel verschwinden von der Liste, alles andere bleibt. Teilen Sie die Liste mit der Familie, verschwinden sie auch bei den anderen – prüfen Sie die Auswahl also vorher. Überlegen Sie es sich anders, tippen Sie auf <strong>Fertig</strong>, dann wird nichts gelöscht.</p><p>Gekaufte Artikel müssen Sie nicht löschen: Haken Sie sie ab und <a href=\"einkauf-abschliessen-verlauf.html\">schließen Sie den Einkauf ab</a> – dann landen sie im Verlauf und verschwinden von selbst von der Liste.</p>"
+        },
+        {
+          "title": "Genauso im Vorrat",
+          "text": "<p>Auch im Tab <strong>Vorrat</strong> löschen Sie mehrere Lebensmittel auf einmal über <strong>••• → Auswählen</strong> – praktisch beim Ausräumen des Kühlschranks. Einzelne Lebensmittel markieren Sie besser als verbraucht oder weggeworfen (durch Wischen), dann zählen sie in der Statistik. Mehr in <a href=\"ablaufdatum-lebensmittel-app.html\">Ablaufdatum von Lebensmitteln im Blick</a>.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Wie lösche ich die ganze Einkaufsliste auf einmal?",
+          "a": "Tippen Sie auf ••• → Auswählen, dann auf Alle auswählen und unten auf den Papierkorb (Auswahl löschen)."
+        },
+        {
+          "q": "Kann ich auch im Vorrat mehrere Lebensmittel löschen?",
+          "a": "Ja, genauso: Tippen Sie im Tab Vorrat auf ••• → Auswählen, markieren Sie die Lebensmittel und tippen Sie auf den Papierkorb."
+        },
+        {
+          "q": "Wird der Artikel auch bei meinem Partner gelöscht?",
+          "a": "Ja, wenn Sie einen gemeinsamen Haushalt haben. Es gibt eine Liste für alle, gelöschte Artikel verschwinden also bei jedem."
+        }
+      ]
+    }
+  },
+  "updated": "2026-12-10",
+  "new": "1.2"
+}

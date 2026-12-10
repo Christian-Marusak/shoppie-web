@@ -22,6 +22,7 @@ https://shoppieapp.eu/sk/blog/. Pravidlá tu sú záväzné.
   "id": "kratky-identifikator",
   "date": "RRRR-MM-DD",
   "time": "HH:MM",
+  "category": "storage",
   "langs": {
     "sk": {
       "slug": "url-adresa-clanku-bez-diakritiky",
@@ -42,11 +43,23 @@ https://shoppieapp.eu/sk/blog/. Pravidlá tu sú záväzné.
 - `time` je čas zverejnenia (miestny čas, `TZ=Europe/Bratislava date +%H:%M`). Články z toho istého dňa
   sa radia podľa neho, najnovší hore. Ak chýba, použije sa čas prvého commitu súboru.
 - Voliteľne `"image"` (vytvorí ho `_blog/image.py`) a v každom jazyku `"image_alt"` – popis fotky.
+- Voliteľne `"category"` – téma článku pre filter na zozname blogu a štítok pri článku. Jedna hodnota (`"storage"`)
+  alebo zoznam (`["holidays", "storage"]`, prvá je hlavná):
+  `"app"` = Aplikácia Shoppie, `"storage"` = Skladovanie a trvanlivosť, `"holidays"` = Sviatky, `"saving"` = Šetrenie a nákupy.
+  Ak pole chýba, `build.py` ho odvodí (porovnanie aplikácií alebo „shoppie“ v id → app, `"food": true` → storage, inak saving;
+  Vianoce/Silvester/Veľká noc v id → aj holidays). Odporúčame ho vyplniť.
+- Voliteľne `"related": ["id-clanku", …]` – články do bloku „Mohlo by vás zaujímať“ pod článkom (max. 3). Ak chýba,
+  vyberú sa samy podľa spoločnej kategórie.
+- **Odkazy na stránky trvanlivosti:** keď článok spomína potravinu, ktorá má stránku v `_trvanlivost/`
+  (vajcia, varená ryža, kuracie mäso, polievka a guláš, mäso, ryba a kapor, huby, varené cestoviny, maslo, párky a klobásy),
+  pridaj odkaz `../trvanlivost/<slug v danom jazyku>.html` (slug je v `_trvanlivost/*.json`, `langs.<jazyk>.slug`), najlepšie
+  na existujúce slová (napr. názov potraviny v tabuľke). Prehľad všetkých potravín: `../trvanlivost/`.
+- Tabuľky (`table`) sa na mobile samy posúvajú do strany – stačí bežná tabuľka s prvým riadkom `th`.
 - `body` je HTML. Povolené značky: `p, h2, h3, ul, ol, li, strong, em, a, table, tr, th, td, blockquote`.
   Žiadne `h1` (nadpis robí šablóna), žiadne obrázky, skripty ani štýly.
 - Obsah článku a kotvy k nadpisom `h2` sa vytvoria automaticky.
 - Odkaz na úvod webu: `<a href="../">Shoppie</a>` (nikdy nie `../index.html`, Google to berie ako duplicitu). Odkaz na podporu: `../support.html`.
-  Odkaz na iný článok: `iny-slug.html` (len ak ten článok existuje).
+  Odkaz na iný článok: `iny-slug.html` (len ak ten článok existuje). Odkaz na stránku trvanlivosti: `../trvanlivost/<slug>.html`.
 - `date` je dátum zverejnenia. Článok s budúcim dátumom sa nezobrazí, kým ten deň nepríde.
 
 ## Postup pri každom článku
@@ -64,8 +77,11 @@ https://shoppieapp.eu/sk/blog/. Pravidlá tu sú záväzné.
    DE: Nemecko a Rakúsko – pozri sekciu „Nemecká verzia (DE)“).
 4. **Vytvor súbor** článku.
 5. **Obrázok k článku o Shoppie** (pokyn používateľa 10. 12. 2026): články o aplikácii (novinky, funkcie, porovnania aplikácií)
-   **nedostávajú generovanú fotku**. Použi grafiky z aplikácie: `python3 _blog/app_image.py _blog/posts/<súbor>.json 02 01 08`
-   (čísla a význam sú v hlavičke skriptu; vytvorí obrázok pre každý jazyk). `image_alt` opisuje ukázané obrazovky.
+   **nedostávajú generovanú fotku** ani koláž snímok. Obrázok tvoria naše ikony (`assets/icons.svg`) v zaoblených dlaždiciach
+   „app icon“ na jemnom farebnom pozadí, bez textu: `python3 _blog/app_image.py _blog/posts/<súbor>.json users cart bell zelena`
+   (hlavná ikona, 2 bočné, farba témy – zoznam ikon a farieb je v hlavičke skriptu; každý článok inú farbu/ikonu).
+   Vytvorí jeden obrázok `assets/blog/<id>.webp` (+ -640, -960, .jpg) a zapíše ho do všetkých jazykov.
+   `image_alt` (v každom jazyku) opisuje ikony a tému, napr. „Ikony spoločného nákupného zoznamu: rodina, košík a upozornenie.“
    **Fotka k ostatným článkom** (ak je nastavená premenná `GEMINI_API_KEY`):
    - do každého jazyka (aj `de`) doplň `image_alt` – stručný popis toho, čo je na fotke (max. 200 znakov),
    - spusti `python3 _blog/image.py _blog/posts/<súbor>.json "<popis scény po anglicky>"`.

@@ -10,126 +10,182 @@
     "sk": {
       "slug": "kolesko-oblubenych-rychle-pridavanie",
       "title": "Ako rýchlo pridávať položky cez koliesko obľúbených",
-      "description": "Ako v Shoppie pridať do nákupného zoznamu najčastejšie veci jedným ťuknutím cez koliesko obľúbených a ako si ho nastaviť.",
+      "description": "Ako v Shoppie pridať najčastejšie veci do nákupného zoznamu jedným pohybom prsta cez koliesko obľúbených a ako si nastaviť, čo ponúka.",
       "keywords": [
         "rýchle pridávanie do nákupného zoznamu",
         "koliesko obľúbených",
         "obľúbené položky"
       ],
-      "summary": "Podržte zelené tlačidlo +, posuňte prst na bublinu s položkou a pustite – položka je v zozname. Koliesko sa objaví po prvom dokončenom nákupe, lebo sa učí z vašej histórie. Čo ponúka, nastavíte v Nastavenia → Vzhľad → Podržanie +.",
+      "summary": "Podržte zelené tlačidlo +, posuňte prst na bublinu, napríklad Rožky, a pustite – položka je v zozname. Koliesko sa objaví po prvom dokončenom nákupe, lebo sa učí z vašej histórie. Čo ponúka a ako vyzerá, nastavíte v Nastavenia → Vzhľad → Podržanie +.",
       "steps": [
         {
           "title": "Podržte tlačidlo +",
-          "text": "<p>Namiesto ťuknutia <strong>podržte</strong> zelené tlačidlo <strong>+</strong>. Okolo neho sa objaví koliesko s bublinami.</p>",
+          "text": "<p>Namiesto ťuknutia <strong>podržte</strong> zelené tlačidlo <strong>+</strong> dole na karte Zoznam. Okolo neho sa objaví koliesko s bublinami a nápis „Potiahni na položku“. V bublinách sú veci, ktoré kupujete, napríklad rožky, káva, šunka, jablká či syr.</p>",
           "img": "02-1"
         },
         {
           "title": "Posuňte prst a pustite",
-          "text": "<p>Bez zdvihnutia prsta ho posuňte na bublinu s položkou, napríklad rožky, a pustite. Položka sa hneď pridá do zoznamu.</p>"
+          "text": "<p>Bez zdvihnutia prsta ho posuňte na bublinu, napríklad <em>Rožky</em>, a pustite. Položka sa hneď pridá do zoznamu – bez písania a bez otvárania formulára.</p><p>Ak potrebujete iné množstvo, napríklad 10 rožkov namiesto jedného balenia, upravte ho v zozname tlačidlami − a + pri položke.</p><p><strong>Tip:</strong> Keď je nad zoznamom rozsvietený štítok, napríklad <em>Víkend na chate</em>, vec z kolieska dostane tento štítok (novinka vo verzii 1.2). Viac v návode <a href=\"stitky-na-nakupnom-zozname.html\">štítky na nákupnom zozname</a>.</p>"
+        },
+        {
+          "title": "Prečo koliesko ešte nevidíte",
+          "text": "<p>Koliesko sa učí z vašich nákupov. Objaví sa, až keď je v Histórii aspoň jeden dokončený nákup. Stačí raz nakúpiť a ťuknúť na <strong>Dokončiť</strong> – pozrite si návod <a href=\"dokoncit-nakup-historia-nakupov.html\">ako dokončiť nákup</a>. Kým koliesko nemáte, položky pridáte bežne ťuknutím na + (<a href=\"ako-vytvorit-nakupny-zoznam-iphone.html\">ako vytvoriť nákupný zoznam</a>).</p>"
         },
         {
           "title": "Vyberte, čo koliesko ponúka",
-          "text": "<p>V <strong>Nastavenia → Vzhľad → Podržanie +</strong> vyberte <strong>Odporúčané</strong>, <strong>Naposledy kúpené</strong> alebo <strong>Najčastejšie</strong>. Pri <strong>Vzhľad kolieska</strong> zvolíte <strong>Viac položiek</strong> alebo <strong>Celé názvy</strong>.</p>",
+          "text": "<p>Otvorte <strong>Nastavenia → Vzhľad → Podržanie +</strong> (nastavenia vzhľadu sú novinka vo verzii 1.2) a vyberte:</p><ul><li><strong>Odporúčané</strong> – Shoppie vyberie sám podľa vašich nákupov,</li><li><strong>Naposledy kúpené</strong> – hodí sa, keď často opakujete minulý nákup,</li><li><strong>Najčastejšie</strong> – vaše stálice, napríklad mlieko, chlieb a vajcia.</li></ul>",
           "img": "02-2"
+        },
+        {
+          "title": "Vyberte vzhľad kolieska",
+          "text": "<p>V tej istej obrazovke pri <strong>Vzhľad kolieska</strong> zvolíte <strong>Viac položiek</strong> (7 bublín, dlhšie názvy sa skrátia) alebo <strong>Celé názvy</strong> (5 bublín s celým názvom).</p><p><strong>Tip:</strong> Ak kupujete veci s dlhým názvom, napríklad <em>Toaletný papier</em> alebo <em>Smotana na varenie</em>, a pri skrátenom „Toaletný pa…“ nemáte istotu, zvoľte Celé názvy.</p>"
         }
       ],
       "faq": [
         {
           "q": "Prečo sa mi koliesko nezobrazuje?",
           "a": "Koliesko sa učí z vašich nákupov, preto sa objaví, až keď je v Histórii aspoň jeden dokončený nákup."
+        },
+        {
+          "q": "Aký je rozdiel medzi „Viac položiek“ a „Celé názvy“?",
+          "a": "Pri <strong>Viac položiek</strong> ukáže koliesko 7 vecí s kratšími názvami, pri <strong>Celé názvy</strong> 5 vecí s celým názvom. Viac: <a href=\"../funkcie/navrhy-a-koliesko-oblubenych.html\">návrhy a koliesko obľúbených</a>."
+        },
+        {
+          "q": "Aký je rozdiel medzi kolieskom a návrhmi?",
+          "a": "Koliesko otvárate sami podržaním + a vyberáte z neho. Návrhy „Možno ti chýba“ sa ukážu pod zoznamom samy, keď vám niečo asi dochádza. Pozrite si návod <a href=\"navrhy-co-dochadza.html\">ako Shoppie navrhuje, čo vám dochádza</a>."
         }
       ]
     },
     "cs": {
       "slug": "kolecko-oblibenych-rychle-pridavani",
       "title": "Jak rychle přidávat položky přes kolečko oblíbených",
-      "description": "Jak v Shoppie přidat do nákupního seznamu nejčastější věci jedním klepnutím přes kolečko oblíbených a jak si ho nastavit.",
+      "description": "Jak v Shoppie přidat nejčastější věci do nákupního seznamu jedním pohybem prstu přes kolečko oblíbených a jak si nastavit, co nabízí.",
       "keywords": [
         "rychlé přidávání do nákupního seznamu",
         "kolečko oblíbených",
         "oblíbené položky"
       ],
-      "summary": "Podržte zelené tlačítko +, posuňte prst na bublinu s položkou a pusťte – položka je v seznamu. Kolečko se objeví po prvním dokončeném nákupu, protože se učí z vaší historie. Co nabízí, nastavíte v Nastavení → Vzhled → Podržení +.",
+      "summary": "Podržte zelené tlačítko +, posuňte prst na bublinu, například Rohlíky, a pusťte – položka je v seznamu. Kolečko se objeví po prvním dokončeném nákupu, protože se učí z vaší historie. Co nabízí a jak vypadá, nastavíte v Nastavení → Vzhled → Podržení +.",
       "steps": [
         {
           "title": "Podržte tlačítko +",
-          "text": "<p>Místo klepnutí <strong>podržte</strong> zelené tlačítko <strong>+</strong>. Kolem něj se objeví kolečko s bublinami.</p>",
+          "text": "<p>Místo klepnutí <strong>podržte</strong> zelené tlačítko <strong>+</strong> dole na kartě Seznam. Kolem něj se objeví kolečko s bublinami. V bublinách jsou věci, které kupujete, například rohlíky, káva, šunka, jablka nebo sýr.</p>",
           "img": "02-1"
         },
         {
           "title": "Posuňte prst a pusťte",
-          "text": "<p>Bez zvednutí prstu ho posuňte na bublinu s položkou, například rohlíky, a pusťte. Položka se hned přidá do seznamu.</p>"
+          "text": "<p>Bez zvednutí prstu ho posuňte na bublinu, například <em>Rohlíky</em>, a pusťte. Položka se hned přidá do seznamu – bez psaní a bez otevírání formuláře.</p><p>Pokud potřebujete jiné množství, například 10 rohlíků, upravte ho v seznamu tlačítky − a + u položky.</p><p><strong>Tip:</strong> Když je nad seznamem rozsvícený štítek, například <em>Chata</em>, věc z kolečka dostane tento štítek (novinka ve verzi 1.2). Víc v návodu <a href=\"stitky-na-nakupnim-seznamu.html\">štítky na nákupním seznamu</a>.</p>"
+        },
+        {
+          "title": "Proč kolečko ještě nevidíte",
+          "text": "<p>Kolečko se učí z vašich nákupů. Objeví se, až když je v Historii aspoň jeden dokončený nákup. Stačí jednou nakoupit a klepnout na <strong>Dokončit</strong> – podívejte se na návod <a href=\"dokoncit-nakup-historie-nakupu.html\">jak dokončit nákup</a>. Dokud kolečko nemáte, položky přidáte běžně klepnutím na + (<a href=\"jak-vytvorit-nakupni-seznam-iphone.html\">jak vytvořit nákupní seznam</a>).</p>"
         },
         {
           "title": "Vyberte, co kolečko nabízí",
-          "text": "<p>V <strong>Nastavení → Vzhled → Podržení +</strong> vyberte <strong>Doporučené</strong>, <strong>Naposledy koupené</strong> nebo <strong>Nejčastější</strong>. U <strong>Vzhled kolečka</strong> zvolíte <strong>Více položek</strong> nebo <strong>Celé názvy</strong>.</p>",
+          "text": "<p>Otevřete <strong>Nastavení → Vzhled → Podržení +</strong> (nastavení vzhledu je novinka ve verzi 1.2) a vyberte:</p><ul><li><strong>Doporučené</strong> – Shoppie vybere sám podle vašich nákupů,</li><li><strong>Naposledy koupené</strong> – hodí se, když často opakujete minulý nákup,</li><li><strong>Nejčastější</strong> – vaše stálice, například mléko, chléb a vejce.</li></ul>",
           "img": "02-2"
+        },
+        {
+          "title": "Vyberte vzhled kolečka",
+          "text": "<p>Na stejné obrazovce u <strong>Vzhled kolečka</strong> zvolíte <strong>Více položek</strong> (7 bublin, delší názvy se zkrátí) nebo <strong>Celé názvy</strong> (5 bublin s celým názvem).</p><p><strong>Tip:</strong> Pokud kupujete věci s dlouhým názvem, například <em>Toaletní papír</em> nebo <em>Smetana na vaření</em>, a zkrácený název vás mate, zvolte Celé názvy.</p>"
         }
       ],
       "faq": [
         {
           "q": "Proč se mi kolečko nezobrazuje?",
-          "a": "Kolečko se učí z vašich nákupů, proto se objeví, až když je v Historii alespoň jeden dokončený nákup."
+          "a": "Kolečko se učí z vašich nákupů, proto se objeví, až když je v Historii aspoň jeden dokončený nákup."
+        },
+        {
+          "q": "Jaký je rozdíl mezi „Více položek“ a „Celé názvy“?",
+          "a": "U <strong>Více položek</strong> ukáže kolečko 7 věcí s kratšími názvy, u <strong>Celé názvy</strong> 5 věcí s celým názvem. Víc: <a href=\"../funkcie/navrhy-a-kolecko-oblibenych.html\">návrhy a kolečko oblíbených</a>."
+        },
+        {
+          "q": "Jaký je rozdíl mezi kolečkem a návrhy?",
+          "a": "Kolečko otevíráte sami podržením + a vybíráte z něj. Návrhy „Možná ti chybí“ se ukážou pod seznamem samy, když vám něco asi dochází. Podívejte se na návod <a href=\"navrhy-co-dochazi.html\">jak Shoppie navrhuje, co vám dochází</a>."
         }
       ]
     },
     "en": {
       "slug": "quick-add-wheel-favourites",
       "title": "How to add items fast with the favourites wheel",
-      "description": "How to add your most frequent items to the Shoppie shopping list with one tap using the favourites wheel, and how to set it up.",
+      "description": "How to add your most frequent items to the Shoppie shopping list with one slide of your finger using the favourites wheel, and how to set it up.",
       "keywords": [
         "quick add shopping list",
         "favourites wheel",
         "favourite items"
       ],
-      "summary": "Touch and hold the green + button, slide your finger to an item bubble and let go – it’s on your list. The wheel appears after your first finished trip, because it learns from your history. Choose what it offers in Settings → Appearance → Holding +.",
+      "summary": "Touch and hold the green + button, slide to a bubble such as Bread rolls and let go – the item is on your list. The favourites wheel appears after your first finished shopping trip, because it learns from your history. Choose what it offers in Settings → Appearance → Holding +.",
       "steps": [
         {
           "title": "Touch and hold +",
-          "text": "<p>Instead of tapping, <strong>touch and hold</strong> the green <strong>+</strong> button. A wheel of bubbles appears around it.</p>",
+          "text": "<p>Instead of tapping, <strong>touch and hold</strong> the green <strong>+</strong> button at the bottom of the List tab. A wheel of bubbles appears around it, with things you buy – for example bread rolls, coffee, ham, apples or cheese.</p>",
           "img": "02-1"
         },
         {
           "title": "Slide and let go",
-          "text": "<p>Without lifting your finger, slide to an item bubble, for example bread rolls, and let go. The item is added straight away.</p>"
+          "text": "<p>Without lifting your finger, slide to a bubble, for example <em>Bread rolls</em>, and let go. The item is added straight away – no typing, no form.</p><p>Need a different quantity, say 6 rolls? Change it in the list with the − and + buttons next to the item.</p><p><strong>Tip:</strong> If a tag is lit above the list, for example <em>Weekend away</em>, items from the wheel get that tag (new in version 1.2). More in <a href=\"how-to-use-tags-on-shopping-list.html\">how to use tags on your shopping list</a>.</p>"
+        },
+        {
+          "title": "Why you don’t see the wheel yet",
+          "text": "<p>The wheel learns from your shopping. It appears once there is at least one finished shopping trip in History. Shop once and tap <strong>Finish</strong> – see <a href=\"finish-shopping-shopping-history.html\">how to finish shopping</a>. Until then, add items the usual way with + (<a href=\"how-to-make-a-shopping-list-on-iphone.html\">how to make a shopping list</a>).</p>"
         },
         {
           "title": "Choose what the wheel offers",
-          "text": "<p>In <strong>Settings → Appearance → Holding +</strong>, choose <strong>Suggested</strong>, <strong>Recently bought</strong> or <strong>Most frequent</strong>. Under <strong>Wheel look</strong>, choose <strong>More Items</strong> or <strong>Whole Names</strong>.</p>",
+          "text": "<p>Open <strong>Settings → Appearance → Holding +</strong> (the Appearance settings are new in version 1.2) and choose:</p><ul><li><strong>Suggested</strong> – Shoppie picks based on your shopping,</li><li><strong>Recently bought</strong> – handy if you often repeat your last shop,</li><li><strong>Most frequent</strong> – your staples, such as milk, bread and eggs.</li></ul>",
           "img": "02-2"
+        },
+        {
+          "title": "Choose the wheel look",
+          "text": "<p>On the same screen, under <strong>Wheel look</strong>, choose <strong>More Items</strong> (7 bubbles, longer names are shortened) or <strong>Whole Names</strong> (5 bubbles with the full name).</p><p><strong>Tip:</strong> If you buy things with long names, such as <em>Toilet paper</em> or <em>Cooking cream</em>, and the shortened names confuse you, pick Whole Names.</p>"
         }
       ],
       "faq": [
         {
-          "q": "Why don’t I see the wheel?",
-          "a": "The wheel learns from your shopping, so it appears once there’s at least one finished trip in History."
+          "q": "Why can’t I see the wheel?",
+          "a": "The wheel learns from your shopping, so it appears once there is at least one finished shopping trip in History."
+        },
+        {
+          "q": "What’s the difference between “More Items” and “Whole Names”?",
+          "a": "With <strong>More Items</strong> the wheel shows 7 items with shorter names, with <strong>Whole Names</strong> 5 items with their full name. More: <a href=\"../funkcie/shopping-suggestions-and-favourites-wheel.html\">suggestions and favourites wheel</a>."
+        },
+        {
+          "q": "How is the wheel different from suggestions?",
+          "a": "You open the wheel yourself by holding + and pick from it. “You might need” suggestions appear below your list on their own when you’re probably running out of something. See <a href=\"suggestions-what-you-are-running-out-of.html\">how Shoppie suggests what you’re running out of</a>."
         }
       ]
     },
     "de": {
       "slug": "schnellauswahl-rad-favoriten",
       "title": "Artikel mit dem Schnellauswahl-Rad schnell hinzufügen",
-      "description": "Mit dem Schnellauswahl-Rad von Shoppie fügen Sie häufige Artikel mit einer einzigen Fingerbewegung hinzu. So nutzen Sie das Rad und stellen es ein.",
+      "description": "Mit dem Schnellauswahl-Rad von Shoppie fügen Sie häufige Artikel mit einer Fingerbewegung hinzu. So nutzen Sie das Rad und stellen es ein.",
       "keywords": [
         "Artikel schnell hinzufügen",
         "Schnellauswahl-Rad",
         "Lieblingsartikel Einkaufsliste"
       ],
-      "summary": "Halten Sie die grüne Taste + gedrückt, ziehen Sie den Finger auf eine Blase und lassen Sie los – so können Sie Artikel schnell hinzufügen. Das Rad erscheint nach Ihrem ersten abgeschlossenen Einkauf, weil es aus Ihrem Verlauf lernt. Was es anbietet und wie es aussieht, wählen Sie in Einstellungen → Erscheinungsbild → + halten.",
+      "summary": "Halten Sie die grüne Taste + gedrückt, ziehen Sie den Finger auf eine Blase, etwa Brötchen, und lassen Sie los – schon steht der Artikel auf der Liste. Das Schnellauswahl-Rad erscheint nach Ihrem ersten abgeschlossenen Einkauf. Was es anbietet, wählen Sie unter Einstellungen → Erscheinungsbild → + halten.",
       "steps": [
         {
           "title": "+ gedrückt halten",
-          "text": "<p>Tippen Sie nicht nur, sondern <strong>halten</strong> Sie die grüne Taste <strong>+</strong> gedrückt. Rundherum erscheint ein Rad mit Blasen.</p>",
+          "text": "<p>Tippen Sie nicht nur, sondern <strong>halten</strong> Sie die grüne Taste <strong>+</strong> unten im Tab Liste gedrückt. Rundherum erscheint ein Rad mit Blasen – mit Dingen, die Sie kaufen, etwa Brötchen, Kaffee, Schinken, Äpfel oder Käse.</p>",
           "img": "02-1"
         },
         {
           "title": "Ziehen und loslassen",
-          "text": "<p>Ziehen Sie den Finger, ohne ihn anzuheben, auf eine Blase, zum Beispiel Brötchen, und lassen Sie los. Der Artikel ist sofort auf der Liste.</p>"
+          "text": "<p>Ziehen Sie den Finger, ohne ihn anzuheben, auf eine Blase, zum Beispiel <em>Brötchen</em>, und lassen Sie los. Der Artikel ist sofort auf der Liste – ohne Tippen und ohne Formular.</p><p>Brauchen Sie eine andere Menge, etwa 6 Brötchen, ändern Sie sie in der Liste mit − und + neben dem Artikel.</p><p><strong>Tipp:</strong> Leuchtet über der Liste ein Tag, zum Beispiel <em>Wochenende</em>, bekommt der Artikel aus dem Rad diesen Tag (neu in Version 1.2). Mehr in <a href=\"tags-auf-der-einkaufsliste.html\">Tags auf der Einkaufsliste</a>.</p>"
         },
         {
-          "title": "Rad einstellen",
-          "text": "<p>In <strong>Einstellungen → Erscheinungsbild → + halten</strong> wählen Sie <strong>Vorgeschlagen</strong>, <strong>Zuletzt gekauft</strong> oder <strong>Am häufigsten</strong>. Bei <strong>Aussehen des Rads</strong> wählen Sie <strong>Mehr Artikel</strong> (7 Artikel mit kurzen Namen) oder <strong>Ganze Namen</strong> (5 Artikel).</p>",
+          "title": "Warum Sie das Rad noch nicht sehen",
+          "text": "<p>Das Rad lernt aus Ihren Einkäufen. Es erscheint, sobald im Verlauf mindestens ein abgeschlossener Einkauf steht. Kaufen Sie einmal ein und tippen Sie auf <strong>Abschließen</strong> – siehe <a href=\"einkauf-abschliessen-verlauf.html\">Einkauf abschließen</a>. Bis dahin fügen Sie Artikel wie gewohnt mit + hinzu (<a href=\"einkaufsliste-erstellen-iphone.html\">Einkaufsliste erstellen</a>).</p>"
+        },
+        {
+          "title": "Festlegen, was das Rad anbietet",
+          "text": "<p>Öffnen Sie <strong>Einstellungen → Erscheinungsbild → + halten</strong> (die Einstellungen zum Erscheinungsbild sind neu in Version 1.2) und wählen Sie:</p><ul><li><strong>Vorgeschlagen</strong> – Shoppie wählt anhand Ihrer Einkäufe,</li><li><strong>Zuletzt gekauft</strong> – praktisch, wenn Sie oft den letzten Einkauf wiederholen,</li><li><strong>Am häufigsten</strong> – Ihre Dauerbrenner wie Milch, Brot und Eier.</li></ul>",
           "img": "02-2"
+        },
+        {
+          "title": "Aussehen des Rads wählen",
+          "text": "<p>Auf demselben Bildschirm wählen Sie bei <strong>Aussehen des Rads</strong> <strong>Mehr Artikel</strong> (7 Blasen, längere Namen werden gekürzt) oder <strong>Ganze Namen</strong> (5 Blasen mit vollem Namen).</p><p><strong>Tipp:</strong> Kaufen Sie Dinge mit langen Namen, etwa <em>Toilettenpapier</em> oder <em>Kochsahne</em>, und verwirren Sie die gekürzten Namen, wählen Sie Ganze Namen.</p>"
         }
       ],
       "faq": [
@@ -140,9 +196,19 @@
         {
           "q": "Was ist der Unterschied zwischen „Mehr Artikel“ und „Ganze Namen“?",
           "a": "Mit <strong>Mehr Artikel</strong> zeigt das Rad 7 Artikel mit kurzen Namen, mit <strong>Ganze Namen</strong> 5 Artikel mit vollständigem Namen. Mehr dazu: <a href=\"../funkcie/einkaufsvorschlaege-schnellauswahl-rad.html\">Einkaufsvorschläge und Schnellauswahl-Rad</a>."
+        },
+        {
+          "q": "Was unterscheidet das Rad von den Vorschlägen?",
+          "a": "Das Rad öffnen Sie selbst, indem Sie + gedrückt halten. Die Vorschläge „Vielleicht brauchst du“ erscheinen von selbst unter der Liste, wenn Ihnen etwas wahrscheinlich ausgeht. Siehe <a href=\"vorschlaege-was-fehlt.html\">Einkaufsvorschläge</a>."
         }
       ]
     }
   },
-  "updated": "2026-12-01"
+  "recommended": [
+    "pravidelne-nakupy",
+    "stitky-na-zozname",
+    "historia-nakupov"
+  ],
+  "feature": "navrhy-kolesko",
+  "updated": "2026-12-10"
 }

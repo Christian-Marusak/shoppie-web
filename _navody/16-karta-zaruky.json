@@ -5,119 +5,172 @@
   "related": [
     "zaruka"
   ],
+  "recommended": [
+    "sken-blocku",
+    "vymazat-udaje"
+  ],
+  "feature": "zaruky",
   "langs": {
     "sk": {
       "slug": "skryt-zobrazit-kartu-zaruky",
       "title": "Ako skryť alebo zobraziť kartu Záruky",
-      "description": "Ako v Shoppie skryť kartu Záruky, ak ju nepoužívate, alebo ju znova zobraziť. Skrytím sa nič nezmaže.",
+      "description": "Ako v Shoppie zapnúť alebo skryť kartu Záruky v Nastavenia → Záruky. Skrytím sa nič nevymaže a uložené záruky ostanú.",
       "keywords": [
         "skryť kartu Záruky",
         "zobraziť záruky Shoppie",
         "nastavenia Shoppie"
       ],
-      "summary": "Kartu Záruky zapnete alebo skryjete v Nastavenia → Záruky. Predvolene je vypnutá. Vypnutím sa nič nezmaže – keď ju znova zapnete, záruky tam budú.",
+      "summary": "Kartu Záruky zapnete alebo skryjete v Shoppie v Nastavenia → Záruky. Predvolene je skrytá. Vypnutím sa nič nevymaže – keď ju znova zapnete, všetky uložené záruky aj fotky bločkov tam budú.",
       "steps": [
         {
           "title": "Otvorte Záruky v Nastaveniach",
-          "text": "<p>V karte <strong>Nastavenia</strong> ťuknite na <strong>Záruky</strong>.</p>"
+          "text": "<p>V Shoppie ťuknite dole na kartu <strong>Nastavenia</strong> a v prvom bloku na <strong>Záruky</strong> (ikona štítu s fajkou, pod Spotrebou).</p>"
         },
         {
           "title": "Prepnite Záruky",
-          "text": "<p>Prepínačom <strong>Záruky</strong> kartu zobrazíte alebo skryjete. Keď je zapnutý, dole pribudne karta Záruky.</p>",
+          "text": "<p>Prepínačom <strong>Záruky</strong> („Zobrazí kartu Záruky.“) kartu zobrazíte alebo skryjete. Keď je zelený, dole medzi Históriou a Nastaveniami pribudne karta <strong>Záruky</strong>.</p><p>Pod prepínačom aplikácia sama pripomína: „Vypnutím sa nič nevymaže.“</p>",
           "img": "16-1"
+        },
+        {
+          "title": "Uložte prvú záruku",
+          "text": "<p>V novej karte Záruky ťuknite na <strong>+</strong> a pridajte napríklad práčku, slúchadlá alebo detskú autosedačku aj s fotkou bločku. Postup krok za krokom nájdete v návode <a href=\"ulozit-zaruku-a-blocek-v-iphone.html\">ako uložiť záruku aj s bločkom</a>.</p>"
+        },
+        {
+          "title": "Kartu skryte, keď ju nepotrebujete",
+          "text": "<p>Ak záruky riešite len párkrát do roka, kartu pokojne vypnite – spodná lišta bude prehľadnejšia (Zoznam, Spotreba, História, Nastavenia). Keď budete reklamovať napríklad kávovar, prepínač zapnite a záruka aj s bločkom tam bude.</p><p><strong>Tip:</strong> Ak chcete záruku naozaj odstrániť, zmažte ju priamo v karte Záruky. Vypnutím karty sa nezmaže.</p>"
         }
       ],
       "faq": [
         {
           "q": "Zmažú sa záruky, keď kartu skryjem?",
-          "a": "Nie. Skrytie karty nič nemaže. Záruky aj pripomienky ostávajú."
+          "a": "Nie. Skrytie karty nič nemaže, záruky aj fotky bločkov ostávajú uložené."
+        },
+        {
+          "q": "Prečo kartu Záruky nevidím?",
+          "a": "Je predvolene skrytá. Zapnete ju v Nastavenia → Záruky."
         }
       ]
     },
     "cs": {
       "slug": "skryt-zobrazit-kartu-zaruky",
       "title": "Jak skrýt nebo zobrazit kartu Záruky",
-      "description": "Jak v Shoppie skrýt kartu Záruky, pokud ji nepoužíváte, nebo ji znovu zobrazit. Skrytím se nic nesmaže.",
+      "description": "Jak v Shoppie zapnout nebo skrýt kartu Záruky v Nastavení → Záruky. Skrytím se nic nesmaže a uložené záruky zůstanou.",
       "keywords": [
         "skrýt kartu Záruky",
         "zobrazit záruky Shoppie",
         "nastavení Shoppie"
       ],
-      "summary": "Kartu Záruky zapnete nebo skryjete v Nastavení → Záruky. Ve výchozím stavu je vypnutá. Vypnutím se nic nesmaže – když ji znovu zapnete, záruky tam budou.",
+      "summary": "Kartu Záruky zapnete nebo skryjete v Shoppie v Nastavení → Záruky. Ve výchozím stavu je skrytá. Vypnutím se nic nesmaže – když ji znovu zapnete, všechny uložené záruky i fotky účtenek tam budou.",
       "steps": [
         {
           "title": "Otevřete Záruky v Nastavení",
-          "text": "<p>V kartě <strong>Nastavení</strong> klepněte na <strong>Záruky</strong>.</p>"
+          "text": "<p>V Shoppie klepněte dole na kartu <strong>Nastavení</strong> a v prvním bloku na <strong>Záruky</strong> (ikona štítu s fajfkou, pod Spotřebou).</p>"
         },
         {
           "title": "Přepněte Záruky",
-          "text": "<p>Přepínačem <strong>Záruky</strong> kartu zobrazíte nebo skryjete. Když je zapnutý, dole přibude karta Záruky.</p>",
+          "text": "<p>Přepínačem <strong>Záruky</strong> kartu zobrazíte nebo skryjete. Když je zelený, dole mezi Historií a Nastavením přibude karta <strong>Záruky</strong>.</p><p>Pod přepínačem aplikace sama připomíná, že se vypnutím nic nesmaže.</p>",
           "img": "16-1"
+        },
+        {
+          "title": "Uložte první záruku",
+          "text": "<p>V nové kartě Záruky klepněte na <strong>+</strong> a přidejte například pračku, sluchátka nebo dětskou autosedačku i s fotkou účtenky. Postup krok za krokem najdete v návodu <a href=\"ulozit-zaruku-a-uctenku-v-iphonu.html\">jak uložit záruku i s účtenkou</a>.</p>"
+        },
+        {
+          "title": "Kartu skryjte, když ji nepotřebujete",
+          "text": "<p>Pokud záruky řešíte jen párkrát do roka, kartu klidně vypněte – spodní lišta bude přehlednější (Seznam, Spotřeba, Historie, Nastavení). Až budete reklamovat třeba kávovar, přepínač zapněte a záruka i s účtenkou tam bude.</p><p><strong>Tip:</strong> Pokud chcete záruku opravdu odstranit, smažte ji přímo v kartě Záruky. Vypnutím karty se nesmaže.</p>"
         }
       ],
       "faq": [
         {
           "q": "Smažou se záruky, když kartu skryji?",
-          "a": "Ne. Skrytí karty nic nemaže. Záruky i připomínky zůstávají."
+          "a": "Ne. Skrytí karty nic nemaže, záruky i fotky účtenek zůstávají uložené."
+        },
+        {
+          "q": "Proč kartu Záruky nevidím?",
+          "a": "Ve výchozím stavu je skrytá. Zapnete ji v Nastavení → Záruky."
         }
       ]
     },
     "en": {
       "slug": "show-hide-warranties-tab",
       "title": "How to show or hide the Warranties tab",
-      "description": "How to hide the Warranties tab in Shoppie if you don’t use it, or show it again. Hiding it deletes nothing.",
+      "description": "How to show or hide the Warranties tab in Shoppie under Settings → Warranties. Hiding it deletes nothing; your warranties stay saved.",
       "keywords": [
         "hide Warranties tab",
         "show warranties Shoppie",
         "Shoppie settings"
       ],
-      "summary": "Show or hide the Warranties tab in Settings → Warranties. It’s off by default. Turning it off deletes nothing – when you turn it back on, your warranties are still there.",
+      "summary": "Show or hide the Warranties tab in Shoppie under Settings → Warranties. It’s hidden by default. Turning it off deletes nothing – switch it back on and all your saved warranties and receipt photos are still there.",
       "steps": [
         {
           "title": "Open Warranties in Settings",
-          "text": "<p>On the <strong>Settings</strong> tab, tap <strong>Warranties</strong>.</p>"
+          "text": "<p>In Shoppie, tap the <strong>Settings</strong> tab at the bottom, then <strong>Warranties</strong> in the first group (the shield with a tick, below Pantry).</p>"
         },
         {
           "title": "Toggle Warranties",
-          "text": "<p>Use the <strong>Warranties</strong> switch to show or hide the tab. When it’s on, a Warranties tab appears at the bottom.</p>",
+          "text": "<p>Use the <strong>Warranties</strong> switch to show or hide the tab. When it’s green, a <strong>Warranties</strong> tab appears at the bottom between History and Settings.</p><p>Right below the switch, the app reminds you that turning it off deletes nothing.</p>",
           "img": "16-1"
+        },
+        {
+          "title": "Save your first warranty",
+          "text": "<p>In the new Warranties tab, tap <strong>+</strong> and add, say, a washing machine, headphones or a child car seat together with a photo of the receipt. The full walkthrough is in <a href=\"save-warranty-and-receipt-on-iphone.html\">how to save a warranty with its receipt</a>.</p>"
+        },
+        {
+          "title": "Hide the tab when you don’t need it",
+          "text": "<p>If you only deal with warranties a few times a year, turn the tab off – the bottom bar gets tidier (List, Pantry, History, Settings). When your coffee machine breaks, switch it back on and the warranty and receipt are waiting.</p><p><strong>Tip:</strong> To really remove a warranty, delete it in the Warranties tab itself. Hiding the tab doesn’t delete it.</p>"
         }
       ],
       "faq": [
         {
           "q": "Are my warranties deleted when I hide the tab?",
-          "a": "No. Hiding the tab deletes nothing. Your warranties and reminders stay."
+          "a": "No. Hiding the tab deletes nothing; your warranties and receipt photos stay saved."
+        },
+        {
+          "q": "Why can’t I see the Warranties tab?",
+          "a": "It’s hidden by default. Turn it on in Settings → Warranties."
         }
       ]
     },
     "de": {
       "slug": "tab-garantien-ein-ausblenden",
       "title": "Tab Garantien ausblenden oder wieder einblenden",
-      "description": "So können Sie in Shoppie den Tab Garantien ausblenden, wenn Sie ihn nicht nutzen, oder wieder einblenden. Beim Ausblenden wird nichts gelöscht.",
+      "description": "So können Sie in Shoppie den Tab Garantien unter Einstellungen → Garantien ein- oder ausblenden. Dabei wird nichts gelöscht.",
       "keywords": [
         "Tab Garantien ausblenden",
         "Garantien einblenden Shoppie",
         "Shoppie Einstellungen"
       ],
-      "summary": "Den Tab Garantien ausblenden oder einblenden können Sie in Einstellungen → Garantien. Standardmäßig ist er ausgeblendet. Beim Ausblenden wird nichts gelöscht – schalten Sie ihn wieder ein, sind Ihre Garantien noch da.",
+      "summary": "Den Tab Garantien blenden Sie in Shoppie unter Einstellungen → Garantien ein oder aus. Standardmäßig ist er ausgeblendet. Beim Ausblenden wird nichts gelöscht – schalten Sie ihn wieder ein, sind alle Garantien und Kassenbon-Fotos noch da.",
       "steps": [
         {
           "title": "Garantien in den Einstellungen öffnen",
-          "text": "<p>Tippen Sie im Tab <strong>Einstellungen</strong> auf <strong>Garantien</strong>.</p>"
+          "text": "<p>Tippen Sie in Shoppie unten auf den Tab <strong>Einstellungen</strong> und in der ersten Gruppe auf <strong>Garantien</strong> (Schild mit Häkchen, unter Vorrat).</p>"
         },
         {
           "title": "Garantien umschalten",
-          "text": "<p>Mit dem Schalter <strong>Garantien</strong> blenden Sie den Tab ein oder aus. Ist er eingeschaltet, erscheint unten der Tab Garantien.</p>",
+          "text": "<p>Mit dem Schalter <strong>Garantien</strong> blenden Sie den Tab ein oder aus. Ist er grün, erscheint unten zwischen Verlauf und Einstellungen der Tab <strong>Garantien</strong>.</p><p>Direkt unter dem Schalter erinnert die App daran, dass beim Ausschalten nichts gelöscht wird.</p>",
           "img": "16-1"
+        },
+        {
+          "title": "Die erste Garantie speichern",
+          "text": "<p>Tippen Sie im neuen Tab Garantien auf <strong>+</strong> und speichern Sie zum Beispiel Waschmaschine, Kopfhörer oder Kindersitz samt Foto des Kassenbons. Die ausführliche Anleitung finden Sie unter <a href=\"garantie-und-kassenbon-speichern.html\">Garantie und Kassenbon speichern</a>.</p>"
+        },
+        {
+          "title": "Tab ausblenden, wenn Sie ihn nicht brauchen",
+          "text": "<p>Wenn Sie nur ein paarmal im Jahr mit Garantien zu tun haben, schalten Sie den Tab ruhig aus – die untere Leiste wird übersichtlicher (Liste, Vorrat, Verlauf, Einstellungen). Geht die Kaffeemaschine kaputt, schalten Sie ihn wieder ein, und Garantie und Kassenbon sind da.</p><p><strong>Tipp:</strong> Möchten Sie eine Garantie wirklich entfernen, löschen Sie sie direkt im Tab Garantien. Durch das Ausblenden wird sie nicht gelöscht.</p>"
         }
       ],
       "faq": [
         {
           "q": "Werden meine Garantien gelöscht, wenn ich den Tab ausblende?",
-          "a": "Nein. Beim Ausblenden wird nichts gelöscht, Ihre Garantien bleiben gespeichert. Erinnerungen an das Ende einer Garantie bekommen Sie, solange der Tab eingeblendet ist."
+          "a": "Nein. Beim Ausblenden wird nichts gelöscht, Garantien und Kassenbon-Fotos bleiben gespeichert."
+        },
+        {
+          "q": "Warum sehe ich den Tab Garantien nicht?",
+          "a": "Er ist standardmäßig ausgeblendet. Sie schalten ihn unter Einstellungen → Garantien ein."
         }
       ]
     }
   },
-  "updated": "2026-11-26"
+  "updated": "2026-12-10"
 }

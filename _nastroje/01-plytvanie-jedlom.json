@@ -29,7 +29,9 @@
           "q": "Ukladáte niekde moje odpovede?",
           "a": "Nie. Kalkulačka počíta priamo vo vašom prehliadači a nič neodosiela ani neukladá."
         }
-      ]
+      ],
+      "cta_h": "Menej vyhodeného jedla s pomocou Shoppie",
+      "cta_p": "Shoppie stráži dátumy spotreby kúpených potravín a ráno vám pripomenie, čo treba zjesť. Návrhy na nákup sa učia z toho, čo naozaj kupujete. Zadarmo, bez reklám a bez registrácie."
     },
     "cs": {
       "slug": "kalkulacka-plytvani-jidlem",
@@ -56,7 +58,9 @@
           "q": "Ukládáte někde moje odpovědi?",
           "a": "Ne. Kalkulačka počítá přímo ve vašem prohlížeči a nic neodesílá ani neukládá."
         }
-      ]
+      ],
+      "cta_h": "Méně vyhozeného jídla s pomocí Shoppie",
+      "cta_p": "Shoppie hlídá data spotřeby koupených potravin a ráno vám připomene, co je potřeba sníst. Návrhy na nákup se učí z toho, co opravdu kupujete. Zdarma, bez reklam a bez registrace."
     },
     "en": {
       "slug": "food-waste-calculator",
@@ -83,7 +87,9 @@
           "q": "Do you store my answers?",
           "a": "No. The calculator runs in your browser and nothing is sent or saved."
         }
-      ]
+      ],
+      "cta_h": "Waste less food with Shoppie",
+      "cta_p": "Shoppie keeps an eye on the use-by dates of the food you buy and reminds you each morning what to eat first. Its suggestions learn from what you actually buy. Free, no ads, no sign-up."
     },
     "de": {
       "slug": "lebensmittelverschwendung-rechner",
@@ -110,7 +116,9 @@
           "q": "Speichern Sie meine Antworten?",
           "a": "Nein. Der Rechner läuft in Ihrem Browser, es wird nichts gesendet oder gespeichert."
         }
-      ]
+      ],
+      "cta_h": "Weniger wegwerfen mit Shoppie",
+      "cta_p": "Shoppie behält die Ablaufdaten Ihrer gekauften Lebensmittel im Blick und erinnert Sie morgens daran, was Sie zuerst essen sollten. Die Vorschläge lernen aus dem, was Sie wirklich kaufen. Kostenlos, ohne Werbung und ohne Anmeldung."
     }
   }
 }

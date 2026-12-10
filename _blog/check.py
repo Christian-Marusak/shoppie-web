@@ -14,6 +14,9 @@ ROOT = Path(__file__).resolve().parent.parent
 POSTS = ROOT / "_blog" / "posts"
 LANGS = ("sk", "cs", "en", "de")
 REQUIRED = ("sk", "cs", "en")  # každý článok; "de" je voliteľná – len pri témach vhodných pre DE/AT (pokyn používateľa 6. 12. 2026)
+# Kategórie blogu (rovnaké ako CATS v build.py): app = Aplikácia Shoppie, storage = Skladovanie a trvanlivosť,
+# holidays = Sviatky, saving = Šetrenie a nákupy
+CATEGORIES = ("app", "storage", "holidays", "saving")
 ALLOWED_TAGS = {"p", "h2", "h3", "ul", "ol", "li", "strong", "em", "a", "table", "tr", "th", "td", "blockquote", "br"}
 
 # Tykanie (2. osoba jednotného čísla) – časté tvary
@@ -112,6 +115,15 @@ def check(path):
             alt = p["langs"].get(l, {}).get("image_alt", "")
             if not alt or len(alt) > 200:
                 errors.append(f"[{l}] image_alt chýba alebo je dlhší ako 200 znakov")
+    # Voliteľné: "category" (reťazec alebo zoznam z CATEGORIES, prvá je hlavná) a "related" (id iných článkov)
+    cat = p.get("category")
+    if cat is not None:
+        cats = [cat] if isinstance(cat, str) else cat
+        if not isinstance(cats, list) or not cats or any(c not in CATEGORIES for c in cats):
+            errors.append(f"category musí byť jedna alebo viac z: {', '.join(CATEGORIES)} (napr. \"storage\" alebo [\"holidays\", \"storage\"])")
+    for rid in p.get("related") or []:
+        if rid not in others:
+            errors.append(f"related: článok s id '{rid}' neexistuje")
     # "type": "comparison" = porovnanie aplikácií: dlhší text, tabuľka, iné appky sa môžu spomínať s ich funkciami.
     comparison = p.get("type") == "comparison"
     if p["id"] in others:

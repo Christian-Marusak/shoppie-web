@@ -29,7 +29,7 @@
   <link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/pripominka-data-spotreby.html">
   <link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/best-before-reminder.html">
   <link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/erinnerung-ablaufdatum.html">
-  <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/pripomienka-datumu-spotreby.html">
+  <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/en/navody/best-before-reminder.html">
   <link rel="alternate" type="application/rss+xml" title="Shoppie blog RSS feed" href="https://shoppieapp.eu/en/blog/feed.xml">
   <link rel="stylesheet" href="../../assets/style.css">
   <link rel="preload" href="../../assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -47,7 +47,7 @@
       "@type": "HowToStep",
       "position": 1,
       "name": "Turn on Use-by reminders",
-      "text": "On the Settings tab, tap Pantry and, under Notifications, turn on Use-by reminders. If notifications are blocked, tap Allow notifications in iPhone Settings.",
+      "text": "On the Settings tab, tap Pantry and, under Notifications, turn on Use-by reminders. If notifications are blocked for Shoppie, tap Allow notifications in iPhone Settings and allow them there.",
       "url": "https://shoppieapp.eu/en/navody/best-before-reminder.html#krok-1",
       "image": "https://shoppieapp.eu/assets/navody/13-1-en.webp"
     },
@@ -55,24 +55,38 @@
       "@type": "HowToStep",
       "position": 2,
       "name": "Choose when and what time",
-      "text": "In Remind me, choose On the day or 1, 2, 3 or 7 days before (default 1 day). In Time, pick an hour between 6:00 and 21:00 (default 9:00).",
+      "text": "In Remind me, choose On the day or 1, 2, 3 or 7 days before (default 1 day). In Time, pick an hour between 6:00 and 21:00 (default 9:00).Example: if you plan dinner over breakfast, choose 1 day before at 7:00. When it tells you the chicken breasts need eating tomorrow, you still have time to cook or freeze them tonight.",
       "url": "https://shoppieapp.eu/en/navody/best-before-reminder.html#krok-2"
     },
     {
       "@type": "HowToStep",
       "position": 3,
       "name": "One notification in the morning",
-      "text": "At the chosen time you get a Use it up soon notification listing the food to eat first.",
+      "text": "At the chosen time you get a Use it up soon notification listing the food to eat first – milk, yoghurt and ham, for example. It’s always one message a day, not one per item.",
       "url": "https://shoppieapp.eu/en/navody/best-before-reminder.html#krok-3",
       "image": "https://shoppieapp.eu/assets/navody/13-2-en.webp"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Keep reminders accurate: fix the dates",
+      "text": "Reminders follow the dates in Pantry. A date marked “estimate” is only Shoppie’s guess – tap the food and change it to match the pack. The date on the package always wins.Common mistake: food you’ve eaten stays in Pantry and keeps showing up in reminders. After eating, swipe it right → Used Up, or turn on auto-remove after the date.",
+      "url": "https://shoppieapp.eu/en/navody/best-before-reminder.html#krok-4"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "If reminders don’t arrive",
+      "text": "Check three things:notifications are allowed for Shoppie (iPhone Settings → Apps → Shoppie → Notifications),the food has a use-by date and is in Pantry,a Focus (such as Sleep until 7:00) isn’t hiding them.The warranty end reminder uses the same time.",
+      "url": "https://shoppieapp.eu/en/navody/best-before-reminder.html#krok-5"
     }
   ],
   "tool": {
     "@type": "HowToTool",
     "name": "iPhone + Shoppie"
   },
-  "datePublished": "2026-11-26",
-  "dateModified": "2026-11-26",
+  "datePublished": "2026-12-10",
+  "dateModified": "2026-12-10",
   "image": "https://shoppieapp.eu/assets/navody/13-1-en.webp"
 }
   </script>
@@ -112,7 +126,7 @@
       "name": "Why am I not getting reminders?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Check that notifications are allowed for Shoppie, that the food has a best-before date, and that a Focus mode isn’t hiding them."
+        "text": "Check that notifications are allowed for Shoppie, that the food has a use-by date, and that a Focus isn’t hiding them."
       }
     },
     {
@@ -121,6 +135,14 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. Reminders are scheduled by your iPhone itself; we don’t send any push notifications."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I be reminded several days ahead?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. In Remind me, choose 2, 3 or 7 days before. That’s handy for meat you want to freeze in time."
       }
     }
   ]
@@ -131,9 +153,10 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="../"><img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
+    <a class="brand" href="../"><img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="40" height="40"><span aria-hidden="true">Shoppie</span></a>
     <nav class="main-nav" aria-label="Main menu"><a href="../">Home</a><a href="../funkcie/">Features</a><a href="../#roadmap">What’s coming</a><a href="../navody/" aria-current="page">Guides</a><a href="../blog/">Blog</a><a href="../support.html">Support</a><a href="../privacy.html">Privacy</a></nav>
     <div class="header-end">
+      <a class="nav-get" href="https://apps.apple.com/sk/app/id6832107172?pt=129726386&amp;ct=web-head-en&amp;mt=8">Download<span class="sr-only"> – Download on the App Store</span></a>
       <nav aria-label="Language">
         <ul class="lang">
           <li><a href="../../sk/navody/pripomienka-datumu-spotreby.html" hreflang="sk" lang="sk" title="Slovenčina"><span aria-hidden="true">SK</span><span class="sr-only">Slovenčina</span></a></li><li><a href="../../cs/navody/pripominka-data-spotreby.html" hreflang="cs" lang="cs" title="Čeština"><span aria-hidden="true">CS</span><span class="sr-only">Čeština</span></a></li><li><a href="../../en/navody/best-before-reminder.html" hreflang="en" lang="en" title="English" aria-current="true"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a></li><li><a href="../../de/navody/erinnerung-ablaufdatum.html" hreflang="de" lang="de" title="Deutsch"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a></li>
@@ -141,7 +164,10 @@
       </nav>
       <details class="menu-toggle">
         <summary aria-label="Menu"><span class="burger" aria-hidden="true"></span></summary>
-        <nav class="menu-panel" aria-label="Main menu" onclick="this.parentNode.open = false"><a href="../">Home</a><a href="../funkcie/">Features</a><a href="../#roadmap">What’s coming</a><a href="../navody/" aria-current="page">Guides</a><a href="../blog/">Blog</a><a href="../support.html">Support</a><a href="../privacy.html">Privacy</a></nav>
+        <div class="menu-panel" onclick="this.parentNode.open = false">
+          <nav aria-label="Main menu"><a href="../">Home</a><a href="../funkcie/">Features</a><a href="../#roadmap">What’s coming</a><a href="../navody/" aria-current="page">Guides</a><a href="../blog/">Blog</a><a href="../support.html">Support</a><a href="../privacy.html">Privacy</a></nav>
+          <a class="menu-get" href="https://apps.apple.com/sk/app/id6832107172?pt=129726386&amp;ct=web-nav-en&amp;mt=8"><svg class="menu-get-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg>Download on the App Store</a>
+        </div>
       </details>
     </div>
   </div>
@@ -151,32 +177,59 @@
     <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Home</a> › <a href="./">Guides</a> › Pantry and reminders</nav>
     <article>
       <h1>How to set a morning reminder of what to eat</h1>
-      <p class="meta">Updated <time datetime="2026-11-26">26 November 2026</time> · 3 steps</p>
-      <aside class="post-summary" aria-label="In short"><h2>In short</h2><p>Shoppie sends you one morning notification with food to eat soon. In Settings → Pantry → Use-by reminders, choose when (on the day or 1–7 days before) and at what time.</p></aside>
+      <p class="meta">Updated <time datetime="2026-12-10">10 December 2026</time> · 5 steps</p>
+      <aside class="post-summary" aria-label="In short"><h2>In short</h2><p>Shoppie sends you one notification in the morning listing food you should eat soon. In Settings → Pantry, turn on Use-by reminders and choose when (on the day or 1–7 days before) and at what time. For accurate reminders, correct estimated dates from the pack.</p></aside>
       <ol class="howto-steps">
-        <li class="howto-step" id="krok-1">
-          <h2><span class="howto-num">Step 1</span> Turn on Use-by reminders</h2>
-          <div class="howto-text"><p>On the <strong>Settings</strong> tab, tap <strong>Pantry</strong> and, under <strong>Notifications</strong>, turn on <strong>Use-by reminders</strong>. If notifications are blocked, tap <strong>Allow notifications in iPhone Settings</strong>.</p></div>
+        <li class="howto-step has-shot" id="krok-1">
+          <div class="howto-body">
+            <h2><span class="howto-num">Step 1</span> Turn on Use-by reminders</h2>
+            <div class="howto-text"><p>On the <strong>Settings</strong> tab, tap <strong>Pantry</strong> and, under <strong>Notifications</strong>, turn on <strong>Use-by reminders</strong>. If notifications are blocked for Shoppie, tap <strong>Allow notifications in iPhone Settings</strong> and allow them there.</p></div>
+          </div>
           <figure class="howto-shot"><img src="../../assets/navody/13-1-en.webp" alt="Screenshot: Turn on Use-by reminders" width="600" height="1304" loading="eager" fetchpriority="high"></figure>
         </li>
         <li class="howto-step" id="krok-2">
-          <h2><span class="howto-num">Step 2</span> Choose when and what time</h2>
-          <div class="howto-text"><p>In <strong>Remind me</strong>, choose <strong>On the day</strong> or 1, 2, 3 or 7 days before (default 1 day). In <strong>Time</strong>, pick an hour between 6:00 and 21:00 (default 9:00).</p></div>
+          <div class="howto-body">
+            <h2><span class="howto-num">Step 2</span> Choose when and what time</h2>
+            <div class="howto-text"><p>In <strong>Remind me</strong>, choose <strong>On the day</strong> or 1, 2, 3 or 7 days before (default 1 day). In <strong>Time</strong>, pick an hour between 6:00 and 21:00 (default 9:00).</p><p><strong>Example:</strong> if you plan dinner over breakfast, choose <em>1 day before</em> at 7:00. When it tells you the chicken breasts need eating tomorrow, you still have time to cook or freeze them tonight.</p></div>
+          </div>
         </li>
-        <li class="howto-step" id="krok-3">
-          <h2><span class="howto-num">Step 3</span> One notification in the morning</h2>
-          <div class="howto-text"><p>At the chosen time you get a <strong>Use it up soon</strong> notification listing the food to eat first.</p></div>
+        <li class="howto-step has-shot" id="krok-3">
+          <div class="howto-body">
+            <h2><span class="howto-num">Step 3</span> One notification in the morning</h2>
+            <div class="howto-text"><p>At the chosen time you get a <strong>Use it up soon</strong> notification listing the food to eat first – milk, yoghurt and ham, for example. It’s always one message a day, not one per item.</p></div>
+          </div>
           <figure class="howto-shot"><img src="../../assets/navody/13-2-en.webp" alt="Screenshot: One notification in the morning" width="600" height="1304" loading="lazy"></figure>
         </li>
+        <li class="howto-step" id="krok-4">
+          <div class="howto-body">
+            <h2><span class="howto-num">Step 4</span> Keep reminders accurate: fix the dates</h2>
+            <div class="howto-text"><p>Reminders follow the dates in <a href="track-food-best-before-dates-app.html">Pantry</a>. A date marked “estimate” is only Shoppie’s guess – tap the food and change it to match the pack. The date on the package always wins.</p><p><strong>Common mistake:</strong> food you’ve eaten stays in Pantry and keeps showing up in reminders. After eating, swipe it right → <strong>Used Up</strong>, or turn on <a href="auto-remove-food-after-best-before.html">auto-remove after the date</a>.</p></div>
+          </div>
+        </li>
+        <li class="howto-step" id="krok-5">
+          <div class="howto-body">
+            <h2><span class="howto-num">Step 5</span> If reminders don’t arrive</h2>
+            <div class="howto-text"><p>Check three things:</p><ul><li>notifications are allowed for Shoppie (iPhone Settings → Apps → Shoppie → Notifications),</li><li>the food has a use-by date and is in Pantry,</li><li>a Focus (such as Sleep until 7:00) isn’t hiding them.</li></ul><p>The <a href="save-warranty-and-receipt-on-iphone.html">warranty</a> end reminder uses the same time.</p></div>
+          </div>
+        </li>
       </ol>
+      <p class="howto-feature"><a href="../funkcie/food-expiry-tracker.html">More about Pantry <span aria-hidden="true">→</span></a></p>
       <section class="post-faq" aria-labelledby="faq-h">
         <h2 id="faq-h">Frequently asked questions</h2>
         <div class="card faq">
-        <details><summary>Why am I not getting reminders?</summary><div class="answer"><p>Check that notifications are allowed for Shoppie, that the food has a best-before date, and that a Focus mode isn’t hiding them.</p></div></details>
+        <details><summary>Why am I not getting reminders?</summary><div class="answer"><p>Check that notifications are allowed for Shoppie, that the food has a use-by date, and that a Focus isn’t hiding them.</p></div></details>
         <details><summary>Does Shoppie send notifications from a server?</summary><div class="answer"><p>No. Reminders are scheduled by your iPhone itself; we don’t send any push notifications.</p></div></details>
+        <details><summary>Can I be reminded several days ahead?</summary><div class="answer"><p>Yes. In Remind me, choose 2, 3 or 7 days before. That’s handy for meat you want to freeze in time.</p></div></details>
         </div>
       </section>
       <nav class="howto-related" aria-labelledby="rel-h"><h2 id="rel-h">Related guides</h2><ul><li><a href="track-food-best-before-dates-app.html">How to track food best-before dates on iPhone</a></li><li><a href="auto-remove-food-after-best-before.html">How to turn on auto-remove for food past its date</a></li><li><a href="save-warranty-and-receipt-on-iphone.html">How to save a warranty with a receipt photo</a></li></ul></nav>
+      <section class="howto-rec" aria-labelledby="rec-h">
+        <h2 id="rec-h">Recommended</h2>
+        <ul class="howto-list">
+          <li><a class="card howto-card rec-card" href="how-to-scan-a-receipt-iphone.html"><span class="rec-kind">Guide</span><h3>How to scan a receipt on iPhone</h3><p>How to scan a shopping receipt with Shoppie: products, prices and discounts are read right on your iPhone, even offline, and food goes to Pantry.</p></a></li>
+          <li><a class="card howto-card rec-card" href="finish-shopping-shopping-history.html"><span class="rec-kind">Guide</span><h3>How to finish shopping and find it in your history</h3><p>How to finish a shopping trip in Shoppie, where to find your history with store, total and item count, and how to repeat an old trip with one tap.</p></a></li>
+        </ul>
+      </section>
       <p class="howto-more">More questions are answered on the <a href="../support.html">Support page</a>.</p>
       <aside class="post-cta">
         <img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie app logo" width="64" height="64">
@@ -189,20 +242,21 @@
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <nav aria-label="Shoppie">
-      <a href="../funkcie/">Features</a> ·
-      <a href="../navody/">Guides</a> ·
-      <a href="../blog/">Blog</a> ·
-      <a href="../nastroje/">Tools</a> ·
-      <a href="../support.html">Support</a> ·
-      <a href="../privacy.html">Privacy</a> ·
-      <a href="../accessibility.html">Accessibility</a> ·
-      <a href="../about.html">About</a> ·
-      <a href="../legal.html">Legal notice</a> ·
-      <a href="mailto:christianm@outlook.sk">christianm@outlook.sk</a>
-    </nav>
-    <p class="footer-social">Follow us: <a href="https://www.facebook.com/profile.php?id=61597168731425" rel="me noopener">Facebook</a> · <a href="https://www.instagram.com/theshoppieapp/" rel="me noopener">Instagram</a> · <a href="https://www.pinterest.com/shoppieapp/" rel="me noopener">Pinterest</a></p>
-    <p>© 2026 Christián Marušák</p>
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a class="brand" href="../"><img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="" width="40" height="40" loading="lazy">Shoppie</a>
+        <p>The iPhone shopping list that learns. Free, no ads and no sign-up.</p>
+        <a class="store-badge" href="https://apps.apple.com/sk/app/id6832107172?pt=129726386&amp;ct=web-footer-en&amp;mt=8"><img src="../../assets/badges/app-store-en.svg" alt="Download on the App Store" width="162" height="54"></a>
+        <p class="footer-social"><span>Follow us:</span> <a href="https://www.facebook.com/profile.php?id=61597168731425" rel="me noopener">Facebook</a><a href="https://www.instagram.com/theshoppieapp/" rel="me noopener">Instagram</a><a href="https://www.pinterest.com/shoppieapp/" rel="me noopener">Pinterest</a></p>
+      </div>
+      <nav class="footer-nav" aria-label="Shoppie">
+        <div class="footer-col"><h2 class="footer-h">App</h2><ul><li><a href="../funkcie/">Features</a></li><li><a href="../shoppie-1-2.html">What’s new in 1.2</a></li><li><a href="../#roadmap">What’s coming</a></li><li><a href="../about.html">About</a></li></ul></div>
+        <div class="footer-col"><h2 class="footer-h">Help</h2><ul><li><a href="../navody/">Guides</a></li><li><a href="../support.html">Support</a></li><li><a href="../accessibility.html">Accessibility</a></li><li><a href="mailto:christianm@outlook.sk">Email us</a></li></ul></div>
+        <div class="footer-col"><h2 class="footer-h">Tips and tools</h2><ul><li><a href="../blog/">Blog</a></li><li><a href="../nastroje/">Tools</a></li><li><a href="../index-kosika/">Basket Index</a></li></ul></div>
+        <div class="footer-col"><h2 class="footer-h">Privacy and legal</h2><ul><li><a href="../privacy.html">Privacy</a></li><li><a href="../legal.html">Legal notice</a></li><li class="footer-cookies"></li></ul></div>
+      </nav>
+    </div>
+    <p class="footer-bottom">© 2026 Christián Marušák · <a href="mailto:christianm@outlook.sk">christianm@outlook.sk</a></p>
   </div>
 </footer>
 </body>

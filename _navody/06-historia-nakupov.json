@@ -10,136 +10,212 @@
     "sk": {
       "slug": "dokoncit-nakup-historia-nakupov",
       "title": "Ako dokončiť nákup a nájsť ho v histórii",
-      "description": "Ako v Shoppie dokončiť nákup, kde nájdete históriu nákupov s obchodom a počtom položiek a ako položku znova pridať.",
+      "description": "Ako v Shoppie dokončiť nákup, kde nájdete históriu nákupov s obchodom, sumou a počtom položiek a ako starý nákup jedným ťuknutím zopakovať.",
       "keywords": [
         "história nákupov",
         "čo som kúpil minule",
         "dokončiť nákup"
       ],
-      "summary": "Keď máte všetko v košíku, ťuknite na Dokončiť. Nákup sa uloží do Histórie s obchodom a počtom položiek. Potiahnutím položky doprava ju znova pridáte do zoznamu.",
+      "summary": "Keď máte veci v košíku, ťuknite na Dokončiť a potvrďte Dokončiť nákup. Odškrtnuté položky sa uložia do Histórie s dátumom, obchodom a počtom položiek, neodškrtnuté ostanú na zozname. Z Histórie vrátite jednu položku potiahnutím doprava alebo celý nákup tlačidlom Pridať všetko do zoznamu.",
       "steps": [
         {
+          "title": "V obchode odškrtávajte, čo vložíte do košíka",
+          "text": "<p>Keď vložíte do košíka mlieko, ťuknite na krúžok pri ňom. Položka sa presunie dole do časti <strong>V košíku</strong>, takže hore vám ostáva len to, čo ešte treba nájsť.</p><p><strong>Tip:</strong> Ak ste niečo odškrtli omylom, ťuknite na krúžok znova a položka sa vráti medzi nekúpené.</p>"
+        },
+        {
           "title": "Ťuknite na Dokončiť",
-          "text": "<p>Keď máte odškrtnutú aspoň jednu položku, vpravo od tlačidla + sa objaví <strong>Dokončiť</strong>. Ťuknite naň a potvrďte <strong>Dokončiť nákup</strong>. Odškrtnuté položky sa uložia do histórie a zo zoznamu zmiznú.</p>",
+          "text": "<p>Keď je odškrtnutá aspoň jedna položka, vpravo od tlačidla <strong>+</strong> sa objaví <strong>Dokončiť</strong>. Ťuknite naň a potvrďte <strong>Dokončiť nákup</strong>.</p><p>Uložia sa len odškrtnuté veci. Príklad: kúpili ste mlieko, chlieb a 2 kg zemiakov, ale vajcia nemali. Mlieko, chlieb a zemiaky idú do histórie, vajcia ostanú na zozname na budúci nákup.</p>",
           "img": "06-1"
         },
         {
+          "title": "Alebo nákup uložte naskenovaním bločku",
+          "text": "<p>Ak máte bloček, môžete nákup uložiť aj <a href=\"ako-naskenovat-blocek-iphone.html\">naskenovaním bločku</a>. Shoppie z neho prečíta obchod, dátum a ceny a kúpené veci si môžete rovno odstrániť zo zoznamu. Potraviny sa zároveň objavia v <a href=\"datum-spotreby-potravin-aplikacia.html\">Spotrebe</a>.</p>"
+        },
+        {
           "title": "Otvorte Históriu",
-          "text": "<p>V karte <strong>História</strong> vidíte všetky nákupy s dátumom, obchodom a počtom položiek.</p>",
+          "text": "<p>V karte <strong>História</strong> sú nákupy zoradené podľa mesiacov. Pri každom vidíte deň, obchod, počet položiek a sumu, napríklad <em>pondelok, 7. decembra · Supermarket · 6 položiek · 17,60 €</em>.</p><p>Ikonou grafu vpravo hore otvoríte <a href=\"statistiky-nakupov-predpoklad-utraty.html\">štatistiky výdavkov</a> s nákupmi, položkami a peniazmi za mesiac, 3 mesiace alebo rok (novinka vo verzii 1.2).</p>",
           "img": "06-2"
         },
         {
-          "title": "Pridajte položku znova",
-          "text": "<p>Otvorte nákup a položku <strong>potiahnite doprava</strong> → <strong>Pridať do zoznamu</strong>. Celý nákup naraz vrátite tlačidlom <strong>Pridať všetko do zoznamu</strong> – veci sa vrátia aj so štítkom.</p>",
+          "title": "Zopakujte položku alebo celý nákup",
+          "text": "<p>Ťuknite na nákup a uvidíte všetky položky s množstvom a cenou. Jednu vec vrátite do zoznamu tak, že ju <strong>potiahnete doprava</strong> → <strong>Pridať do zoznamu</strong>.</p><p>Celý nákup naraz vrátite tlačidlom <strong>Pridať všetko do zoznamu</strong> – hodí sa na týždenný nákup, ktorý býva skoro rovnaký. Veci sa vrátia aj so <a href=\"stitky-na-nakupnom-zozname.html\">štítkom</a>, napríklad 🎄 Vianoce.</p>",
           "img": "06-3"
+        },
+        {
+          "title": "Nechajte Shoppie, nech sa učí",
+          "text": "<p>Z dokončených nákupov Shoppie zisťuje, čo a ako často kupujete. Podľa toho vám v zozname <a href=\"navrhy-co-dochadza.html\">navrhne, čo vám asi dochádza</a>. Čím viac nákupov dokončíte, tým presnejšie návrhy dostanete.</p><p><strong>Častá chyba:</strong> zoznam po nákupe len vymažete. Vtedy sa nič neuloží do histórie a Shoppie sa nemá z čoho učiť.</p>"
         }
       ],
       "faq": [
         {
           "q": "Prečo je dôležité nákup dokončiť?",
-          "a": "Z dokončených nákupov sa Shoppie učí, čo a ako často kupujete, a podľa toho navrhuje, čo vám dochádza."
+          "a": "Z dokončených nákupov sa Shoppie učí, čo a ako často kupujete, a podľa toho navrhuje, čo vám dochádza. Nákup sa tiež uloží do histórie a štatistík."
+        },
+        {
+          "q": "Čo sa stane s položkami, ktoré som neodškrtol?",
+          "a": "Ostanú na zozname. Dokončiť nákup uloží do histórie len odškrtnuté položky."
+        },
+        {
+          "q": "Čo ukazujú štatistiky?",
+          "a": "Nákupy, položky a minuté peniaze za mesiac, 3 mesiace alebo rok. Nákupy bez bločku odhadnú a pri sume je „asi“. Čo sa počíta, zvolíte v Nastavenia → História → <strong>Útrata v štatistikách</strong>. Viac: <a href=\"../funkcie/statistiky-vydavkov-na-nakupy.html\">Štatistiky výdavkov</a>."
         }
       ]
     },
     "cs": {
       "slug": "dokoncit-nakup-historie-nakupu",
       "title": "Jak dokončit nákup a najít ho v historii",
-      "description": "Jak v Shoppie dokončit nákup, kde najdete historii nákupů s obchodem a počtem položek a jak položku znovu přidat.",
+      "description": "Jak v Shoppie dokončit nákup, kde najdete historii nákupů s obchodem, částkou a počtem položek a jak starý nákup jedním klepnutím zopakovat.",
       "keywords": [
         "historie nákupů",
         "co jsem koupil minule",
         "dokončit nákup"
       ],
-      "summary": "Když máte vše v košíku, klepněte na Dokončit. Nákup se uloží do Historie s obchodem a počtem položek. Potažením položky doprava ji znovu přidáte do seznamu.",
+      "summary": "Když máte věci v košíku, klepněte na Dokončit a potvrďte Dokončit nákup. Odškrtnuté položky se uloží do Historie s datem, obchodem a počtem položek, neodškrtnuté zůstanou v seznamu. Z Historie vrátíte jednu položku přetažením doprava nebo celý nákup tlačítkem Přidat vše do seznamu.",
       "steps": [
         {
+          "title": "V obchodě odškrtávejte, co vložíte do košíku",
+          "text": "<p>Když vložíte do košíku mléko, klepněte na kroužek u něj. Položka se přesune dolů do části <strong>V košíku</strong>, takže nahoře vám zůstává jen to, co ještě musíte najít.</p><p><strong>Tip:</strong> Pokud jste něco odškrtli omylem, klepněte na kroužek znovu a položka se vrátí mezi nekoupené.</p>"
+        },
+        {
           "title": "Klepněte na Dokončit",
-          "text": "<p>Když máte odškrtnutou alespoň jednu položku, vpravo od tlačítka + se objeví <strong>Dokončit</strong>. Klepněte na něj a potvrďte <strong>Dokončit nákup</strong>. Odškrtnuté položky se uloží do historie a ze seznamu zmizí.</p>",
+          "text": "<p>Když je odškrtnutá alespoň jedna položka, vpravo od tlačítka <strong>+</strong> se objeví <strong>Dokončit</strong>. Klepněte na něj a potvrďte <strong>Dokončit nákup</strong>.</p><p>Uloží se jen odškrtnuté věci. Příklad: koupili jste mléko, rohlíky a 2 kg brambor, ale vejce neměli. Mléko, rohlíky a brambory jdou do historie, vejce zůstanou v seznamu na příští nákup.</p>",
           "img": "06-1"
         },
         {
+          "title": "Nebo nákup uložte naskenováním účtenky",
+          "text": "<p>Pokud máte účtenku, můžete nákup uložit i <a href=\"jak-naskenovat-uctenku-iphone.html\">naskenováním účtenky</a>. Shoppie z ní přečte obchod, datum a ceny a koupené věci si můžete rovnou odstranit ze seznamu. Potraviny se zároveň objeví ve <a href=\"datum-spotreby-potravin-aplikace.html\">Spotřebě</a>.</p>"
+        },
+        {
           "title": "Otevřete Historii",
-          "text": "<p>V kartě <strong>Historie</strong> vidíte všechny nákupy s datem, obchodem a počtem položek.</p>",
+          "text": "<p>V kartě <strong>Historie</strong> jsou nákupy seřazené podle měsíců. U každého vidíte den, obchod, počet položek a částku, například <em>pondělí 7. prosince · Supermarket · 6 položek · 412 Kč</em>.</p><p>Ikonou grafu vpravo nahoře otevřete <a href=\"statistiky-nakupu-predpoklad-utraty.html\">statistiky výdajů</a> s nákupy, položkami a penězi za měsíc, 3 měsíce nebo rok (novinka ve verzi 1.2).</p>",
           "img": "06-2"
         },
         {
-          "title": "Přidejte položku znovu",
-          "text": "<p>Otevřete nákup a položku <strong>přetáhněte doprava</strong> → <strong>Přidat do seznamu</strong>. Celý nákup najednou vrátíte tlačítkem <strong>Přidat vše do seznamu</strong> – věci se vrátí i se štítkem.</p>",
+          "title": "Zopakujte položku nebo celý nákup",
+          "text": "<p>Klepněte na nákup a uvidíte všechny položky s množstvím a cenou. Jednu věc vrátíte do seznamu tak, že ji <strong>přetáhnete doprava</strong> → <strong>Přidat do seznamu</strong>.</p><p>Celý nákup najednou vrátíte tlačítkem <strong>Přidat vše do seznamu</strong> – hodí se na týdenní nákup, který bývá skoro stejný. Věci se vrátí i se <a href=\"stitky-na-nakupnim-seznamu.html\">štítkem</a>, například 🎄 Vánoce.</p>",
           "img": "06-3"
+        },
+        {
+          "title": "Nechte Shoppie, ať se učí",
+          "text": "<p>Z dokončených nákupů Shoppie zjišťuje, co a jak často kupujete. Podle toho vám v seznamu <a href=\"navrhy-co-dochazi.html\">navrhne, co vám asi dochází</a>. Čím víc nákupů dokončíte, tím přesnější návrhy dostanete.</p><p><strong>Častá chyba:</strong> seznam po nákupu jen smažete. Pak se nic neuloží do historie a Shoppie se nemá z čeho učit.</p>"
         }
       ],
       "faq": [
         {
           "q": "Proč je důležité nákup dokončit?",
-          "a": "Z dokončených nákupů se Shoppie učí, co a jak často kupujete, a podle toho navrhuje, co vám dochází."
+          "a": "Z dokončených nákupů se Shoppie učí, co a jak často kupujete, a podle toho navrhuje, co vám dochází. Nákup se také uloží do historie a statistik."
+        },
+        {
+          "q": "Co se stane s položkami, které jsem neodškrtl?",
+          "a": "Zůstanou v seznamu. Dokončit nákup uloží do historie jen odškrtnuté položky."
+        },
+        {
+          "q": "Co ukazují statistiky?",
+          "a": "Nákupy, položky a utracené peníze za měsíc, 3 měsíce nebo rok. Nákupy bez účtenky odhadnou a u částky je „asi“. Co se počítá, zvolíte v Nastavení → Historie → <strong>Útrata ve statistikách</strong>. Více: <a href=\"../funkcie/statistiky-vydaju-za-nakupy.html\">Statistiky výdajů</a>."
         }
       ]
     },
     "en": {
       "slug": "finish-shopping-shopping-history",
       "title": "How to finish shopping and find it in your history",
-      "description": "How to finish a shopping trip in Shoppie, where to find your shopping history with stores and item counts, and how to add an item again.",
+      "description": "How to finish a shopping trip in Shoppie, where to find your history with store, total and item count, and how to repeat an old trip with one tap.",
       "keywords": [
         "shopping history",
         "what did I buy last time",
         "finish shopping"
       ],
-      "summary": "When everything is in your basket, tap Finish. The trip is saved to History with the store and number of items. Swipe an item to the right to add it to your list again.",
+      "summary": "When everything is in your basket, tap Finish and confirm Finish Shopping. Ticked items are saved to History with the date, store and number of items; unticked ones stay on your list. From History, swipe an item right to add it again, or bring back a whole trip with Add All to List.",
       "steps": [
         {
+          "title": "Tick items off as they go in the basket",
+          "text": "<p>When the milk is in your basket, tap the circle next to it. The item moves down to <strong>In Cart</strong>, so the top of the list only shows what you still need to find.</p><p><strong>Tip:</strong> ticked something by mistake? Tap the circle again and it goes back to the items still to buy.</p>"
+        },
+        {
           "title": "Tap Finish",
-          "text": "<p>Once at least one item is ticked, <strong>Finish</strong> appears next to the + button. Tap it and confirm <strong>Finish Shopping</strong>. Ticked items are saved to History and removed from the list.</p>",
+          "text": "<p>Once at least one item is ticked, <strong>Finish</strong> appears next to the <strong>+</strong> button. Tap it and confirm <strong>Finish Shopping</strong>.</p><p>Only ticked items are saved. Say you bought milk, bread and 2 kg of potatoes, but the shop was out of eggs: the milk, bread and potatoes go to History, and the eggs stay on your list for next time.</p>",
           "img": "06-1"
         },
         {
+          "title": "Or save the trip by scanning the receipt",
+          "text": "<p>If you have the receipt, you can also save the trip by <a href=\"how-to-scan-a-receipt-iphone.html\">scanning the receipt</a>. Shoppie reads the store, date and prices, and can remove the bought items from your list in the same step. The food also appears in <a href=\"track-food-best-before-dates-app.html\">Pantry</a>.</p>"
+        },
+        {
           "title": "Open History",
-          "text": "<p>The <strong>History</strong> tab shows all your trips with the date, store and number of items.</p>",
+          "text": "<p>The <strong>History</strong> tab lists your trips by month. Each one shows the day, store, number of items and total, for example <em>Monday 7 December · Supermarket · 6 items · €17.60</em>.</p><p>The chart icon at the top right opens <a href=\"shopping-statistics-spending-forecast.html\">spending statistics</a> with trips, items and money for a month, 3 months or a year (new in version 1.2).</p>",
           "img": "06-2"
         },
         {
-          "title": "Add an item again",
-          "text": "<p>Open a trip and <strong>swipe an item to the right</strong> → <strong>Add to List</strong>. To bring back the whole trip, use <strong>Add All to List</strong> – items come back with their tags.</p>",
+          "title": "Repeat one item or a whole trip",
+          "text": "<p>Tap a trip to see every item with its quantity and price. To put one item back on your list, <strong>swipe it to the right</strong> → <strong>Add to List</strong>.</p><p>To bring back the whole trip, tap <strong>Add All to List</strong> – handy for a weekly shop that is nearly the same every time. Items come back with their <a href=\"how-to-use-tags-on-shopping-list.html\">tag</a>, such as 🎄 Christmas.</p>",
           "img": "06-3"
+        },
+        {
+          "title": "Let Shoppie learn",
+          "text": "<p>From finished trips, Shoppie learns what you buy and how often, and uses that to <a href=\"suggestions-what-you-are-running-out-of.html\">suggest what you’re probably running out of</a>. The more trips you finish, the better the suggestions.</p><p><strong>Common mistake:</strong> just deleting the list after shopping. Nothing is saved to History, so Shoppie has nothing to learn from.</p>"
         }
       ],
       "faq": [
         {
           "q": "Why should I finish each trip?",
-          "a": "Shoppie learns from finished trips what you buy and how often, and uses that to suggest what you’re running out of."
+          "a": "Shoppie learns from finished trips what you buy and how often, and uses that to suggest what you’re running out of. The trip is also saved to History and statistics."
+        },
+        {
+          "q": "What happens to items I didn’t tick?",
+          "a": "They stay on your list. Finish Shopping only saves ticked items to History."
+        },
+        {
+          "q": "What do the statistics show?",
+          "a": "Trips, items and money spent for a month, 3 months or a year. Trips without a receipt are estimated and the amount shows “about”. Choose what counts in Settings → History → <strong>Spending in Statistics</strong>. More: <a href=\"../funkcie/grocery-spending-statistics.html\">Spending statistics</a>."
         }
       ]
     },
     "de": {
       "slug": "einkauf-abschliessen-verlauf",
       "title": "Einkauf abschließen und im Einkaufsverlauf wiederfinden",
-      "description": "So schließen Sie einen Einkauf in Shoppie ab, finden Ihren Einkaufsverlauf mit Geschäft und Anzahl der Artikel und setzen Artikel erneut auf die Liste.",
+      "description": "So schließen Sie einen Einkauf in Shoppie ab, finden den Verlauf mit Geschäft, Summe und Artikelzahl und wiederholen einen alten Einkauf mit einem Tipp.",
       "keywords": [
         "Einkaufsverlauf",
         "Einkauf abschließen",
         "was habe ich zuletzt gekauft"
       ],
-      "summary": "Liegt alles im Einkaufswagen, tippen Sie auf Abschließen. Der Einkauf wird mit Geschäft und Anzahl der Artikel im Einkaufsverlauf gespeichert. Wischen Sie einen Artikel nach rechts, um ihn wieder auf die Liste zu setzen.",
+      "summary": "Liegt alles im Wagen, tippen Sie auf Abschließen und bestätigen Einkauf abschließen. Abgehakte Artikel landen mit Datum, Geschäft und Artikelzahl im Verlauf, nicht abgehakte bleiben auf der Liste. Im Verlauf wischen Sie einen Artikel nach rechts oder holen den ganzen Einkauf mit Alle zur Liste hinzufügen zurück.",
       "steps": [
         {
+          "title": "Im Geschäft abhaken, was im Wagen liegt",
+          "text": "<p>Liegt die Milch im Einkaufswagen, tippen Sie auf den Kreis daneben. Der Artikel wandert nach unten zu <strong>Im Korb</strong> – oben sehen Sie nur noch, was Sie noch suchen müssen.</p><p><strong>Tipp:</strong> Versehentlich abgehakt? Tippen Sie noch einmal auf den Kreis, und der Artikel ist wieder offen.</p>"
+        },
+        {
           "title": "Auf Abschließen tippen",
-          "text": "<p>Sobald mindestens ein Artikel abgehakt ist, erscheint neben der Taste + die Taste <strong>Abschließen</strong>. Tippen Sie darauf und bestätigen Sie mit <strong>Einkauf abschließen</strong>. Abgehakte Artikel werden im Verlauf gespeichert und von der Liste entfernt.</p>",
+          "text": "<p>Sobald mindestens ein Artikel abgehakt ist, erscheint neben der Taste <strong>+</strong> die Taste <strong>Abschließen</strong>. Tippen Sie darauf und bestätigen Sie mit <strong>Einkauf abschließen</strong>.</p><p>Gespeichert werden nur abgehakte Artikel. Beispiel: Sie haben Milch, Brot und 2 kg Kartoffeln gekauft, aber keine Eier bekommen. Milch, Brot und Kartoffeln kommen in den Verlauf, die Eier bleiben für den nächsten Einkauf auf der Liste.</p>",
           "img": "06-1"
         },
         {
+          "title": "Oder den Einkauf per Kassenbon speichern",
+          "text": "<p>Haben Sie den Kassenbon, können Sie den Einkauf auch durch <a href=\"kassenbon-scannen-iphone.html\">Scannen des Kassenbons</a> speichern. Shoppie liest Geschäft, Datum und Preise und kann die gekauften Artikel gleich von der Liste entfernen. Die Lebensmittel erscheinen außerdem im <a href=\"ablaufdatum-lebensmittel-app.html\">Vorrat</a>.</p>"
+        },
+        {
           "title": "Verlauf öffnen",
-          "text": "<p>Der Tab <strong>Verlauf</strong> zeigt alle Ihre Einkäufe mit Datum, Geschäft und Anzahl der Artikel. Über das Diagramm-Symbol oben rechts öffnen Sie die <strong>Statistik</strong>.</p>",
+          "text": "<p>Der Tab <strong>Verlauf</strong> zeigt Ihre Einkäufe nach Monaten. Bei jedem sehen Sie Tag, Geschäft, Anzahl der Artikel und Summe, etwa <em>Montag, 7. Dezember · Supermarkt · 6 Artikel · 17,60 €</em>.</p><p>Über das Diagramm-Symbol oben rechts öffnen Sie die <a href=\"einkaufsstatistik-prognose.html\">Statistik</a> mit Einkäufen, Artikeln und Ausgaben für einen Monat, 3 Monate oder ein Jahr (neu in Version 1.2).</p>",
           "img": "06-2"
         },
         {
-          "title": "Artikel erneut hinzufügen",
-          "text": "<p>Öffnen Sie einen Einkauf und <strong>wischen Sie einen Artikel nach rechts</strong> → <strong>Zur Liste hinzufügen</strong>. Den ganzen Einkauf holen Sie mit <strong>Alle zur Liste hinzufügen</strong> zurück – mitsamt Tags.</p>",
+          "title": "Einen Artikel oder den ganzen Einkauf wiederholen",
+          "text": "<p>Tippen Sie auf einen Einkauf, um alle Artikel mit Menge und Preis zu sehen. Einen Artikel setzen Sie wieder auf die Liste, indem Sie ihn <strong>nach rechts wischen</strong> → <strong>Zur Liste hinzufügen</strong>.</p><p>Den ganzen Einkauf holen Sie mit <strong>Alle zur Liste hinzufügen</strong> zurück – praktisch für den Wocheneinkauf, der fast immer gleich ist. Die Artikel kommen mitsamt <a href=\"tags-auf-der-einkaufsliste.html\">Tag</a> zurück, etwa 🎄 Weihnachten.</p>",
           "img": "06-3"
+        },
+        {
+          "title": "Shoppie lernen lassen",
+          "text": "<p>Aus abgeschlossenen Einkäufen lernt Shoppie, was Sie wie oft kaufen, und <a href=\"vorschlaege-was-fehlt.html\">schlägt Ihnen vor, was bald ausgeht</a>. Je mehr Einkäufe Sie abschließen, desto besser die Vorschläge.</p><p><strong>Häufiger Fehler:</strong> die Liste nach dem Einkauf einfach löschen. Dann landet nichts im Verlauf, und Shoppie kann nichts lernen.</p>"
         }
       ],
       "faq": [
         {
           "q": "Warum sollte ich jeden Einkauf abschließen?",
-          "a": "Aus abgeschlossenen Einkäufen lernt Shoppie, was Sie wie oft kaufen, und schlägt Ihnen vor, was bald ausgeht."
+          "a": "Aus abgeschlossenen Einkäufen lernt Shoppie, was Sie wie oft kaufen, und schlägt Ihnen vor, was bald ausgeht. Der Einkauf erscheint außerdem im Verlauf und in der Statistik."
+        },
+        {
+          "q": "Was passiert mit Artikeln, die ich nicht abgehakt habe?",
+          "a": "Sie bleiben auf der Liste. Einkauf abschließen speichert nur abgehakte Artikel im Verlauf."
         },
         {
           "q": "Was zeigt die Statistik?",
@@ -148,5 +224,11 @@
       ]
     }
   },
-  "updated": "2026-12-01"
+  "recommended": [
+    "pravidelne-nakupy",
+    "vytvorit-zoznam",
+    "statistiky-nakupov"
+  ],
+  "feature": "zoznamy-historia",
+  "updated": "2026-12-10"
 }

@@ -2,14 +2,17 @@
   "id": "zamknuta-obrazovka-widget",
   "order": 14,
   "icon": "lock",
-  "updated": "2026-11-29",
+  "updated": "2026-12-10",
   "guides": [],
   "related": [
     "rezim-v-obchode",
     "nakupny-zoznam",
     "spolocna-domacnost"
   ],
-  "shots": [],
+  "shots": [
+    "24-1",
+    "25-1"
+  ],
   "langs": {
     "sk": {
       "slug": "nakupny-zoznam-na-zamknutej-obrazovke-widget",
@@ -46,6 +49,10 @@
           "q": "Dajú sa položky odškrtnúť priamo vo widgete?",
           "a": "Áno. Ťuknite na krúžok pri položke a odškrtnete ju bez otvárania aplikácie."
         }
+      ],
+      "shots_alt": [
+        "Zamknutá obrazovka iPhonu so Shoppie počas nákupu: ďalšie položky s krúžkami na odškrtnutie a počet zostávajúcich",
+        "Plocha iPhonu s veľkým a malým widgetom Shoppie so zoznamom Potraviny"
       ]
     },
     "cs": {
@@ -83,6 +90,10 @@
           "q": "Dají se položky odškrtnout přímo ve widgetu?",
           "a": "Ano. Klepněte na kroužek u položky a odškrtnete ji bez otevírání aplikace."
         }
+      ],
+      "shots_alt": [
+        "Zamčená obrazovka iPhonu se Shoppie během nákupu: další položky s kroužky na odškrtnutí a počet zbývajících",
+        "Plocha iPhonu s velkým a malým widgetem Shoppie se seznamem Potraviny"
       ]
     },
     "en": {
@@ -120,6 +131,10 @@
           "q": "Can I tick items off in the widget?",
           "a": "Yes. Tap the circle next to an item to tick it off without opening the app."
         }
+      ],
+      "shots_alt": [
+        "The iPhone Lock Screen with Shoppie while shopping: the next items with circles to tick off and how many are left",
+        "The iPhone Home Screen with a large and a small Shoppie widget showing the Groceries list"
       ]
     },
     "de": {
@@ -157,7 +172,12 @@
           "q": "Kann ich Artikel direkt im Widget abhaken?",
           "a": "Ja. Tippen Sie auf den Kreis neben einem Artikel, dann ist er abgehakt, ohne dass Sie die App öffnen."
         }
+      ],
+      "shots_alt": [
+        "Der Sperrbildschirm des iPhones mit Shoppie beim Einkaufen: nächste Artikel mit Kreisen zum Abhaken und die Zahl der restlichen",
+        "Der Home-Bildschirm des iPhones mit einem großen und einem kleinen Shoppie-Widget mit der Liste Lebensmittel"
       ]
     }
-  }
+  },
+  "new": "1.2"
 }

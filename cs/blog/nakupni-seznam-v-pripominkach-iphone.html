@@ -15,10 +15,10 @@
   <meta property="og:title" content="Nákupní seznam v Připomínkách na iPhonu: návod a háčky">
   <meta property="og:description" content="Nákupní seznam v Připomínkách na iPhonu: jak ho vytvořit, sdílet s rodinou, proč neřadí české položky a co dělat, když nefunguje.">
   <meta property="og:url" content="https://shoppieapp.eu/cs/blog/nakupni-seznam-v-pripominkach-iphone.html">
-  <meta property="og:image" content="https://shoppieapp.eu/assets/blog/nakupny-zoznam-v-pripomienkach-cs.jpg">
+  <meta property="og:image" content="https://shoppieapp.eu/assets/blog/nakupny-zoznam-v-pripomienkach.jpg">
   <meta property="og:image:width" content="1600">
   <meta property="og:image:height" content="900">
-  <meta property="og:image:alt" content="Ukázky z aplikace Shoppie: nákupní seznam, režim v obchodě, kolečko oblíbených.">
+  <meta property="og:image:alt" content="Ikony nákupního seznamu v Připomínkách: odškrtnutá položka, rodina a seznamy.">
   <meta name="twitter:card" content="summary_large_image">
   <meta property="og:locale" content="cs_CZ">
   <meta name="apple-itunes-app" content="app-id=6832107172">
@@ -29,7 +29,7 @@
   <link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/blog/nakupni-seznam-v-pripominkach-iphone.html">
   <link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/blog/grocery-list-in-reminders-iphone.html">
   <link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/blog/einkaufsliste-in-erinnerungen-iphone.html">
-  <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/blog/nakupny-zoznam-v-pripomienkach-iphone.html">
+  <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/en/blog/grocery-list-in-reminders-iphone.html">
   <link rel="alternate" type="application/rss+xml" title="RSS kanál blogu Shoppie" href="https://shoppieapp.eu/cs/blog/feed.xml">
   <link rel="stylesheet" href="../../assets/style.css">
   <link rel="preload" href="../../assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -60,9 +60,10 @@
       "url": "https://shoppieapp.eu/assets/icon-512.png"
     }
   },
-  "image": "https://shoppieapp.eu/assets/blog/nakupny-zoznam-v-pripomienkach-cs.jpg",
+  "image": "https://shoppieapp.eu/assets/blog/nakupny-zoznam-v-pripomienkach.jpg",
   "mainEntityOfPage": "https://shoppieapp.eu/cs/blog/nakupni-seznam-v-pripominkach-iphone.html",
   "keywords": "nákupní seznam v připomínkách, připomínky nákupní seznam iphone, sdílený seznam připomínky, připomínky typ seznamu nákupy",
+  "articleSection": "Aplikace Shoppie",
   "wordCount": 817
 }
   </script>
@@ -138,9 +139,10 @@
 <a class="skip" href="#main">Přeskočit na obsah</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="../"><img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
+    <a class="brand" href="../"><img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="40" height="40"><span aria-hidden="true">Shoppie</span></a>
     <nav class="main-nav" aria-label="Hlavní menu"><a href="../">Úvod</a><a href="../funkcie/">Funkce</a><a href="../#roadmap">Co chystáme</a><a href="../navody/">Návody</a><a href="../blog/" aria-current="page">Blog</a><a href="../support.html">Podpora</a><a href="../privacy.html">Soukromí</a></nav>
     <div class="header-end">
+      <a class="nav-get" href="https://apps.apple.com/cz/app/id6832107172?l=cs&amp;pt=129726386&amp;ct=web-head-cs&amp;mt=8">Stáhnout<span class="sr-only"> – Stáhnout v App Store</span></a>
       <nav aria-label="Jazyk">
         <ul class="lang">
           <li><a href="../../sk/blog/nakupny-zoznam-v-pripomienkach-iphone.html" hreflang="sk" lang="sk" title="Slovenčina"><span aria-hidden="true">SK</span><span class="sr-only">Slovenčina</span></a></li><li><a href="../../cs/blog/nakupni-seznam-v-pripominkach-iphone.html" hreflang="cs" lang="cs" title="Čeština" aria-current="true"><span aria-hidden="true">CS</span><span class="sr-only">Čeština</span></a></li><li><a href="../../en/blog/grocery-list-in-reminders-iphone.html" hreflang="en" lang="en" title="English"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a></li><li><a href="../../de/blog/einkaufsliste-in-erinnerungen-iphone.html" hreflang="de" lang="de" title="Deutsch"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a></li>
@@ -148,7 +150,10 @@
       </nav>
       <details class="menu-toggle">
         <summary aria-label="Menu"><span class="burger" aria-hidden="true"></span></summary>
-        <nav class="menu-panel" aria-label="Hlavní menu" onclick="this.parentNode.open = false"><a href="../">Úvod</a><a href="../funkcie/">Funkce</a><a href="../#roadmap">Co chystáme</a><a href="../navody/">Návody</a><a href="../blog/" aria-current="page">Blog</a><a href="../support.html">Podpora</a><a href="../privacy.html">Soukromí</a></nav>
+        <div class="menu-panel" onclick="this.parentNode.open = false">
+          <nav aria-label="Hlavní menu"><a href="../">Úvod</a><a href="../funkcie/">Funkce</a><a href="../#roadmap">Co chystáme</a><a href="../navody/">Návody</a><a href="../blog/" aria-current="page">Blog</a><a href="../support.html">Podpora</a><a href="../privacy.html">Soukromí</a></nav>
+          <a class="menu-get" href="https://apps.apple.com/cz/app/id6832107172?l=cs&amp;pt=129726386&amp;ct=web-nav-cs&amp;mt=8"><svg class="menu-get-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg>Stáhnout v App Store</a>
+        </div>
       </details>
     </div>
   </div>
@@ -157,9 +162,10 @@
   <div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Úvod</a> › <a href="./">Blog</a></nav>
     <article>
+      <p class="post-cats"><a href="./#cat-app">Aplikace Shoppie</a></p>
       <h1>Nákupní seznam v Připomínkách na iPhonu: návod a háčky</h1>
       <p class="meta">Autor <a href="../about.html" rel="author">Christián Marušák</a> · Publikováno <time datetime="2026-12-10">10. prosince 2026</time> · 4 min čtení</p>
-      <figure class="post-hero"><img src="../../assets/blog/nakupny-zoznam-v-pripomienkach-cs.webp" srcset="../../assets/blog/nakupny-zoznam-v-pripomienkach-cs-640.webp 640w, ../../assets/blog/nakupny-zoznam-v-pripomienkach-cs-960.webp 960w, ../../assets/blog/nakupny-zoznam-v-pripomienkach-cs.webp 1600w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Ukázky z aplikace Shoppie: nákupní seznam, režim v obchodě, kolečko oblíbených." width="1600" height="900" fetchpriority="high"></figure>
+      <figure class="post-hero"><img src="../../assets/blog/nakupny-zoznam-v-pripomienkach.webp" srcset="../../assets/blog/nakupny-zoznam-v-pripomienkach-640.webp 640w, ../../assets/blog/nakupny-zoznam-v-pripomienkach-960.webp 960w, ../../assets/blog/nakupny-zoznam-v-pripomienkach.webp 1600w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Ikony nákupního seznamu v Připomínkách: odškrtnutá položka, rodina a seznamy." width="1600" height="900" fetchpriority="high"></figure>
       <aside class="post-summary" aria-label="Stručně"><h2>Stručně</h2><p>Nákupní seznam v Připomínkách vytvoříte přes Přidat seznam → Typ seznamu → Nákupy (iOS 17 a novější). Sdílet ho můžete s každým, kdo má iCloud. Automatické řazení do kategorií ale češtinu zatím nepodporuje, takže české položky zůstanou neseřazené.</p></aside>
       <nav class="post-toc" aria-label="Obsah článku"><h2>Obsah článku</h2><ol><li><a href="#jak-vytvorit-nakupni-seznam-v-pripominkach">Jak vytvořit nákupní seznam v Připomínkách?</a></li><li><a href="#radi-iphone-nakupni-polozky-i-cesky">Řadí iPhone nákupní položky i česky?</a></li><li><a href="#jak-sdilet-nakupni-seznam-v-pripominkach-s-rodinou">Jak sdílet nákupní seznam v Připomínkách s rodinou?</a></li><li><a href="#co-delat-kdyz-nakupni-seznam-v-pripominkach-nefunguje">Co dělat, když nákupní seznam v Připomínkách nefunguje?</a></li><li><a href="#kdy-pripominky-staci-a-kdy-pomuze-jina-aplikace">Kdy Připomínky stačí a kdy pomůže jiná aplikace?</a></li><li><a href="#jak-prejit-z-pripominek-do-shoppie">Jak přejít z Připomínek do Shoppie?</a></li></ol></nav>
       <div class="post-body">
@@ -181,21 +187,21 @@
 <p>Členové seznamu mohou ve výchozím stavu zvát další lidi. Pokud to nechcete, v možnostech sdílení to vypněte. Víc v <a href="https://support.apple.com/cs-cz/guide/iphone/iph2a8f9121e/ios">uživatelské příručce iPhonu</a>.</p>
 <h2 id="co-delat-kdyz-nakupni-seznam-v-pripominkach-nefunguje">Co dělat, když nákupní seznam v Připomínkách nefunguje?</h2>
 <p>Nejčastěji chybí volba Typ seznamu, položky se neřadí nebo partner nevidí změny. Skoro vždy jde o starší verzi iOS, seznam uložený mimo iCloud nebo jazyk, který řazení nezná. Projděte body v tabulce postupně shora.</p>
-<table><tr><th>Problém</th><th>Co zkontrolovat</th></tr>
+<div class="table-wrap" role="region" aria-label="Tabulka: Co dělat, když nákupní seznam v Připomínkách nefunguje?" tabindex="0"><table><tr><th>Problém</th><th>Co zkontrolovat</th></tr>
 <tr><td>Nevidíte Typ seznamu</td><td>iOS 17 nebo novější a seznam uložený v iCloudu, ne v Gmailu či Outlooku</td></tr>
 <tr><td>České položky se neřadí</td><td>Jazyk není podporovaný, použijte vlastní sekce</td></tr>
 <tr><td>Položka je ve špatné kategorii</td><td>Podržte ji a přetáhněte jinam, Připomínky si to zapamatují</td></tr>
 <tr><td>Kategorie jsou pomíchané</td><td>V nastavení Připomínek obnovte naučené kategorie</td></tr>
-<tr><td>Partner nevidí změny</td><td>Zda přijal pozvánku a má v iCloudu zapnuté Připomínky</td></tr></table>
+<tr><td>Partner nevidí změny</td><td>Zda přijal pozvánku a má v iCloudu zapnuté Připomínky</td></tr></table></div>
 <h2 id="kdy-pripominky-staci-a-kdy-pomuze-jina-aplikace">Kdy Připomínky stačí a kdy pomůže jiná aplikace?</h2>
 <p>Připomínky stačí, když nakupujete sami nebo ve dvou, seznam je krátký a řazení nepotřebujete. Jejich velká výhoda je, že fungují i na iPadu a počítači. Aplikace na nákupy se vyplatí, když chcete seznam seřazený česky, návrhy, co dochází, nebo pořadí podle vaší prodejny, třeba Albertu nebo Penny.</p>
-<table><tr><th>Co potřebujete</th><th>Připomínky</th><th>Shoppie</th></tr>
+<div class="table-wrap" role="region" aria-label="Tabulka: Kdy Připomínky stačí a kdy pomůže jiná aplikace?" tabindex="0"><table><tr><th>Co potřebujete</th><th>Připomínky</th><th>Shoppie</th></tr>
 <tr><td>Cena</td><td>Zdarma, už v iPhonu</td><td>Zdarma, bez reklam</td></tr>
 <tr><td>Kategorie česky</td><td>Ne</td><td>Ano, asi 540 běžných produktů</td></tr>
 <tr><td>Sdílení s domácností</td><td>Ano, přes iCloud</td><td>Ano, přes iCloud</td></tr>
 <tr><td>Pořadí podle konkrétní prodejny</td><td>Ne</td><td>Ano, v režimu v obchodě</td></tr>
 <tr><td>Návrhy, co dochází</td><td>Ne</td><td>Ano, z vašich nákupů</td></tr>
-<tr><td>Zařízení</td><td>iPhone, iPad a další</td><td>Jen iPhone s iOS 26</td></tr></table>
+<tr><td>Zařízení</td><td>iPhone, iPad a další</td><td>Jen iPhone s iOS 26</td></tr></table></div>
 <p>Upřímně: pokud vám stačí obyčejný seznam, další aplikaci nepotřebujete. Jak poznat aplikaci, která je opravdu bez reklam, píšeme v článku <a href="aplikace-nakupni-seznam-bez-reklam.html">nákupní seznam bez reklam</a>.</p>
 <h2 id="jak-prejit-z-pripominek-do-shoppie">Jak přejít z Připomínek do Shoppie?</h2>
 <p>Nejjednodušší je položky přepsat, u běžného seznamu to trvá pár minut. Shoppie běžné produkty sám zařadí do kategorie česky, takže řazení řešit nemusíte. Připomínky si přitom můžete nechat na jiné věci.</p>
@@ -219,25 +225,46 @@
         <a class="store-badge" href="https://apps.apple.com/cz/app/id6832107172?l=cs&amp;pt=129726386&amp;ct=blog-nakupny-zoznam-v-pripomienkach-cs&amp;mt=8"><img src="../../assets/badges/app-store-cs.svg" alt="Stáhnout v App Store" width="162" height="54"></a>
       </aside>
     </article>
+    <section class="post-related" aria-labelledby="rel-h">
+      <h2 id="rel-h">Mohlo by vás zajímat</h2>
+      <ul class="post-list">
+        <li class="card post-card">
+          <img class="post-thumb" src="../../assets/blog/nakupny-zoznam-pre-seniorov-640.webp" alt="" width="640" height="360" loading="lazy">
+          <h3><a href="nakupni-seznam-pro-seniory.html">Nákupní seznam pro seniory: jak nastavit iPhone rodičům</a></h3>
+          <p class="meta">Aplikace Shoppie</p>
+        </li>
+        <li class="card post-card">
+          <img class="post-thumb" src="../../assets/blog/spolocny-nakupny-zoznam-640.webp" alt="" width="640" height="360" loading="lazy">
+          <h3><a href="sdileny-nakupni-seznam-iphone.html">Sdílený nákupní seznam iPhone: nakupujte ve dvou bez zmatků</a></h3>
+          <p class="meta">Aplikace Shoppie</p>
+        </li>
+        <li class="card post-card">
+          <img class="post-thumb" src="../../assets/blog/nakupny-zoznam-bez-reklam-640.webp" alt="" width="640" height="360" loading="lazy">
+          <h3><a href="aplikace-nakupni-seznam-bez-reklam.html">Nákupní seznam bez reklam: jak prověřit aplikaci v App Storu</a></h3>
+          <p class="meta">Aplikace Shoppie</p>
+        </li>
+      </ul>
+    </section>
     <p class="post-back"><a href="./">← Zpět na blog</a></p>
   </div>
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <nav aria-label="Shoppie">
-      <a href="../funkcie/">Funkce</a> ·
-      <a href="../navody/">Návody</a> ·
-      <a href="../blog/">Blog</a> ·
-      <a href="../nastroje/">Nástroje</a> ·
-      <a href="../support.html">Podpora</a> ·
-      <a href="../privacy.html">Soukromí</a> ·
-      <a href="../accessibility.html">Přístupnost</a> ·
-      <a href="../about.html">O Shoppie</a> ·
-      <a href="../legal.html">Právní upozornění</a> ·
-      <a href="mailto:christianm@outlook.sk">christianm@outlook.sk</a>
-    </nav>
-    <p class="footer-social">Sledujte nás: <a href="https://www.facebook.com/profile.php?id=61597168731425" rel="me noopener">Facebook</a> · <a href="https://www.instagram.com/theshoppieapp/" rel="me noopener">Instagram</a> · <a href="https://www.pinterest.com/shoppieapp/" rel="me noopener">Pinterest</a></p>
-    <p>© 2026 Christián Marušák</p>
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a class="brand" href="../"><img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="" width="40" height="40" loading="lazy">Shoppie</a>
+        <p>Nákupní seznam pro iPhone, který se učí. Zdarma, bez reklam a bez registrace.</p>
+        <a class="store-badge" href="https://apps.apple.com/cz/app/id6832107172?l=cs&amp;pt=129726386&amp;ct=web-footer-cs&amp;mt=8"><img src="../../assets/badges/app-store-cs.svg" alt="Stáhnout v App Store" width="162" height="54"></a>
+        <p class="footer-social"><span>Sledujte nás:</span> <a href="https://www.facebook.com/profile.php?id=61597168731425" rel="me noopener">Facebook</a><a href="https://www.instagram.com/theshoppieapp/" rel="me noopener">Instagram</a><a href="https://www.pinterest.com/shoppieapp/" rel="me noopener">Pinterest</a></p>
+      </div>
+      <nav class="footer-nav" aria-label="Shoppie">
+        <div class="footer-col"><h2 class="footer-h">Aplikace</h2><ul><li><a href="../funkcie/">Funkce</a></li><li><a href="../shoppie-1-2.html">Novinky ve verzi 1.2</a></li><li><a href="../#roadmap">Co chystáme</a></li><li><a href="../about.html">O Shoppie</a></li></ul></div>
+        <div class="footer-col"><h2 class="footer-h">Pomoc</h2><ul><li><a href="../navody/">Návody</a></li><li><a href="../support.html">Podpora</a></li><li><a href="../accessibility.html">Přístupnost</a></li><li><a href="mailto:christianm@outlook.sk">Napište nám</a></li></ul></div>
+        <div class="footer-col"><h2 class="footer-h">Tipy a nástroje</h2><ul><li><a href="../blog/">Blog</a></li><li><a href="../nastroje/">Nástroje</a></li><li><a href="../index-kosika/">Index košíku</a></li></ul></div>
+        <div class="footer-col"><h2 class="footer-h">Soukromí a právní info</h2><ul><li><a href="../privacy.html">Soukromí</a></li><li><a href="../legal.html">Právní upozornění</a></li><li class="footer-cookies"></li></ul></div>
+      </nav>
+    </div>
+    <p class="footer-bottom">© 2026 Christián Marušák · <a href="mailto:christianm@outlook.sk">christianm@outlook.sk</a></p>
   </div>
 </footer>
 </body>

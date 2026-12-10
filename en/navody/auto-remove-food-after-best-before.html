@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>How to turn on auto-remove for food past its date – Shoppie</title>
-  <meta name="description" content="How to have Shoppie remove food from Pantry automatically 1, 2, 3 or 7 days after its best-before date.">
+  <meta name="description" content="How to have Shoppie remove food from Pantry automatically 1, 2, 3 or 7 days after its use-by date, and whether it counts as eaten.">
   <meta name="author" content="Christián Marušák">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#F2F2F7" media="(prefers-color-scheme: light)">
@@ -13,7 +13,7 @@
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Shoppie">
   <meta property="og:title" content="How to turn on auto-remove for food past its date – Shoppie">
-  <meta property="og:description" content="How to have Shoppie remove food from Pantry automatically 1, 2, 3 or 7 days after its best-before date.">
+  <meta property="og:description" content="How to have Shoppie remove food from Pantry automatically 1, 2, 3 or 7 days after its use-by date, and whether it counts as eaten.">
   <meta property="og:url" content="https://shoppieapp.eu/en/navody/auto-remove-food-after-best-before.html">
   <meta property="og:image" content="https://shoppieapp.eu/assets/og-en.png">
   <meta property="og:image:width" content="1200">
@@ -29,7 +29,7 @@
   <link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/navody/automaticke-odstraneni-potravin-po-datu.html">
   <link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/auto-remove-food-after-best-before.html">
   <link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/lebensmittel-nach-ablaufdatum-entfernen.html">
-  <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/navody/automaticke-odstranenie-potravin-po-datume.html">
+  <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/en/navody/auto-remove-food-after-best-before.html">
   <link rel="alternate" type="application/rss+xml" title="Shoppie blog RSS feed" href="https://shoppieapp.eu/en/blog/feed.xml">
   <link rel="stylesheet" href="../../assets/style.css">
   <link rel="preload" href="../../assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -40,32 +40,53 @@
   "@context": "https://schema.org",
   "@type": "HowTo",
   "name": "How to turn on auto-remove for food past its date",
-  "description": "How to have Shoppie remove food from Pantry automatically 1, 2, 3 or 7 days after its best-before date.",
+  "description": "How to have Shoppie remove food from Pantry automatically 1, 2, 3 or 7 days after its use-by date, and whether it counts as eaten.",
   "inLanguage": "en",
   "step": [
     {
       "@type": "HowToStep",
       "position": 1,
-      "name": "Open Remove from Pantry",
-      "text": "On the Settings tab, under Pantry, tap Remove from Pantry and change Never to a number of days (after 1, 2, 3 or 7 days).",
-      "url": "https://shoppieapp.eu/en/navody/auto-remove-food-after-best-before.html#krok-1",
-      "image": "https://shoppieapp.eu/assets/navody/14-1-en.webp"
+      "name": "When auto-remove helps",
+      "text": "Over time Pantry fills up with things you ate long ago but forgot to mark – yoghurt from two weeks back, last weekend’s bread. The list gets long and your morning reminder lists food you no longer have. Auto-remove tidies it up for you once the date has passed.It’s off by default (Never), so nothing disappears without your say-so.",
+      "url": "https://shoppieapp.eu/en/navody/auto-remove-food-after-best-before.html#krok-1"
     },
     {
       "@type": "HowToStep",
       "position": 2,
-      "name": "Choose how it counts",
-      "text": "In Count as, choose Used Up or Thrown Away. This row appears once you’ve picked a number of days.",
+      "name": "Choose after how many days",
+      "text": "On the Settings tab, tap Pantry. Under After the use-by date, tap Remove from Pantry and change Never to after 1, 2, 3 or 7 days.Example: with after 2 days, milk dated 11 Dec leaves Pantry around 13 Dec. If your household likes finishing things a little past the date (hard cheese, say), 7 days is the better choice.",
       "url": "https://shoppieapp.eu/en/navody/auto-remove-food-after-best-before.html#krok-2",
+      "image": "https://shoppieapp.eu/assets/navody/14-1-en.webp"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Choose how it counts",
+      "text": "In Count as, choose Used Up or Thrown Away. This row appears once you’ve picked a number of days.It affects the statistics overview of how much food you eat and how much you throw away (new in version 1.2). If you usually eat things and just forget to mark them, pick Used Up. For an honest picture of what ends up in the bin, pick Thrown Away.",
+      "url": "https://shoppieapp.eu/en/navody/auto-remove-food-after-best-before.html#krok-3",
       "image": "https://shoppieapp.eu/assets/navody/14-2-en.webp"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Fix estimated dates first",
+      "text": "The setting also applies to dates Shoppie only estimated. If an estimate is shorter than the date on the pack, food would vanish too early. So for things that keep longer (UHT milk or smoked sausage, for example), tap the food in Pantry and set the Use by date from the package.",
+      "url": "https://shoppieapp.eu/en/navody/auto-remove-food-after-best-before.html#krok-4"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "It applies to the whole household",
+      "text": "If you have a shared household, the setting applies to every member – change it on one iPhone and you’re done. To turn it off, set Remove from Pantry back to Never.To clear Pantry right now, tap ••• → Select on the Pantry tab and delete several items at once (new in version 1.2).Step by step: How to delete several items from your list at once.",
+      "url": "https://shoppieapp.eu/en/navody/auto-remove-food-after-best-before.html#krok-5"
     }
   ],
   "tool": {
     "@type": "HowToTool",
     "name": "iPhone + Shoppie"
   },
-  "datePublished": "2026-11-26",
-  "dateModified": "2026-11-26",
+  "datePublished": "2026-12-10",
+  "dateModified": "2026-12-10",
   "image": "https://shoppieapp.eu/assets/navody/14-1-en.webp"
 }
   </script>
@@ -107,6 +128,22 @@
         "@type": "Answer",
         "text": "Yes. Auto-remove applies to the whole household, and it works with estimated dates too."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Is auto-remove on straight after installing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The default is Never – food past its date stays in Pantry until you mark it yourself."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is this different from Clear Pantry?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Clear Pantry in Settings → Pantry deletes the whole Pantry at once and can’t be undone. Auto-remove only takes out food past its date, bit by bit. More in how to delete your data."
+      }
     }
   ]
 }
@@ -116,9 +153,10 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="../"><img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
+    <a class="brand" href="../"><img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="40" height="40"><span aria-hidden="true">Shoppie</span></a>
     <nav class="main-nav" aria-label="Main menu"><a href="../">Home</a><a href="../funkcie/">Features</a><a href="../#roadmap">What’s coming</a><a href="../navody/" aria-current="page">Guides</a><a href="../blog/">Blog</a><a href="../support.html">Support</a><a href="../privacy.html">Privacy</a></nav>
     <div class="header-end">
+      <a class="nav-get" href="https://apps.apple.com/sk/app/id6832107172?pt=129726386&amp;ct=web-head-en&amp;mt=8">Download<span class="sr-only"> – Download on the App Store</span></a>
       <nav aria-label="Language">
         <ul class="lang">
           <li><a href="../../sk/navody/automaticke-odstranenie-potravin-po-datume.html" hreflang="sk" lang="sk" title="Slovenčina"><span aria-hidden="true">SK</span><span class="sr-only">Slovenčina</span></a></li><li><a href="../../cs/navody/automaticke-odstraneni-potravin-po-datu.html" hreflang="cs" lang="cs" title="Čeština"><span aria-hidden="true">CS</span><span class="sr-only">Čeština</span></a></li><li><a href="../../en/navody/auto-remove-food-after-best-before.html" hreflang="en" lang="en" title="English" aria-current="true"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a></li><li><a href="../../de/navody/lebensmittel-nach-ablaufdatum-entfernen.html" hreflang="de" lang="de" title="Deutsch"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a></li>
@@ -126,7 +164,10 @@
       </nav>
       <details class="menu-toggle">
         <summary aria-label="Menu"><span class="burger" aria-hidden="true"></span></summary>
-        <nav class="menu-panel" aria-label="Main menu" onclick="this.parentNode.open = false"><a href="../">Home</a><a href="../funkcie/">Features</a><a href="../#roadmap">What’s coming</a><a href="../navody/" aria-current="page">Guides</a><a href="../blog/">Blog</a><a href="../support.html">Support</a><a href="../privacy.html">Privacy</a></nav>
+        <div class="menu-panel" onclick="this.parentNode.open = false">
+          <nav aria-label="Main menu"><a href="../">Home</a><a href="../funkcie/">Features</a><a href="../#roadmap">What’s coming</a><a href="../navody/" aria-current="page">Guides</a><a href="../blog/">Blog</a><a href="../support.html">Support</a><a href="../privacy.html">Privacy</a></nav>
+          <a class="menu-get" href="https://apps.apple.com/sk/app/id6832107172?pt=129726386&amp;ct=web-nav-en&amp;mt=8"><svg class="menu-get-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg>Download on the App Store</a>
+        </div>
       </details>
     </div>
   </div>
@@ -136,27 +177,59 @@
     <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Home</a> › <a href="./">Guides</a> › Pantry and reminders</nav>
     <article>
       <h1>How to turn on auto-remove for food past its date</h1>
-      <p class="meta">Updated <time datetime="2026-11-26">26 November 2026</time> · 2 steps</p>
-      <aside class="post-summary" aria-label="In short"><h2>In short</h2><p>In Settings → Pantry → Remove from Pantry, choose how many days after the use-by date food should disappear on its own (after 1, 2, 3 or 7 days) and whether it counts as Used Up or Thrown Away. The default is Never, and the setting applies to the whole household.</p></aside>
+      <p class="meta">Updated <time datetime="2026-12-10">10 December 2026</time> · 5 steps</p>
+      <aside class="post-summary" aria-label="In short"><h2>In short</h2><p>In Settings → Pantry → Remove from Pantry, choose how many days after the use-by date food disappears by itself (after 1, 2, 3 or 7 days) and whether it counts as Used Up or Thrown Away. The default is Never, and the setting applies to the whole household.</p></aside>
       <ol class="howto-steps">
         <li class="howto-step" id="krok-1">
-          <h2><span class="howto-num">Step 1</span> Open Remove from Pantry</h2>
-          <div class="howto-text"><p>On the <strong>Settings</strong> tab, under <strong>Pantry</strong>, tap <strong>Remove from Pantry</strong> and change <strong>Never</strong> to a number of days (after 1, 2, 3 or 7 days).</p></div>
-          <figure class="howto-shot"><img src="../../assets/navody/14-1-en.webp" alt="Screenshot: Open Remove from Pantry" width="600" height="1304" loading="eager" fetchpriority="high"></figure>
+          <div class="howto-body">
+            <h2><span class="howto-num">Step 1</span> When auto-remove helps</h2>
+            <div class="howto-text"><p>Over time <a href="track-food-best-before-dates-app.html">Pantry</a> fills up with things you ate long ago but forgot to mark – yoghurt from two weeks back, last weekend’s bread. The list gets long and your <a href="best-before-reminder.html">morning reminder</a> lists food you no longer have. Auto-remove tidies it up for you once the date has passed.</p><p>It’s off by default (<strong>Never</strong>), so nothing disappears without your say-so.</p></div>
+          </div>
         </li>
-        <li class="howto-step" id="krok-2">
-          <h2><span class="howto-num">Step 2</span> Choose how it counts</h2>
-          <div class="howto-text"><p>In <strong>Count as</strong>, choose <strong>Used Up</strong> or <strong>Thrown Away</strong>. This row appears once you’ve picked a number of days.</p></div>
+        <li class="howto-step has-shot" id="krok-2">
+          <div class="howto-body">
+            <h2><span class="howto-num">Step 2</span> Choose after how many days</h2>
+            <div class="howto-text"><p>On the <strong>Settings</strong> tab, tap <strong>Pantry</strong>. Under <strong>After the use-by date</strong>, tap <strong>Remove from Pantry</strong> and change <strong>Never</strong> to after 1, 2, 3 or 7 days.</p><p><strong>Example:</strong> with <em>after 2 days</em>, milk dated 11 Dec leaves Pantry around 13 Dec. If your household likes finishing things a little past the date (hard cheese, say), 7 days is the better choice.</p></div>
+          </div>
+          <figure class="howto-shot"><img src="../../assets/navody/14-1-en.webp" alt="Screenshot: Choose after how many days" width="600" height="1304" loading="eager" fetchpriority="high"></figure>
+        </li>
+        <li class="howto-step has-shot" id="krok-3">
+          <div class="howto-body">
+            <h2><span class="howto-num">Step 3</span> Choose how it counts</h2>
+            <div class="howto-text"><p>In <strong>Count as</strong>, choose <strong>Used Up</strong> or <strong>Thrown Away</strong>. This row appears once you’ve picked a number of days.</p><p>It affects the <a href="shopping-statistics-spending-forecast.html">statistics overview</a> of how much food you eat and how much you throw away (new in version 1.2). If you usually eat things and just forget to mark them, pick <em>Used Up</em>. For an honest picture of what ends up in the bin, pick <em>Thrown Away</em>.</p></div>
+          </div>
           <figure class="howto-shot"><img src="../../assets/navody/14-2-en.webp" alt="Screenshot: Choose how it counts" width="600" height="1304" loading="lazy"></figure>
         </li>
+        <li class="howto-step" id="krok-4">
+          <div class="howto-body">
+            <h2><span class="howto-num">Step 4</span> Fix estimated dates first</h2>
+            <div class="howto-text"><p>The setting also applies to dates Shoppie only estimated. If an estimate is shorter than the date on the pack, food would vanish too early. So for things that keep longer (UHT milk or smoked sausage, for example), tap the food in Pantry and set the <strong>Use by</strong> date from the package.</p></div>
+          </div>
+        </li>
+        <li class="howto-step" id="krok-5">
+          <div class="howto-body">
+            <h2><span class="howto-num">Step 5</span> It applies to the whole household</h2>
+            <div class="howto-text"><p>If you have a <a href="share-shopping-list-with-family-iphone.html">shared household</a>, the setting applies to every member – change it on one iPhone and you’re done. To turn it off, set <strong>Remove from Pantry</strong> back to <strong>Never</strong>.</p><p>To clear Pantry right now, tap <strong>•••</strong> → <strong>Select</strong> on the Pantry tab and delete several items at once (new in version 1.2).</p><p>Step by step: <a href="delete-several-items-at-once.html">How to delete several items from your list at once</a>.</p></div>
+          </div>
+        </li>
       </ol>
+      <p class="howto-feature"><a href="../funkcie/food-expiry-tracker.html">More about Pantry <span aria-hidden="true">→</span></a></p>
       <section class="post-faq" aria-labelledby="faq-h">
         <h2 id="faq-h">Frequently asked questions</h2>
         <div class="card faq">
         <details><summary>Does the setting apply to my family too?</summary><div class="answer"><p>Yes. Auto-remove applies to the whole household, and it works with estimated dates too.</p></div></details>
+        <details><summary>Is auto-remove on straight after installing?</summary><div class="answer"><p>No. The default is Never – food past its date stays in Pantry until you mark it yourself.</p></div></details>
+        <details><summary>How is this different from Clear Pantry?</summary><div class="answer"><p>Clear Pantry in Settings → Pantry deletes the whole Pantry at once and can’t be undone. Auto-remove only takes out food past its date, bit by bit. More in <a href="delete-shoppie-data-icloud.html">how to delete your data</a>.</p></div></details>
         </div>
       </section>
       <nav class="howto-related" aria-labelledby="rel-h"><h2 id="rel-h">Related guides</h2><ul><li><a href="track-food-best-before-dates-app.html">How to track food best-before dates on iPhone</a></li><li><a href="best-before-reminder.html">How to set a morning reminder of what to eat</a></li></ul></nav>
+      <section class="howto-rec" aria-labelledby="rec-h">
+        <h2 id="rec-h">Recommended</h2>
+        <ul class="howto-list">
+          <li><a class="card howto-card rec-card" href="delete-shoppie-data-icloud.html"><span class="rec-kind">Guide</span><h3>How to delete your Shoppie data from the app and iCloud</h3><p>How to clear your shopping history, Pantry, own prices or loyalty cards in Shoppie, and how to remove all its data from iPhone and iCloud.</p></a></li>
+          <li><a class="card howto-card rec-card" href="how-to-scan-a-receipt-iphone.html"><span class="rec-kind">Guide</span><h3>How to scan a receipt on iPhone</h3><p>How to scan a shopping receipt with Shoppie: products, prices and discounts are read right on your iPhone, even offline, and food goes to Pantry.</p></a></li>
+        </ul>
+      </section>
       <p class="howto-more">More questions are answered on the <a href="../support.html">Support page</a>.</p>
       <aside class="post-cta">
         <img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie app logo" width="64" height="64">
@@ -169,20 +242,21 @@
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <nav aria-label="Shoppie">
-      <a href="../funkcie/">Features</a> ·
-      <a href="../navody/">Guides</a> ·
-      <a href="../blog/">Blog</a> ·
-      <a href="../nastroje/">Tools</a> ·
-      <a href="../support.html">Support</a> ·
-      <a href="../privacy.html">Privacy</a> ·
-      <a href="../accessibility.html">Accessibility</a> ·
-      <a href="../about.html">About</a> ·
-      <a href="../legal.html">Legal notice</a> ·
-      <a href="mailto:christianm@outlook.sk">christianm@outlook.sk</a>
-    </nav>
-    <p class="footer-social">Follow us: <a href="https://www.facebook.com/profile.php?id=61597168731425" rel="me noopener">Facebook</a> · <a href="https://www.instagram.com/theshoppieapp/" rel="me noopener">Instagram</a> · <a href="https://www.pinterest.com/shoppieapp/" rel="me noopener">Pinterest</a></p>
-    <p>© 2026 Christián Marušák</p>
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a class="brand" href="../"><img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="" width="40" height="40" loading="lazy">Shoppie</a>
+        <p>The iPhone shopping list that learns. Free, no ads and no sign-up.</p>
+        <a class="store-badge" href="https://apps.apple.com/sk/app/id6832107172?pt=129726386&amp;ct=web-footer-en&amp;mt=8"><img src="../../assets/badges/app-store-en.svg" alt="Download on the App Store" width="162" height="54"></a>
+        <p class="footer-social"><span>Follow us:</span> <a href="https://www.facebook.com/profile.php?id=61597168731425" rel="me noopener">Facebook</a><a href="https://www.instagram.com/theshoppieapp/" rel="me noopener">Instagram</a><a href="https://www.pinterest.com/shoppieapp/" rel="me noopener">Pinterest</a></p>
+      </div>
+      <nav class="footer-nav" aria-label="Shoppie">
+        <div class="footer-col"><h2 class="footer-h">App</h2><ul><li><a href="../funkcie/">Features</a></li><li><a href="../shoppie-1-2.html">What’s new in 1.2</a></li><li><a href="../#roadmap">What’s coming</a></li><li><a href="../about.html">About</a></li></ul></div>
+        <div class="footer-col"><h2 class="footer-h">Help</h2><ul><li><a href="../navody/">Guides</a></li><li><a href="../support.html">Support</a></li><li><a href="../accessibility.html">Accessibility</a></li><li><a href="mailto:christianm@outlook.sk">Email us</a></li></ul></div>
+        <div class="footer-col"><h2 class="footer-h">Tips and tools</h2><ul><li><a href="../blog/">Blog</a></li><li><a href="../nastroje/">Tools</a></li><li><a href="../index-kosika/">Basket Index</a></li></ul></div>
+        <div class="footer-col"><h2 class="footer-h">Privacy and legal</h2><ul><li><a href="../privacy.html">Privacy</a></li><li><a href="../legal.html">Legal notice</a></li><li class="footer-cookies"></li></ul></div>
+      </nav>
+    </div>
+    <p class="footer-bottom">© 2026 Christián Marušák · <a href="mailto:christianm@outlook.sk">christianm@outlook.sk</a></p>
   </div>
 </footer>
 </body>
