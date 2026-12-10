@@ -522,6 +522,7 @@ html.xmas body::after {
 }
 .rm-emoji { font-size: 24px; line-height: 1.2; }
 .rm-item h4 { margin: 0 0 2px; font-size: 17px; }
+.rm-item h4 small { margin-left: 6px; font-size: 13px; font-weight: 500; color: var(--text-2); white-space: nowrap; }
 .rm-item p { margin: 0; color: var(--text-2); font-size: 15px; line-height: 1.45; }
 .rm-now .rm-item { outline: 2px solid color-mix(in srgb, var(--green) 45%, transparent); }
 /* hmla: čím ďalej, tým rozmazanejšie; pri ukázaní myšou alebo ťuknutí sa zaostrí */
