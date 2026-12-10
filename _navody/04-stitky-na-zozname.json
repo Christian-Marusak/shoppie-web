@@ -194,14 +194,14 @@
         "Einkaufsliste sortieren",
         "mehrere Einkaufslisten"
       ],
-      "summary": "Wählen Sie im Artikelformular unter Tag einen Tag aus oder legen Sie einen Neuen Tag an. Den Tag eines Artikels auf der Liste ändern Sie, indem Sie darauf tippen und einen anderen Tag wählen oder ihn nach links wischen bzw. gedrückt halten → Tag. Tippen Sie über der Liste auf einen Tag, sehen Sie nur seine Artikel, ein weiterer Tipp zeigt wieder alles. Ihre Tags verwalten Sie unter Einstellungen → Liste &amp; Einkauf → Tags. Hatten Sie in Version 1.1 mehrere Listen, sind daraus Tags mit demselben Namen geworden.",
+      "summary": "Wählen Sie im Artikelformular unter Tag einen Tag aus oder legen Sie über „Neuer Tag“ einen neuen Tag an. Den Tag eines Artikels auf der Liste ändern Sie, indem Sie darauf tippen und einen anderen Tag wählen oder ihn nach links wischen bzw. gedrückt halten → Tag. Tippen Sie über der Liste auf einen Tag, sehen Sie nur seine Artikel, ein weiterer Tipp zeigt wieder alles. Ihre Tags verwalten Sie unter Einstellungen → Liste &amp; Einkauf → Tags. Hatten Sie in Version 1.1 mehrere Listen, sind daraus Tags mit demselben Namen geworden.",
       "steps": [
         {
           "title": "Tag im Artikelformular wählen",
           "text": "<p>Tippen Sie auf die grüne Taste <strong>+</strong>. Wählen Sie im Artikelformular unter <strong>Tag</strong> einen Tag aus, zum Beispiel <em>🌱 Garten</em>. Wählen Sie keinen, bleibt der Artikel ohne Tag.</p>"
         },
         {
-          "title": "Neuen Tag anlegen",
+          "title": "Einen neuen Tag anlegen",
           "text": "<p>Tippen Sie unter <strong>Tag</strong> auf <strong>Neuer Tag</strong>. Geben Sie einen Namen ein (zum Beispiel <em>Drogerie</em>) und wählen Sie ein Emoji und eine Farbe.</p>"
         },
         {
@@ -218,7 +218,7 @@
         },
         {
           "title": "Tags in den Einstellungen verwalten",
-          "text": "<p>Unter <strong>Einstellungen → Liste &amp; Einkauf → Tags</strong> können Sie Tags hinzufügen, umbenennen, Emoji oder Farbe ändern, die Reihenfolge anpassen oder Tags löschen. Löschen Sie einen Tag, bleiben seine Artikel ohne Tag auf der Liste – für den ganzen Haushalt. Steht derselbe Artikel dort schon, werden die Mengen addiert. Auch Verlauf, Vorrat und regelmäßige Artikel bleiben erhalten, nur ohne Tag. Ein gleicher regelmäßiger Artikel (derselbe Artikel, dieselbe Menge, derselbe Rhythmus und Tag) wird mit dem ohne Tag zusammengeführt, und die Mengen werden addiert.</p>"
+          "text": "<p>Unter <strong>Einstellungen → Liste &amp; Einkauf → Tags</strong> können Sie Tags hinzufügen, umbenennen, Emoji oder Farbe ändern, die Reihenfolge anpassen oder Tags löschen. Löschen Sie einen Tag, bleiben seine Artikel ohne Tag auf der Liste – für den ganzen Haushalt. Steht derselbe Artikel dort schon, werden die Mengen addiert. Auch Verlauf, Vorrat und regelmäßige Artikel bleiben erhalten, nur ohne Tag. Ein gleicher regelmäßiger Artikel (derselbe Artikel, dieselbe Menge, derselbe Rhythmus) wird mit dem ohne Tag zusammengeführt, und die Mengen werden addiert.</p>"
         }
       ],
       "faq": [
@@ -236,7 +236,7 @@
         },
         {
           "q": "Was passiert mit den Artikeln, wenn ich einen Tag lösche?",
-          "a": "Sie bleiben ohne Tag auf der Liste, bei allen im Haushalt. Steht derselbe Artikel dort schon, werden die Mengen addiert. Auch Verlauf, Vorrat und regelmäßige Artikel bleiben erhalten, nur ohne Tag. Ein gleicher regelmäßiger Artikel (derselbe Artikel, dieselbe Menge, derselbe Rhythmus und Tag) wird mit dem ohne Tag zusammengeführt, und die Mengen werden addiert."
+          "a": "Sie bleiben ohne Tag auf der Liste, bei allen im Haushalt. Steht derselbe Artikel dort schon, werden die Mengen addiert. Auch Verlauf, Vorrat und regelmäßige Artikel bleiben erhalten, nur ohne Tag. Ein gleicher regelmäßiger Artikel (derselbe Artikel, dieselbe Menge, derselbe Rhythmus) wird mit dem ohne Tag zusammengeführt, und die Mengen werden addiert."
         }
       ]
     }

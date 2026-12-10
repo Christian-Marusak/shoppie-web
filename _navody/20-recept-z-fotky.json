@@ -161,7 +161,7 @@
         },
         {
           "title": "Zur Liste hinzufügen",
-          "text": "<p>Tippen Sie auf <strong>Hinzufügen (N)</strong> – N ist die Zahl der ausgewählten Zutaten. Leuchtet über der Liste ein Tag, bekommen die Zutaten diesen Tag. Derselbe Artikel landet nicht doppelt auf der Liste.</p>"
+          "text": "<p>Tippen Sie auf <strong>Hinzufügen (N)</strong> – N ist die Zahl der ausgewählten Zutaten. Ist über der Liste ein Tag ausgewählt, bekommen die Zutaten diesen Tag. Derselbe Artikel landet nicht doppelt auf der Liste.</p>"
         }
       ],
       "faq": [

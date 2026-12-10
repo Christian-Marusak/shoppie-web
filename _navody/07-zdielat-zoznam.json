@@ -128,7 +128,7 @@
     "de": {
       "slug": "einkaufsliste-mit-familie-teilen-iphone",
       "title": "Einkaufsliste mit der Familie teilen – auf dem iPhone",
-      "description": "So können Sie die Einkaufsliste mit der Familie teilen: Laden Sie sie über iCloud in einen gemeinsamen Haushalt in Shoppie ein. Alle sehen Änderungen sofort.",
+      "description": "So können Sie die Einkaufsliste mit der Familie teilen: Laden Sie Ihre Familie über iCloud in einen gemeinsamen Haushalt in Shoppie ein. Alle sehen Änderungen sofort.",
       "keywords": [
         "Einkaufsliste mit der Familie teilen",
         "geteilte Einkaufsliste",
@@ -152,7 +152,7 @@
       "faq": [
         {
           "q": "Was wird mit dem Haushalt geteilt?",
-          "a": "Alles außer Garantien und Einstellungen: die Liste mit ihren Tags, Einkaufsverlauf, Vorrat, regelmäßige Artikel, Geschäfte mit ihrer Reihenfolge der Abteilungen, eigene Preise und Kundenkarten. Wer beitritt, bringt auch seine eigenen Artikel und Tags mit. Alle im Haushalt brauchen die neueste Version von Shoppie. Mehr dazu: <a href=\"../funkcie/geteilte-einkaufsliste.html\">Geteilte Einkaufsliste</a>."
+          "a": "Alles außer Garantien und Einstellungen: die Liste mit ihren Tags, Einkaufsverlauf, Vorrat, regelmäßige Artikel, Geschäfte mit der Reihenfolge ihrer Gänge, eigene Preise und Kundenkarten. Wer beitritt, bringt auch seine eigenen Artikel und Tags mit. Alle im Haushalt brauchen die neueste Version von Shoppie. Mehr dazu: <a href=\"../funkcie/geteilte-einkaufsliste.html\">Geteilte Einkaufsliste</a>."
         },
         {
           "q": "Braucht die eingeladene Person die App?",
@@ -160,7 +160,7 @@
         },
         {
           "q": "Was passiert, wenn ich eine Einladung in einen anderen Haushalt annehme?",
-          "a": "Sind Sie bereits in einem anderen Haushalt oder teilen Sie Ihren mit anderen, fragt Shoppie zuerst, ob Sie den Haushalt wechseln möchten, und ohne Bestätigung ändert sich nichts. Einen fremden Haushalt verlassen Sie, seine Liste verschwindet von Ihrem iPhone, die anderen behalten sie. Teilen Sie Ihren eigenen Haushalt, endet das Teilen und Ihre Liste zieht in den neuen Haushalt um. Teilen Sie ihn mit niemandem, fügt Shoppie Sie direkt hinzu."
+          "a": "Sind Sie bereits in einem anderen Haushalt oder teilen Sie Ihren mit anderen, fragt Shoppie zuerst, ob Sie den Haushalt wechseln möchten, und ohne Bestätigung ändert sich nichts. Sind Sie Mitglied eines fremden Haushalts, verlassen Sie ihn; seine Liste verschwindet von Ihrem iPhone, die anderen behalten sie. Teilen Sie Ihren eigenen Haushalt, endet das Teilen und Ihre Liste zieht in den neuen Haushalt um. Teilen Sie ihn mit niemandem, fügt Shoppie Sie direkt hinzu."
         }
       ]
     }
