@@ -1,0 +1,142 @@
+{
+  "id": "nakupny-zoznam-bez-reklam",
+  "date": "2026-12-10",
+  "time": "17:24",
+  "langs": {
+    "sk": {
+      "slug": "aplikacia-nakupny-zoznam-bez-reklam",
+      "title": "Nákupný zoznam bez reklám: ako overiť aplikáciu v App Store",
+      "description": "Nákupný zoznam bez reklám a sledovania: ako čítať štítok súkromia v App Store, vypnúť sledovanie v iPhone a kontrolný zoznam pred stiahnutím.",
+      "keywords": [
+        "nákupný zoznam bez reklám",
+        "aplikácia bez reklám iphone",
+        "štítok súkromia app store",
+        "nákupný zoznam bez registrácie"
+      ],
+      "summary": "Nákupný zoznam bez reklám spoznáte podľa štítku súkromia v App Store: najlepšie je označenie Data Not Collected, teda že vývojár nezbiera žiadne údaje. Varovaním je časť „Údaje, ktoré sa používajú na vaše sledovanie“ a Premium „bez reklám“. Štítok vypĺňa sám vývojár, preto je to dobrý prvý filter, nie záruka.",
+      "image_alt": "Prázdna papierová nákupná taška, ceruzka a malý zápisník na drevenom kuchynskom stole",
+      "body": "<p>Nákupný zoznam bez reklám nájsť nie je ťažké, ťažšie je overiť, čo aplikácia zadarmo robí s vašimi údajmi. Zoznam toho prezradí veľa: čo jete, kde nakupujete, aj kedy máte doma oslavu. Ukážeme, kde v App Store hľadať odpoveď, ako vypnúť sledovanie v iPhone a na čo sa pozrieť pred stiahnutím.</p>\n<h2>Ako zistiť, či je aplikácia naozaj bez reklám?</h2>\n<p>V App Store nenájdete jednoduchú nálepku „obsahuje reklamy“, akú poznáte z obchodu Google Play. Pomôžu však tri stopy: popis a cenník (ak Premium sľubuje „bez reklám“, bezplatná verzia ich má), štítok súkromia a recenzie. Stačí na to pár minút pred stiahnutím.</p>\n<p>Ak vo verzii zadarmo vidíte reklamy, takmer vždy to znamená aj zber údajov. Reklamné siete potrebujú vedieť, komu reklamu ukazujú.</p>\n<h2>Čo znamená štítok súkromia v App Store?</h2>\n<p>Je to časť stránky aplikácie, kde vývojár uvádza, aké údaje zbiera a na čo. Apple ju nazýva sekcia informácií o súkromí a nájdete ju pri každej aplikácii v App Store. Po ťuknutí na podrobnosti uvidíte aj účel, napríklad reklamu tretích strán.</p>\n<table><tr><th>Časť štítku</th><th>Čo znamená</th></tr>\n<tr><td>Údaje, ktoré sa používajú na vaše sledovanie</td><td>Údaje sa spájajú s údajmi z iných aplikácií a webov kvôli reklame alebo sa predávajú ďalej</td></tr>\n<tr><td>Údaje, ktoré sú s vami prepojené</td><td>Údaje sa ukladajú spolu s vašou totožnosťou, napríklad e-mailom</td></tr>\n<tr><td>Údaje, ktoré s vami nie sú prepojené</td><td>Zbierajú sa, ale bez priameho spojenia s vami, napríklad štatistika pádov</td></tr>\n<tr><td>Data Not Collected</td><td>Vývojár podľa vlastného vyhlásenia nezbiera nič</td></tr></table>\n<p>Zdroj: <a href=\"https://support.apple.com/sk-sk/102399\">podpora Apple o informáciách o súkromí</a> a <a href=\"https://developer.apple.com/support/app-privacy-on-the-app-store/\">pravidlá pre vývojárov</a>.</p>\n<h2>Dá sa štítku súkromia veriť?</h2>\n<p>Ako prvému filtru áno, ako záruke nie. Apple píše, že informácie nahlasujú sami vývojári. Výskumníci v roku 2022 sledovali, čo 1 687 aplikácií z nemeckého App Store naozaj posiela, a aspoň 276 z nich, teda zhruba každá šiesta, odosielalo údaje, ktoré na štítku chýbali.</p>\n<p>Zdroj: <a href=\"https://petsymposium.org/popets/2022/popets-2022-0119.php\">štúdia Keeping Privacy Labels Honest (PETS 2022)</a>. Preto sa oplatí pozrieť aj na zásady ochrany súkromia a na to, či aplikácia vôbec potrebuje server.</p>\n<h2>Ako v iPhone zakázať sledovanie?</h2>\n<p>Keď sa aplikácia spýta, či vás môže sledovať, ťuknite na Požiadať apku o nesledovanie. Pre všetky naraz otvorte Nastavenia → Súkromie a bezpečnosť → Sledovanie a vypnite Povoliť apkám žiadať o sledovanie. Aplikácie sa potom nemôžu pýtať a berie sa to ako odmietnutie.</p>\n<p>Platí to od iOS 14.5. Funkcie aplikácie vám ostanú, len nedostane reklamný identifikátor iPhonu. Zdroj: <a href=\"https://support.apple.com/sk-sk/102420\">podpora Apple</a>.</p>\n<h2>Kontrolný zoznam pred stiahnutím</h2>\n<p>Týchto sedem otázok si položte pri každom nákupnom zozname zadarmo. Ak na väčšinu odpoviete „áno“, je to dobrá voľba. Ak vás aplikácia hneď po spustení pýta e-mail a súhlas so sledovaním, buďte opatrní.</p>\n<ol><li>Je na štítku Data Not Collected alebo aspoň chýba časť o sledovaní?</li>\n<li>Neponúka Premium „odstránenie reklám“?</li>\n<li>Dá sa zoznam používať bez registrácie a bez e-mailu?</li>\n<li>Synchronizuje sa cez iCloud, ktorý už máte, a nie cez server vývojára?</li>\n<li>Pýta si len povolenia, ktoré dávajú zmysel (fotoaparát na sken bločku, poloha len v obchode)?</li>\n<li>Píšu recenzie za posledné mesiace o reklamách alebo vyskakovacích oknách?</li>\n<li>Viete z popisu, kto aplikáciu robí a ako zarába?</li></ol>\n<h2>Prečo niektoré nákupné zoznamy chcú registráciu?</h2>\n<p>Väčšinou kvôli zdieľaniu. Ak sa zoznam synchronizuje cez server vývojára, server musí vedieť, kto ste, a preto chce e-mail a heslo. Na iPhone sa to dá aj inak: cez súkromný iCloud, kde údaje ostávajú v ekosystéme Apple a vývojár k nim nemá prístup.</p>\n<p>Prehľad deviatich aplikácií aj so štítkami súkromia nájdete v porovnaní <a href=\"najlepsie-aplikacie-na-nakupny-zoznam.html\">aplikácia na nákupný zoznam</a>. Ak vám stačí vstavaný zoznam, pozrite si <a href=\"nakupny-zoznam-v-pripomienkach-iphone.html\">nákupný zoznam v Pripomienkach</a>.</p>\n<h2>Ako to máme v Shoppie</h2>\n<p>Shoppie je naša aplikácia, preto ju hodnoťte rovnakým kontrolným zoznamom. Je zadarmo, bez reklám a bez registrácie a v App Store má označenie Data Not Collected. Nemá žiadny server ani analytiku, zoznam je vo vašom iPhone a v súkromnom iCloude.</p>\n<ul><li>S rodinou ho zdieľate cez spoločnú domácnosť v iCloude, bez e-mailu a hesla.</li>\n<li>Fotoaparát slúži napríklad na sken bločku či vernostnej karty, text sa číta priamo v iPhone.</li>\n<li>Polohu používa len v režime v obchode pri otvorenej aplikácii a neukladá ju.</li>\n<li>Nevýhoda: Shoppie je len pre iPhone s iOS 26.</li></ul>\n<p>Podrobnosti sú na stránke <a href=\"../funkcie/nakupny-zoznam-bez-registracie.html\">nákupný zoznam bez registrácie a bez reklám</a>.</p>",
+      "faq": [
+        {
+          "q": "Existuje nákupný zoznam zadarmo bez reklám?",
+          "a": "Áno. Bez reklám sú napríklad Pripomienky v iPhone aj Shoppie. Pri ostatných si pozrite štítok súkromia a cenník v App Store."
+        },
+        {
+          "q": "Čo znamená Data Not Collected v App Store?",
+          "a": "Že vývojár podľa vlastného vyhlásenia z aplikácie nezbiera žiadne údaje. Je to najlepšie možné označenie na štítku súkromia."
+        },
+        {
+          "q": "Ako vypnem sledovanie aplikácií v iPhone?",
+          "a": "Otvorte Nastavenia → Súkromie a bezpečnosť → Sledovanie a vypnite Povoliť apkám žiadať o sledovanie."
+        },
+        {
+          "q": "Prečo aplikácia na nákupný zoznam chce e-mail?",
+          "a": "Zvyčajne preto, že zoznam synchronizuje cez vlastný server. Aplikácie, ktoré používajú iCloud, e-mail nepotrebujú."
+        }
+      ]
+    },
+    "cs": {
+      "slug": "aplikace-nakupni-seznam-bez-reklam",
+      "title": "Nákupní seznam bez reklam: jak prověřit aplikaci v App Storu",
+      "description": "Nákupní seznam bez reklam a sledování: jak číst štítek soukromí v App Storu, vypnout sledování v iPhonu a co zkontrolovat před stažením.",
+      "keywords": [
+        "nákupní seznam bez reklam",
+        "aplikace bez reklam iphone",
+        "ochrana soukromí app store",
+        "nákupní seznam bez registrace"
+      ],
+      "summary": "Nákupní seznam bez reklam poznáte podle údajů o soukromí v App Storu: nejlepší je označení Data Not Collected, tedy že vývojář nesbírá žádná data. Varováním je část „Údaje sloužící k vašemu sledování“ a Premium „bez reklam“. Údaje vyplňuje sám vývojář, proto jde o dobrý první filtr, ne o záruku.",
+      "image_alt": "Prázdná papírová taška na nákup, tužka a malý zápisník na dřevěném kuchyňském stole",
+      "body": "<p>Nákupní seznam bez reklam najít není těžké, těžší je ověřit, co aplikace zdarma dělá s vašimi daty. Seznam toho prozradí hodně: co jíte, jestli chodíte do Lidlu nebo do Albertu, i kdy máte doma oslavu. Ukážeme, kde v App Storu hledat odpověď, jak vypnout sledování v iPhonu a co zkontrolovat před stažením.</p>\n<h2>Jak zjistit, jestli je aplikace opravdu bez reklam?</h2>\n<p>V App Storu nenajdete jednoduchou nálepku „obsahuje reklamy“, jakou znáte z obchodu Google Play. Pomohou ale tři stopy: popis a ceník (když Premium slibuje „bez reklam“, verze zdarma je má), údaje o soukromí a recenze. Stačí na to pár minut před stažením.</p>\n<p>Když ve verzi zdarma vidíte reklamy, skoro vždy to znamená i sběr dat. Reklamní sítě potřebují vědět, komu reklamu ukazují.</p>\n<h2>Co znamená ochrana soukromí v App Storu?</h2>\n<p>Je to část stránky aplikace, kde vývojář uvádí, jaká data sbírá a k čemu. Najdete ji u každé aplikace v App Storu v sekci Ochrana soukromí v aplikaci. Po klepnutí na podrobnosti uvidíte i účel, například reklamu třetích stran.</p>\n<table><tr><th>Část štítku</th><th>Co znamená</th></tr>\n<tr><td>Údaje sloužící k vašemu sledování</td><td>Data se spojují s daty z jiných aplikací a webů kvůli reklamě nebo se prodávají dál</td></tr>\n<tr><td>Údaje spojené s vámi</td><td>Data se ukládají spolu s vaší identitou, například e-mailem</td></tr>\n<tr><td>Údaje nespojené s vámi</td><td>Sbírají se, ale bez přímého spojení s vámi, například statistika pádů</td></tr>\n<tr><td>Data Not Collected</td><td>Vývojář podle vlastního prohlášení nesbírá nic</td></tr></table>\n<p>Zdroj: <a href=\"https://support.apple.com/cs-cz/102399\">podpora Apple o ochraně soukromí v App Storu</a> a <a href=\"https://developer.apple.com/support/app-privacy-on-the-app-store/\">pravidla pro vývojáře</a>.</p>\n<h2>Dá se štítku soukromí věřit?</h2>\n<p>Jako prvnímu filtru ano, jako záruce ne. Apple píše, že informace poskytují sami vývojáři. Výzkumníci v roce 2022 sledovali, co 1 687 aplikací z německého App Storu opravdu posílá, a nejméně 276 z nich, tedy zhruba každá šestá, odesílalo data, která na štítku chyběla.</p>\n<p>Zdroj: <a href=\"https://petsymposium.org/popets/2022/popets-2022-0119.php\">studie Keeping Privacy Labels Honest (PETS 2022)</a>. Proto se vyplatí podívat i na zásady ochrany soukromí a na to, jestli aplikace vůbec potřebuje server.</p>\n<h2>Jak v iPhonu zakázat sledování?</h2>\n<p>Když se aplikace zeptá, jestli vás může sledovat, klepněte na Požádat aplikaci o nesledování. Pro všechny najednou otevřete Nastavení → Soukromí a zabezpečení → Sledování a vypněte Povolit aplikacím žádosti o sledování. Aplikace se pak nemohou ptát a bere se to jako odmítnutí.</p>\n<p>Platí to od iOS 14.5. Funkce aplikace vám zůstanou, jen nedostane reklamní identifikátor iPhonu. Zdroj: <a href=\"https://support.apple.com/cs-cz/102420\">podpora Apple</a>.</p>\n<h2>Kontrolní seznam před stažením</h2>\n<p>Těchto sedm otázek si položte u každého nákupního seznamu zdarma. Když na většinu odpovíte „ano“, je to dobrá volba. Pokud po vás aplikace hned po spuštění chce e-mail a souhlas se sledováním, buďte opatrní.</p>\n<ol><li>Je u ní Data Not Collected, nebo aspoň chybí část o sledování?</li>\n<li>Nenabízí Premium „odstranění reklam“?</li>\n<li>Dá se seznam používat bez registrace a bez e-mailu?</li>\n<li>Synchronizuje se přes iCloud, který už máte, a ne přes server vývojáře?</li>\n<li>Chce jen oprávnění, která dávají smysl (fotoaparát na sken účtenky, poloha jen v obchodě)?</li>\n<li>Píšou recenze za poslední měsíce o reklamách nebo vyskakovacích oknech?</li>\n<li>Víte z popisu, kdo aplikaci dělá a jak vydělává?</li></ol>\n<h2>Proč některé nákupní seznamy chtějí registraci?</h2>\n<p>Většinou kvůli sdílení. Pokud se seznam synchronizuje přes server vývojáře, server musí vědět, kdo jste, a proto chce e-mail a heslo. Na iPhonu to jde i jinak: přes soukromý iCloud, kde data zůstávají u Apple a vývojář k nim nemá přístup.</p>\n<p>Přehled devíti aplikací i s údaji o soukromí najdete ve srovnání <a href=\"nejlepsi-aplikace-na-nakupni-seznam.html\">aplikace na nákupní seznam</a>. Pokud vám stačí vestavěný seznam, podívejte se na <a href=\"nakupni-seznam-v-pripominkach-iphone.html\">nákupní seznam v Připomínkách</a>.</p>\n<h2>Jak to máme v Shoppie</h2>\n<p>Shoppie je naše aplikace, proto ji hodnoťte stejným kontrolním seznamem. Je zdarma, bez reklam a bez registrace a v App Storu má označení Data Not Collected. Nemá žádný server ani analytiku, seznam je ve vašem iPhonu a v soukromém iCloudu.</p>\n<ul><li>S rodinou ho sdílíte přes společnou domácnost v iCloudu, bez e-mailu a hesla.</li>\n<li>Fotoaparát slouží například ke skenování účtenek či věrnostních karet, text se čte přímo v iPhonu.</li>\n<li>Polohu používá jen v režimu v obchodě při otevřené aplikaci a neukládá ji.</li>\n<li>Nevýhoda: Shoppie je jen pro iPhone s iOS 26.</li></ul>\n<p>Podrobnosti jsou na stránce <a href=\"../funkcie/nakupni-seznam-bez-registrace.html\">nákupní seznam bez registrace a bez reklam</a>.</p>",
+      "faq": [
+        {
+          "q": "Existuje nákupní seznam zdarma bez reklam?",
+          "a": "Ano. Bez reklam jsou například Připomínky v iPhonu i Shoppie. U ostatních se podívejte na údaje o soukromí a ceník v App Storu."
+        },
+        {
+          "q": "Co znamená Data Not Collected v App Storu?",
+          "a": "Že vývojář podle vlastního prohlášení z aplikace nesbírá žádná data. Je to nejlepší možné označení v údajích o soukromí."
+        },
+        {
+          "q": "Jak vypnu sledování aplikací v iPhonu?",
+          "a": "Otevřete Nastavení → Soukromí a zabezpečení → Sledování a vypněte Povolit aplikacím žádosti o sledování."
+        },
+        {
+          "q": "Proč aplikace na nákupní seznam chce e-mail?",
+          "a": "Obvykle proto, že seznam synchronizuje přes vlastní server. Aplikace, které používají iCloud, e-mail nepotřebují."
+        }
+      ]
+    },
+    "en": {
+      "slug": "grocery-list-app-without-ads",
+      "title": "Grocery list app without ads: how to check the App Store",
+      "description": "Find a grocery list app without ads or tracking: how to read App Store privacy labels, turn off app tracking on iPhone, and a checklist.",
+      "keywords": [
+        "grocery list app without ads",
+        "ad free grocery list app",
+        "app store privacy label",
+        "grocery list app no sign up"
+      ],
+      "summary": "A grocery list app without ads usually shows it in its App Store privacy label: the best result is Data Not Collected. Warning signs are a Data Used to Track You section and a paid tier that removes ads. Developers fill in the label themselves, so treat it as a first filter, not a guarantee.",
+      "image_alt": "Empty paper shopping bag, a pencil and a small notebook on a wooden kitchen table",
+      "body": "<p>Finding a grocery list app without ads is easy; finding out what a free app does with your data is harder. A shopping list says a lot about you: what you eat, where you shop and when you have guests. Here is where to look in the App Store, how to stop tracking on your iPhone, and what to check before you download.</p>\n<h2>How can you tell if an app really has no ads?</h2>\n<p>The App Store has no simple “contains ads” badge like the one on Google Play. Three clues help instead: the description and pricing (if Premium promises “no ads”, the free version has them), the privacy label, and recent reviews. Checking takes a couple of minutes.</p>\n<p>If the free version shows ads, it almost always collects data too. Ad networks need to know who they are showing ads to.</p>\n<h2>What does the App Store privacy label mean?</h2>\n<p>It is the part of an app’s page where the developer lists what data it collects and why. You find it on every App Store product page. Tap for details to see the purpose as well, such as third-party advertising.</p>\n<table><tr><th>Label section</th><th>What it means</th></tr>\n<tr><td>Data Used to Track You</td><td>Data is combined with data from other companies’ apps and websites for ads, or shared with data brokers</td></tr>\n<tr><td>Data Linked to You</td><td>Data is stored with your identity, for example your email</td></tr>\n<tr><td>Data Not Linked to You</td><td>Collected, but without direct identifiers, for example crash statistics</td></tr>\n<tr><td>Data Not Collected</td><td>The developer states it collects nothing</td></tr></table>\n<p>Sources: <a href=\"https://support.apple.com/en-us/102399\">Apple Support on App Store privacy</a> and <a href=\"https://developer.apple.com/support/app-privacy-on-the-app-store/\">Apple’s rules for developers</a>.</p>\n<h2>Can you trust privacy labels?</h2>\n<p>As a first filter, yes; as a guarantee, no. Apple says the information is self-reported by the developer. In 2022 researchers watched what 1,687 apps from the German App Store actually sent, and at least 276 of them, roughly one in six, sent data their label did not mention.</p>\n<p>Source: <a href=\"https://petsymposium.org/popets/2022/popets-2022-0119.php\">Keeping Privacy Labels Honest (PETS 2022)</a>. So it is worth reading the privacy policy too, and asking whether the app needs a server at all.</p>\n<h2>How do you stop apps tracking you on iPhone?</h2>\n<p>When an app asks to track you, tap Ask App Not to Track. To block all requests, go to Settings → Privacy &amp; Security → Tracking and turn off Allow Apps to Request to Track. Apps then cannot ask, and every request counts as a no.</p>\n<p>This applies from iOS 14.5. You keep all of the app’s features; it just does not get your iPhone’s advertising identifier. Source: <a href=\"https://support.apple.com/en-us/102420\">Apple Support</a>.</p>\n<h2>Checklist before you download</h2>\n<p>Ask these seven questions about any free grocery list app. If most answers are yes, it is a good choice. If the app asks for your email and permission to track straight after the first launch, be careful.</p>\n<ol><li>Does the label say Data Not Collected, or at least have no tracking section?</li>\n<li>Is there no paid “remove ads” option?</li>\n<li>Can you use the list with no sign-up and no email?</li>\n<li>Does it sync through your own iCloud rather than the developer’s server?</li>\n<li>Does it ask only for permissions that make sense (camera for receipts, location only in the shop)?</li>\n<li>Do recent reviews mention ads or pop-ups?</li>\n<li>Can you tell from the description who makes it and how they earn money?</li></ol>\n<h2>Why do some grocery list apps want you to sign up?</h2>\n<p>Mostly for sharing. If the list syncs through the developer’s server, the server has to know who you are, so it asks for an email and password. On iPhone there is another way: private iCloud sync, where your data stays with Apple and the developer cannot see it.</p>\n<p>For nine apps compared side by side, privacy labels included, see <a href=\"best-shopping-list-apps.html\">the best grocery list apps</a>. If a built-in list is enough, read about a <a href=\"grocery-list-in-reminders-iphone.html\">grocery list in Reminders</a>.</p>\n<h2>How Shoppie handles this</h2>\n<p>Shoppie is our own app, so judge it by the same checklist. It is free, with no ads and no sign-up, and its App Store label says Data Not Collected. It has no server and no analytics; your list stays on your iPhone and in your private iCloud.</p>\n<ul><li>You share it with your household through iCloud, with no email or password.</li>\n<li>The camera is used for things like scanning receipts or loyalty cards, and the text is read on your iPhone.</li>\n<li>Location is used only in Store mode while Shoppie is open, and it is not stored.</li>\n<li>The downside: Shoppie runs only on iPhone with iOS 26.</li></ul>\n<p>Details are on the <a href=\"../funkcie/private-shopping-list-app.html\">private shopping list app</a> page.</p>",
+      "faq": [
+        {
+          "q": "Is there a free grocery list app without ads?",
+          "a": "Yes. Reminders on iPhone and Shoppie are both free and ad-free. For others, check the privacy label and pricing in the App Store."
+        },
+        {
+          "q": "What does Data Not Collected mean in the App Store?",
+          "a": "The developer states that it collects no data from the app. It is the best result a privacy label can show."
+        },
+        {
+          "q": "How do I turn off app tracking on iPhone?",
+          "a": "Go to Settings → Privacy & Security → Tracking and turn off Allow Apps to Request to Track."
+        },
+        {
+          "q": "Why does a grocery list app need my email?",
+          "a": "Usually because it syncs the list through its own server. Apps that use iCloud don’t need your email."
+        }
+      ]
+    },
+    "de": {
+      "slug": "einkaufsliste-app-ohne-werbung",
+      "title": "Einkaufsliste App ohne Werbung: So prüfen Sie den App Store",
+      "description": "Einkaufsliste App ohne Werbung und Tracking finden: Datenschutzangaben im App Store lesen, Tracking am iPhone abschalten und eine Checkliste.",
+      "keywords": [
+        "einkaufsliste app ohne werbung",
+        "einkaufsliste app kostenlos ohne werbung",
+        "datenschutz app store angaben",
+        "einkaufsliste ohne anmeldung"
+      ],
+      "summary": "Eine Einkaufsliste App ohne Werbung erkennen Sie an den Datenschutzangaben im App Store: am besten ist „Keine Daten erfasst“. Warnzeichen sind der Abschnitt „Für Tracking verwendete Daten“ und ein Abo, das Werbung entfernt. Die Angaben macht der Entwickler selbst, sie sind also ein erster Filter, keine Garantie.",
+      "image_alt": "Leere Papiertüte für den Einkauf, ein Bleistift und ein kleines Notizbuch auf einem Holztisch in der Küche",
+      "body": "<p>Eine Einkaufsliste App ohne Werbung zu finden ist nicht schwer. Schwieriger ist es herauszufinden, was eine kostenlose App mit Ihren Daten macht. Eine Einkaufsliste verrät viel: was Sie essen, ob Sie zu Aldi oder Edeka gehen und wann Sie Gäste haben. Wir zeigen, wo Sie im App Store nachsehen, wie Sie Tracking am iPhone abschalten und was Sie vor dem Laden prüfen.</p>\n<h2>Woran erkennen Sie, ob eine App wirklich werbefrei ist?</h2>\n<p>Im App Store gibt es keinen einfachen Hinweis „enthält Werbung“, wie Sie ihn von Google Play kennen. Drei Spuren helfen trotzdem: Beschreibung und Preise (verspricht ein Abo „ohne Werbung“, hat die Gratisversion welche), die Datenschutzangaben und aktuelle Bewertungen.</p>\n<p>Zeigt die Gratisversion Werbung, werden fast immer auch Daten erfasst. Werbenetzwerke müssen wissen, wem sie Anzeigen zeigen.</p>\n<h2>Was bedeuten die Datenschutzangaben im App Store?</h2>\n<p>Das ist der Bereich auf der App-Seite, in dem der Entwickler angibt, welche Daten er erfasst und wofür. Sie finden ihn bei jeder App im App Store. Tippen Sie auf die Details, sehen Sie auch den Zweck, etwa Werbung von Drittanbietern.</p>\n<table><tr><th>Abschnitt</th><th>Was er bedeutet</th></tr>\n<tr><td>Für Tracking verwendete Daten</td><td>Daten werden für Werbung mit Daten aus Apps und Websites anderer Firmen verknüpft oder an Datenhändler weitergegeben</td></tr>\n<tr><td>Verknüpfte Daten</td><td>Daten werden mit Ihrer Identität gespeichert, etwa mit Ihrer E-Mail-Adresse</td></tr>\n<tr><td>Nicht verknüpfte Daten</td><td>Werden erfasst, aber ohne direkten Bezug zu Ihnen, etwa Absturzberichte</td></tr>\n<tr><td>Keine Daten erfasst</td><td>Der Entwickler erklärt, dass er nichts erfasst</td></tr></table>\n<p>Quellen: <a href=\"https://support.apple.com/de-de/102399\">Apple Support zum Datenschutz im App Store</a> und <a href=\"https://developer.apple.com/support/app-privacy-on-the-app-store/\">Apples Regeln für Entwickler</a>.</p>\n<h2>Kann man den Datenschutzangaben trauen?</h2>\n<p>Als erstem Filter ja, als Garantie nein. Apple schreibt, dass die Angaben von den Entwicklern selbst stammen. Forschende haben 2022 untersucht, was 1.687 Apps aus dem deutschen App Store tatsächlich senden: Mindestens 276 davon, also etwa jede sechste, schickten Daten, die in den Angaben fehlten.</p>\n<p>Quelle: <a href=\"https://petsymposium.org/popets/2022/popets-2022-0119.php\">Studie Keeping Privacy Labels Honest (PETS 2022)</a>. Ein Blick in die Datenschutzerklärung lohnt sich also, ebenso die Frage, ob die App überhaupt einen Server braucht.</p>\n<h2>Wie schalten Sie Tracking am iPhone ab?</h2>\n<p>Fragt eine App, ob sie Sie tracken darf, lehnen Sie ab. Für alle Apps auf einmal öffnen Sie Einstellungen → Datenschutz &amp; Sicherheit → Tracking und schalten „Apps erlauben, Tracking anzufordern“ aus. Dann können Apps nicht mehr fragen, und jede Anfrage gilt als abgelehnt.</p>\n<p>Das gilt ab iOS 14.5. Alle Funktionen bleiben erhalten, nur die Werbe-ID Ihres iPhones bekommt die App nicht. Quelle: <a href=\"https://support.apple.com/de-de/102420\">Apple Support</a>.</p>\n<h2>Checkliste vor dem Laden</h2>\n<p>Stellen Sie diese sieben Fragen bei jeder kostenlosen Einkaufsliste. Lautet die Antwort meist „ja“, ist die App eine gute Wahl. Verlangt sie gleich beim ersten Start Ihre E-Mail-Adresse und die Erlaubnis zum Tracking, seien Sie vorsichtig.</p>\n<ol><li>Steht in den Angaben „Keine Daten erfasst“ oder fehlt zumindest der Tracking-Abschnitt?</li>\n<li>Gibt es kein Abo zum „Werbung entfernen“?</li>\n<li>Lässt sich die Liste ohne Registrierung und ohne E-Mail nutzen?</li>\n<li>Synchronisiert sie über Ihre eigene iCloud statt über den Server des Entwicklers?</li>\n<li>Fragt sie nur nach sinnvollen Berechtigungen (Kamera für Kassenbons, Standort nur im Geschäft)?</li>\n<li>Erwähnen aktuelle Bewertungen Werbung oder Pop-ups?</li>\n<li>Erkennen Sie in der Beschreibung, wer die App macht und wie sie Geld verdient?</li></ol>\n<h2>Warum wollen manche Einkaufslisten eine Registrierung?</h2>\n<p>Meist wegen des Teilens. Läuft die Liste über den Server des Entwicklers, muss dieser wissen, wer Sie sind, und verlangt E-Mail und Passwort. Auf dem iPhone geht es auch anders: über Ihre private iCloud, bei der die Daten bei Apple bleiben und der Entwickler sie nicht sieht.</p>\n<p>Wenn Ihnen die eingebaute Liste reicht, lesen Sie unsere Anleitung zur <a href=\"einkaufsliste-in-erinnerungen-iphone.html\">Einkaufsliste in Erinnerungen</a>.</p>\n<h2>So machen wir es bei Shoppie</h2>\n<p>Shoppie ist unsere eigene App, prüfen Sie sie also mit derselben Checkliste. Sie ist kostenlos, ohne Werbung und ohne Registrierung, im App Store steht „Keine Daten erfasst“. Es gibt keinen Server und keine Analyse, die Liste liegt auf Ihrem iPhone und in Ihrer privaten iCloud.</p>\n<ul><li>Mit dem Haushalt teilen Sie sie über iCloud, ohne E-Mail und Passwort.</li>\n<li>Die Kamera dient etwa zum Scannen von Kassenbons oder Kundenkarten, gelesen wird direkt auf dem iPhone.</li>\n<li>Den Standort nutzt Shoppie nur im Einkaufsmodus bei geöffneter App und speichert ihn nicht.</li>\n<li>Der Nachteil: Shoppie läuft nur auf dem iPhone mit iOS 26.</li></ul>\n<p>Details finden Sie auf der Seite <a href=\"../funkcie/einkaufsliste-ohne-anmeldung.html\">Einkaufsliste ohne Anmeldung</a>.</p>",
+      "faq": [
+        {
+          "q": "Gibt es eine kostenlose Einkaufsliste App ohne Werbung?",
+          "a": "Ja. Erinnerungen auf dem iPhone und Shoppie sind kostenlos und werbefrei. Bei anderen Apps prüfen Sie die Datenschutzangaben und Preise im App Store."
+        },
+        {
+          "q": "Was bedeutet „Keine Daten erfasst“ im App Store?",
+          "a": "Der Entwickler erklärt, dass er über die App keine Daten erfasst. Das ist die beste mögliche Angabe."
+        },
+        {
+          "q": "Wie schalte ich App-Tracking am iPhone aus?",
+          "a": "Öffnen Sie Einstellungen → Datenschutz & Sicherheit → Tracking und schalten Sie „Apps erlauben, Tracking anzufordern“ aus."
+        },
+        {
+          "q": "Warum verlangt eine Einkaufslisten-App meine E-Mail-Adresse?",
+          "a": "Meist, weil sie die Liste über einen eigenen Server synchronisiert. Apps, die iCloud nutzen, brauchen keine E-Mail-Adresse."
+        }
+      ]
+    }
+  },
+  "image": {
+    "file": "assets/blog/nakupny-zoznam-bez-reklam.webp",
+    "thumb": "assets/blog/nakupny-zoznam-bez-reklam-640.webp",
+    "share": "assets/blog/nakupny-zoznam-bez-reklam.jpg",
+    "width": 1376,
+    "height": 768
+  }
+}
