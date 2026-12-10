@@ -27,7 +27,7 @@ TYKANIE = {
 # Funkcie, ktoré Shoppie NEMÁ – nesmú sa spomínať v súvislosti s aplikáciou
 NOT_FEATURES = r"(rozpočet|rozpočt|budget|porovn\w* cien|porovn\w* ceny|srovn\w* cen|compare prices|price comparison|preisvergleich|" \
                r"apple watch|android|export|mac\b|webov[áa] verzi|web version|prihlás|přihláš|sign in|log in|účet|account|" \
-               r"haushaltsbuch|webversion|einloggen|konto)"
+               r"haushaltsbuch|webversion|einloggen|konto|samostatn\w* (?:zoznam|seznam)|separate[^.]{0,20}list|eigene\w* liste)"
 APP_WORDS = r"(shoppie|aplikáci|aplikaci|the app\b|in the app|die app\b|der app\b)"
 
 

@@ -132,11 +132,11 @@ Ak článok `"de"` má, platia preň všetky kontroly `check.py` ako pre ostatn�
    bez zbytočných nákupov. Píš ich 1–3 týždne pred akciou (Black Friday budúceho roka v októbri).
 3. **Ekonomika domácnosti:** rodinný rozpočet na potraviny, koľko stojí jedlo pre domácnosť v SK a CZ, ako znížiť
    výdavky, metóda obálok, koľko eur stojí vyhodené jedlo. Len praktické rady o domácnosti, **žiadne rady o investovaní,
-   úveroch ani finančných produktoch.** Shoppie nemá rozpočet ani štatistiky výdavkov – nespájaj ho s nimi.
+   úveroch ani finančných produktoch.** Shoppie nemá rozpočet. Od 1.2 má štatistiky výdavkov a odhad nákupu (vždy len orientačné, „asi“) – spomeň ich len tak, ako sú opísané nižšie, nikdy ako rozpočet.
 4. **Hotové nákupné zoznamy:** „Nákupný zoznam na [Vianoce / guláš / grilovačku / týždenný nákup pre 4-člennú rodinu /
    chatu / sťahovanie …]“. Zoznam ako odrážky `ul` rozdelené podľa kategórií (`h2`/`h3`), s množstvami, ktoré
    si čitateľ upraví. Pridaj aj tip, ako zoznam použiť v Shoppie, ale len funkciami zo zoznamu nižšie
-   (napr. samostatný zoznam, koliesko obľúbených, pravidelné položky). **Netvrď, že sa zoznam dá do Shoppie
+   (napr. štítok „Vianoce“, koliesko obľúbených, pravidelné položky). **Netvrď, že sa zoznam dá do Shoppie
    naimportovať alebo zdieľať z webu** – to zatiaľ nejde.
 5. **Spotreba a menej vyhadzovania jedla:** skladovanie, dátumy spotreby, mrazenie, zvyšky.
 6. **Sezónne témy** (sviatky, grilovanie, návrat do školy, Veľká noc, chata). Píš ich **2–3 týždne vopred**.
@@ -225,7 +225,7 @@ Veľkej Británie u nás nemusia platiť (napr. vajcia sa v USA umývajú, v EÚ
 - Koliesko obľúbených (podržanie +), obsah si nastavíte sami. Dva vzhľady: „Viac položiek“ (7) a „Celé názvy“ (5).
 - Vymazanie viacerých položiek naraz: ••• → Vybrať → Vymazať vybrané (aj v Spotrebe).
 - Návrhy: učí sa z vašich nákupov a navrhne, čo asi dochádza.
-- Viac zoznamov (napr. samostatný zoznam „Vianoce“).
+- Štítky (od 1.2): jeden zoznam pre celú domácnosť, veci označíte štítkom (napr. 🎄 Vianoce) a jedným ťuknutím nad zoznamom zobrazíte len ich. Viac zoznamov v 1.2 už nie je – **nepíš „samostatný zoznam / separate list / eigene Liste“**, píš „označte štítkom“ (CS „štítkem“, EN „tag“, DE „Tag“).
 - Dokončenie nákupu → História (obchod, počet položiek), potiahnutím doprava položku znova pridáte.
 - Sken bločku: rozpozná produkty aj ceny vrátane zliav, priamo v iPhone, aj offline. Pri neistom riadku ponúkne
   „Možno niečo iné?“; opravu si pre daný obchod zapamätá (len v tomto iPhone).
