@@ -1,0 +1,11 @@
+# GitHub Pages: Jekyll len kopíruje verejné súbory. Priečinky začínajúce „_“ (zdroje, generátory, poznámky)
+# vynechá sám; tu sú vynechané aj interné .md súbory v koreni, aby neboli verejné (audit 10. 12. 2026).
+# HTML stránky nemajú front matter, takže ich Jekyll neupravuje.
+exclude:
+  - README.md
+  - RELEASE-1.2.md
+  - "RELEASE-*.md"
+  - social
+  - .claude
+  - _config.yml
+plugins: []
