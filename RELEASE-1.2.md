@@ -24,25 +24,25 @@ Vetva `release-1.2` obsahuje pripravené zmeny. Zverejniť **až v deň, keď 1.
 
 - [ ] Snímky 1.2 pre funkcie História nákupov a Spoločná domácnosť (teraz snímka prepínača zoznamov 1.1) a pre nové návody Štítky na zozname a Recept z fotky.
 
-- [ ] **Nemecké texty kontroluje chat webu** (`de/*.html`, `"de"` v `_funkcie/*.json` a `_navody/*.json`). Christian nemčinu neovláda a nikoho takého nepozná (9. 12. 2026), kontrolu nerobí. 10. 12.: názvy tlačidiel a cesty v nastaveniach porovnané s nemčinou v aplikácii (build 21) – sedia, opravené „Neuer Tag“.
+- [x] **Nemecké texty kontroluje chat webu** (`de/*.html`, `"de"` v `_funkcie/*.json` a `_navody/*.json`). Christian nemčinu neovláda a nikoho takého nepozná (9. 12. 2026), kontrolu nerobí. 10. 12.: názvy tlačidiel a cesty v nastaveniach porovnané s nemčinou v aplikácii (build 21) – sedia, opravené „Neuer Tag“.
 - [x] Dátum v `sk/cs/en/de/privacy.html`: „Účinné od 18. 11. 2026 · Aktualizované 9. 12. 2026“. Zásady 1.2 pripravené na zverejnenie už pred review (9. 12. 2026), veta o polohe opravená: neukladá sa a nám sa neposiela, obchody v okolí vyhľadajú Apple Mapy (aj v režime v obchode a v DE súkromí).
 - [x] Galéria na úvode (10. 12. 2026): 10 obrázkov z App Store 1.2 v SK/CS/EN/DE (`assets/img/<jazyk>/a12_*.webp`, trieda `shots-10`, na širokej obrazovke 2 rady po 5); veta „Die Bildschirmfotos zeigen die englische Version“ odstránená. Ostáva: obrázky telefónov v hlavičke úvodu (`assets/navody/01-1` a `12-1`, DE zatiaľ EN) a iPhone Duo pre DE (`duo_inner/duo_outer`) – sú v zozname snímok `_navody-screens-1.2/ZOZNAM.md` (v hlavnom priečinku webu, mimo gitu). Duo obrázky z App Store sa na 3D model nehodia (majú text). Hlavičku a obrázok do vyhľadávania z App Store na web nepoužívame – zatiaľ ostávajú `og-<jazyk>.png`.
 - [x] Oficiálny nemecký odznak „Laden im App Store“ z Apple Marketing Tools (`Download_on_the_App_Store_Badge_DE_RGB_blk_092917`) je v `assets/badges/app-store-de.svg` (10. 12. 2026), `BADGE_LANG` prázdne.
-- [ ] Pred zverejnením znova overiť, že `https://apps.apple.com/de/app/id6832107172?l=de` funguje (inak použiť `/at/`).
+- [x] (10. 12.: odpoveď 200) Pred zverejnením znova overiť, že `https://apps.apple.com/de/app/id6832107172?l=de` funguje (inak použiť `/at/`).
 - [ ] Nové návody pre 1.2 (snímky dodá chat aplikácie): režim v obchode, pridanie vernostnej karty a import zo snímok obrazovky, recept zo Safari, nákup na zamknutej obrazovke, widget, odhad nákupu a vlastná cena, štatistiky (aj predpoklad útraty, detail produktu a časť Spotreba), vymazanie viacerých položiek, oprava položky na bločku, zmena jazyka aplikácie. Potom ich doplniť do `"guides"` nových stránok funkcií a k nim snímky (`"shots"`).
 - [x] Návody 1–19 v SK/CS/EN: cesty v nastaveniach podľa 1.2 opravené 7. 12. 2026 (pravidelné položky, fotoaparát, pripomienky spotreby, záruky, jazyk, vymazanie údajov).
 - [ ] Návody 1–19 v SK/CS/EN: vymeniť snímky za snímky z 1.2 (dodá chat aplikácie). Nemecké návody už opisujú 1.2, ale zatiaľ nemajú snímky (`assets/navody/<krok>-de.webp`).
 - [ ] (Voliteľné) „Pripravujeme“ v roadmape má 6 tajných rozmazaných položiek; ak budú skutočné novinky, nahradiť nimi časť z nich.
-- [ ] Vymazanie uložených predajní aplikácia v 1.2 nemá – na webe ho neuvádzať.
-- [ ] Mac v „Na akých zariadeniach“ len ak je Shoppie na Macu potvrdene dostupný.
+- [x] Vymazanie uložených predajní aplikácia v 1.2 nemá – na webe ho neuvádzať.
+- [x] Mac v „Na akých zariadeniach“ len ak je Shoppie na Macu potvrdene dostupný.
 - [ ] Potvrdiť, že štítok „Data Not Collected“ v App Store Connect ostáva.
 - [ ] Pred zverejnením overiť v chate aplikácie, či sa niečo v 1.2 nezmenilo (počet obchodov s kartami, ceny, prístupnosť – napr. kontrast).
 - [ ] Tesne pred zverejnením znova zlúčiť `main` (všetko nové od 8. 12. – najmä nové články blogu a ich stránky; generované HTML pri konflikte vziať z `main` a spustiť `python3 _blog/build.py`).
-- [ ] Interné odkazy len na čisté adresy (`…/`, nie `…/index.html`).
+- [x] Interné odkazy len na čisté adresy (`…/`, nie `…/index.html`).
 - [x] **Upútavka Shoppie 1.2** (10. 12. 2026): pilulka na úvode „Novinky v Shoppie 1.2“ (DE „Neu in Shoppie 1.2 – jetzt auch auf Deutsch“), stránky `shoppie-1-2.html` prepísané na „Teraz v App Store“, nemčina v prítomnom čase, DE veta „derzeit auf Englisch“ odstránená.
 - [x] **Články blogu** (10. 12. 2026): rady „samostatný zoznam / separate list / eigene Liste“ prepísané na štítky v 20 článkoch (SK/CS/EN/DE); v DE vety „derzeit auf Slowakisch, Tschechisch und Englisch“ odstránené, tlačidlá po nemecky (Einkauf abschließen, Vorrat, Verlauf); EN „Consumption“ → Pantry. Nové články z rutiny po zlúčení treba prejsť znova (rutina na `main` píše ešte podľa 1.1).
 - [ ] `SHOT_LANG` v `_blog/build.py` – odstrániť, keď budú nemecké snímky návodov (veta o anglických snímkach na úvode a `BADGE_LANG` vybavené 10. 12.).
-- [ ] Nemecké texty 1.2 (nové funkcie, návody, otázky v `de/support.html`) ešte neprešli jazykovou kontrolou ako texty 1.1 zo 6. 12.
+- [x] Nemecké texty 1.2 (nové funkcie, návody, otázky v `de/support.html`) ešte neprešli jazykovou kontrolou ako texty 1.1 zo 6. 12.
 
 ## Kontrola pred pushom
 
