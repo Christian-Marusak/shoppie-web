@@ -16,7 +16,7 @@
         "odobrať člena domácnosti",
         "opustiť domácnosť"
       ],
-      "summary": "V karte Nastavenia v časti Členovia domácnosti ťuknite na ⋯ pri mene a zvoľte Odstrániť z domácnosti. Ak chcete zdieľanie ukončiť pre všetkých, ťuknite na červené tlačidlo Zrušiť zdieľanie pod členmi. Člen môže domácnosť opustiť sám tlačidlom Odísť z domácnosti.",
+      "summary": "V karte Nastavenia v časti Členovia domácnosti ťuknite na ⋯ pri mene a zvoľte Odstrániť z domácnosti. Ak chcete zdieľanie ukončiť pre všetkých, ťuknite na červené tlačidlo Zrušiť zdieľanie pod členmi. Člen môže domácnosť opustiť sám červeným tlačidlom Odísť z domácnosti na konci časti Členovia domácnosti.",
       "steps": [
         {
           "title": "Otvorte Členov domácnosti",
@@ -33,7 +33,7 @@
         },
         {
           "title": "Člen: odíďte z domácnosti",
-          "text": "<p>Ak ste v cudzej domácnosti, v časti <strong>Členovia domácnosti</strong> ťuknite na <strong>Odísť z domácnosti</strong>. Zoznam ostane vlastníkovi a ostatným, vy začnete s prázdnym zoznamom.</p><p><strong>Častá chyba:</strong> čakať, že si zoznam odnesiete. Ak niečo z neho chcete mať aj potom, zapíšte si to pred odchodom.</p>"
+          "text": "<p>Ak ste v cudzej domácnosti, otvorte kartu <strong>Nastavenia</strong>. Hneď v prvej časti <strong>Členovia domácnosti</strong> vidíte riadok <strong>Pozval(a) ťa</strong> s menom vlastníka, pod ním ostatných členov a na konci červené tlačidlo <strong>Odísť z domácnosti</strong>. Ako člen nemáte pri menách menu ⋯. Po ťuknutí sa Shoppie opýta <strong>Odísť z domácnosti?</strong> – po potvrdení zoznam ostane vlastníkovi a ostatným, vy začnete s prázdnym zoznamom.</p><p><strong>Častá chyba:</strong> čakať, že si zoznam odnesiete. Ak niečo z neho chcete mať aj potom, zapíšte si to pred odchodom.</p>"
         },
         {
           "title": "Čo vám ostane",
@@ -64,7 +64,7 @@
         "odebrat člena domácnosti",
         "opustit domácnost"
       ],
-      "summary": "V kartě Nastavení v části Členové domácnosti klepněte na ⋯ u jména a zvolte Odebrat z domácnosti. Pokud chcete sdílení ukončit pro všechny, klepněte na červené tlačítko Zrušit sdílení pod členy. Člen může domácnost opustit sám tlačítkem Odejít z domácnosti.",
+      "summary": "V kartě Nastavení v části Členové domácnosti klepněte na ⋯ u jména a zvolte Odebrat z domácnosti. Pokud chcete sdílení ukončit pro všechny, klepněte na červené tlačítko Zrušit sdílení pod členy. Člen může domácnost opustit sám červeným tlačítkem Odejít z domácnosti na konci části Členové domácnosti.",
       "steps": [
         {
           "title": "Otevřete Členy domácnosti",
@@ -81,7 +81,7 @@
         },
         {
           "title": "Člen: odejděte z domácnosti",
-          "text": "<p>Pokud jste v cizí domácnosti, v části <strong>Členové domácnosti</strong> klepněte na <strong>Odejít z domácnosti</strong>. Seznam zůstane vlastníkovi a ostatním, vy začnete s prázdným seznamem.</p><p><strong>Častá chyba:</strong> čekat, že si seznam odnesete. Pokud z něj něco chcete mít i potom, zapište si to před odchodem.</p>"
+          "text": "<p>Pokud jste v cizí domácnosti, otevřete kartu <strong>Nastavení</strong>. Hned v první části <strong>Členové domácnosti</strong> vidíte řádek <strong>Pozval(a) tě</strong> se jménem vlastníka, pod ním ostatní členy a na konci červené tlačítko <strong>Odejít z domácnosti</strong>. Jako člen nemáte u jmen menu ⋯. Po klepnutí se Shoppie zeptá, jestli chcete odejít – po potvrzení seznam zůstane vlastníkovi a ostatním, vy začnete s prázdným seznamem.</p><p><strong>Častá chyba:</strong> čekat, že si seznam odnesete. Pokud z něj něco chcete mít i potom, zapište si to před odchodem.</p>"
         },
         {
           "title": "Co vám zůstane",
@@ -112,7 +112,7 @@
         "remove household member",
         "leave household"
       ],
-      "summary": "On the Settings tab, under Household Members, tap ⋯ next to a name and choose Remove from Household. To stop sharing with everyone, tap the red Stop Sharing button below the members. A member can leave on their own with Leave Household.",
+      "summary": "On the Settings tab, under Household Members, tap ⋯ next to a name and choose Remove from Household. To stop sharing with everyone, tap the red Stop Sharing button below the members. A member can leave on their own with the red Leave Household button at the end of Household Members.",
       "steps": [
         {
           "title": "Open Household Members",
@@ -129,7 +129,7 @@
         },
         {
           "title": "Member: leave the household",
-          "text": "<p>If you’re in someone else’s household, tap <strong>Leave Household</strong> under <strong>Household Members</strong>. The list stays with the owner and the others, and you start with an empty list.</p><p><strong>Common mistake:</strong> expecting to take the list with you. If you want to keep anything from it, note it down before you leave.</p>"
+          "text": "<p>If you’re in someone else’s household, open the <strong>Settings</strong> tab. Right in the first section, <strong>Household Members</strong>, you see the owner who invited you, the other members below and, at the end, the red <strong>Leave Household</strong> button. As a member you have no ⋯ menu next to the names. Shoppie asks you to confirm – after that the list stays with the owner and the others, and you start with an empty list.</p><p><strong>Common mistake:</strong> expecting to take the list with you. If you want to keep anything from it, note it down before you leave.</p>"
         },
         {
           "title": "What you keep",
@@ -160,7 +160,7 @@
         "Haushalt verlassen",
         "Einkaufsliste nicht mehr teilen"
       ],
-      "summary": "Tippen Sie in den Einstellungen unter Mitglieder des Haushalts neben einem Namen auf ⋯ und wählen Sie Aus dem Haushalt entfernen. Möchten Sie das Teilen für alle beenden, tippen Sie auf die rote Taste Teilen beenden unter den Mitgliedern. Ein Mitglied kann selbst mit Haushalt verlassen gehen.",
+      "summary": "Tippen Sie in den Einstellungen unter Mitglieder des Haushalts neben einem Namen auf ⋯ und wählen Sie Aus dem Haushalt entfernen. Möchten Sie das Teilen für alle beenden, tippen Sie auf die rote Taste Teilen beenden unter den Mitgliedern. Ein Mitglied kann den Haushalt selbst über die rote Taste Haushalt verlassen am Ende von Mitglieder des Haushalts verlassen.",
       "steps": [
         {
           "title": "Mitglieder des Haushalts öffnen",
@@ -177,7 +177,7 @@
         },
         {
           "title": "Mitglied: Haushalt verlassen",
-          "text": "<p>Sind Sie in einem fremden Haushalt, tippen Sie unter <strong>Mitglieder des Haushalts</strong> auf <strong>Haushalt verlassen</strong>. Die Liste bleibt beim Eigentümer und den anderen, Sie beginnen mit einer leeren Liste.</p><p><strong>Häufiger Fehler:</strong> zu erwarten, dass Sie die Liste mitnehmen. Was Sie behalten möchten, notieren Sie sich vorher.</p>"
+          "text": "<p>Sind Sie in einem fremden Haushalt, öffnen Sie den Tab <strong>Einstellungen</strong>. Gleich im ersten Abschnitt <strong>Mitglieder des Haushalts</strong> sehen Sie die Zeile <strong>Eingeladen von</strong> mit dem Namen des Eigentümers, darunter die anderen Mitglieder und am Ende die rote Taste <strong>Haushalt verlassen</strong>. Als Mitglied haben Sie neben den Namen kein Menü ⋯. Shoppie fragt dann nach – nach dem Bestätigen bleibt die Liste beim Eigentümer und den anderen, Sie beginnen mit einer leeren Liste.</p><p><strong>Häufiger Fehler:</strong> zu erwarten, dass Sie die Liste mitnehmen. Was Sie behalten möchten, notieren Sie sich vorher.</p>"
         },
         {
           "title": "Was Ihnen bleibt",

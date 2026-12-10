@@ -46,7 +46,7 @@
       "faq": [
         {
           "q": "Kedy mi príde pripomienka?",
-          "a": "Približne mesiac (30 dní) pred koncom záruky, v rovnakom čase ako pripomienky spotreby (Nastavenia → Spotreba → Čas, predvolene 9:00). Pripomienka funguje, keď máte povolené notifikácie a zapnuté Pripomienky spotreby."
+          "a": "Približne mesiac (30 dní) pred koncom záruky, v rovnakom čase ako pripomienky spotreby (Nastavenia → Spotreba → Čas, predvolene 9:00). Pripomienka funguje, keď máte povolené notifikácie a zapnutú kartu Záruky – Pripomienky spotreby na ňu vplyv nemajú."
         },
         {
           "q": "Vidí moje záruky aj rodina?",
@@ -96,7 +96,7 @@
       "faq": [
         {
           "q": "Kdy mi přijde připomínka?",
-          "a": "Přibližně měsíc (30 dní) před koncem záruky, ve stejném čase jako připomínky spotřeby (Nastavení → Spotřeba → Čas, výchozí 9:00). Připomínka funguje, když máte povolená oznámení a zapnuté Připomínky spotřeby."
+          "a": "Přibližně měsíc (30 dní) před koncem záruky, ve stejném čase jako připomínky spotřeby (Nastavení → Spotřeba → Čas, výchozí 9:00). Připomínka funguje, když máte povolená oznámení a zapnutou kartu Záruky – Připomínky spotřeby na ni vliv nemají."
         },
         {
           "q": "Vidí moje záruky i rodina?",
@@ -146,7 +146,7 @@
       "faq": [
         {
           "q": "When will I get a reminder?",
-          "a": "About a month (30 days) before the warranty ends, at the same time as your use-by reminders (Settings → Pantry → Time, 9:00 by default). It works when notifications are allowed and Use-by reminders are on."
+          "a": "About a month (30 days) before the warranty ends, at the same time as your use-by reminders (Settings → Pantry → Time, 9:00 by default). It works when notifications are allowed and the Warranties tab is on – Use-by reminders don’t affect it."
         },
         {
           "q": "Can my family see my warranties?",
