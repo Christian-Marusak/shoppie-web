@@ -34,9 +34,9 @@ Vetva `release-1.2` obsahuje pripravené zmeny. Zverejniť **až v deň, keď 1.
 - [ ] Návody 1–19 v SK/CS/EN: vymeniť snímky za snímky z 1.2 (dodá chat aplikácie). Nemecké návody už opisujú 1.2, ale zatiaľ nemajú snímky (`assets/navody/<krok>-de.webp`).
 - [ ] (Voliteľné) „Pripravujeme“ v roadmape má 6 tajných rozmazaných položiek; ak budú skutočné novinky, nahradiť nimi časť z nich.
 - [x] Vymazanie uložených predajní aplikácia v 1.2 nemá – na webe ho neuvádzať.
-- [x] Mac v „Na akých zariadeniach“ len ak je Shoppie na Macu potvrdene dostupný.
-- [ ] Potvrdiť, že štítok „Data Not Collected“ v App Store Connect ostáva.
-- [ ] Pred zverejnením overiť v chate aplikácie, či sa niečo v 1.2 nezmenilo (počet obchodov s kartami, ceny, prístupnosť – napr. kontrast).
+- [x] Mac v „Na akých zariadeniach“ (10. 12.: App Store uvádza Mac a Vision „Designed for iPhone“, netestované – web ho neuvádza, kým Christian nerozhodne) len ak je Shoppie na Macu potvrdene dostupný.
+- [x] Potvrdiť, že štítok „Data Not Collected“ v App Store Connect ostáva.
+- [x] Pred zverejnením overiť v chate aplikácie, či sa niečo v 1.2 nezmenilo (počet obchodov s kartami, ceny, prístupnosť – napr. kontrast).
 - [ ] Tesne pred zverejnením znova zlúčiť `main` (všetko nové od 8. 12. – najmä nové články blogu a ich stránky; generované HTML pri konflikte vziať z `main` a spustiť `python3 _blog/build.py`).
 - [x] Interné odkazy len na čisté adresy (`…/`, nie `…/index.html`).
 - [x] **Upútavka Shoppie 1.2** (10. 12. 2026): pilulka na úvode „Novinky v Shoppie 1.2“ (DE „Neu in Shoppie 1.2 – jetzt auch auf Deutsch“), stránky `shoppie-1-2.html` prepísané na „Teraz v App Store“, nemčina v prítomnom čase, DE veta „derzeit auf Englisch“ odstránená.
