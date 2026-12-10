@@ -40,7 +40,7 @@ Vetva `release-1.2` obsahuje pripravené zmeny. Zverejniť **až v deň, keď 1.
 - [ ] Tesne pred zverejnením znova zlúčiť `main` (všetko nové od 8. 12. – najmä nové články blogu a ich stránky; generované HTML pri konflikte vziať z `main` a spustiť `python3 _blog/build.py`).
 - [ ] Interné odkazy len na čisté adresy (`…/`, nie `…/index.html`).
 - [ ] **Upútavka Shoppie 1.2** z `main`: pilulka „Shoppie 1.2 prichádza čoskoro“ na úvode (SK/CS/EN/DE) a stránky `shoppie-1-2.html` – v deň vydania prepísať na „Novinky v Shoppie 1.2“ (alebo pilulku odstrániť). V `de/shoppie-1-2.html` je ešte veta „derzeit auf Englisch“.
-- [ ] **Články blogu** písané pred vydaním opisujú 1.1: nemecké články („derzeit auf Slowakisch, Tschechisch und Englisch“, anglické názvy tlačidiel **Finish Shopping**, **Pantry**), a vo všetkých jazykoch „nový zoznam / viac zoznamov“ (v 1.2 štítky). Pri vydaní prejsť `_blog/posts/*.json` (`grep -l "Englisch\|Pantry\|Finish Shopping\|nový zoznam\|nový seznam\|new list" _blog/posts/*.json`).
+- [x] **Články blogu** (10. 12. 2026): rady „samostatný zoznam / separate list / eigene Liste“ prepísané na štítky v 20 článkoch (SK/CS/EN/DE); v DE vety „derzeit auf Slowakisch, Tschechisch und Englisch“ odstránené, tlačidlá po nemecky (Einkauf abschließen, Vorrat, Verlauf); EN „Consumption“ → Pantry. Nové články z rutiny po zlúčení treba prejsť znova (rutina na `main` píše ešte podľa 1.1).
 - [ ] `SHOT_LANG` v `_blog/build.py` – odstrániť, keď budú nemecké snímky návodov (veta o anglických snímkach na úvode a `BADGE_LANG` vybavené 10. 12.).
 - [ ] Nemecké texty 1.2 (nové funkcie, návody, otázky v `de/support.html`) ešte neprešli jazykovou kontrolou ako texty 1.1 zo 6. 12.
 
