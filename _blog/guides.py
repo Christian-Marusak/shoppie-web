@@ -55,6 +55,15 @@ G = {
                groups={"list": "Einkaufsliste", "family": "Familie und Haushalt", "receipts": "Kassenbons",
                        "pantry": "Vorrat und Erinnerungen", "warranties": "Garantien", "other": "Sonstiges"}),
 }
+NEW = {"sk": "Nové v {v}", "cs": "Nové ve verzi {v}", "en": "New in {v}", "de": "Neu in {v}"}
+
+
+def new_badge(item, lang):
+    """Štítok „Nové v 1.2“ pri návode alebo kroku s poľom "new": "1.2" (pokyn používateľa 10. 12. 2026)."""
+    v = item.get("new")
+    return f' <span class="badge-new">{NEW[lang].format(v=v)}</span>' if v else ""
+
+
 GROUP_ORDER = ("list", "family", "receipts", "pantry", "warranties", "other")
 ALLOWED = {"p", "ul", "ol", "li", "strong", "em", "a", "br", "kbd"}
 
@@ -120,7 +129,7 @@ def build_guide(g, lang, by_id):
                    f'width="{im[1]}" height="{im[2]}" loading="lazy"></figure>')
         steps_html.append(f'''
         <li class="howto-step" id="krok-{i}">
-          <h2><span class="howto-num">{t['step']} {i}</span> {e(s['title'])}</h2>
+          <h2><span class="howto-num">{t['step']} {i}</span> {e(s['title'])}{new_badge(s, lang)}</h2>
           <div class="howto-text">{s['text']}</div>{fig}
         </li>''')
         st = {"@type": "HowToStep", "position": i, "name": s["title"],
@@ -160,7 +169,7 @@ def build_guide(g, lang, by_id):
   <div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="../">{b.T[lang]['home']}</a> › <a href="./">{t['h1']}</a> › {e(t['groups'][g['group']])}</nav>
     <article>
-      <h1>{e(L['title'])}</h1>
+      <h1>{e(L['title'])}{new_badge(g, lang)}</h1>
       <p class="meta">{meta}{n_steps(len(L['steps']), lang)}</p>
       <aside class="post-summary" aria-label="{t['summary']}"><h2>{t['summary']}</h2><p>{L['summary']}</p></aside>{note_html(lang)}
       <ol class="howto-steps">{''.join(steps_html)}
@@ -189,7 +198,7 @@ def build_hub(guides, lang):
         if not gs:
             continue
         cards = "".join(f"""
-          <li><a class="card howto-card" href="{g['langs'][lang]['slug']}.html"><h3>{e(g['langs'][lang]['title'])}</h3><p>{e(g['langs'][lang]['description'])}</p></a></li>""" for g in gs)
+          <li><a class="card howto-card" href="{g['langs'][lang]['slug']}.html"><h3>{e(g['langs'][lang]['title'])}{new_badge(g, lang)}</h3><p>{e(g['langs'][lang]['description'])}</p></a></li>""" for g in gs)
         sections.append(f"""
     <section class="howto-group" aria-labelledby="g-{grp}">
       <h2 id="g-{grp}">{t['groups'][grp]}</h2>
