@@ -32,8 +32,9 @@
   <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/blog/vyblednuty-blocek-reklamacia.html">
   <link rel="alternate" type="application/rss+xml" title="RSS-Feed des Shoppie-Blogs" href="https://shoppieapp.eu/de/blog/feed.xml">
   <link rel="stylesheet" href="../../assets/style.css">
-  <script src="../../assets/xmas.js"></script>
-  <script src="../../assets/consent.js"></script>
+  <link rel="preload" href="../../assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="../../assets/xmas.js" defer></script>
+  <script src="../../assets/consent.js" defer></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -45,10 +46,13 @@
   "dateModified": "2026-12-10",
   "author": {
     "@type": "Person",
-    "name": "Christián Marušák"
+    "@id": "https://shoppieapp.eu/#founder",
+    "name": "Christián Marušák",
+    "url": "https://shoppieapp.eu/de/about.html"
   },
   "publisher": {
     "@type": "Organization",
+    "@id": "https://shoppieapp.eu/#organization",
     "name": "Shoppie",
     "logo": {
       "@type": "ImageObject",
@@ -133,7 +137,7 @@
 <a class="skip" href="#main">Zum Inhalt springen</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="../"><img src="../../assets/logo.svg" data-xmas="../../assets/img/xmas/icon-christmas.png" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
+    <a class="brand" href="../"><img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
     <nav class="main-nav" aria-label="Hauptmenü"><a href="../">Startseite</a><a href="../funkcie/">Funktionen</a><a href="../#roadmap">Was kommt</a><a href="../navody/">Anleitungen</a><a href="../blog/" aria-current="page">Blog</a><a href="../support.html">Hilfe</a><a href="../privacy.html">Datenschutz</a></nav>
     <div class="header-end">
       <nav aria-label="Sprache">
@@ -142,7 +146,7 @@
         </ul>
       </nav>
       <details class="menu-toggle">
-        <summary aria-label="Menu"><span class="burger" aria-hidden="true"></span></summary>
+        <summary aria-label="Menü"><span class="burger" aria-hidden="true"></span></summary>
         <nav class="menu-panel" aria-label="Hauptmenü" onclick="this.parentNode.open = false"><a href="../">Startseite</a><a href="../funkcie/">Funktionen</a><a href="../#roadmap">Was kommt</a><a href="../navody/">Anleitungen</a><a href="../blog/" aria-current="page">Blog</a><a href="../support.html">Hilfe</a><a href="../privacy.html">Datenschutz</a></nav>
       </details>
     </div>
@@ -153,8 +157,8 @@
     <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Startseite</a> › <a href="./">Blog</a></nav>
     <article>
       <h1>Kassenbon verblasst: So retten Sie ihn und reklamieren trotzdem</h1>
-      <p class="meta">Veröffentlicht am <time datetime="2026-12-10">10. Dezember 2026</time> · 4 Min. Lesezeit</p>
-      <figure class="post-hero"><img src="../../assets/blog/vyblednuty-blocek-de.webp" alt="Ansichten aus der Shoppie-App: Kassenbon-Scan, Verlauf." width="1600" height="900" fetchpriority="high"></figure>
+      <p class="meta">Autor <a href="../about.html" rel="author">Christián Marušák</a> · Veröffentlicht am <time datetime="2026-12-10">10. Dezember 2026</time> · 4 Min. Lesezeit</p>
+      <figure class="post-hero"><img src="../../assets/blog/vyblednuty-blocek-de.webp" srcset="../../assets/blog/vyblednuty-blocek-de-640.webp 640w, ../../assets/blog/vyblednuty-blocek-de-960.webp 960w, ../../assets/blog/vyblednuty-blocek-de.webp 1600w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Ansichten aus der Shoppie-App: Kassenbon-Scan, Verlauf." width="1600" height="900" fetchpriority="high"></figure>
       <aside class="post-summary" aria-label="Kurz gesagt"><h2>Kurz gesagt</h2><p>Ein Kassenbon verblasst, weil Thermopapier bei Licht, Reibung und Kontakt mit Plastik nachlässt. Fotografieren Sie Bons deshalb gleich nach dem Kauf und bewahren Sie sie dunkel auf. Ist er schon verblasst, hilft mehr Kontrast im Foto, und den Kauf können Sie oft auch per Kontoauszug belegen.</p></aside>
       <nav class="post-toc" aria-label="Inhalt"><h2>Inhalt</h2><ol><li><a href="#warum-verblasst-ein-kassenbon">Warum verblasst ein Kassenbon?</a></li><li><a href="#wo-bewahrt-man-kassenbons-am-besten-auf">Wo bewahrt man Kassenbons am besten auf?</a></li><li><a href="#so-fotografieren-sie-den-kassenbon-richtig">So fotografieren Sie den Kassenbon richtig</a></li><li><a href="#kassenbon-schon-verblasst-was-tun">Kassenbon schon verblasst: Was tun?</a></li><li><a href="#so-haben-sie-den-bon-auch-nach-jahren-griffbereit">So haben Sie den Bon auch nach Jahren griffbereit</a></li></ol></nav>
       <div class="post-body">
@@ -202,7 +206,7 @@
         </div>
       </section>
       <aside class="post-cta">
-        <img src="../../assets/logo.svg" data-xmas="../../assets/img/xmas/icon-christmas.png" alt="Logo der App Shoppie" width="64" height="64">
+        <img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="Logo der App Shoppie" width="64" height="64">
         <div><h2>Shoppie ausprobieren</h2><p>Die Einkaufsliste fürs iPhone, die dazulernt. Kostenlos, ohne Werbung und ohne Anmeldung.</p></div>
         <a class="store-badge" href="https://apps.apple.com/de/app/id6832107172?l=de&amp;pt=129726386&amp;ct=blog-vyblednuty-blocek-de&amp;mt=8"><img src="../../assets/badges/app-store-de.svg" alt="Laden im App Store" width="162" height="54"></a>
       </aside>

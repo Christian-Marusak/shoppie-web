@@ -243,7 +243,7 @@ def build_page(d, lang):
       </div>
     </section>
     <aside class="post-cta">
-      <img src="../../assets/logo.svg" data-xmas="../../assets/img/xmas/icon-christmas.png" alt="{b.T[lang]['logo_alt']}" width="64" height="64">
+      {b.cta_logo(lang)}
       <div><h2>{b.T[lang]['cta_h']}</h2><p>{b.T[lang]['cta_p']}</p></div>
       {b.badge(lang, '../../', 'index-kosika-' + lang)}
     </aside>

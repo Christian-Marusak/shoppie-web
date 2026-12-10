@@ -31,15 +31,40 @@
   <link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/shoppie-1-2.html">
   <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/shoppie-1-2.html">
   <link rel="stylesheet" href="../assets/style.css">
-  <script src="../assets/xmas.js"></script>
-  <script src="../assets/consent.js"></script>
+  <link rel="preload" href="../assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="../assets/xmas.js" defer></script>
+  <script src="../assets/consent.js" defer></script>
   <script src="../assets/teaser.js" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Neu in Shoppie 1.2",
+  "description": "Einkaufsmodus, Kundenkarten, Rezept auf die Liste, Einkaufsschätzung und mehr. Shoppie 1.2 ist im App Store, kostenlos.",
+  "inLanguage": "de",
+  "url": "https://shoppieapp.eu/de/shoppie-1-2.html",
+  "mainEntityOfPage": "https://shoppieapp.eu/de/shoppie-1-2.html",
+  "image": "https://shoppieapp.eu/assets/og-de.png",
+  "datePublished": "2026-12-10",
+  "author": {
+    "@type": "Person",
+    "@id": "https://shoppieapp.eu/#founder",
+    "name": "Christián Marušák"
+  },
+  "publisher": {
+    "@id": "https://shoppieapp.eu/#organization"
+  },
+  "about": {
+    "@id": "https://shoppieapp.eu/#app"
+  }
+}
+  </script>
 </head>
 <body>
 <a class="skip" href="#main">Zum Inhalt springen</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="./"><img src="../assets/logo.svg" data-xmas="../assets/img/xmas/icon-christmas.png" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
+    <a class="brand" href="./"><img src="../assets/logo-128.webp" data-xmas="../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
     <nav class="main-nav" aria-label="Hauptmenü"><a href="./">Startseite</a><a href="funkcie/">Funktionen</a><a href="./#roadmap">Was kommt</a><a href="navody/">Anleitungen</a><!--blog--><a href="blog/">Blog</a><!--/blog--><a href="support.html">Hilfe</a><a href="privacy.html">Datenschutz</a></nav>
     <div class="header-end">
       <nav aria-label="Sprache">
@@ -68,14 +93,15 @@
           <li><button class="tz" type="button" aria-pressed="false"><span class="tz-in"><span class="tz-face tz-front"><span class="tz-ico" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#book"/></svg></span><span class="tz-q">Was brauche ich für dieses Rezept?</span><span class="tz-hint" aria-hidden="true">Tippen ↻</span></span><span class="tz-face tz-back"><b>Rezept auf die Liste</b><span>Schicken Sie ein Rezept aus dem Web oder ein Foto, und die Zutaten landen auf Ihrer Liste.</span></span></span></button></li>
           <li><button class="tz" type="button" aria-pressed="false"><span class="tz-in"><span class="tz-face tz-front"><span class="tz-ico" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#euro"/></svg></span><span class="tz-q">Was wird das kosten?</span><span class="tz-hint" aria-hidden="true">Tippen ↻</span></span><span class="tz-face tz-back"><b>Einkaufsschätzung</b><span>Sehen Sie ungefähr, was Ihr Einkauf kostet, bevor Sie das Haus verlassen.</span></span></span></button></li>
           <li><button class="tz" type="button" aria-pressed="false"><span class="tz-in"><span class="tz-face tz-front"><span class="tz-ico" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#chart"/></svg></span><span class="tz-q">Wie viel geben wir für Lebensmittel aus?</span><span class="tz-hint" aria-hidden="true">Tippen ↻</span></span><span class="tz-face tz-back"><b>Statistik</b><span>Kategorien, regelmäßige Einkäufe und ein Blick darauf, was Sie voraussichtlich ausgeben.</span></span></span></button></li>
-          <li><button class="tz" type="button" aria-pressed="false"><span class="tz-in"><span class="tz-face tz-front"><span class="tz-ico" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#tag"/></svg></span><span class="tz-q">Apotheke und Ferienhaus in einer Liste?</span><span class="tz-hint" aria-hidden="true">Tippen ↻</span></span><span class="tz-face tz-back"><b>Tags</b><span>Unterscheiden Sie Artikel mit Tags, alles in einer Liste.</span></span></span></button></li>
+          <li><button class="tz" type="button" aria-pressed="false"><span class="tz-in"><span class="tz-face tz-front"><span class="tz-ico" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#tag"/></svg></span><span class="tz-q">Drogerie und Ferienhaus in einer Liste?</span><span class="tz-hint" aria-hidden="true">Tippen ↻</span></span><span class="tz-face tz-back"><b>Tags</b><span>Unterscheiden Sie Artikel mit Tags, alles in einer Liste.</span></span></span></button></li>
           <li><button class="tz" type="button" aria-pressed="false"><span class="tz-in"><span class="tz-face tz-front"><span class="tz-ico" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#phone"/></svg></span><span class="tz-q">Ihre Liste auf dem Home-Bildschirm?</span><span class="tz-hint" aria-hidden="true">Tippen ↻</span></span><span class="tz-face tz-back"><b>Widgets</b><span>Kleine und große Widgets für den Home-Bildschirm Ihres iPhone.</span></span></span></button></li>
           <li><button class="tz" type="button" aria-pressed="false"><span class="tz-in"><span class="tz-face tz-front"><span class="tz-ico" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#receipt"/></svg></span><span class="tz-q">Der Kassenbon ist nicht eindeutig?</span><span class="tz-hint" aria-hidden="true">Tippen ↻</span></span><span class="tz-face tz-back"><b>Klügerer Kassenbon-Scan</b><span>Bei einem unklaren Artikel bietet er 2–3 wahrscheinliche Produkte zur Auswahl an.</span></span></span></button></li>
           <li><button class="tz" type="button" aria-pressed="false"><span class="tz-in"><span class="tz-face tz-front"><span class="tz-ico" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#pantry"/></svg></span><span class="tz-q">Wie viele Lebensmittel werfen wir weg?</span><span class="tz-hint" aria-hidden="true">Tippen ↻</span></span><span class="tz-face tz-back"><b>Lebensmittelverschwendung im Blick</b><span>In der Statistik sehen Sie, wie viele Lebensmittel aus dem Vorrat Sie gegessen haben und wie viele im Müll gelandet sind.</span></span></span></button></li>
           <li><button class="tz" type="button" aria-pressed="false"><span class="tz-in"><span class="tz-face tz-front"><span class="tz-ico" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#sparkles"/></svg></span><span class="tz-q">Zeit für einen frischen Look?</span><span class="tz-hint" aria-hidden="true">Tippen ↻</span></span><span class="tz-face tz-back"><b>Neuer Look</b><span>Einstellungen für das Erscheinungsbild, eine neue Kopfzeile und Suche.</span></span></span></button></li>
           <li><button class="tz" type="button" aria-pressed="false"><span class="tz-in"><span class="tz-face tz-front"><span class="tz-ico" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#users"/></svg></span><span class="tz-q">Sprechen Sie Deutsch?</span><span class="tz-hint" aria-hidden="true">Tippen ↻</span></span><span class="tz-face tz-back"><b>Deutsch</b><span>Shoppie spricht jetzt auch Deutsch.</span></span></span></button></li>
       </ul>
-      <p class="teaser-foot"><span class="teaser-free">Kostenlos für alle</span> <a href="./#roadmap">Den ganzen Plan ansehen →</a></p>
+      <p class="teaser-foot teaser-get"><a class="store-badge" href="https://apps.apple.com/de/app/id6832107172?l=de&amp;pt=129726386&amp;ct=web-12-de&amp;mt=8"><img src="../assets/badges/app-store-de.svg" alt="Laden im App Store" width="162" height="54"></a> <span>Kostenlos im App Store laden</span></p>
+      <p class="teaser-foot"><span class="teaser-free">Kostenlos für alle</span> <a href="./#roadmap">Den ganzen Plan ansehen →</a> <a href="funkcie/">Alle Funktionen →</a></p>
     </div>
     <div class="tz-band tz-band-2" aria-hidden="true"><div class="tz-track"><span>Einkaufsschätzung</span><i>✦</i><span>Statistik</span><i>✦</i><span>Tags</span><i>✦</i><span>Widgets</span><i>✦</i><span>Einkaufsmodus</span><i>✦</i><span>Auf dem Sperrbildschirm</span><i>✦</i><span>Kundenkarten</span><i>✦</i><span>Rezept auf die Liste</span><i>✦</i><span>Klügerer Kassenbon-Scan</span><i>✦</i><span>Lebensmittelverschwendung im Blick</span><i>✦</i><span>Neuer Look</span><i>✦</i><span>Deutsch</span><i>✦</i><span>Einkaufsschätzung</span><i>✦</i><span>Statistik</span><i>✦</i><span>Tags</span><i>✦</i><span>Widgets</span><i>✦</i><span>Einkaufsmodus</span><i>✦</i><span>Auf dem Sperrbildschirm</span><i>✦</i><span>Kundenkarten</span><i>✦</i><span>Rezept auf die Liste</span><i>✦</i><span>Klügerer Kassenbon-Scan</span><i>✦</i><span>Lebensmittelverschwendung im Blick</span><i>✦</i><span>Neuer Look</span><i>✦</i><span>Deutsch</span><i>✦</i></div></div>
   </section>

@@ -32,8 +32,9 @@
   <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/blog/prehlad-potravin-doma-co-mam-v-chladnicke.html">
   <link rel="alternate" type="application/rss+xml" title="RSS-Feed des Shoppie-Blogs" href="https://shoppieapp.eu/de/blog/feed.xml">
   <link rel="stylesheet" href="../../assets/style.css">
-  <script src="../../assets/xmas.js"></script>
-  <script src="../../assets/consent.js"></script>
+  <link rel="preload" href="../../assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="../../assets/xmas.js" defer></script>
+  <script src="../../assets/consent.js" defer></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -45,10 +46,13 @@
   "dateModified": "2026-12-10",
   "author": {
     "@type": "Person",
-    "name": "Christián Marušák"
+    "@id": "https://shoppieapp.eu/#founder",
+    "name": "Christián Marušák",
+    "url": "https://shoppieapp.eu/de/about.html"
   },
   "publisher": {
     "@type": "Organization",
+    "@id": "https://shoppieapp.eu/#organization",
     "name": "Shoppie",
     "logo": {
       "@type": "ImageObject",
@@ -105,7 +109,7 @@
       "name": "Gibt es eine App für die Vorratsliste mit Ablaufdatum?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ja. Shoppie hat zum Beispiel den Tab Vorrat: Gekaufte Lebensmittel erscheinen dort mit geschätztem Datum, und morgens erinnert Sie eine Mitteilung, was zuerst gegessen werden sollte. Kostenlos, ohne Werbung und ohne Registrierung."
+        "text": "Ja. Shoppie hat zum Beispiel den Tab Vorrat: Gekaufte Lebensmittel erscheinen dort mit geschätztem Datum, und morgens erinnert Sie eine Mitteilung, was zuerst gegessen werden sollte. Kostenlos, ohne Werbung und ohne Anmeldung."
       }
     },
     {
@@ -133,7 +137,7 @@
 <a class="skip" href="#main">Zum Inhalt springen</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="../"><img src="../../assets/logo.svg" data-xmas="../../assets/img/xmas/icon-christmas.png" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
+    <a class="brand" href="../"><img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
     <nav class="main-nav" aria-label="Hauptmenü"><a href="../">Startseite</a><a href="../funkcie/">Funktionen</a><a href="../#roadmap">Was kommt</a><a href="../navody/">Anleitungen</a><a href="../blog/" aria-current="page">Blog</a><a href="../support.html">Hilfe</a><a href="../privacy.html">Datenschutz</a></nav>
     <div class="header-end">
       <nav aria-label="Sprache">
@@ -142,7 +146,7 @@
         </ul>
       </nav>
       <details class="menu-toggle">
-        <summary aria-label="Menu"><span class="burger" aria-hidden="true"></span></summary>
+        <summary aria-label="Menü"><span class="burger" aria-hidden="true"></span></summary>
         <nav class="menu-panel" aria-label="Hauptmenü" onclick="this.parentNode.open = false"><a href="../">Startseite</a><a href="../funkcie/">Funktionen</a><a href="../#roadmap">Was kommt</a><a href="../navody/">Anleitungen</a><a href="../blog/" aria-current="page">Blog</a><a href="../support.html">Hilfe</a><a href="../privacy.html">Datenschutz</a></nav>
       </details>
     </div>
@@ -153,8 +157,8 @@
     <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Startseite</a> › <a href="./">Blog</a></nav>
     <article>
       <h1>Vorratsliste Lebensmittel App: Überblick über Kühlschrank &amp; Speis</h1>
-      <p class="meta">Veröffentlicht am <time datetime="2026-12-10">10. Dezember 2026</time> · 5 Min. Lesezeit</p>
-      <figure class="post-hero"><img src="../../assets/blog/prehlad-potravin-doma-de.webp" alt="Ansichten aus der Shoppie-App: Vorrat, Kassenbon-Scan, Einkaufsliste." width="1600" height="900" fetchpriority="high"></figure>
+      <p class="meta">Autor <a href="../about.html" rel="author">Christián Marušák</a> · Veröffentlicht am <time datetime="2026-12-10">10. Dezember 2026</time> · 5 Min. Lesezeit</p>
+      <figure class="post-hero"><img src="../../assets/blog/prehlad-potravin-doma-de.webp" srcset="../../assets/blog/prehlad-potravin-doma-de-640.webp 640w, ../../assets/blog/prehlad-potravin-doma-de-960.webp 960w, ../../assets/blog/prehlad-potravin-doma-de.webp 1600w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Ansichten aus der Shoppie-App: Vorrat, Kassenbon-Scan, Einkaufsliste." width="1600" height="900" fetchpriority="high"></figure>
       <aside class="post-summary" aria-label="Kurz gesagt"><h2>Kurz gesagt</h2><p>Eine Vorratsliste Lebensmittel App ist am bequemsten, wenn Sie keine Liste von Hand führen möchten. Es geht aber auch mit Papier und Stift: einmal aufschreiben, was da ist, Älteres nach vorn stellen und vor jedem Einkauf auf die Liste schauen.</p></aside>
       <nav class="post-toc" aria-label="Inhalt"><h2>Inhalt</h2><ol><li><a href="#wie-viel-essen-werfen-haushalte-weg">Wie viel Essen werfen Haushalte weg?</a></li><li><a href="#welche-moglichkeiten-gibt-es">Welche Möglichkeiten gibt es?</a></li><li><a href="#wie-legen-sie-eine-vorratsliste-an">Wie legen Sie eine Vorratsliste an?</a></li><li><a href="#was-bedeutet-first-in-first-out">Was bedeutet „First in, first out“?</a></li><li><a href="#wie-funktioniert-der-vorrat-in-shoppie">Wie funktioniert der Vorrat in Shoppie?</a></li><li><a href="#welcher-weg-passt-zu-ihnen">Welcher Weg passt zu Ihnen?</a></li></ol></nav>
       <div class="post-body">
@@ -197,14 +201,14 @@
         <h2 id="faq-h">Häufige Fragen</h2>
         <div class="card faq">
         <details><summary>Wie behalte ich den Überblick, was im Kühlschrank ist?</summary><div class="answer"><p>Schreiben Sie einmal auf, was drin ist, sortieren Sie nach Datum und stellen Sie Neues nach hinten. Sehen Sie vor jedem Einkauf auf die Liste. Wer sie nicht von Hand führen will, nimmt eine App, die Gekauftes selbst einträgt.</p></div></details>
-        <details><summary>Gibt es eine App für die Vorratsliste mit Ablaufdatum?</summary><div class="answer"><p>Ja. Shoppie hat zum Beispiel den Tab Vorrat: Gekaufte Lebensmittel erscheinen dort mit geschätztem Datum, und morgens erinnert Sie eine Mitteilung, was zuerst gegessen werden sollte. Kostenlos, ohne Werbung und ohne Registrierung.</p></div></details>
+        <details><summary>Gibt es eine App für die Vorratsliste mit Ablaufdatum?</summary><div class="answer"><p>Ja. Shoppie hat zum Beispiel den Tab Vorrat: Gekaufte Lebensmittel erscheinen dort mit geschätztem Datum, und morgens erinnert Sie eine Mitteilung, was zuerst gegessen werden sollte. Kostenlos, ohne Werbung und ohne Anmeldung.</p></div></details>
         <details><summary>Was heißt „First in, first out“ im Kühlschrank?</summary><div class="answer"><p>Was zuerst gekauft wurde, wird zuerst gegessen. Neue Lebensmittel nach hinten, ältere nach vorn stellen, damit Sie sie zuerst sehen.</p></div></details>
         <details><summary>Muss ich in Shoppie jedes Lebensmittel eintragen?</summary><div class="answer"><p>Nein. Lebensmittel kommen in den Vorrat, wenn Sie einen Einkauf abschließen oder einen Kassenbon scannen. Sie prüfen nur das geschätzte Datum anhand der Verpackung.</p></div></details>
         </div>
       </section>
       <aside class="food-note" aria-labelledby="food-note-h"><h2 id="food-note-h">Wichtiger Hinweis</h2><p>Die Informationen auf dieser Seite sind allgemein und dienen nur zur Orientierung. Sie beruhen auf Empfehlungen europäischer und nationaler Behörden für Lebensmittelsicherheit, die wir im Text nennen. Sie ersetzen weder die Hinweise des Herstellers auf der Verpackung noch den Rat einer Ärztin, eines Arztes oder anderer Fachleute. Wenn ein Lebensmittel anders aussieht, riecht oder schmeckt als sonst, essen Sie es nicht. Schwangere, kleine Kinder, ältere Menschen und Menschen mit geschwächtem Immunsystem sollten bei rohen oder nicht ausreichend erhitzten Lebensmitteln (Fleisch, Fisch, Eier, Rohmilch) besonders vorsichtig sein. Mehr dazu unter <a href="../legal.html">Rechtliche Hinweise</a>.</p><p class="meta">Inhalt zuletzt geprüft am <time datetime="2026-12-10">10. Dezember 2026</time>.</p></aside>
       <aside class="post-cta">
-        <img src="../../assets/logo.svg" data-xmas="../../assets/img/xmas/icon-christmas.png" alt="Logo der App Shoppie" width="64" height="64">
+        <img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="Logo der App Shoppie" width="64" height="64">
         <div><h2>Shoppie ausprobieren</h2><p>Die Einkaufsliste fürs iPhone, die dazulernt. Kostenlos, ohne Werbung und ohne Anmeldung.</p></div>
         <a class="store-badge" href="https://apps.apple.com/de/app/id6832107172?l=de&amp;pt=129726386&amp;ct=blog-prehlad-potravin-doma-de&amp;mt=8"><img src="../../assets/badges/app-store-de.svg" alt="Laden im App Store" width="162" height="54"></a>
       </aside>

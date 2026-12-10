@@ -225,8 +225,10 @@
       '<div class="tool-actions"><button type="button" class="btn" id="tl-copy">' + T.copy + '</button>' +
       '<button type="button" class="btn btn-secondary" id="tl-print">' + T.print + '</button></div>';
     var text = lines.join('\n').trim();
+    if (window.shoppieTrack) shoppieTrack('tool_use', {tool: 'recipe_list', action: 'make'});
     document.getElementById('tl-copy').onclick = function () {
       var b = this;
+      if (window.shoppieTrack) shoppieTrack('tool_use', {tool: 'recipe_list', action: 'copy'});
       (navigator.clipboard ? navigator.clipboard.writeText(text) : Promise.reject()).then(function () {
         b.textContent = T.copied; setTimeout(function () { b.textContent = T.copy; }, 2000);
       }).catch(function () { window.prompt(T.copy, text); });

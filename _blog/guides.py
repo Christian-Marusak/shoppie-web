@@ -22,7 +22,7 @@ IMG = b.ROOT / "assets" / "navody"
 e = b.e
 
 G = {
-    "sk": dict(nav="Návody", title="Návody – Shoppie", h1="Návody", eyebrow="Krok za krokom",
+    "sk": dict(nav="Návody", title="Návody na nákupný zoznam Shoppie pre iPhone", h1="Návody", eyebrow="Krok za krokom",
                desc="Krátke návody krok za krokom: ako používať nákupný zoznam Shoppie na iPhone – zdieľanie s rodinou, sken bločku, Spotreba, záruky a ďalšie.",
                lead="Krátke návody krok za krokom, ako z aplikácie Shoppie vyťažiť čo najviac.",
                step="Krok", steps="krokov", steps_few="kroky", updated="Aktualizované", summary="Stručne",
@@ -30,7 +30,7 @@ G = {
                shot="Snímka obrazovky", more="Ďalšie otázky nájdete na stránke", support="Podpora",
                groups={"list": "Nákupný zoznam", "family": "Rodina a domácnosť", "receipts": "Bločky",
                        "pantry": "Spotreba a pripomienky", "warranties": "Záruky", "other": "Ostatné"}),
-    "cs": dict(nav="Návody", title="Návody – Shoppie", h1="Návody", eyebrow="Krok za krokem",
+    "cs": dict(nav="Návody", title="Návody k nákupnímu seznamu Shoppie pro iPhone", h1="Návody", eyebrow="Krok za krokem",
                desc="Krátké návody krok za krokem: jak používat nákupní seznam Shoppie na iPhonu – sdílení s rodinou, sken účtenky, Spotřeba, záruky a další.",
                lead="Krátké návody krok za krokem, jak z aplikace Shoppie vytěžit co nejvíc.",
                step="Krok", steps="kroků", steps_few="kroky", updated="Aktualizováno", summary="Stručně",
@@ -38,7 +38,7 @@ G = {
                shot="Snímek obrazovky", more="Další otázky najdete na stránce", support="Podpora",
                groups={"list": "Nákupní seznam", "family": "Rodina a domácnost", "receipts": "Účtenky",
                        "pantry": "Spotřeba a připomínky", "warranties": "Záruky", "other": "Ostatní"}),
-    "en": dict(nav="Guides", title="Guides – Shoppie", h1="Guides", eyebrow="Step by step",
+    "en": dict(nav="Guides", title="Shoppie shopping list guides for iPhone", h1="Guides", eyebrow="Step by step",
                desc="Short step-by-step guides on using the Shoppie shopping list on iPhone – family sharing, receipt scanning, Pantry, warranties and more.",
                lead="Short step-by-step guides to get the most out of Shoppie.",
                step="Step", steps="steps", steps_few="steps", updated="Updated", summary="In short",
@@ -46,8 +46,8 @@ G = {
                shot="Screenshot", more="More questions are answered on the", support="Support page",
                groups={"list": "Shopping list", "family": "Family and household", "receipts": "Receipts",
                        "pantry": "Pantry and reminders", "warranties": "Warranties", "other": "Other"}),
-    "de": dict(nav="Anleitungen", title="Anleitungen – Shoppie", h1="Anleitungen", eyebrow="Schritt für Schritt",
-               desc="Kurze Anleitungen Schritt für Schritt: So nutzen Sie die Einkaufsliste Shoppie auf dem iPhone – Teilen mit der Familie, Kassenbon-Scan, Vorrat, Garantien und mehr.",
+    "de": dict(nav="Anleitungen", title="Anleitungen zur Einkaufsliste Shoppie fürs iPhone", h1="Anleitungen", eyebrow="Schritt für Schritt",
+               desc="Anleitungen Schritt für Schritt: So nutzen Sie die Einkaufsliste Shoppie auf dem iPhone – Teilen mit der Familie, Kassenbon-Scan, Vorrat, Garantien und mehr.",
                lead="Kurze Anleitungen Schritt für Schritt, damit Sie das Beste aus Shoppie herausholen.",
                step="Schritt", steps="Schritte", steps_few="Schritte", updated="Aktualisiert am", summary="Kurz gesagt",
                faq="Häufige Fragen", related="Ähnliche Anleitungen", back="Alle Anleitungen",
@@ -124,9 +124,10 @@ def build_guide(g, lang, by_id):
         im = shot(s.get("img"), lang)
         fig = ""
         if im:
+            load = 'loading="lazy"' if first_img else 'loading="eager" fetchpriority="high"'  # prvá snímka je nad zlomom
             first_img = first_img or im
             fig = (f'\n          <figure class="howto-shot"><img src="../../{im[0]}" alt="{e(t["shot"])}: {e(s["title"])}" '
-                   f'width="{im[1]}" height="{im[2]}" loading="lazy"></figure>')
+                   f'width="{im[1]}" height="{im[2]}" {load}></figure>')
         steps_html.append(f'''
         <li class="howto-step" id="krok-{i}">
           <h2><span class="howto-num">{t['step']} {i}</span> {e(s['title'])}{new_badge(s, lang)}</h2>
@@ -145,6 +146,8 @@ def build_guide(g, lang, by_id):
               {"@type": "ListItem", "position": 1, "name": b.T[lang]["home"], "item": f"{b.SITE}/{lang}/"},
               {"@type": "ListItem", "position": 2, "name": t["h1"], "item": f"{b.SITE}/{lang}/navody/"},
               {"@type": "ListItem", "position": 3, "name": L["title"], "item": canonical}]}]
+    if g.get("updated"):  # rovnaké pole ako viditeľný dátum „Aktualizované“
+        ld[0]["datePublished"] = ld[0]["dateModified"] = g["updated"]
     if first_img:
         ld[0]["image"] = f"{b.SITE}/{first_img[0]}"
     if faq:
@@ -176,7 +179,7 @@ def build_guide(g, lang, by_id):
       </ol>{faq_html}{rel_html}
       <p class="howto-more">{t['more']} <a href="../support.html">{t['support']}</a>.</p>
       <aside class="post-cta">
-        <img src="../../assets/logo.svg" data-xmas="../../assets/img/xmas/icon-christmas.png" alt="{b.T[lang]['logo_alt']}" width="64" height="64">
+        {b.cta_logo(lang)}
         <div><h2>{b.T[lang]['cta_h']}</h2><p>{b.T[lang]['cta_p']}</p></div>
         {b.badge(lang, '../../', 'navod-' + g['id'] + '-' + lang)}
       </aside>

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ochrana soukromí – Shoppie</title>
+  <title>Soukromí v aplikaci Shoppie: nic nesbíráme – Shoppie</title>
   <meta name="description" content="Zásady ochrany soukromí aplikace Shoppie: aplikace nesbírá žádná data, nemá server ani účty. Vše zůstává ve vašem iPhonu a ve vašem iCloudu.">
   <meta name="author" content="Christián Marušák">
   <meta name="color-scheme" content="light dark">
@@ -12,7 +12,7 @@
   <link rel="canonical" href="https://shoppieapp.eu/cs/privacy.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Shoppie">
-  <meta property="og:title" content="Ochrana soukromí – Shoppie">
+  <meta property="og:title" content="Soukromí v aplikaci Shoppie: nic nesbíráme – Shoppie">
   <meta property="og:description" content="Zásady ochrany soukromí aplikace Shoppie: aplikace nesbírá žádná data, nemá server ani účty. Vše zůstává ve vašem iPhonu a ve vašem iCloudu.">
   <meta property="og:url" content="https://shoppieapp.eu/cs/privacy.html">
   <meta property="og:image" content="https://shoppieapp.eu/assets/og-cs.png">
@@ -31,14 +31,15 @@
   <link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/privacy.html">
   <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/privacy.html">
   <link rel="stylesheet" href="../assets/style.css">
-  <script src="../assets/xmas.js"></script>
-  <script src="../assets/consent.js"></script>
+  <link rel="preload" href="../assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="../assets/xmas.js" defer></script>
+  <script src="../assets/consent.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Přeskočit na obsah</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="./"><img src="../assets/logo.svg" data-xmas="../assets/img/xmas/icon-christmas.png" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
+    <a class="brand" href="./"><img src="../assets/logo-128.webp" data-xmas="../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
     <nav class="main-nav" aria-label="Hlavní menu"><a href="./">Úvod</a><a href="funkcie/">Funkce</a><a href="./#roadmap">Co chystáme</a><a href="navody/">Návody</a><a href="blog/">Blog</a><a href="support.html">Podpora</a><a href="privacy.html" aria-current="page">Soukromí</a></nav>
     <div class="header-end">
       <nav aria-label="Jazyk">
@@ -57,7 +58,7 @@
   <div class="wrap">
     <h1>Ochrana soukromí</h1>
     <!-- 1.2: před zveřejněním nastavte datum vydání verze 1.2 -->
-    <p class="meta">Účinné od 18. listopadu 2026 · Aktualizováno 9. prosince 2026 · Vývojář: Christián Marušák</p>
+    <p class="meta">Účinné od 18. listopadu 2026 · Aktualizováno 10. prosince 2026 · Vývojář: Christián Marušák</p>
     <p class="lead">Stručně: Shoppie o vás nic nesbírá. Vaše data jsou ve vašem iPhonu a ve vašem iCloudu, ne u nás.</p>
     <article class="card policy">
       <section>
@@ -86,7 +87,7 @@
       </section>
       <section>
         <h2>Recepty</h2>
-      <p>Recept, který do Shoppie sdílíte – stránku, odkaz, text nebo obrázek –, se zpracuje <strong>přímo ve vašem iPhonu</strong>. Pokud sdílíte jen odkaz, Shoppie si stránku stáhne přímo ze stránky s receptem, stejně jako prohlížeč, a nám nic neposílá.</p><p>Recept můžete i <strong>vyfotit</strong> nebo <strong>vybrat z galerie</strong> (až 4 fotky najednou) přímo v Shoppie, tlačítkem Recept z fotky v seznamu. Fotka se čte <strong>přímo v iPhonu</strong> pomocí Apple Vision, na iPhonech s Apple Intelligence pomůže model Apple v zařízení. <strong>Fotky ani recepty se neukládají a nikam se neposílají.</strong></p><p>Obrázek receptu se čte v iPhonu pomocí Apple Vision. Na iPhonech s Apple Intelligence pomůže model Apple přímo v zařízení. <strong>Recepty se neukládají</strong> – na seznam se přidají jen suroviny, které potvrdíte.</p>
+      <p>Recept, který do Shoppie sdílíte – stránku, odkaz, text nebo obrázek –, se zpracuje <strong>přímo ve vašem iPhonu</strong>. Pokud sdílíte jen odkaz, Shoppie si stránku stáhne přímo ze stránky s receptem, stejně jako prohlížeč, a nám nic neposílá.</p><p>Recept můžete i <strong>vyfotit</strong> nebo <strong>vybrat z galerie</strong> (až 4 fotky najednou) přímo v Shoppie, tlačítkem Recept z fotky v seznamu. Fotka se čte <strong>přímo v iPhonu</strong> pomocí Apple Vision, na iPhonech s Apple Intelligence pomůže model Apple v zařízení. <strong>Fotky ani recepty se neukládají a nikam se neposílají.</strong></p><p><strong>Recepty se neukládají</strong> – na seznam se přidají jen suroviny, které potvrdíte.</p>
       </section>
       <section>
         <h2>Věrnostní karty</h2>
@@ -111,7 +112,9 @@
       <section id="web">
         <h2>Tento web</h2>
       <p>Web běží na GitHub Pages. GitHub může z bezpečnostních důvodů zaznamenávat technické údaje, například IP adresu.</p>
-      <p><strong>Cookies a Google Analytics.</strong> Pokud v liště kliknete na „Přijmout“, používáme Google Analytics. Díky němu vidíme, které články a návody jsou užitečné a co na webu zlepšit. Údaje zpracovává Google (Google Ireland Limited) a mohou se přenést i do USA na základě dohody EU a USA o ochraně údajů. Cookies platí nejvýše 2 roky, statistiky uchováváme 14 měsíců a k reklamě je nepoužíváme. Bez vašeho souhlasu se nic z toho nespustí.</p>
+      <p><strong>Měření návštěvnosti (Google Analytics).</strong> Abychom viděli, které články a návody jsou užitečné a co na webu zlepšit, používáme Google Analytics. Údaje zpracovává Google (Google Ireland Limited) a mohou se přenést i do USA na základě dohody EU a USA o ochraně údajů. Údaje nikomu neprodáváme a k reklamě je nepoužíváme – reklamní funkce Google máme vypnuté. Statistiky uchováváme 14 měsíců.</p>
+      <p><strong>Pokud v liště kliknete na „Přijmout“,</strong> Google Analytics uloží cookies (platí nejvýše 2 roky), aby poznal vaši další návštěvu.</p>
+      <p><strong>Pokud kliknete na „Odmítnout“ nebo lištu nezavřete,</strong> žádné cookies se neukládají. Google dostane jen anonymní signály, například že někdo zobrazil stránku nebo klikl na tlačítko App Store – bez cookies a bez identifikátoru, podle kterého by vás poznal. Z nich odhadne celkové počty návštěv. Jako při každé návštěvě webu přitom Google vidí technické údaje, například IP adresu a typ prohlížeče.</p>
       <p>Volbu můžete kdykoli změnit odkazem „Cookies“ v patičce. Máte právo vědět, jaké údaje o vás máme, požádat o jejich výmaz a obrátit se na dozorový úřad (na Slovensku Úrad na ochranu osobných údajov SR, v Česku Úřad pro ochranu osobních údajů). <strong>Aplikace Shoppie nic z toho nepoužívá.</strong></p>
       </section>
       <section>

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Einkaufsmodus: Einkaufsliste nach den Gängen im Geschäft – Shoppie</title>
+  <title>Einkaufsmodus: Einkaufsliste nach den Gängen im Geschäft</title>
   <meta name="description" content="Der Einkaufsmodus in Shoppie sortiert Ihre Einkaufsliste nach den Gängen im Geschäft, vergrößert die Zeilen und lässt den Bildschirm eingeschaltet.">
   <meta name="author" content="Christián Marušák">
   <meta name="color-scheme" content="light dark">
@@ -12,7 +12,7 @@
   <link rel="canonical" href="https://shoppieapp.eu/de/funkcie/einkaufsmodus.html">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Shoppie">
-  <meta property="og:title" content="Einkaufsmodus: Einkaufsliste nach den Gängen im Geschäft – Shoppie">
+  <meta property="og:title" content="Einkaufsmodus: Einkaufsliste nach den Gängen im Geschäft">
   <meta property="og:description" content="Der Einkaufsmodus in Shoppie sortiert Ihre Einkaufsliste nach den Gängen im Geschäft, vergrößert die Zeilen und lässt den Bildschirm eingeschaltet.">
   <meta property="og:url" content="https://shoppieapp.eu/de/funkcie/einkaufsmodus.html">
   <meta property="og:image" content="https://shoppieapp.eu/assets/og-de.png">
@@ -32,8 +32,9 @@
   <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/rezim-v-obchode.html">
   <link rel="alternate" type="application/rss+xml" title="RSS-Feed des Shoppie-Blogs" href="https://shoppieapp.eu/de/blog/feed.xml">
   <link rel="stylesheet" href="../../assets/style.css">
-  <script src="../../assets/xmas.js"></script>
-  <script src="../../assets/consent.js"></script>
+  <link rel="preload" href="../../assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="../../assets/xmas.js" defer></script>
+  <script src="../../assets/consent.js" defer></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -49,20 +50,19 @@
   },
   "publisher": {
     "@type": "Organization",
+    "@id": "https://shoppieapp.eu/#organization",
     "name": "Shoppie",
-    "url": "https://shoppieapp.eu/"
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://shoppieapp.eu/assets/icon-512.png"
+    }
   },
   "about": {
     "@type": "MobileApplication",
-    "name": "Shoppie",
-    "operatingSystem": "iOS 26",
-    "applicationCategory": "LifestyleApplication",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "EUR"
-    }
+    "@id": "https://shoppieapp.eu/#app",
+    "name": "Shoppie"
   },
+  "datePublished": "2026-11-29",
   "dateModified": "2026-11-29"
 }
   </script>
@@ -145,7 +145,7 @@
 <a class="skip" href="#main">Zum Inhalt springen</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="../"><img src="../../assets/logo.svg" data-xmas="../../assets/img/xmas/icon-christmas.png" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
+    <a class="brand" href="../"><img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
     <nav class="main-nav" aria-label="Hauptmenü"><a href="../">Startseite</a><a href="../funkcie/" aria-current="page">Funktionen</a><a href="../#roadmap">Was kommt</a><a href="../navody/">Anleitungen</a><a href="../blog/">Blog</a><a href="../support.html">Hilfe</a><a href="../privacy.html">Datenschutz</a></nav>
     <div class="header-end">
       <nav aria-label="Sprache">
@@ -154,7 +154,7 @@
         </ul>
       </nav>
       <details class="menu-toggle">
-        <summary aria-label="Menu"><span class="burger" aria-hidden="true"></span></summary>
+        <summary aria-label="Menü"><span class="burger" aria-hidden="true"></span></summary>
         <nav class="menu-panel" aria-label="Hauptmenü" onclick="this.parentNode.open = false"><a href="../">Startseite</a><a href="../funkcie/" aria-current="page">Funktionen</a><a href="../#roadmap">Was kommt</a><a href="../navody/">Anleitungen</a><a href="../blog/">Blog</a><a href="../support.html">Hilfe</a><a href="../privacy.html">Datenschutz</a></nav>
       </details>
     </div>
@@ -181,7 +181,7 @@
       <nav class="howto-related" aria-labelledby="gd-h"><h2 id="gd-h">Anleitungen Schritt für Schritt</h2><ul><li><a href="../navody/einkauf-abschliessen-verlauf.html">Einkauf abschließen und im Einkaufsverlauf wiederfinden</a></li></ul></nav>
       <nav class="howto-related" aria-labelledby="rel-h"><h2 id="rel-h">Ähnliche Funktionen</h2><ul><li><a href="einkaufsliste-sperrbildschirm-widget.html">Sperrbildschirm und Widget</a></li><li><a href="kundenkarten-app.html">Kundenkarten</a></li><li><a href="geteilte-einkaufsliste.html">Gemeinsamer Haushalt</a></li></ul></nav>
       <aside class="post-cta">
-        <img src="../../assets/logo.svg" data-xmas="../../assets/img/xmas/icon-christmas.png" alt="Logo der App Shoppie" width="64" height="64">
+        <img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="Logo der App Shoppie" width="64" height="64">
         <div><h2>Shoppie ausprobieren</h2><p>Die Einkaufsliste fürs iPhone, die dazulernt. Kostenlos, ohne Werbung und ohne Anmeldung.</p></div>
         <a class="store-badge" href="https://apps.apple.com/de/app/id6832107172?l=de&amp;pt=129726386&amp;ct=funkcia-rezim-v-obchode-de&amp;mt=8"><img src="../../assets/badges/app-store-de.svg" alt="Laden im App Store" width="162" height="54"></a>
       </aside>

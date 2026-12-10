@@ -31,8 +31,9 @@
   <link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/about.html">
   <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/about.html">
   <link rel="stylesheet" href="../assets/style.css">
-  <script src="../assets/xmas.js"></script>
-  <script src="../assets/consent.js"></script>
+  <link rel="preload" href="../assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="../assets/xmas.js" defer></script>
+  <script src="../assets/consent.js" defer></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -45,6 +46,9 @@
   },
   "isPartOf": {
     "@id": "https://shoppieapp.eu/#website"
+  },
+  "mainEntity": {
+    "@id": "https://shoppieapp.eu/#organization"
   }
 }
   </script>
@@ -53,7 +57,7 @@
 <a class="skip" href="#main">Preskočiť na obsah</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="./"><img src="../assets/logo.svg" data-xmas="../assets/img/xmas/icon-christmas.png" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
+    <a class="brand" href="./"><img src="../assets/logo-128.webp" data-xmas="../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
     <nav class="main-nav" aria-label="Hlavné menu"><a href="./">Úvod</a><a href="funkcie/">Funkcie</a><a href="./#roadmap">Čo chystáme</a><a href="navody/">Návody</a><a href="blog/">Blog</a><a href="support.html">Podpora</a><a href="privacy.html">Súkromie</a></nav>
     <div class="header-end">
       <nav aria-label="Jazyk">
@@ -75,11 +79,11 @@
     <article class="card policy">
       <section aria-labelledby="o1">
         <h2 id="o1">Základné fakty</h2>
-        <ul><li><strong>Čo to je:</strong> nákupný zoznam pre iPhone, ktorý sa učí z vašich nákupov.</li><li><strong>Kto ju robí:</strong> Christián Marušák, nezávislý vývojár zo Slovenska.</li><li><strong>Kedy vyšla:</strong> v App Store od 20. novembra 2026.</li><li><strong>Pre koho:</strong> iPhone s iOS 26 alebo novším.</li><li><strong>Jazyky:</strong> slovenčina, čeština, angličtina a nemčina.</li><li><strong>Cena:</strong> zadarmo, bez reklám a bez registrácie.</li><li><strong>Web:</strong> shoppieapp.eu</li></ul>
+        <ul><li><strong>Čo to je:</strong> nákupný zoznam pre iPhone, ktorý sa učí z vašich nákupov.</li><li><strong>Kto ju robí:</strong> Christián Marušák, nezávislý vývojár zo Slovenska.</li><li><strong>Kedy vyšla:</strong> v App Store od 20. novembra 2026.</li><li><strong>Aktuálna verzia:</strong> 1.2 (10. decembra 2026)</li><li><strong>Pre koho:</strong> iPhone s iOS 26 alebo novším.</li><li><strong>Jazyky:</strong> slovenčina, čeština, angličtina a nemčina.</li><li><strong>Cena:</strong> zadarmo, bez reklám a bez registrácie.</li><li><strong>Web:</strong> shoppieapp.eu</li></ul>
       </section>
       <section aria-labelledby="o2">
         <h2 id="o2">Čo Shoppie vie</h2>
-        <p>Rýchle pridávanie s automatickým zaradením do kategórií, návrhy podľa vašich nákupov, koliesko obľúbených položiek, sken bločku priamo v iPhone, Spotreba s pripomienkami dátumu spotreby, záruky s fotkou bločku, pravidelné nákupy a spoločná domácnosť cez iCloud. Podrobnosti nájdete na stránke <a href="funkcie/">Funkcie</a>.</p>
+        <p>Rýchle pridávanie s automatickým zaradením do kategórií, návrhy podľa vašich nákupov, koliesko obľúbených, jeden zoznam so štítkami pre celú domácnosť, režim v obchode (aj na zamknutej obrazovke), vernostné karty, recept zo Safari aj z fotky, odhad ceny nákupu, štatistiky výdavkov, sken bločku priamo v iPhone, Spotreba s pripomienkami, záruky s fotkou bločku, pravidelné položky a spoločná domácnosť cez iCloud. Podrobnosti nájdete na stránke <a href="funkcie/">Funkcie</a>.</p>
       </section>
       <section aria-labelledby="o3">
         <h2 id="o3">Súkromie</h2>

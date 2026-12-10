@@ -1,0 +1,128 @@
+# Shoppie
+
+> Shoppie is a free shopping list app for iPhone (iOS 26) with no ads and no sign-up. Version 1.2 was released on 10 December 2026; the app and this website are available in Slovak, Czech, English and German. Shoppie is not related to the Slovak online shop Shoppie.sk.
+
+## About Shoppie
+
+- [About Shoppie](https://shoppieapp.eu/en/about.html): who makes the app and why
+- [What's new in Shoppie 1.2](https://shoppieapp.eu/en/shoppie-1-2.html)
+- [Home page (Slovenčina)](https://shoppieapp.eu/sk/)
+- [Home page (Čeština)](https://shoppieapp.eu/cs/)
+- [Home page (English)](https://shoppieapp.eu/en/)
+- [Home page (Deutsch)](https://shoppieapp.eu/de/)
+- [Shoppie on the App Store](https://apps.apple.com/app/id6832107172)
+
+## Features
+
+- [All features](https://shoppieapp.eu/en/funkcie/)
+- [Shopping list](https://shoppieapp.eu/en/funkcie/shopping-list-app-for-iphone.html): Shoppie is a free shopping list app for iPhone. It knows about 540 products and sorts them into categories for you. No ads, no sign-up.
+- [Shared household](https://shoppieapp.eu/en/funkcie/shared-shopping-list.html): A shared shopping list in Shoppie: invite your family to a household via iCloud. The list, tags, history and Pantry update for everyone at once.
+- [Receipt scanning](https://shoppieapp.eu/en/funkcie/receipt-scanner.html): Shoppie scans your grocery receipt and recognises items and prices, discounts included. On your iPhone, offline, with nothing uploaded.
+- [Pantry](https://shoppieapp.eu/en/funkcie/food-expiry-tracker.html): Shoppie logs the food you buy with an estimated best-before date and reminds you each morning what to eat first. Less food in the bin.
+- [Warranties](https://shoppieapp.eu/en/funkcie/warranty-tracker.html): Shoppie saves each warranty with a photo of the receipt and reminds you a month before it ends, while you can still claim. Private, on iPhone.
+- [Suggestions and wheel](https://shoppieapp.eu/en/funkcie/shopping-suggestions-and-favourites-wheel.html): Shoppie learns from your shopping: it suggests what you're running low on, and the favourites wheel adds frequent items in one move. On your iPhone.
+- [Regular items](https://shoppieapp.eu/en/funkcie/recurring-shopping-list.html): Coffee every 2 weeks, nappies every month: set up a recurring shopping list in Shoppie once, and items appear on your list on the day you choose.
+- [Shopping history](https://shoppieapp.eu/en/funkcie/shopping-history.html): Shopping history in Shoppie: every finished trip with the date, store and item count. Bring a past trip back to your list, tags included.
+- [Privacy](https://shoppieapp.eu/en/funkcie/private-shopping-list-app.html): Shoppie is a private shopping list app with no sign-up, ads or tracking. No server, no data collected – everything stays on your iPhone and in iCloud.
+- [Accessibility and languages](https://shoppieapp.eu/en/funkcie/accessible-shopping-list-app.html): An accessible shopping list for iPhone: Shoppie supports VoiceOver, larger text, Dark Mode, landscape and iPhone Duo – in English, Slovak, Czech and German.
+- [Store mode](https://shoppieapp.eu/en/funkcie/store-mode.html): Store mode in Shoppie sorts your shopping list by the store's aisles, makes rows bigger and keeps the screen on. It learns each store.
+- [Loyalty cards](https://shoppieapp.eu/en/funkcie/loyalty-card-app.html): A loyalty card app built into your shopping list: keep your shop cards in Shoppie and show them full screen at the till. Free, no ads.
+- [Recipe to list](https://shoppieapp.eu/en/funkcie/recipe-to-shopping-list.html): Add a recipe to your shopping list in Shoppie from a photo – even handwritten – or with Share. It reads the ingredients, and you check them.
+- [Lock Screen and widget](https://shoppieapp.eu/en/funkcie/shopping-list-lock-screen-widget.html): Your shopping list on the Lock Screen and in the Dynamic Island while you shop, plus a Home Screen widget. Tick items off without unlocking.
+- [Shopping estimate](https://shoppieapp.eu/en/funkcie/grocery-cost-estimate.html): A grocery cost estimate right under your list in Shoppie: from typical prices, your receipt prices and your own prices. Always approximate.
+- [Statistics](https://shoppieapp.eu/en/funkcie/grocery-spending-statistics.html): Shoppie spending statistics: trips, money spent, categories, shops and a spending forecast for a month, 3 months or a year. All on your iPhone.
+- [Tags](https://shoppieapp.eu/en/funkcie/shopping-list-tags.html): Shopping list tags in Shoppie: mark things for the garden, the drugstore or Dad with a coloured tag, and see just those with one tap.
+
+## Guides
+
+- [All step-by-step guides](https://shoppieapp.eu/en/navody/)
+- [How to make a shopping list on iPhone](https://shoppieapp.eu/en/navody/how-to-make-a-shopping-list-on-iphone.html)
+- [How to add items fast with the favourites wheel](https://shoppieapp.eu/en/navody/quick-add-wheel-favourites.html)
+- [How Shoppie suggests what you’re running out of](https://shoppieapp.eu/en/navody/suggestions-what-you-are-running-out-of.html)
+- [How to use tags on your shopping list](https://shoppieapp.eu/en/navody/how-to-use-tags-on-shopping-list.html)
+- [How to set up regular items](https://shoppieapp.eu/en/navody/regular-items-repeat-purchases.html)
+- [How to finish shopping and find it in your history](https://shoppieapp.eu/en/navody/finish-shopping-shopping-history.html)
+- [How to share a shopping list with your family on iPhone](https://shoppieapp.eu/en/navody/share-shopping-list-with-family-iphone.html)
+- [How to remove a member or leave a household](https://shoppieapp.eu/en/navody/remove-member-leave-household.html)
+- [What to do when you don’t see your partner’s changes](https://shoppieapp.eu/en/navody/shopping-list-not-syncing.html)
+- [How to scan a receipt on iPhone](https://shoppieapp.eu/en/navody/how-to-scan-a-receipt-iphone.html)
+- [What to do when the receipt scan misses something](https://shoppieapp.eu/en/navody/receipt-scan-not-working.html)
+- [How to track food best-before dates on iPhone](https://shoppieapp.eu/en/navody/track-food-best-before-dates-app.html)
+- [How to set a morning reminder of what to eat](https://shoppieapp.eu/en/navody/best-before-reminder.html)
+- [How to turn on auto-remove for food past its date](https://shoppieapp.eu/en/navody/auto-remove-food-after-best-before.html)
+- [How to save a warranty with a receipt photo](https://shoppieapp.eu/en/navody/save-warranty-and-receipt-on-iphone.html)
+- [How to show or hide the Warranties tab](https://shoppieapp.eu/en/navody/show-hide-warranties-tab.html)
+- [How to change Shoppie’s language](https://shoppieapp.eu/en/navody/change-app-language-iphone.html)
+- [Shoppie for everyone: VoiceOver, larger text and Dark Mode](https://shoppieapp.eu/en/navody/accessibility-voiceover-larger-text-dark-mode.html)
+- [How to delete your Shoppie data from the app and iCloud](https://shoppieapp.eu/en/navody/delete-shoppie-data-icloud.html)
+- [How to add a recipe from a photo to your shopping list](https://shoppieapp.eu/en/navody/recipe-from-photo-to-shopping-list.html)
+
+## Blog
+
+- [Blog (Slovenčina)](https://shoppieapp.eu/sk/blog/)
+- [Blog (Čeština)](https://shoppieapp.eu/cs/blog/)
+- [Blog (English)](https://shoppieapp.eu/en/blog/)
+- [Blog (Deutsch)](https://shoppieapp.eu/de/blog/)
+- [Grocery List App for Seniors: Set Up an iPhone for Your Parents](https://shoppieapp.eu/en/blog/grocery-list-app-for-seniors.html)
+- [Shared Grocery List App or Paper? 4 Ways for Couples and Families](https://shoppieapp.eu/en/blog/shared-grocery-list-app.html)
+- [How to track grocery spending: 4 methods compared](https://shoppieapp.eu/en/blog/track-grocery-spending.html)
+- [Faded receipt? How to save it and still make a claim](https://shoppieapp.eu/en/blog/faded-receipt-what-to-do.html)
+- [Household essentials list: what to buy and how often (table)](https://shoppieapp.eu/en/blog/household-essentials-list.html)
+- [App to track food expiration dates – or a simple fridge list?](https://shoppieapp.eu/en/blog/track-food-expiration-dates-app.html)
+- [Recipe to grocery list: scale servings and plan the week](https://shoppieapp.eu/en/blog/recipe-to-grocery-list.html)
+- [Grocery list sorted by aisle: shop faster, buy less extra](https://shoppieapp.eu/en/blog/grocery-list-sorted-by-aisle.html)
+- [Grocery list app without ads: how to check the App Store](https://shoppieapp.eu/en/blog/grocery-list-app-without-ads.html)
+- [Grocery list in Reminders on iPhone: setup, sharing, fixes](https://shoppieapp.eu/en/blog/grocery-list-in-reminders-iphone.html)
+- [How to add loyalty cards to iPhone: 4 options compared](https://shoppieapp.eu/en/blog/add-loyalty-cards-to-iphone.html)
+- [How much raclette cheese per person? Table and shopping list](https://shoppieapp.eu/en/blog/how-much-raclette-cheese-per-person.html)
+- [Shoppie 1.2: what’s new in the iPhone shopping list app](https://shoppieapp.eu/en/blog/whats-new-in-shoppie-1-2.html)
+- [How to Store Bread: Freezer Yes, Fridge No (Table by Type)](https://shoppieapp.eu/en/blog/how-to-store-bread.html)
+- [Cabin Trip Grocery List: 6 People, 3 Days, With Quantities](https://shoppieapp.eu/en/blog/cabin-trip-grocery-list.html)
+- [How to Store Potatoes in Winter Without a Cellar](https://shoppieapp.eu/en/blog/how-to-store-potatoes.html)
+- [Shrinkflation: how to spot it using the unit price](https://shoppieapp.eu/en/blog/shrinkflation-how-to-spot.html)
+- [How Long Do Leftovers Last in the Fridge? Christmas 2026 Guide](https://shoppieapp.eu/en/blog/how-long-do-leftovers-last-in-the-fridge.html)
+- [72-Hour Emergency Food Supply List: What to Buy and How Much](https://shoppieapp.eu/en/blog/72-hour-emergency-food-supply-list.html)
+- [How Much Duck per Person? Christmas Duck and Goose Guide](https://shoppieapp.eu/en/blog/how-much-duck-per-person.html)
+- [Cash envelope method for groceries: weekly amounts](https://shoppieapp.eu/en/blog/cash-envelope-method-for-groceries.html)
+- [How to Defrost Meat: Thawing Times by Weight and Safety Rules](https://shoppieapp.eu/en/blog/how-to-defrost-meat.html)
+- [How Long Do Eggs Last? The Carton Date and the 28-Day Rule](https://shoppieapp.eu/en/blog/how-long-do-eggs-last.html)
+- [How much party food per person? New Year's Eve guide](https://shoppieapp.eu/en/blog/how-much-party-food-per-person.html)
+- [How to return a Christmas gift: EU deadlines and rules 2026](https://shoppieapp.eu/en/blog/how-to-return-a-christmas-gift.html)
+- [Weekly meal plan for a family of 4: 7 meals from one shop](https://shoppieapp.eu/en/blog/weekly-meal-plan-family-of-4.html)
+- [How to Spot Fake Discounts: the EU 30-Day Price Rule](https://shoppieapp.eu/en/blog/how-to-spot-fake-discounts.html)
+- [What Christmas Food Can You Freeze Ahead? Table and Timeline](https://shoppieapp.eu/en/blog/what-christmas-food-can-you-freeze-ahead.html)
+- [Best before vs use by: what you can still eat after the date](https://shoppieapp.eu/en/blog/best-before-vs-use-by.html)
+- [How much potato salad per person (and how long it lasts)](https://shoppieapp.eu/en/blog/how-much-potato-salad-per-person.html)
+
+## Food shelf life
+
+- [How long does food last (table of foods)](https://shoppieapp.eu/en/nastroje/how-long-does-food-last.html)
+- [How long do eggs last in the fridge (and boiled)](https://shoppieapp.eu/en/trvanlivost/how-long-do-eggs-last.html)
+- [How long does cooked rice last in the fridge and freezer](https://shoppieapp.eu/en/trvanlivost/how-long-does-cooked-rice-last.html)
+- [How long does chicken last in the fridge and freezer](https://shoppieapp.eu/en/trvanlivost/how-long-does-chicken-last.html)
+- [How long do soup, stock and goulash last in the fridge](https://shoppieapp.eu/en/trvanlivost/how-long-does-soup-last.html)
+- [How long does meat last in the fridge and freezer](https://shoppieapp.eu/en/trvanlivost/how-long-does-meat-last.html)
+- [How long does fish (and carp) last in the fridge and freezer](https://shoppieapp.eu/en/trvanlivost/how-long-does-fish-last.html)
+- [How long do mushrooms last in the fridge](https://shoppieapp.eu/en/trvanlivost/how-long-do-mushrooms-last.html)
+- [How long does cooked pasta last in the fridge](https://shoppieapp.eu/en/trvanlivost/how-long-does-cooked-pasta-last.html)
+- [How long does butter last in the fridge, freezer and out](https://shoppieapp.eu/en/trvanlivost/how-long-does-butter-last.html)
+- [How long do sausages and frankfurters last in the fridge](https://shoppieapp.eu/en/trvanlivost/how-long-do-sausages-last.html)
+
+## Tools
+
+- [All free tools](https://shoppieapp.eu/en/nastroje/)
+- [How much food do you waste](https://shoppieapp.eu/en/nastroje/food-waste-calculator.html): Find out in a minute how much money your household throws away in food each year and where you can save the most. Free, based on Eurostat data.
+- [How long does food last](https://shoppieapp.eu/en/nastroje/how-long-does-food-last.html): How long do ham, yogurt, cooked rice or opened ketchup last? Storage times for 42 foods in the fridge, freezer and at room temperature.
+- [Shopping list from recipes](https://shoppieapp.eu/en/nastroje/shopping-list-from-recipes.html): Paste ingredients from one or more recipes and get a shopping list with quantities added up and sorted by supermarket aisle.
+
+## Basket Index
+
+- [Shoppie Basket Index](https://shoppieapp.eu/en/index-kosika/): monthly cost of a weekly shop of 25 basic foods in Slovakia and Czechia, from official prices
+
+## Support and privacy
+
+- [Support and FAQ](https://shoppieapp.eu/en/support.html)
+- [Privacy](https://shoppieapp.eu/en/privacy.html)
+- [Accessibility](https://shoppieapp.eu/en/accessibility.html)
+- [Legal notice](https://shoppieapp.eu/en/legal.html)
+- Contact: christianm@outlook.sk

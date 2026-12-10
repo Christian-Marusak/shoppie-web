@@ -27,7 +27,7 @@ ALLOWED = {"p", "h2", "h3", "ul", "ol", "li", "strong", "em", "a", "table", "tr"
 
 F = {
     "sk": dict(eyebrow="Nákupný zoznam pre iPhone", h1="Funkcie", title="Funkcie Shoppie – nákupný zoznam pre iPhone",
-               desc="Čo všetko vie Shoppie: rýchly nákupný zoznam, spoločná domácnosť cez iCloud, sken bločku, "
+               desc="Čo vie Shoppie: rýchly nákupný zoznam, spoločná domácnosť cez iCloud, sken bločku, "
                     "Spotreba s dátumami spotreby, záruky a ďalšie. Zadarmo a bez registrácie.",
                lead="Všetko, čo Shoppie vie – prehľadne na jednom mieste. Ku každej funkcii nájdete aj návody krok za krokom.",
                summary="Stručne", faq="Časté otázky", guides="Návody krok za krokom", related="Súvisiace funkcie",
@@ -39,15 +39,15 @@ F = {
                summary="Stručně", faq="Časté otázky", guides="Návody krok za krokem", related="Související funkce",
                back="Všechny funkce", more="Zjistit víc", updated="Aktualizováno", shot="Snímek obrazovky"),
     "en": dict(eyebrow="The iPhone shopping list", h1="Features", title="Shoppie features – the iPhone shopping list",
-               desc="Everything Shoppie can do: a fast shopping list, a shared household via iCloud, receipt scanning, "
-                    "Pantry with best-before dates, warranties and more. Free, no sign-up.",
+               desc="Everything Shoppie can do: fast shopping list, shared household via iCloud, receipt scanning, "
+                    "Pantry with best-before dates and warranties. Free, no sign-up.",
                lead="Everything Shoppie can do, in one place. Each feature links to step-by-step guides.",
                summary="In short", faq="Frequently asked questions", guides="Step-by-step guides",
                related="Related features", back="All features", more="Learn more", updated="Updated",
                shot="Screenshot"),
     "de": dict(eyebrow="Die Einkaufsliste fürs iPhone", h1="Funktionen", title="Funktionen von Shoppie – Einkaufsliste fürs iPhone",
-               desc="Was Shoppie kann: schnelle Einkaufsliste, gemeinsamer Haushalt über iCloud, Kassenbon-Scan, "
-                    "Vorrat mit Haltbarkeitsdaten, Garantien und mehr. Kostenlos und ohne Anmeldung.",
+               desc="Was Shoppie kann: schnelle Einkaufsliste, gemeinsamer Haushalt per iCloud, Kassenbon-Scan, "
+                    "Vorrat mit Haltbarkeitsdaten und Garantien. Gratis, ohne Anmeldung.",
                lead="Alles, was Shoppie kann, übersichtlich an einem Ort. Zu jeder Funktion finden Sie Anleitungen Schritt für Schritt.",
                summary="Kurz gesagt", faq="Häufige Fragen", guides="Anleitungen Schritt für Schritt",
                related="Ähnliche Funktionen", back="Alle Funktionen", more="Mehr erfahren", updated="Aktualisiert am",
@@ -145,12 +145,10 @@ def build_page(p, lang, by_id, guides_by_id):
     article = {"@context": "https://schema.org", "@type": "Article", "headline": L["title"],
                "description": L["description"], "inLanguage": lang, "url": canonical,
                "author": {"@type": "Organization", "name": "Shoppie", "url": f"{b.SITE}/"},
-               "publisher": {"@type": "Organization", "name": "Shoppie", "url": f"{b.SITE}/"},
-               "about": {"@type": "MobileApplication", "name": "Shoppie", "operatingSystem": "iOS 26",
-                         "applicationCategory": "LifestyleApplication",
-                         "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}}
-    if p.get("updated"):
-        article["dateModified"] = p["updated"]
+               "publisher": b.publisher_ld(),
+               "about": {"@type": "MobileApplication", "@id": b.APP_ID, "name": "Shoppie"}}
+    if p.get("updated"):  # rovnaké pole ako viditeľný dátum „Aktualizované“
+        article["datePublished"] = article["dateModified"] = p["updated"]
     if shot_urls:
         article["image"] = shot_urls
     ld = [article,
@@ -190,7 +188,7 @@ def build_page(p, lang, by_id, guides_by_id):
       <aside class="post-summary" aria-label="{t['summary']}"><h2>{t['summary']}</h2><p>{L['summary']}</p></aside>{shots}
       <div class="post-body">{body}</div>{faq_html}{guides_html}{rel_html}
       <aside class="post-cta">
-        <img src="../../assets/logo.svg" data-xmas="../../assets/img/xmas/icon-christmas.png" alt="{b.T[lang]['logo_alt']}" width="64" height="64">
+        {b.cta_logo(lang)}
         <div><h2>{b.T[lang]['cta_h']}</h2><p>{b.T[lang]['cta_p']}</p></div>
         {b.badge(lang, '../../', 'funkcia-' + p['id'] + '-' + lang)}
       </aside>

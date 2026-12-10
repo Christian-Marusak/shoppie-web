@@ -92,8 +92,8 @@ def build_page(p, lang, items):
     tool_url = f"{b.SITE}/{lang}/nastroje/{TOOL[lang]}"
     ld = [
         {"@context": "https://schema.org", "@type": "Article", "headline": L["title"], "description": L["description"],
-         "inLanguage": lang, "url": canonical, "dateModified": p.get("updated"),
-         "author": {"@type": "Person", "name": b.AUTHOR}, "publisher": {"@id": f"{b.SITE}/#organization"}},
+         "inLanguage": lang, "url": canonical, "datePublished": p.get("updated"), "dateModified": p.get("updated"),
+         "author": b.author_ld(lang), "publisher": {"@id": b.ORG_ID}},
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": b.T[lang]["home"], "item": f"{b.SITE}/{lang}/"},
             {"@type": "ListItem", "position": 2, "name": t["tools"], "item": f"{b.SITE}/{lang}/nastroje/"},
@@ -130,7 +130,7 @@ def build_page(p, lang, items):
       </section>
       <section class="post-body"><h2>{t['sources']}</h2><ul>{src}</ul></section>{b.food_note(lang, "../", upd)}
       <aside class="post-cta">
-        <img src="../../assets/logo.svg" data-xmas="../../assets/img/xmas/icon-christmas.png" alt="{b.T[lang]['logo_alt']}" width="64" height="64">
+        {b.cta_logo(lang)}
         <div><h2>{b.T[lang]['cta_h']}</h2><p>{b.T[lang]['cta_p']}</p></div>
         {b.badge(lang, '../../', 'trvanlivost-' + p['id'] + '-' + lang)}
       </aside>

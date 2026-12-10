@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Shoppie – the iPhone shopping list that learns</title>
-  <meta name="description" content="The iPhone shopping list that learns from your shopping. Receipt scanning, Pantry, warranties and family sharing via iCloud. Free, no ads.">
+  <meta name="description" content="The iPhone shopping list that learns from your shopping. Store mode, tags for the whole household, loyalty cards and receipt scanning. Free, no ads.">
   <meta name="author" content="Christián Marušák">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#F2F2F7" media="(prefers-color-scheme: light)">
@@ -13,7 +13,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Shoppie">
   <meta property="og:title" content="Shoppie – the iPhone shopping list that learns">
-  <meta property="og:description" content="The iPhone shopping list that learns from your shopping. Receipt scanning, Pantry, warranties and family sharing via iCloud. Free, no ads.">
+  <meta property="og:description" content="The iPhone shopping list that learns from your shopping. Store mode, tags for the whole household, loyalty cards and receipt scanning. Free, no ads.">
   <meta property="og:url" content="https://shoppieapp.eu/en/">
   <meta property="og:image" content="https://shoppieapp.eu/assets/og-en.png">
   <meta property="og:image:width" content="1200">
@@ -31,8 +31,9 @@
   <link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/">
   <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/en/">
   <link rel="stylesheet" href="../assets/style.css">
-  <script src="../assets/xmas.js"></script>
-  <script src="../assets/consent.js"></script>
+  <link rel="preload" href="../assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="../assets/xmas.js" defer></script>
+  <script src="../assets/consent.js" defer></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -50,6 +51,7 @@
       "description": "Shoppie is a Slovak shopping list app for iPhone, released on the App Store on 20 November 2026. Not related to the former Shoppie.sk electronics shop.",
       "founder": {
         "@type": "Person",
+        "@id": "https://shoppieapp.eu/#founder",
         "name": "Christián Marušák"
       },
       "sameAs": [
@@ -57,7 +59,20 @@
         "https://www.pinterest.com/shoppieapp/",
         "https://www.facebook.com/profile.php?id=61597168731425",
         "https://www.instagram.com/theshoppieapp/"
-      ]
+      ],
+      "foundingDate": "2026-11-20",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "url": "https://shoppieapp.eu/en/support.html",
+        "email": "christianm@outlook.sk",
+        "availableLanguage": [
+          "sk",
+          "cs",
+          "en",
+          "de"
+        ]
+      }
     },
     {
       "@type": "WebSite",
@@ -80,9 +95,11 @@
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
+  "@id": "https://shoppieapp.eu/#app",
   "name": "Shoppie",
-  "description": "The iPhone shopping list that learns from your shopping. Receipt scanning, Pantry, warranties and family sharing via iCloud. Free, no ads.",
+  "description": "The iPhone shopping list that learns from your shopping. Store mode, tags for the whole household, loyalty cards and receipt scanning. Free, no ads.",
   "operatingSystem": "iOS 26",
+  "softwareVersion": "1.2",
   "applicationCategory": "ShoppingApplication",
   "inLanguage": [
     "sk",
@@ -91,8 +108,8 @@
     "de"
   ],
   "url": "https://shoppieapp.eu/en/",
-  "downloadUrl": "https://apps.apple.com/sk/app/id6832107172",
-  "installUrl": "https://apps.apple.com/sk/app/id6832107172",
+  "downloadUrl": "https://apps.apple.com/app/id6832107172",
+  "installUrl": "https://apps.apple.com/app/id6832107172",
   "image": "https://shoppieapp.eu/assets/icon-512.png",
   "screenshot": "https://shoppieapp.eu/assets/og-en.png",
   "offers": {
@@ -101,13 +118,29 @@
     "priceCurrency": "EUR"
   },
   "author": {
-    "@type": "Person",
-    "name": "Christián Marušák"
+    "@id": "https://shoppieapp.eu/#founder"
   },
   "datePublished": "2026-11-20",
   "publisher": {
     "@id": "https://shoppieapp.eu/#organization"
-  }
+  },
+  "featureList": [
+    "Quick adding with categories",
+    "Suggestions based on your shopping",
+    "Favourites wheel",
+    "One list with tags for the whole household",
+    "Store mode, also on the Lock Screen",
+    "Loyalty cards",
+    "Recipe from Safari or a photo",
+    "Shopping cost estimate",
+    "Spending statistics",
+    "Receipt scanning right on your iPhone",
+    "Pantry with reminders",
+    "Warranties with a photo of the receipt",
+    "Recurring items",
+    "Shared household via iCloud",
+    "Widget"
+  ]
 }
   </script>
 </head>
@@ -115,7 +148,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="./"><img src="../assets/logo.svg" data-xmas="../assets/img/xmas/icon-christmas.png" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
+    <a class="brand" href="./"><img src="../assets/logo-128.webp" data-xmas="../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
     <nav class="main-nav" aria-label="Main menu"><a href="./" aria-current="page">Home</a><a href="funkcie/">Features</a><a href="./#roadmap">What’s coming</a><a href="navody/">Guides</a><a href="blog/">Blog</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
     <div class="header-end">
       <nav aria-label="Language">
@@ -134,10 +167,10 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div class="hero-copy">
-        <p class="hero-brand"><img class="app-icon" src="../assets/logo.svg" data-xmas="../assets/img/xmas/icon-christmas.png" alt="Shoppie" width="52" height="52"><span aria-hidden="true">Shoppie</span></p>
+        <p class="hero-brand"><img class="app-icon" src="../assets/logo-128.webp" data-xmas="../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="52" height="52"><span aria-hidden="true">Shoppie</span></p>
         <p class="teaser-pill-wrap"><a class="teaser-pill" href="shoppie-1-2.html"><span class="teaser-dot" aria-hidden="true"></span>What’s new in Shoppie 1.2 <span aria-hidden="true">→</span></a></p>
         <h1>The shopping list that <em>learns</em>.</h1>
-        <p class="lede">A fast list, suggestions based on your shopping, receipt scanning and a clear view of what to eat first. For the whole household.</p>
+        <p class="lede">One list for the whole household that sorts itself by aisle in the store. Suggestions based on your shopping, receipt scanning, loyalty cards and a clear view of what to eat first.</p>
         <ul class="hero-chips"><li>Free</li><li>No ads</li><li>No sign-up</li><li>For iPhone with iOS 26 or later</li></ul>
         <div class="hero-cta">
           <a class="store-badge" href="https://apps.apple.com/sk/app/id6832107172?pt=129726386&amp;ct=web-home-hero-en&amp;mt=8"><img src="../assets/badges/app-store-en.svg" alt="Download on the App Store" width="162" height="54"></a>
@@ -164,7 +197,7 @@
     <li><img src="../assets/img/en/a12_07_pantry.webp" width="600" height="1305" alt="Pantry: a morning reminder of what to eat first" loading="lazy"></li>
     <li><img src="../assets/img/en/a12_08_lock.webp" width="600" height="1305" alt="Shopping from the Lock Screen: check items off without unlocking" loading="lazy"></li>
     <li><img src="../assets/img/en/a12_09_history.webp" width="600" height="1305" alt="History: what you bought, where and for how much" loading="lazy"></li>
-    <li><img src="../assets/img/en/a12_10_regular.webp" width="600" height="1305" alt="Regular items: coffee every 2 weeks, paper every month" loading="lazy"></li>
+    <li><img src="../assets/img/en/a12_10_regular.webp" width="600" height="1305" alt="Recurring items: coffee every 2 weeks, paper every month" loading="lazy"></li>
     </ul>
   </section>
 
@@ -220,7 +253,7 @@
       <div class="section-head"><p class="eyebrow">Details</p><h2 id="extras-h">And more</h2></div>
       <ul class="extras">
         <li>Slovak, Czech, English and German</li>
-        <li>Dark Mode</li>
+        <li>Prices in euros and crowns <small>(estimate in your iPhone’s country currency)</small></li>
         <li>Larger text and VoiceOver</li>
         <li>Landscape</li>
         <li>iPhone Duo</li>
@@ -248,7 +281,7 @@
         <li class="rm-stage rm-now">
           <h3>Available now</h3>
           <ul>
-          <li class="rm-item"><span class="rm-emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#cart"/></svg></span><div><h4>Version 1.0 · Launch <small>20 Nov 2026</small></h4><p>Shoppie arrived fully packed: a fast shopping list with categories, the favourites wheel under your thumb, suggestions for what you’re probably running low on, regular items, receipt scanning right on your iPhone, shopping History, Pantry with a morning reminder, warranties with the receipt and a shared household via iCloud. In Slovak, Czech and English – no ads, no sign-up and no tracking.</p></div></li>
+          <li class="rm-item"><span class="rm-emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#cart"/></svg></span><div><h4>Version 1.0 · Launch <small>20 Nov 2026</small></h4><p>Shoppie arrived fully packed: a fast shopping list with categories, the favourites wheel under your thumb, suggestions for what you’re probably running low on, recurring items, receipt scanning right on your iPhone, shopping History, Pantry with a morning reminder, warranties with the receipt and a shared household via iCloud. In Slovak, Czech and English – no ads, no sign-up and no tracking.</p></div></li>
           <li class="rm-item"><span class="rm-emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#check"/></svg></span><div><h4>Version 1.1 · First update <small>23 Nov 2026</small></h4><p>Just three days after launch came the first treat: in December it snows on your list and the icon puts on a Santa hat (you can turn it off), you can share Shoppie with family or friends in one tap, and grams and millilitres now step by 50 instead of 100.</p></div></li>
           <li class="rm-item"><span class="rm-emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#sparkles"/></svg></span><div><h4>Version 1.2 · Big update <small>10 Dec 2026</small></h4><p>Our biggest update yet: one list with tags for the whole household, store mode that sorts your shopping by aisle and shows it on the Lock Screen, loyalty cards at the checkout in one tap, recipes from Safari or a photo straight into your list, a widget, item notes, a shopping cost estimate and spending statistics. Plus German, prices in koruna and in euros for Germany and Austria, and a light or dark look. <a href="shoppie-1-2.html">Everything new in 1.2 →</a></p></div></li>
           </ul>

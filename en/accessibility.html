@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Accessibility – Shoppie</title>
+  <title>Shoppie app accessibility: VoiceOver, larger text – Shoppie</title>
   <meta name="description" content="How Shoppie works with iPhone accessibility features: Larger Text, Dark Mode, VoiceOver, Reduce Motion and simple controls.">
   <meta name="author" content="Christián Marušák">
   <meta name="color-scheme" content="light dark">
@@ -12,7 +12,7 @@
   <link rel="canonical" href="https://shoppieapp.eu/en/accessibility.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Shoppie">
-  <meta property="og:title" content="Accessibility – Shoppie">
+  <meta property="og:title" content="Shoppie app accessibility: VoiceOver, larger text – Shoppie">
   <meta property="og:description" content="How Shoppie works with iPhone accessibility features: Larger Text, Dark Mode, VoiceOver, Reduce Motion and simple controls.">
   <meta property="og:url" content="https://shoppieapp.eu/en/accessibility.html">
   <meta property="og:image" content="https://shoppieapp.eu/assets/og-en.png">
@@ -31,14 +31,15 @@
   <link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/accessibility.html">
   <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/accessibility.html">
   <link rel="stylesheet" href="../assets/style.css">
-  <script src="../assets/xmas.js"></script>
-  <script src="../assets/consent.js"></script>
+  <link rel="preload" href="../assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="../assets/xmas.js" defer></script>
+  <script src="../assets/consent.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="./"><img src="../assets/logo.svg" data-xmas="../assets/img/xmas/icon-christmas.png" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
+    <a class="brand" href="./"><img src="../assets/logo-128.webp" data-xmas="../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
     <nav class="main-nav" aria-label="Main menu"><a href="./">Home</a><a href="funkcie/">Features</a><a href="./#roadmap">What’s coming</a><a href="navody/">Guides</a><a href="blog/">Blog</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
     <div class="header-end">
       <nav aria-label="Language">
@@ -63,8 +64,8 @@
         <p>Shoppie follows the text size you set on your iPhone, including the largest Accessibility sizes. With large text, rows rearrange so nothing gets cut off. Where space is tight, such as the quick-add bubbles, touch and hold to see the text enlarged.</p>
       </section>
       <section aria-labelledby="a2">
-        <h2 id="a2">Dark Mode</h2>
-        <p>Shoppie follows your iPhone’s light or dark appearance.</p>
+        <h2 id="a2">Light or dark look</h2>
+        <p>In Settings → Appearance, choose Like iPhone, Light or Dark. The widget and the Lock Screen follow your iPhone’s setting.</p>
       </section>
       <section aria-labelledby="a3">
         <h2 id="a3">Not Just Color</h2>

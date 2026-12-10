@@ -6,8 +6,11 @@
   var on = m === 12 || (m === 1 && day <= 6) || /[?&]vianoce\b/.test(location.search);
   if (!on) return;
   document.documentElement.classList.add('xmas');
-  document.addEventListener('DOMContentLoaded', function () {
+  // Funguje aj s „defer“ (DOM už môže byť načítaný); mení len src obrázkov s atribútom data-xmas.
+  function swap() {
     var imgs = document.querySelectorAll('img[data-xmas]');
     for (var i = 0; i < imgs.length; i++) imgs[i].src = imgs[i].getAttribute('data-xmas');
-  });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', swap);
+  else swap();
 })();

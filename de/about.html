@@ -31,8 +31,9 @@
   <link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/about.html">
   <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/about.html">
   <link rel="stylesheet" href="../assets/style.css">
-  <script src="../assets/xmas.js"></script>
-  <script src="../assets/consent.js"></script>
+  <link rel="preload" href="../assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="../assets/xmas.js" defer></script>
+  <script src="../assets/consent.js" defer></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -45,6 +46,9 @@
   },
   "isPartOf": {
     "@id": "https://shoppieapp.eu/#website"
+  },
+  "mainEntity": {
+    "@id": "https://shoppieapp.eu/#organization"
   }
 }
   </script>
@@ -53,7 +57,7 @@
 <a class="skip" href="#main">Zum Inhalt springen</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="./"><img src="../assets/logo.svg" data-xmas="../assets/img/xmas/icon-christmas.png" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
+    <a class="brand" href="./"><img src="../assets/logo-128.webp" data-xmas="../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
     <nav class="main-nav" aria-label="Hauptmenü"><a href="./">Startseite</a><a href="funkcie/">Funktionen</a><a href="./#roadmap">Was kommt</a><a href="navody/">Anleitungen</a><!--blog--><a href="blog/">Blog</a><!--/blog--><a href="support.html">Hilfe</a><a href="privacy.html">Datenschutz</a></nav>
     <div class="header-end">
       <nav aria-label="Sprache">
@@ -75,11 +79,11 @@
     <article class="card policy">
       <section aria-labelledby="o1">
         <h2 id="o1">Das Wichtigste in Kürze</h2>
-        <ul><li><strong>Was ist Shoppie:</strong> eine Einkaufsliste fürs iPhone, die aus Ihren Einkäufen lernt.</li><li><strong>Entwickler:</strong> Christián Marušák, ein unabhängiger Entwickler aus der Slowakei.</li><li><strong>Im App Store seit:</strong> 20. November 2026.</li><li><strong>Voraussetzungen:</strong> iPhone mit iOS 26 oder neuer.</li><li><strong>Sprachen:</strong> Deutsch, Englisch, Slowakisch und Tschechisch.</li><li><strong>Preis:</strong> kostenlos, ohne Werbung, ohne Registrierung.</li><li><strong>Website:</strong> shoppieapp.eu</li></ul>
+        <ul><li><strong>Was ist Shoppie:</strong> eine Einkaufsliste fürs iPhone, die aus Ihren Einkäufen lernt.</li><li><strong>Entwickler:</strong> Christián Marušák, ein unabhängiger Entwickler aus der Slowakei.</li><li><strong>Im App Store seit:</strong> 20. November 2026.</li><li><strong>Aktuelle Version:</strong> 1.2 (10. Dezember 2026)</li><li><strong>Voraussetzungen:</strong> iPhone mit iOS 26 oder neuer.</li><li><strong>Sprachen:</strong> Deutsch, Englisch, Slowakisch und Tschechisch.</li><li><strong>Preis:</strong> kostenlos, ohne Werbung, ohne Anmeldung.</li><li><strong>Website:</strong> shoppieapp.eu</li></ul>
       </section>
       <section aria-labelledby="o2">
         <h2 id="o2">Was Shoppie kann</h2>
-        <p>Schnelles Hinzufügen mit automatischen Kategorien, Vorschläge auf Grundlage Ihrer Einkäufe, ein Rad mit Ihren Lieblingsartikeln, Kassenbon-Scan direkt auf Ihrem iPhone, ein Vorrat mit Erinnerungen an das Ablaufdatum, Garantien mit einem Foto des Kassenbons, regelmäßige Einkäufe und ein gemeinsamer Haushalt über iCloud. Details finden Sie unter <a href="funkcie/">Funktionen</a>.</p>
+        <p>Schnelles Hinzufügen mit automatischen Kategorien, Vorschläge auf Grundlage Ihrer Einkäufe, ein Favoritenrad, eine Liste mit Tags für den ganzen Haushalt, der Einkaufsmodus (auch auf dem Sperrbildschirm), Kundenkarten, Rezepte aus Safari oder von einem Foto, geschätzte Einkaufskosten, eine Ausgabenstatistik, Kassenbon-Scan direkt auf Ihrem iPhone, ein Vorrat mit Erinnerungen, Garantien mit einem Foto des Kassenbons, wiederkehrende Artikel und ein gemeinsamer Haushalt über iCloud. Details finden Sie unter <a href="funkcie/">Funktionen</a>.</p>
       </section>
       <section aria-labelledby="o3">
         <h2 id="o3">Datenschutz</h2>

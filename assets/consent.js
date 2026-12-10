@@ -11,7 +11,9 @@
   var nav = ul.parentNode;
   var btn = document.createElement('button');
   btn.type = 'button'; btn.className = 'lang-btn';
-  btn.setAttribute('aria-haspopup', 'true'); btn.setAttribute('aria-expanded', 'false');
+  // Vzor „disclosure“: tlačidlo len ukáže/skryje zoznam odkazov (nie je to menu s šípkami, preto bez aria-haspopup).
+  if (!ul.id) ul.id = 'lang-list';
+  btn.setAttribute('aria-controls', ul.id); btn.setAttribute('aria-expanded', 'false');
   btn.setAttribute('aria-label', (nav.getAttribute('aria-label') || 'Language') + ': ' + (cur ? cur.title : code));
   btn.textContent = code;
   nav.classList.add('lang-dd');
@@ -19,7 +21,14 @@
   function set(open) { ul.classList.toggle('open', open); btn.setAttribute('aria-expanded', open ? 'true' : 'false'); }
   btn.addEventListener('click', function (e) { e.stopPropagation(); set(!ul.classList.contains('open')); });
   document.addEventListener('click', function (e) { if (!nav.contains(e.target)) set(false); });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { set(false); btn.focus(); } });
+  // Escape zatvorí zoznam a vráti fokus na tlačidlo – len keď je zoznam otvorený (inak by kradol fokus z iných prvkov).
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && ul.classList.contains('open')) { set(false); btn.focus(); }
+  });
+  // Keď fokus (klávesom Tab) odíde mimo výberu jazyka, zoznam sa zatvorí.
+  nav.addEventListener('focusout', function (e) {
+    if (e.relatedTarget && !nav.contains(e.relatedTarget)) set(false);
+  });
 })();
 
 (function () {
@@ -29,13 +38,13 @@
 
   var lang = (document.documentElement.lang || 'sk').slice(0, 2);
   var T = {
-    sk: { text: 'Cookies nám pomáhajú zistiť, ktoré články a návody vás zaujímajú, aby sme mohli web robiť lepším. Používame na to Google Analytics. Voľbu môžete kedykoľvek zmeniť odkazom „Cookies“ v pätičke.',
+    sk: { text: 'Cookies nám pomáhajú zistiť, ktoré články a návody vás zaujímajú, aby sme mohli web robiť lepším. Používame na to Google Analytics. Bez súhlasu meriame len anonymne, bez cookies, a údaje nikomu nepredávame. Voľbu môžete kedykoľvek zmeniť odkazom „Cookies“ v pätičke.',
           yes: 'Prijať', no: 'Odmietnuť', more: 'Viac o cookies', link: 'Cookies' },
-    cs: { text: 'Cookies nám pomáhají zjistit, které články a návody vás zajímají, abychom mohli web dělat lepším. Používáme k tomu Google Analytics. Volbu můžete kdykoli změnit odkazem „Cookies“ v patičce.',
+    cs: { text: 'Cookies nám pomáhají zjistit, které články a návody vás zajímají, abychom mohli web dělat lepším. Používáme k tomu Google Analytics. Bez souhlasu měříme jen anonymně, bez cookies, a údaje nikomu neprodáváme. Volbu můžete kdykoli změnit odkazem „Cookies“ v patičce.',
           yes: 'Přijmout', no: 'Odmítnout', more: 'Více o cookies', link: 'Cookies' },
-    en: { text: 'Cookies help us see which articles and guides you find useful, so we can make the website better. We use Google Analytics for this. You can change your choice any time with the “Cookies” link in the footer.',
+    en: { text: 'Cookies help us see which articles and guides you find useful, so we can make the website better. We use Google Analytics for this. Without your consent we only measure anonymously, without cookies, and we never sell data. You can change your choice any time with the “Cookies” link in the footer.',
           yes: 'Accept', no: 'Reject', more: 'More about cookies', link: 'Cookies' },
-    de: { text: 'Cookies helfen uns zu erkennen, welche Artikel und Anleitungen Sie nützlich finden, damit wir die Website verbessern können. Dafür nutzen wir Google Analytics. Ihre Wahl können Sie jederzeit über den Link „Cookies“ in der Fußzeile ändern.',
+    de: { text: 'Cookies helfen uns zu erkennen, welche Artikel und Anleitungen Sie nützlich finden, damit wir die Website verbessern können. Dafür nutzen wir Google Analytics. Ohne Ihre Einwilligung messen wir nur anonym, ohne Cookies, und wir verkaufen keine Daten. Ihre Wahl können Sie jederzeit über den Link „Cookies“ in der Fußzeile ändern.',
           yes: 'Akzeptieren', no: 'Ablehnen', more: 'Mehr zu Cookies', link: 'Cookies' }
   }[lang] || null;
   if (!T) return;
@@ -51,12 +60,22 @@
   }
   function set(v) { try { localStorage.setItem(KEY, JSON.stringify({ choice: v, at: Date.now() })); } catch (e) {} }
 
+  // Rozšírený režim súhlasu Google (Consent Mode v2, pokyn používateľa 10. 12. 2026):
+  // GA sa načíta vždy, ale bez súhlasu nepoužíva cookies ani identifikátory – posiela len anonymné signály
+  // (napr. „niekto zobrazil stránku“), z ktorých Google dopočíta štatistiku. Po „Prijať“ sa povolia cookies GA.
+  // Reklamné údaje sú vypnuté vždy (ad_storage, ad_user_data, ad_personalization = denied) – nič nepredávame.
   var loaded = false;
   function loadGA() {
     if (loaded) return;
     loaded = true;
     window.dataLayer = window.dataLayer || [];
     window.gtag = function () { dataLayer.push(arguments); };
+    gtag('consent', 'default', {
+      analytics_storage: get() === 'granted' ? 'granted' : 'denied',
+      ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
+      functionality_storage: 'denied', personalization_storage: 'denied', security_storage: 'granted'
+    });
+    gtag('set', 'ads_data_redaction', true);
     gtag('js', new Date());
     gtag('config', GA_ID, { allow_google_signals: false, allow_ad_personalization_signals: false });
     var s = document.createElement('script');
@@ -64,6 +83,7 @@
     s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
     document.head.appendChild(s);
   }
+  function consent(v) { if (loaded) gtag('consent', 'update', { analytics_storage: v }); }
 
   function clearGA() {
     // Odstráni cookies Google Analytics (_ga, _ga_XXXX) pre túto doménu.
@@ -94,37 +114,62 @@
       '<div class="consent-buttons">' +
       '<button type="button" class="consent-no">' + T.no + '</button>' +
       '<button type="button" class="consent-yes">' + T.yes + '</button></div>';
-    bar.querySelector('.consent-yes').onclick = function () { set('granted'); bar.hidden = true; loadGA(); };
+    bar.querySelector('.consent-yes').onclick = function () { set('granted'); bar.hidden = true; consent('granted'); };
     bar.querySelector('.consent-no').onclick = function () {
-      var was = get() === 'granted';
-      set('denied'); bar.hidden = true; clearGA();
-      if (was && loaded) location.reload();
+      set('denied'); bar.hidden = true; consent('denied'); clearGA();
     };
-    document.body.appendChild(bar);
+    // Lišta je hore v poradí pre klávesnicu a čítačky (hneď za odkazom „Preskočiť na obsah“), vizuálne ostáva dole.
+    var skip = document.querySelector('body > a.skip');
+    if (skip) skip.insertAdjacentElement('afterend', bar);
+    else document.body.insertBefore(bar, document.body.firstChild);
   }
 
-  if (get() === 'granted') loadGA();
+  loadGA();
 
-  // Kliknutie na tlačidlo App Store (len aplikácia Shoppie) → udalosť app_store_click, v GA označená ako hlavná udalosť.
-  // Posiela sa len so súhlasom (gtag existuje až po loadGA). campaign = parameter ct z odkazu, napr. web-home-hero-de.
+  // Udalosti pre Google Analytics – bez súhlasu idú ako anonymné signály bez cookies (rozšírený režim súhlasu).
+  // Hlavné udalosti v GA: app_store_click, tool_use, social_click (označiť v GA → Správca → Udalosti).
+  window.shoppieTrack = function (name, params) {
+    if (!loaded) return;
+    var p = { page_language: lang };
+    for (var k in params || {}) p[k] = params[k];
+    gtag('event', name, p);
+  };
+
+  // Kliknutie na App Store (len aplikácia Shoppie) → app_store_click; campaign = parameter ct (napr. web-home-hero-de).
+  // Na iPhone sa App Store otvorí hneď a stránka zanikne skôr, než sa udalosť odošle – preto navigáciu
+  // pozdržíme, kým GA potvrdí odoslanie (najviac 400 ms).
   document.addEventListener('click', function (e) {
     if (!loaded || !e.target.closest) return;
-    var a = e.target.closest('a[href*="apps.apple.com/"]');
-    if (!a || a.href.indexOf('id6832107172') === -1) return;
-    var ct = (a.href.match(/[?&]ct=([^&#]*)/) || [])[1] || '';
-    gtag('event', 'app_store_click', { campaign: decodeURIComponent(ct), page_language: lang, transport_type: 'beacon' });
+    var a = e.target.closest('a[href]');
+    if (!a) return;
+    var href = a.href;
+    var social = (href.match(/^https:\/\/(?:www\.)?(facebook|instagram|pinterest|tiktok)\.com\//) || [])[1];
+    if (social) { gtag('event', 'social_click', { network: social, page_language: lang, transport_type: 'beacon' }); return; }
+    if (href.indexOf('apps.apple.com/') === -1 || href.indexOf('id6832107172') === -1) return;
+    var ct = (href.match(/[?&]ct=([^&#]*)/) || [])[1] || '';
+    var plain = e.button === 0 && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey && (!a.target || a.target === '_self');
+    var done = false;
+    function go() { if (!done) { done = true; location.href = href; } }
+    var params = { campaign: decodeURIComponent(ct), page_language: lang, transport_type: 'beacon' };
+    if (plain) { e.preventDefault(); params.event_callback = go; setTimeout(go, 400); }
+    gtag('event', 'app_store_click', params);
   }, true);
 
-  document.addEventListener('DOMContentLoaded', function () {
+  // Skript sa načítava s „defer“ – DOM už môže byť hotový, preto nečakáme slepo na DOMContentLoaded.
+  function onReady() {
     if (!get()) show();
     var nav = document.querySelector('.site-footer nav');
     if (nav) {
-      var link = document.createElement('a');
-      link.href = '#';
+      // „Cookies“ otvára lištu, nikam nevedie – preto tlačidlo (vyzerá ako odkaz), nie <a href="#">.
+      var link = document.createElement('button');
+      link.type = 'button';
+      link.className = 'link-btn';
       link.textContent = T.link;
-      link.onclick = function (e) { e.preventDefault(); show(); };
+      link.onclick = function () { show(); var b = bar && bar.querySelector('button'); if (b) b.focus(); };
       nav.insertBefore(document.createTextNode(' · '), null);
       nav.appendChild(link);
     }
-  });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', onReady);
+  else onReady();
 })();

@@ -32,6 +32,13 @@ BLOG_EMPTY = set()  # jazyky, v ktorých zatiaľ nie je žiadny zverejnený čl�
 TZ = ZoneInfo("Europe/Bratislava")
 AUTHOR = "Christián Marušák"
 EMAIL = "christianm@outlook.sk"
+LOGO = "logo-128.webp"  # assets/<LOGO> – logo v hlavičke a v CTA blokoch (128×128)
+LOGO_XMAS = "img/xmas/icon-christmas-128.webp"  # vianočná verzia (data-xmas, prepína assets/xmas.js)
+FOUNDER_ID = "https://shoppieapp.eu/#founder"  # entita autora (Person) – plná definícia na úvode a v about.html
+ORG_ID = "https://shoppieapp.eu/#organization"
+APP_ID = "https://shoppieapp.eu/#app"
+FONTS = ("plus-jakarta-sans-latin.woff2",)  # prednačítané písmo (assets/fonts/); sk/cs aj latin-ext
+FONTS_EXT = {"sk": ("plus-jakarta-sans-latin-ext.woff2",), "cs": ("plus-jakarta-sans-latin-ext.woff2",)}
 
 STORE = {
     "sk": "https://apps.apple.com/sk/app/id6832107172?l=sk",
@@ -55,7 +62,7 @@ T = {
         food_p="Informácie na tejto stránke sú všeobecné a orientačné. Vychádzajú z odporúčaní európskych a národných úradov pre bezpečnosť potravín, ktoré uvádzame v texte. Nenahrádzajú pokyny výrobcu na obale ani radu lekára či iného odborníka. Ak potravina vyzerá, vonia alebo chutí inak ako zvyčajne, nejedzte ju. Tehotné ženy, malé deti, starší ľudia a ľudia s oslabenou imunitou by mali byť pri surových a nedostatočne tepelne upravených potravinách (mäso, ryby, vajcia, nepasterizované mlieko) obzvlášť opatrní.",
         locale="sk_SK", skip="Preskočiť na obsah", menu="Hlavné menu", lang_label="Jazyk",
         home="Úvod", features="Funkcie", roadmap="Čo chystáme", guides="Návody", blog="Blog", support="Podpora", privacy="Súkromie", logo_alt="Logo aplikácie Shoppie", a11y="Prístupnosť", about="O Shoppie", tools="Nástroje", follow="Sledujte nás",
-        blog_title="Blog – Shoppie",
+        blog_title="Blog o nákupoch, šetrení a potravinách – Shoppie",
         blog_desc="Tipy na nákupy, šetrenie a menej vyhadzovania jedla od tvorcov aplikácie Shoppie.",
         blog_lead="Tipy na nákupy, šetrenie a menej vyhadzovania jedla. Pravidelne nové články.",
         empty="Prvé články pripravujeme. Čoskoro tu budú.",
@@ -67,13 +74,14 @@ T = {
         badge_alt="Stiahnuť v App Store", rss="RSS kanál blogu Shoppie",
         og_alt="Shoppie – nákupný zoznam pre iPhone, ukážky aplikácie",
         names={"sk": "Slovenčina", "cs": "Čeština", "en": "English", "de": "Deutsch"},
+        by="Autor", burger="Menu",
     ),
     "cs": dict(
         legal="Právní upozornění", food_h="Důležité upozornění", checked="Obsah jsme naposledy zkontrolovali", food_more="Více v části",
         food_p="Informace na této stránce jsou obecné a orientační. Vycházejí z doporučení evropských a národních úřadů pro bezpečnost potravin, které uvádíme v textu. Nenahrazují pokyny výrobce na obalu ani radu lékaře či jiného odborníka. Pokud potravina vypadá, voní nebo chutná jinak než obvykle, nejezte ji. Těhotné ženy, malé děti, starší lidé a lidé s oslabenou imunitou by měli být u syrových a nedostatečně tepelně upravených potravin (maso, ryby, vejce, nepasterované mléko) obzvlášť opatrní.",
         locale="cs_CZ", skip="Přeskočit na obsah", menu="Hlavní menu", lang_label="Jazyk",
         home="Úvod", features="Funkce", roadmap="Co chystáme", guides="Návody", blog="Blog", support="Podpora", privacy="Soukromí", logo_alt="Logo aplikace Shoppie", a11y="Přístupnost", about="O Shoppie", tools="Nástroje", follow="Sledujte nás",
-        blog_title="Blog – Shoppie",
+        blog_title="Blog o nakupování, šetření a jídle – Shoppie",
         blog_desc="Tipy na nákupy, šetření a méně vyhazování jídla od tvůrců aplikace Shoppie.",
         blog_lead="Tipy na nákupy, šetření a méně vyhazování jídla. Pravidelně nové články.",
         empty="První články připravujeme. Brzy tu budou.",
@@ -85,13 +93,14 @@ T = {
         badge_alt="Stáhnout v App Store", rss="RSS kanál blogu Shoppie",
         og_alt="Shoppie – nákupní seznam pro iPhone, ukázky aplikace",
         names={"sk": "Slovenčina", "cs": "Čeština", "en": "English", "de": "Deutsch"},
+        by="Autor", burger="Menu",
     ),
     "en": dict(
         legal="Legal notice", food_h="Important notice", checked="Content last checked on", food_more="More in our",
         food_p="The information on this page is general guidance only. It is based on recommendations from European and national food safety authorities, which we cite in the text. It does not replace the manufacturer’s instructions on the pack or advice from a doctor or other professional. If food looks, smells or tastes different from usual, do not eat it. Pregnant women, young children, older people and people with weakened immunity should take extra care with raw or undercooked food (meat, fish, eggs, unpasteurised milk).",
         locale="en_GB", skip="Skip to content", menu="Main menu", lang_label="Language",
         home="Home", features="Features", roadmap="What’s coming", guides="Guides", blog="Blog", support="Support", privacy="Privacy", logo_alt="Shoppie app logo", a11y="Accessibility", about="About", tools="Tools", follow="Follow us",
-        blog_title="Blog – Shoppie",
+        blog_title="Blog on grocery shopping, saving and food – Shoppie",
         blog_desc="Tips on grocery shopping, saving money and wasting less food from the makers of Shoppie.",
         blog_lead="Tips on grocery shopping, saving money and wasting less food. New articles regularly.",
         empty="Our first articles are on the way.",
@@ -103,13 +112,14 @@ T = {
         badge_alt="Download on the App Store", rss="Shoppie blog RSS feed",
         og_alt="Shoppie – shopping list for iPhone, app screenshots",
         names={"sk": "Slovenčina", "cs": "Čeština", "en": "English", "de": "Deutsch"},
+        by="By", burger="Menu",
     ),
     "de": dict(
         legal="Rechtliche Hinweise", food_h="Wichtiger Hinweis", checked="Inhalt zuletzt geprüft am", food_more="Mehr dazu unter",
         food_p="Die Informationen auf dieser Seite sind allgemein und dienen nur zur Orientierung. Sie beruhen auf Empfehlungen europäischer und nationaler Behörden für Lebensmittelsicherheit, die wir im Text nennen. Sie ersetzen weder die Hinweise des Herstellers auf der Verpackung noch den Rat einer Ärztin, eines Arztes oder anderer Fachleute. Wenn ein Lebensmittel anders aussieht, riecht oder schmeckt als sonst, essen Sie es nicht. Schwangere, kleine Kinder, ältere Menschen und Menschen mit geschwächtem Immunsystem sollten bei rohen oder nicht ausreichend erhitzten Lebensmitteln (Fleisch, Fisch, Eier, Rohmilch) besonders vorsichtig sein.",
         locale="de_DE", skip="Zum Inhalt springen", menu="Hauptmenü", lang_label="Sprache",
         home="Startseite", features="Funktionen", roadmap="Was kommt", guides="Anleitungen", blog="Blog", support="Hilfe", privacy="Datenschutz", logo_alt="Logo der App Shoppie", a11y="Barrierefreiheit", about="Über Shoppie", tools="Tools", follow="Folgen Sie uns",
-        blog_title="Blog – Shoppie",
+        blog_title="Blog zu Einkauf, Sparen und Lebensmitteln – Shoppie",
         blog_desc="Tipps zum Einkaufen, Sparen und gegen Lebensmittelverschwendung von den Machern der App Shoppie.",
         blog_lead="Tipps zum Einkaufen, Sparen und gegen Lebensmittelverschwendung. Regelmäßig neue Artikel.",
         empty="Die ersten Artikel auf Deutsch erscheinen in Kürze.",
@@ -121,6 +131,7 @@ T = {
         badge_alt="Laden im App Store", rss="RSS-Feed des Shoppie-Blogs",
         og_alt="Shoppie – Einkaufsliste fürs iPhone, Bildschirmfotos der App",
         names={"sk": "Slovenčina", "cs": "Čeština", "en": "English", "de": "Deutsch"},
+        by="Autor", burger="Menü",
     ),
 }
 
@@ -254,7 +265,7 @@ def header(lang, current, alt_links, up):
     return f"""<a class="skip" href="#main">{t['skip']}</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="{up}"><img src="{a}assets/logo.svg" data-xmas="{a}assets/img/xmas/icon-christmas.png" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
+    <a class="brand" href="{up}"><img src="{a}assets/{LOGO}" data-xmas="{a}assets/{LOGO_XMAS}" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
     <nav class="main-nav" aria-label="{t['menu']}">{nav}</nav>
     <div class="header-end">
       <nav aria-label="{t['lang_label']}">
@@ -263,7 +274,7 @@ def header(lang, current, alt_links, up):
         </ul>
       </nav>
       <details class="menu-toggle">
-        <summary aria-label="Menu"><span class="burger" aria-hidden="true"></span></summary>
+        <summary aria-label="{t['burger']}"><span class="burger" aria-hidden="true"></span></summary>
         <nav class="menu-panel" aria-label="{t['menu']}" onclick="this.parentNode.open = false">{nav}</nav>
       </details>
     </div>
@@ -373,13 +384,15 @@ def build_legal(lang):
 
 def head(lang, title, desc, canonical, alternates, og_type, extra="", up="../", og=None):
     t = T[lang]
-    if len(title) > 70 and title.endswith(" – Shoppie"):  # Bing/Google skracajú titulky nad 70 znakov
+    if len(title) > 60 and title.endswith(" – Shoppie"):  # Google skracá titulky približne nad 60 znakov
         title = title[: -len(" – Shoppie")]
     a = "../" + up
     alts = "\n".join(f'  <link rel="alternate" hreflang="{l}" href="{u}">' for l, u in alternates.items())
     rss = (f'  <link rel="alternate" type="application/rss+xml" title="{e(t["rss"])}" href="{SITE}/{lang}/blog/feed.xml">\n'
            if lang not in BLOG_EMPTY else "")
     xdef = f'  <link rel="alternate" hreflang="x-default" href="{alternates["sk"]}">\n' if "sk" in alternates else ""
+    preload = "".join(f'  <link rel="preload" href="{a}assets/fonts/{f}" as="font" type="font/woff2" crossorigin>\n'
+                      for f in FONTS + FONTS_EXT.get(lang, ()))
     return f"""<!doctype html>
 <html lang="{lang}">
 <head>
@@ -409,8 +422,8 @@ def head(lang, title, desc, canonical, alternates, og_type, extra="", up="../", 
   <link rel="apple-touch-icon" href="{a}apple-touch-icon.png">
 {alts}
 {xdef}{rss}  <link rel="stylesheet" href="{a}assets/style.css">
-  <script src="{a}assets/xmas.js"></script>
-  <script src="{a}assets/consent.js"></script>
+{preload}  <script src="{a}assets/xmas.js" defer></script>
+  <script src="{a}assets/consent.js" defer></script>
 {extra}</head>
 <body>
 """
@@ -428,7 +441,6 @@ def redirect_page(lang, title, target, canonical):
 <head>
   <meta charset="utf-8">
   <title>{e(title)} – Shoppie</title>
-  <meta name="robots" content="noindex">
   <link rel="canonical" href="{canonical}">
   <meta http-equiv="refresh" content="0; url={target}">
   <script>location.replace("{target}" + location.hash)</script>
@@ -461,6 +473,45 @@ def store_link(lang, campaign):
     return f"{STORE[lang]}{sep}pt={PROVIDER_ID}&ct={campaign[:40]}&mt=8"
 
 
+def cta_logo(lang, a="../../"):
+    """Logo v bloku „Vyskúšajte Shoppie“ (články, návody, funkcie, nástroje…)."""
+    return (f'<img src="{a}assets/{LOGO}" data-xmas="{a}assets/{LOGO_XMAS}" alt="{T[lang]["logo_alt"]}" '
+            f'width="64" height="64">')
+
+
+def author_ld(lang):
+    return {"@type": "Person", "@id": FOUNDER_ID, "name": AUTHOR, "url": f"{SITE}/{lang}/about.html"}
+
+
+def publisher_ld():
+    return {"@type": "Organization", "@id": ORG_ID, "name": "Shoppie",
+            "logo": {"@type": "ImageObject", "url": f"{SITE}/assets/icon-512.png"}}
+
+
+def author_html(lang, up="../"):
+    """Viditeľný autor do riadku .meta (odkaz na stránku O Shoppie)."""
+    return f'{T[lang]["by"]} <a href="{up}about.html" rel="author">{AUTHOR}</a>'
+
+
+def variant(path, w):
+    """assets/blog/x.webp → assets/blog/x-<w>.webp; vytvorí ho (Pillow, WEBP q78), ak ešte neexistuje.
+    Vráti cestu alebo None (obrázok je užší alebo Pillow chýba)."""
+    src = ROOT / path
+    dst = src.with_name(f"{src.stem}-{w}.webp")
+    if not dst.is_file():
+        try:
+            from PIL import Image
+            im = Image.open(src)
+            if im.width <= w:
+                return None
+            if im.mode not in ("RGB", "RGBA"):
+                im = im.convert("RGB")
+            im.resize((w, round(w * im.height / im.width)), Image.LANCZOS).save(dst, "WEBP", quality=78, method=6)
+        except (ImportError, OSError):
+            return None
+    return str(dst.relative_to(ROOT))
+
+
 def badge(lang, a, campaign="web"):
     return (f'<a class="store-badge" href="{e(store_link(lang, campaign))}"><img src="{a}assets/badges/app-store-{BADGE_LANG.get(lang, lang)}.svg" '
             f'alt="{T[lang]["badge_alt"]}" width="162" height="54"></a>')
@@ -488,9 +539,8 @@ def build_article(p, lang):
         "inLanguage": lang,
         "datePublished": p["date"],
         "dateModified": updated or p["date"],
-        "author": {"@type": "Person", "name": AUTHOR},
-        "publisher": {"@type": "Organization", "name": "Shoppie",
-                      "logo": {"@type": "ImageObject", "url": f"{SITE}/assets/icon-512.png"}},
+        "author": author_ld(lang),
+        "publisher": publisher_ld(),
         "image": f"{SITE}/{post_image(p, lang).get('share') or post_image(p, lang)['file']}" if post_image(p, lang) else f"{SITE}/assets/og-{OG_LANG.get(lang, lang)}.png",
         "mainEntityOfPage": canonical,
         "keywords": ", ".join(L.get("keywords", [])),
@@ -535,7 +585,10 @@ def build_article(p, lang):
     if img:
         alt = L.get("image_alt", "")
         og = {"url": f"{SITE}/{img.get('share') or img['file']}", "w": img["width"], "h": img["height"], "alt": alt}
-        hero = (f'\n      <figure class="post-hero"><img src="../../{img["file"]}" alt="{e(alt)}" '
+        srcs = [(img.get("thumb"), 640), (variant(img["file"], 960), 960), (img["file"], img["width"])]
+        srcset = ", ".join(f"../../{f} {w}w" for f, w in srcs if f)
+        hero = (f'\n      <figure class="post-hero"><img src="../../{img["file"]}" srcset="{srcset}" '
+                f'sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="{e(alt)}" '
                 f'width="{img["width"]}" height="{img["height"]}" fetchpriority="high"></figure>')
     upd = (f' · {t["updated"]} <time datetime="{updated}">{fmt_date(updated, lang)}</time>' if updated else "")
     return head(lang, f'{L["title"]} – Shoppie', L["description"], canonical, alternates, "article", extra, og=og) + \
@@ -545,13 +598,13 @@ def build_article(p, lang):
     <nav class="crumbs" aria-label="Breadcrumb"><a href="../">{t['home']}</a> › <a href="./">{t['blog']}</a></nav>
     <article>
       <h1>{e(L['title'])}</h1>
-      <p class="meta">{t['published']} <time datetime="{p['date']}">{fmt_date(p['date'], lang)}</time>{upd} · {minutes} {t['read']}</p>{hero or ""}
+      <p class="meta">{author_html(lang)} · {t['published']} <time datetime="{p['date']}">{fmt_date(p['date'], lang)}</time>{upd} · {minutes} {t['read']}</p>{hero or ""}
       <aside class="post-summary" aria-label="{t['summary']}"><h2>{t['summary']}</h2><p>{L['summary']}</p></aside>{toc_html}
       <div class="post-body">
 {body}
       </div>{faq_html}{food_note(lang, "../", updated or p["date"]) if p.get("food") else ""}
       <aside class="post-cta">
-        <img src="../../assets/logo.svg" data-xmas="../../assets/img/xmas/icon-christmas.png" alt="{T[lang]['logo_alt']}" width="64" height="64">
+        {cta_logo(lang)}
         <div><h2>{t['cta_h']}</h2><p>{t['cta_p']}</p></div>
         {badge(lang, '../../', 'blog-' + p['id'] + '-' + lang)}
       </aside>
@@ -567,28 +620,30 @@ def post_image(p, lang):
     return p["langs"][lang].get("image") or p.get("image")
 
 
-def thumb(p, lang):
+def thumb(p, lang, i=99):
+    """Náhľad na zozname blogu; prvé 2 (i = 0, 1) sú nad zlomom – bez lazy, prvý s fetchpriority="high"."""
     img = post_image(p, lang)
     if not img:
         return ""
     src = img.get("thumb") or img["file"]
     w, h = (640, round(640 * img["height"] / img["width"])) if img.get("thumb") else (img["width"], img["height"])
     alt = e(p["langs"][lang].get("image_alt", ""))
-    return f'\n          <img class="post-thumb" src="../../{src}" alt="{alt}" width="{w}" height="{h}" loading="lazy">'
+    load = ' fetchpriority="high"' if i == 0 else "" if i == 1 else ' loading="lazy"'
+    return f'\n          <img class="post-thumb" src="../../{src}" alt="{alt}" width="{w}" height="{h}"{load}>'
 
 
 def build_index(posts, lang):
     t = T[lang]
     canonical = f"{SITE}/{lang}/blog/"
-    alternates = {l: f"{SITE}/{l}/blog/" for l in BLOG_LANGS}
-    alt_rel = {l: f"../../{l}/blog/" for l in BLOG_LANGS}
+    alternates = {l: f"{SITE}/{l}/blog/" for l in LANGS}
+    alt_rel = {l: f"../../{l}/blog/" for l in LANGS}
     cards = "".join(
-        f"""<li class="card post-card">{thumb(p, lang)}
+        f"""<li class="card post-card">{thumb(p, lang, i)}
           <p class="meta"><time datetime="{p['date']}">{fmt_date(p['date'], lang)}</time></p>
           <h2><a href="{p['langs'][lang]['slug']}.html">{e(p['langs'][lang]['title'])}</a></h2>
           <p>{e(p['langs'][lang]['description'])}</p>
           <span class="post-more" aria-hidden="true">{t['read_more']} →</span>
-        </li>""" for p in posts)
+        </li>""" for i, p in enumerate(posts))
     ld = jsonld({
         "@context": "https://schema.org", "@type": "Blog", "name": t["blog_title"],
         "description": t["blog_desc"], "inLanguage": lang, "url": canonical,
@@ -644,6 +699,19 @@ def build_feed(posts, lang):
 """
 
 
+def file_date(rel):
+    """Dátum posledného commitu súboru (RRRR-MM-DD); bez gitu alebo pre necommitnutý súbor dátum poslednej zmeny."""
+    try:
+        out = subprocess.run(["git", "log", "-1", "--format=%cs", "--", rel],
+                             cwd=ROOT, capture_output=True, text=True, timeout=10).stdout.strip()
+    except (OSError, subprocess.SubprocessError):
+        out = ""
+    if out:
+        return out
+    f = ROOT / rel
+    return date.fromtimestamp(f.stat().st_mtime).isoformat() if f.is_file() else None
+
+
 def build_sitemap(posts, extra_groups=(), extra_lastmod=None):
     groups = [{l: f"{SITE}/{l}/" for l in LANGS}]
     for page in ("support", "privacy", "accessibility", "about", "legal", "shoppie-1-2"):
@@ -656,17 +724,80 @@ def build_sitemap(posts, extra_groups=(), extra_lastmod=None):
         groups.append(g)
         for u in g.values():
             lastmod[u] = p.get("updated") or p["date"]
+    # ručne písané stránky: dátum posledného commitu; právne upozornenie: viditeľný dátum LEGAL_UPDATED
+    for l in LANGS:
+        lastmod.setdefault(f"{SITE}/{l}/legal.html", LEGAL_UPDATED)
+        for name in STATIC_PAGES:
+            u = f"{SITE}/{l}/" + ("" if name == "index.html" else name)
+            if u not in lastmod:
+                d = file_date(f"{l}/{name}")
+                if d:
+                    lastmod[u] = d
+    # zoznamy (…/blog/, …/funkcie/, …/navody/, …/nastroje/): najnovší dátum položky v nich
+    for g in groups:
+        for u in g.values():
+            if u.endswith("/") and u not in lastmod and u.count("/") > 4:
+                kids = [d for k, d in lastmod.items() if d and k.startswith(u) and k != u]
+                if kids:
+                    lastmod[u] = max(kids)
     out = []
     for g in groups:
         alts = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{l}" href="{u}"/>' for l, u in g.items())
         xd = f"{SITE}/en/" if g["sk"] == f"{SITE}/sk/" else g["sk"]  # úvod: x-default = /en/ (zhodne s index.html)
         alts += f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{xd}"/>'
         for u in g.values():
-            lm = f"\n    <lastmod>{lastmod[u]}</lastmod>" if u in lastmod else ""
+            lm = f"\n    <lastmod>{lastmod[u]}</lastmod>" if lastmod.get(u) else ""
             out.append(f"  <url>\n    <loc>{u}</loc>{lm}{alts}\n  </url>")
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
             + "\n".join(out) + "\n</urlset>\n")
+
+
+APP_STORE = "https://apps.apple.com/app/id6832107172"
+
+
+def build_llms(posts, guides_mod, features_mod, tools_mod, foods_mod):
+    """llms.txt (https://llmstxt.org) – stručný prehľad webu pre AI asistentov; generuje sa, aby sa nerozchádzal s webom."""
+    en = f"{SITE}/en"
+
+    def link(title, url, desc=""):
+        return f"- [{title}]({url})" + (f": {desc}" if desc else "")
+
+    out = ["# Shoppie", "",
+           "> Shoppie is a free shopping list app for iPhone (iOS 26) with no ads and no sign-up. "
+           "Version 1.2 was released on 10 December 2026; the app and this website are available in Slovak, Czech, "
+           "English and German. Shoppie is not related to the Slovak online shop Shoppie.sk.", "",
+           "## About Shoppie", "",
+           link("About Shoppie", f"{en}/about.html", "who makes the app and why"),
+           link("What's new in Shoppie 1.2", f"{en}/shoppie-1-2.html"),
+           *(link(f"Home page ({T['en']['names'][l]})", f"{SITE}/{l}/") for l in LANGS),
+           link("Shoppie on the App Store", APP_STORE), "",
+           "## Features", "",
+           link("All features", f"{en}/funkcie/")]
+    out += [link(f["langs"]["en"]["name"], features_mod.url(f, "en"), f["langs"]["en"]["description"])
+            for f in features_mod.load()]
+    out += ["", "## Guides", "", link("All step-by-step guides", f"{en}/navody/")]
+    out += [link(g["langs"]["en"]["title"], guides_mod.url(g, "en")) for g in guides_mod.load()]
+    out += ["", "## Blog", ""]
+    out += [link(f"Blog ({T['en']['names'][l]})", f"{SITE}/{l}/blog/") for l in LANGS if l not in BLOG_EMPTY]
+    out += [link(p["langs"]["en"]["title"], post_url(p, "en")) for p in posts if "en" in p["langs"]][:30]
+    fl = foods_mod.load()
+    out += ["", "## Food shelf life", "",
+            link("How long does food last (table of foods)", f"{en}/nastroje/{foods_mod.TOOL['en']}")]
+    out += [link(f["langs"]["en"]["title"], foods_mod.url(f, "en")) for f in fl]
+    out += ["", "## Tools", "", link("All free tools", f"{en}/nastroje/")]
+    out += [link(t["langs"]["en"]["name"], tools_mod.url(t, "en"), t["langs"]["en"]["description"])
+            for t in tools_mod.load()]
+    out += ["", "## Basket Index", "",
+            link("Shoppie Basket Index", f"{en}/index-kosika/",
+                 "monthly cost of a weekly shop of 25 basic foods in Slovakia and Czechia, from official prices"),
+            "", "## Support and privacy", "",
+            link("Support and FAQ", f"{en}/support.html"),
+            link("Privacy", f"{en}/privacy.html"),
+            link("Accessibility", f"{en}/accessibility.html"),
+            link("Legal notice", f"{en}/legal.html"),
+            f"- Contact: {EMAIL}", ""]
+    return "\n".join(out)
 
 
 STATIC_PAGES = ("index.html", "support.html", "privacy.html", "accessibility.html", "about.html", "shoppie-1-2.html")
@@ -725,6 +856,7 @@ def main():
     g_groups = f_groups + t_groups + fd_groups + k_groups + g_groups
     g_lastmod = {**g_lastmod, **f_lastmod, **t_lastmod, **fd_lastmod, **k_lastmod}
     (ROOT / "sitemap.xml").write_text(build_sitemap(pub, g_groups, g_lastmod), encoding="utf-8")
+    (ROOT / "llms.txt").write_text(build_llms(pub, guides, features, tools, foods), encoding="utf-8")
     drafts = [p["id"] for p in posts if p.get("draft")]
     print(f"Hotovo: {len(pub)} zverejnených článkov" + (f", koncepty: {', '.join(drafts)}" if drafts else ""))
 

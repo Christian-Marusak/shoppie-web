@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Shoppie – nákupný zoznam pre iPhone, ktorý sa učí</title>
-  <meta name="description" content="Nákupný zoznam pre iPhone, ktorý sa učí z vašich nákupov. Sken bločku, Spotreba, záruky a zdieľanie s rodinou cez iCloud. Zadarmo, bez reklám.">
+  <meta name="description" content="Nákupný zoznam pre iPhone, ktorý sa učí z vašich nákupov. Režim v obchode, štítky pre celú domácnosť, vernostné karty a sken bločku. Zadarmo, bez reklám.">
   <meta name="author" content="Christián Marušák">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#F2F2F7" media="(prefers-color-scheme: light)">
@@ -13,7 +13,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Shoppie">
   <meta property="og:title" content="Shoppie – nákupný zoznam pre iPhone, ktorý sa učí">
-  <meta property="og:description" content="Nákupný zoznam pre iPhone, ktorý sa učí z vašich nákupov. Sken bločku, Spotreba, záruky a zdieľanie s rodinou cez iCloud. Zadarmo, bez reklám.">
+  <meta property="og:description" content="Nákupný zoznam pre iPhone, ktorý sa učí z vašich nákupov. Režim v obchode, štítky pre celú domácnosť, vernostné karty a sken bločku. Zadarmo, bez reklám.">
   <meta property="og:url" content="https://shoppieapp.eu/sk/">
   <meta property="og:image" content="https://shoppieapp.eu/assets/og-sk.png">
   <meta property="og:image:width" content="1200">
@@ -31,8 +31,9 @@
   <link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/">
   <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/en/">
   <link rel="stylesheet" href="../assets/style.css">
-  <script src="../assets/xmas.js"></script>
-  <script src="../assets/consent.js"></script>
+  <link rel="preload" href="../assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="../assets/xmas.js" defer></script>
+  <script src="../assets/consent.js" defer></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -50,6 +51,7 @@
       "description": "Shoppie je slovenská aplikácia na nákupný zoznam pre iPhone. Vydaná v App Store 20. novembra 2026. Nesúvisí s bývalým e-shopom Shoppie.sk.",
       "founder": {
         "@type": "Person",
+        "@id": "https://shoppieapp.eu/#founder",
         "name": "Christián Marušák"
       },
       "sameAs": [
@@ -57,7 +59,20 @@
         "https://www.pinterest.com/shoppieapp/",
         "https://www.facebook.com/profile.php?id=61597168731425",
         "https://www.instagram.com/theshoppieapp/"
-      ]
+      ],
+      "foundingDate": "2026-11-20",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "url": "https://shoppieapp.eu/sk/support.html",
+        "email": "christianm@outlook.sk",
+        "availableLanguage": [
+          "sk",
+          "cs",
+          "en",
+          "de"
+        ]
+      }
     },
     {
       "@type": "WebSite",
@@ -80,9 +95,11 @@
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
+  "@id": "https://shoppieapp.eu/#app",
   "name": "Shoppie",
-  "description": "Nákupný zoznam pre iPhone, ktorý sa učí z vašich nákupov. Sken bločku, Spotreba, záruky a zdieľanie s rodinou cez iCloud. Zadarmo, bez reklám.",
+  "description": "Nákupný zoznam pre iPhone, ktorý sa učí z vašich nákupov. Režim v obchode, štítky pre celú domácnosť, vernostné karty a sken bločku. Zadarmo, bez reklám.",
   "operatingSystem": "iOS 26",
+  "softwareVersion": "1.2",
   "applicationCategory": "ShoppingApplication",
   "inLanguage": [
     "sk",
@@ -91,8 +108,8 @@
     "de"
   ],
   "url": "https://shoppieapp.eu/sk/",
-  "downloadUrl": "https://apps.apple.com/sk/app/id6832107172?l=sk",
-  "installUrl": "https://apps.apple.com/sk/app/id6832107172?l=sk",
+  "downloadUrl": "https://apps.apple.com/sk/app/id6832107172",
+  "installUrl": "https://apps.apple.com/sk/app/id6832107172",
   "image": "https://shoppieapp.eu/assets/icon-512.png",
   "screenshot": "https://shoppieapp.eu/assets/og-sk.png",
   "offers": {
@@ -101,13 +118,29 @@
     "priceCurrency": "EUR"
   },
   "author": {
-    "@type": "Person",
-    "name": "Christián Marušák"
+    "@id": "https://shoppieapp.eu/#founder"
   },
   "datePublished": "2026-11-20",
   "publisher": {
     "@id": "https://shoppieapp.eu/#organization"
-  }
+  },
+  "featureList": [
+    "Rýchle pridávanie s kategóriami",
+    "Návrhy podľa vašich nákupov",
+    "Koliesko obľúbených",
+    "Jeden zoznam so štítkami pre celú domácnosť",
+    "Režim v obchode aj na zamknutej obrazovke",
+    "Vernostné karty",
+    "Recept zo Safari aj z fotky",
+    "Odhad ceny nákupu",
+    "Štatistiky výdavkov",
+    "Sken bločku priamo v iPhone",
+    "Spotreba s pripomienkami",
+    "Záruky s fotkou bločku",
+    "Pravidelné položky",
+    "Spoločná domácnosť cez iCloud",
+    "Widget"
+  ]
 }
   </script>
 </head>
@@ -115,7 +148,7 @@
 <a class="skip" href="#main">Preskočiť na obsah</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="./"><img src="../assets/logo.svg" data-xmas="../assets/img/xmas/icon-christmas.png" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
+    <a class="brand" href="./"><img src="../assets/logo-128.webp" data-xmas="../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
     <nav class="main-nav" aria-label="Hlavné menu"><a href="./" aria-current="page">Úvod</a><a href="funkcie/">Funkcie</a><a href="./#roadmap">Čo chystáme</a><a href="navody/">Návody</a><a href="blog/">Blog</a><a href="support.html">Podpora</a><a href="privacy.html">Súkromie</a></nav>
     <div class="header-end">
       <nav aria-label="Jazyk">
@@ -134,10 +167,10 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div class="hero-copy">
-        <p class="hero-brand"><img class="app-icon" src="../assets/logo.svg" data-xmas="../assets/img/xmas/icon-christmas.png" alt="Shoppie" width="52" height="52"><span aria-hidden="true">Shoppie</span></p>
+        <p class="hero-brand"><img class="app-icon" src="../assets/logo-128.webp" data-xmas="../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="52" height="52"><span aria-hidden="true">Shoppie</span></p>
         <p class="teaser-pill-wrap"><a class="teaser-pill" href="shoppie-1-2.html"><span class="teaser-dot" aria-hidden="true"></span>Novinky v Shoppie 1.2 <span aria-hidden="true">→</span></a></p>
         <h1>Nákupný zoznam, ktorý sa <em>učí</em>.</h1>
-        <p class="lede">Rýchly zoznam, návrhy podľa vašich nákupov, sken bločku a prehľad o tom, čo treba zjesť. Pre celú domácnosť.</p>
+        <p class="lede">Jeden zoznam pre celú domácnosť, ktorý sa v obchode zoradí podľa uličiek. Návrhy podľa vašich nákupov, sken bločku, vernostné karty a prehľad o tom, čo treba zjesť.</p>
         <ul class="hero-chips"><li>Zadarmo</li><li>Bez reklám</li><li>Bez registrácie</li><li>Pre iPhone s iOS 26 a novším</li></ul>
         <div class="hero-cta">
           <a class="store-badge" href="https://apps.apple.com/sk/app/id6832107172?l=sk&amp;pt=129726386&amp;ct=web-home-hero-sk&amp;mt=8"><img src="../assets/badges/app-store-sk.svg" alt="Stiahnuť v App Store" width="162" height="54"></a>
@@ -220,7 +253,7 @@
       <div class="section-head"><p class="eyebrow">Detaily</p><h2 id="extras-h">A ešte</h2></div>
       <ul class="extras">
         <li>Slovenčina, čeština, angličtina, nemčina</li>
-        <li>Tmavý režim</li>
+        <li>Ceny v eurách aj korunách <small>(odhad nákupu v mene krajiny iPhonu)</small></li>
         <li>Veľké písmo a VoiceOver</li>
         <li>Režim na šírku</li>
         <li>iPhone Duo</li>

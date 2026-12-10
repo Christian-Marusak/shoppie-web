@@ -31,8 +31,9 @@
   <link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/about.html">
   <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/about.html">
   <link rel="stylesheet" href="../assets/style.css">
-  <script src="../assets/xmas.js"></script>
-  <script src="../assets/consent.js"></script>
+  <link rel="preload" href="../assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="../assets/xmas.js" defer></script>
+  <script src="../assets/consent.js" defer></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -45,6 +46,9 @@
   },
   "isPartOf": {
     "@id": "https://shoppieapp.eu/#website"
+  },
+  "mainEntity": {
+    "@id": "https://shoppieapp.eu/#organization"
   }
 }
   </script>
@@ -53,7 +57,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="./"><img src="../assets/logo.svg" data-xmas="../assets/img/xmas/icon-christmas.png" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
+    <a class="brand" href="./"><img src="../assets/logo-128.webp" data-xmas="../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
     <nav class="main-nav" aria-label="Main menu"><a href="./">Home</a><a href="funkcie/">Features</a><a href="./#roadmap">What’s coming</a><a href="navody/">Guides</a><a href="blog/">Blog</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
     <div class="header-end">
       <nav aria-label="Language">
@@ -75,11 +79,11 @@
     <article class="card policy">
       <section aria-labelledby="o1">
         <h2 id="o1">Key facts</h2>
-        <ul><li><strong>What it is:</strong> a shopping list for iPhone that learns from your shopping.</li><li><strong>Who makes it:</strong> Christián Marušák, an independent developer from Slovakia.</li><li><strong>Released:</strong> on the App Store since 20 November 2026.</li><li><strong>Requirements:</strong> iPhone with iOS 26 or later.</li><li><strong>Languages:</strong> English, German, Slovak and Czech.</li><li><strong>Price:</strong> free, no ads, no sign-up.</li><li><strong>Website:</strong> shoppieapp.eu</li></ul>
+        <ul><li><strong>What it is:</strong> a shopping list for iPhone that learns from your shopping.</li><li><strong>Who makes it:</strong> Christián Marušák, an independent developer from Slovakia.</li><li><strong>Released:</strong> on the App Store since 20 November 2026.</li><li><strong>Current version:</strong> 1.2 (10 December 2026)</li><li><strong>Requirements:</strong> iPhone with iOS 26 or later.</li><li><strong>Languages:</strong> English, German, Slovak and Czech.</li><li><strong>Price:</strong> free, no ads, no sign-up.</li><li><strong>Website:</strong> shoppieapp.eu</li></ul>
       </section>
       <section aria-labelledby="o2">
         <h2 id="o2">What Shoppie does</h2>
-        <p>Quick adding with automatic categories, suggestions based on your shopping, a wheel of favourite items, receipt scanning right on your iPhone, Pantry with expiry reminders, warranties with a photo of the receipt, recurring purchases and a shared household via iCloud. See <a href="funkcie/">Features</a> for details.</p>
+        <p>Quick adding with automatic categories, suggestions based on your shopping, a favourites wheel, one list with tags for the whole household, store mode (also on the Lock Screen), loyalty cards, recipes from Safari or a photo, a shopping cost estimate, spending statistics, receipt scanning right on your iPhone, Pantry with reminders, warranties with a photo of the receipt, recurring items and a shared household via iCloud. See <a href="funkcie/">Features</a> for details.</p>
       </section>
       <section aria-labelledby="o3">
         <h2 id="o3">Privacy</h2>

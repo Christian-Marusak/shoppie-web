@@ -20,7 +20,7 @@ N = {
     "sk": dict(h1="Bezplatné nástroje", title="Bezplatné nástroje na nákupy a potraviny – Shoppie",
                desc="Bezplatné nástroje do prehliadača: koľko jedla vyhadzujete, ako dlho vydržia potraviny "
                     "a nákupný zoznam z receptov. Bez registrácie, nič neukladáme.",
-               lead="Praktické pomocníky na nákupy a potraviny. Fungujú priamo v prehliadači, bez registrácie, "
+               lead="Praktickí pomocníci na nákupy a potraviny. Fungujú priamo v prehliadači, bez registrácie, "
                     "a nič z toho, čo zadáte, neodchádza z vášho zariadenia.",
                eyebrow="Zadarmo, bez registrácie", open="Otvoriť nástroj", all="Všetky nástroje",
                faq="Časté otázky", how="Ako to funguje", detail="Podrobne o jednotlivých potravinách", others="Ďalšie nástroje", updated="Aktualizované",
@@ -52,7 +52,7 @@ N = {
                "shopping and keeps an eye on best-before dates. Free, no ads, no sign-up."),
     "de": dict(h1="Kostenlose Tools", title="Kostenlose Tools für Einkauf und Lebensmittel – Shoppie",
                desc="Kostenlose Tools im Browser: wie viel Essen Sie wegwerfen, wie lange Lebensmittel halten "
-                    "und eine Einkaufsliste aus Rezepten. Ohne Anmeldung, wir speichern nichts.",
+                    "und eine Einkaufsliste aus Rezepten. Ohne Anmeldung, ohne Speicherung.",
                lead="Praktische Helfer für Einkauf und Lebensmittel. Sie laufen direkt im Browser, ohne Anmeldung, "
                     "und nichts, was Sie eingeben, verlässt Ihr Gerät.",
                eyebrow="Kostenlos, ohne Anmeldung", open="Tool öffnen", all="Alle Tools",
@@ -138,7 +138,7 @@ def build_page(t, lang, tools):
 {L['how']}
     </section>{foods_html}{faq_html(L.get('faq'), lang)}{b.food_note(lang, "../", upd) if t.get("children") == "foods" else ""}
     <aside class="post-cta">
-      <img src="../../assets/logo.svg" data-xmas="../../assets/img/xmas/icon-christmas.png" alt="{b.T[lang]['logo_alt']}" width="64" height="64">
+      {b.cta_logo(lang)}
       <div><h2>{n['cta_h']}</h2><p>{n['cta_p']}</p></div>
       {b.badge(lang, '../../', 'nastroj-' + t['id'] + '-' + lang)}
     </aside>{other_html}

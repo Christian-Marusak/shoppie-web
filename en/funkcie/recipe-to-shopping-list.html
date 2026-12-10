@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Recipe to shopping list: add ingredients without typing – Shoppie</title>
+  <title>Recipe to shopping list: add ingredients without typing</title>
   <meta name="description" content="Add a recipe to your shopping list in Shoppie from a photo – even handwritten – or with Share. It reads the ingredients, and you check them.">
   <meta name="author" content="Christián Marušák">
   <meta name="color-scheme" content="light dark">
@@ -12,7 +12,7 @@
   <link rel="canonical" href="https://shoppieapp.eu/en/funkcie/recipe-to-shopping-list.html">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Shoppie">
-  <meta property="og:title" content="Recipe to shopping list: add ingredients without typing – Shoppie">
+  <meta property="og:title" content="Recipe to shopping list: add ingredients without typing">
   <meta property="og:description" content="Add a recipe to your shopping list in Shoppie from a photo – even handwritten – or with Share. It reads the ingredients, and you check them.">
   <meta property="og:url" content="https://shoppieapp.eu/en/funkcie/recipe-to-shopping-list.html">
   <meta property="og:image" content="https://shoppieapp.eu/assets/og-en.png">
@@ -32,8 +32,9 @@
   <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/funkcie/recept-do-nakupneho-zoznamu.html">
   <link rel="alternate" type="application/rss+xml" title="Shoppie blog RSS feed" href="https://shoppieapp.eu/en/blog/feed.xml">
   <link rel="stylesheet" href="../../assets/style.css">
-  <script src="../../assets/xmas.js"></script>
-  <script src="../../assets/consent.js"></script>
+  <link rel="preload" href="../../assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="../../assets/xmas.js" defer></script>
+  <script src="../../assets/consent.js" defer></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -49,20 +50,19 @@
   },
   "publisher": {
     "@type": "Organization",
+    "@id": "https://shoppieapp.eu/#organization",
     "name": "Shoppie",
-    "url": "https://shoppieapp.eu/"
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://shoppieapp.eu/assets/icon-512.png"
+    }
   },
   "about": {
     "@type": "MobileApplication",
-    "name": "Shoppie",
-    "operatingSystem": "iOS 26",
-    "applicationCategory": "LifestyleApplication",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "EUR"
-    }
+    "@id": "https://shoppieapp.eu/#app",
+    "name": "Shoppie"
   },
+  "datePublished": "2026-12-01",
   "dateModified": "2026-12-01"
 }
   </script>
@@ -145,7 +145,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="../"><img src="../../assets/logo.svg" data-xmas="../../assets/img/xmas/icon-christmas.png" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
+    <a class="brand" href="../"><img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
     <nav class="main-nav" aria-label="Main menu"><a href="../">Home</a><a href="../funkcie/" aria-current="page">Features</a><a href="../#roadmap">What’s coming</a><a href="../navody/">Guides</a><a href="../blog/">Blog</a><a href="../support.html">Support</a><a href="../privacy.html">Privacy</a></nav>
     <div class="header-end">
       <nav aria-label="Language">
@@ -181,7 +181,7 @@
       <nav class="howto-related" aria-labelledby="gd-h"><h2 id="gd-h">Step-by-step guides</h2><ul><li><a href="../navody/recipe-from-photo-to-shopping-list.html">How to add a recipe from a photo to your shopping list</a></li></ul></nav>
       <nav class="howto-related" aria-labelledby="rel-h"><h2 id="rel-h">Related features</h2><ul><li><a href="shopping-list-app-for-iphone.html">Shopping list</a></li><li><a href="shopping-list-tags.html">Tags</a></li><li><a href="grocery-cost-estimate.html">Shopping estimate</a></li><li><a href="private-shopping-list-app.html">Privacy</a></li></ul></nav>
       <aside class="post-cta">
-        <img src="../../assets/logo.svg" data-xmas="../../assets/img/xmas/icon-christmas.png" alt="Shoppie app logo" width="64" height="64">
+        <img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie app logo" width="64" height="64">
         <div><h2>Try Shoppie</h2><p>The iPhone shopping list that learns. Free, no ads and no sign-up.</p></div>
         <a class="store-badge" href="https://apps.apple.com/sk/app/id6832107172?pt=129726386&amp;ct=funkcia-recept-en&amp;mt=8"><img src="../../assets/badges/app-store-en.svg" alt="Download on the App Store" width="162" height="54"></a>
       </aside>

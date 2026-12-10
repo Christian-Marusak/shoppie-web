@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Shoppie – die Einkaufsliste fürs iPhone, die dazulernt</title>
-  <meta name="description" content="Die Einkaufsliste fürs iPhone, die aus Ihren Einkäufen lernt. Kassenbon-Scan, Vorrat, Garantien und Teilen mit der Familie über iCloud. Kostenlos, ohne Werbung.">
+  <meta name="description" content="Einkaufsliste fürs iPhone, die aus Ihren Einkäufen lernt. Einkaufsmodus, Tags für den ganzen Haushalt, Kundenkarten und Kassenbon-Scan. Kostenlos, ohne Werbung.">
   <meta name="author" content="Christián Marušák">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#F2F2F7" media="(prefers-color-scheme: light)">
@@ -13,7 +13,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Shoppie">
   <meta property="og:title" content="Shoppie – die Einkaufsliste fürs iPhone, die dazulernt">
-  <meta property="og:description" content="Die Einkaufsliste fürs iPhone, die aus Ihren Einkäufen lernt. Kassenbon-Scan, Vorrat, Garantien und Teilen mit der Familie über iCloud. Kostenlos, ohne Werbung.">
+  <meta property="og:description" content="Einkaufsliste fürs iPhone, die aus Ihren Einkäufen lernt. Einkaufsmodus, Tags für den ganzen Haushalt, Kundenkarten und Kassenbon-Scan. Kostenlos, ohne Werbung.">
   <meta property="og:url" content="https://shoppieapp.eu/de/">
   <meta property="og:image" content="https://shoppieapp.eu/assets/og-de.png">
   <meta property="og:image:width" content="1200">
@@ -31,8 +31,9 @@
   <link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/">
   <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/en/">
   <link rel="stylesheet" href="../assets/style.css">
-  <script src="../assets/xmas.js"></script>
-  <script src="../assets/consent.js"></script>
+  <link rel="preload" href="../assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="../assets/xmas.js" defer></script>
+  <script src="../assets/consent.js" defer></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -50,6 +51,7 @@
       "description": "Shoppie ist eine slowakische Einkaufslisten-App für das iPhone, seit dem 20. November 2026 im App Store. Nicht verbunden mit dem früheren Elektronikgeschäft Shoppie.sk.",
       "founder": {
         "@type": "Person",
+        "@id": "https://shoppieapp.eu/#founder",
         "name": "Christián Marušák"
       },
       "sameAs": [
@@ -57,7 +59,20 @@
         "https://www.pinterest.com/shoppieapp/",
         "https://www.facebook.com/profile.php?id=61597168731425",
         "https://www.instagram.com/theshoppieapp/"
-      ]
+      ],
+      "foundingDate": "2026-11-20",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "url": "https://shoppieapp.eu/de/support.html",
+        "email": "christianm@outlook.sk",
+        "availableLanguage": [
+          "sk",
+          "cs",
+          "en",
+          "de"
+        ]
+      }
     },
     {
       "@type": "WebSite",
@@ -80,9 +95,11 @@
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
+  "@id": "https://shoppieapp.eu/#app",
   "name": "Shoppie",
-  "description": "Die Einkaufsliste fürs iPhone, die aus Ihren Einkäufen lernt. Kassenbon-Scan, Vorrat, Garantien und Teilen mit der Familie über iCloud. Kostenlos, ohne Werbung.",
+  "description": "Einkaufsliste fürs iPhone, die aus Ihren Einkäufen lernt. Einkaufsmodus, Tags für den ganzen Haushalt, Kundenkarten und Kassenbon-Scan. Kostenlos, ohne Werbung.",
   "operatingSystem": "iOS 26",
+  "softwareVersion": "1.2",
   "applicationCategory": "ShoppingApplication",
   "inLanguage": [
     "sk",
@@ -91,8 +108,8 @@
     "de"
   ],
   "url": "https://shoppieapp.eu/de/",
-  "downloadUrl": "https://apps.apple.com/de/app/id6832107172?l=de",
-  "installUrl": "https://apps.apple.com/de/app/id6832107172?l=de",
+  "downloadUrl": "https://apps.apple.com/de/app/id6832107172",
+  "installUrl": "https://apps.apple.com/de/app/id6832107172",
   "image": "https://shoppieapp.eu/assets/icon-512.png",
   "screenshot": "https://shoppieapp.eu/assets/og-de.png",
   "offers": {
@@ -101,13 +118,29 @@
     "priceCurrency": "EUR"
   },
   "author": {
-    "@type": "Person",
-    "name": "Christián Marušák"
+    "@id": "https://shoppieapp.eu/#founder"
   },
   "datePublished": "2026-11-20",
   "publisher": {
     "@id": "https://shoppieapp.eu/#organization"
-  }
+  },
+  "featureList": [
+    "Schnelles Hinzufügen mit Kategorien",
+    "Vorschläge aus Ihren Einkäufen",
+    "Favoritenrad",
+    "Eine Liste mit Tags für den ganzen Haushalt",
+    "Einkaufsmodus, auch auf dem Sperrbildschirm",
+    "Kundenkarten",
+    "Rezept aus Safari oder von einem Foto",
+    "Geschätzte Einkaufskosten",
+    "Ausgabenstatistik",
+    "Kassenbon-Scan direkt auf dem iPhone",
+    "Vorrat mit Erinnerungen",
+    "Garantien mit Foto des Kassenbons",
+    "Wiederkehrende Artikel",
+    "Gemeinsamer Haushalt über iCloud",
+    "Widget"
+  ]
 }
   </script>
 </head>
@@ -115,7 +148,7 @@
 <a class="skip" href="#main">Zum Inhalt springen</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="./"><img src="../assets/logo.svg" data-xmas="../assets/img/xmas/icon-christmas.png" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
+    <a class="brand" href="./"><img src="../assets/logo-128.webp" data-xmas="../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
     <nav class="main-nav" aria-label="Hauptmenü"><a href="./" aria-current="page">Startseite</a><a href="funkcie/">Funktionen</a><a href="./#roadmap">Was kommt</a><a href="navody/">Anleitungen</a><!--blog--><a href="blog/">Blog</a><!--/blog--><a href="support.html">Hilfe</a><a href="privacy.html">Datenschutz</a></nav>
     <div class="header-end">
       <nav aria-label="Sprache">
@@ -134,10 +167,10 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div class="hero-copy">
-        <p class="hero-brand"><img class="app-icon" src="../assets/logo.svg" data-xmas="../assets/img/xmas/icon-christmas.png" alt="Shoppie" width="52" height="52"><span aria-hidden="true">Shoppie</span></p>
+        <p class="hero-brand"><img class="app-icon" src="../assets/logo-128.webp" data-xmas="../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="52" height="52"><span aria-hidden="true">Shoppie</span></p>
         <p class="teaser-pill-wrap"><a class="teaser-pill" href="shoppie-1-2.html"><span class="teaser-dot" aria-hidden="true"></span>Neu in Shoppie 1.2 – jetzt auch auf Deutsch <span aria-hidden="true">→</span></a></p>
         <h1>Die Einkaufsliste, die <em>dazulernt</em>.</h1>
-        <p class="lede">Eine schnelle Liste, Vorschläge aus Ihren Einkäufen, Kassenbon-Scan und ein klarer Überblick, was zuerst gegessen werden sollte. Für den ganzen Haushalt.</p>
+        <p class="lede">Eine Liste für den ganzen Haushalt, die sich im Laden nach Gängen sortiert. Vorschläge aus Ihren Einkäufen, Kassenbon-Scan, Kundenkarten und ein klarer Überblick, was zuerst gegessen werden sollte.</p>
         <ul class="hero-chips"><li>Kostenlos</li><li>Ohne Werbung</li><li>Ohne Anmeldung</li><li>Für iPhone mit iOS 26 oder neuer</li></ul>
         <div class="hero-cta">
           <a class="store-badge" href="https://apps.apple.com/de/app/id6832107172?l=de&amp;pt=129726386&amp;ct=web-home-hero-de&amp;mt=8"><img src="../assets/badges/app-store-de.svg" alt="Laden im App Store" width="162" height="54"></a>
@@ -220,7 +253,7 @@
       <div class="section-head"><p class="eyebrow">Details</p><h2 id="extras-h">Und noch mehr</h2></div>
       <ul class="extras">
         <li>Slowakisch, Tschechisch, Englisch und Deutsch</li>
-        <li>Dunkelmodus</li>
+        <li>Preise in Euro und Kronen <small>(Schätzung in der Währung des iPhone-Landes)</small></li>
         <li>Größerer Text und VoiceOver</li>
         <li>Querformat</li>
         <li>iPhone Duo</li>
@@ -248,7 +281,7 @@
         <li class="rm-stage rm-now">
           <h3>Jetzt verfügbar</h3>
           <ul>
-          <li class="rm-item"><span class="rm-emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#cart"/></svg></span><div><h4>Version 1.0 · Start <small>20.11.2026</small></h4><p>Shoppie kam gleich mit voller Ausstattung: eine schnelle Einkaufsliste mit Kategorien, das Schnellauswahl-Rad unter dem Daumen, Vorschläge für das, was Ihnen wohl ausgeht, regelmäßige Artikel, Kassenbon-Scan direkt auf dem iPhone, der Einkaufsverlauf, der Vorrat mit Erinnerung am Morgen, Garantien samt Kassenbon und ein gemeinsamer Haushalt über iCloud. Auf Slowakisch, Tschechisch und Englisch – ohne Werbung, ohne Registrierung und ohne Tracking.</p></div></li>
+          <li class="rm-item"><span class="rm-emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#cart"/></svg></span><div><h4>Version 1.0 · Start <small>20.11.2026</small></h4><p>Shoppie kam gleich mit voller Ausstattung: eine schnelle Einkaufsliste mit Kategorien, das Schnellauswahl-Rad unter dem Daumen, Vorschläge für das, was Ihnen wohl ausgeht, regelmäßige Artikel, Kassenbon-Scan direkt auf dem iPhone, der Einkaufsverlauf, der Vorrat mit Erinnerung am Morgen, Garantien samt Kassenbon und ein gemeinsamer Haushalt über iCloud. Auf Slowakisch, Tschechisch und Englisch – ohne Werbung, ohne Anmeldung und ohne Tracking.</p></div></li>
           <li class="rm-item"><span class="rm-emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#check"/></svg></span><div><h4>Version 1.1 · Erstes Update <small>23.11.2026</small></h4><p>Nur drei Tage nach dem Start kam die erste Bescherung: Im Dezember schneit es auf der Liste und das Icon trägt eine Weihnachtsmütze (abschaltbar), Sie empfehlen Shoppie Familie und Freunden mit einem Tippen, und Gramm und Milliliter gehen jetzt in 50er- statt 100er-Schritten.</p></div></li>
           <li class="rm-item"><span class="rm-emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#sparkles"/></svg></span><div><h4>Version 1.2 · Großes Update <small>10.12.2026</small></h4><p>Unser bisher größtes Update: eine Liste mit Tags für den ganzen Haushalt, der Einkaufsmodus, der Ihren Einkauf nach Gängen sortiert und auch auf dem Sperrbildschirm zeigt, Kundenkarten an der Kasse mit einem Tippen, Rezepte aus Safari oder von einem Foto direkt in die Liste, ein Widget, Notizen zu Artikeln, eine Kostenschätzung für den Einkauf und eine Ausgabenstatistik. Dazu Deutsch, Preise in Euro für Deutschland und Österreich und ein heller oder dunkler Look. <a href="shoppie-1-2.html">Alle Neuheiten in 1.2 →</a></p></div></li>
           </ul>

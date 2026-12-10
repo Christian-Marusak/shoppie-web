@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ako spoznať falošnú zľavu: pravidlo 30 dní a rýchly výpočet – Shoppie</title>
+  <title>Ako spoznať falošnú zľavu: pravidlo 30 dní a rýchly výpočet</title>
   <meta name="description" content="Ako spoznať falošnú zľavu v obchode aj na e-shope: čo musí byť na cenovke, ako prepočítať skutočnú zľavu a čo zistila SOI pri kontrolách.">
   <meta name="author" content="Christián Marušák">
   <meta name="color-scheme" content="light dark">
@@ -12,7 +12,7 @@
   <link rel="canonical" href="https://shoppieapp.eu/sk/blog/ako-spoznat-falosnu-zlavu.html">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Shoppie">
-  <meta property="og:title" content="Ako spoznať falošnú zľavu: pravidlo 30 dní a rýchly výpočet – Shoppie">
+  <meta property="og:title" content="Ako spoznať falošnú zľavu: pravidlo 30 dní a rýchly výpočet">
   <meta property="og:description" content="Ako spoznať falošnú zľavu v obchode aj na e-shope: čo musí byť na cenovke, ako prepočítať skutočnú zľavu a čo zistila SOI pri kontrolách.">
   <meta property="og:url" content="https://shoppieapp.eu/sk/blog/ako-spoznat-falosnu-zlavu.html">
   <meta property="og:image" content="https://shoppieapp.eu/assets/blog/ako-spoznat-falosnu-zlavu.jpg">
@@ -31,8 +31,10 @@
   <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/sk/blog/ako-spoznat-falosnu-zlavu.html">
   <link rel="alternate" type="application/rss+xml" title="RSS kanál blogu Shoppie" href="https://shoppieapp.eu/sk/blog/feed.xml">
   <link rel="stylesheet" href="../../assets/style.css">
-  <script src="../../assets/xmas.js"></script>
-  <script src="../../assets/consent.js"></script>
+  <link rel="preload" href="../../assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/plus-jakarta-sans-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="../../assets/xmas.js" defer></script>
+  <script src="../../assets/consent.js" defer></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -44,10 +46,13 @@
   "dateModified": "2026-12-03",
   "author": {
     "@type": "Person",
-    "name": "Christián Marušák"
+    "@id": "https://shoppieapp.eu/#founder",
+    "name": "Christián Marušák",
+    "url": "https://shoppieapp.eu/sk/about.html"
   },
   "publisher": {
     "@type": "Organization",
+    "@id": "https://shoppieapp.eu/#organization",
     "name": "Shoppie",
     "logo": {
       "@type": "ImageObject",
@@ -132,7 +137,7 @@
 <a class="skip" href="#main">Preskočiť na obsah</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="../"><img src="../../assets/logo.svg" data-xmas="../../assets/img/xmas/icon-christmas.png" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
+    <a class="brand" href="../"><img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
     <nav class="main-nav" aria-label="Hlavné menu"><a href="../">Úvod</a><a href="../funkcie/">Funkcie</a><a href="../#roadmap">Čo chystáme</a><a href="../navody/">Návody</a><a href="../blog/" aria-current="page">Blog</a><a href="../support.html">Podpora</a><a href="../privacy.html">Súkromie</a></nav>
     <div class="header-end">
       <nav aria-label="Jazyk">
@@ -152,8 +157,8 @@
     <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Úvod</a> › <a href="./">Blog</a></nav>
     <article>
       <h1>Ako spoznať falošnú zľavu: pravidlo 30 dní a rýchly výpočet</h1>
-      <p class="meta">Publikované <time datetime="2026-12-03">3. decembra 2026</time> · 4 min čítania</p>
-      <figure class="post-hero"><img src="../../assets/blog/ako-spoznat-falosnu-zlavu.webp" alt="Regál v obchode s potravinami a prázdnymi cenovkami pri kávach, čokoládových kalendároch a pracích prostriedkoch." width="1376" height="768" fetchpriority="high"></figure>
+      <p class="meta">Autor <a href="../about.html" rel="author">Christián Marušák</a> · Publikované <time datetime="2026-12-03">3. decembra 2026</time> · 4 min čítania</p>
+      <figure class="post-hero"><img src="../../assets/blog/ako-spoznat-falosnu-zlavu.webp" srcset="../../assets/blog/ako-spoznat-falosnu-zlavu-640.webp 640w, ../../assets/blog/ako-spoznat-falosnu-zlavu-960.webp 960w, ../../assets/blog/ako-spoznat-falosnu-zlavu.webp 1376w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Regál v obchode s potravinami a prázdnymi cenovkami pri kávach, čokoládových kalendároch a pracích prostriedkoch." width="1376" height="768" fetchpriority="high"></figure>
       <aside class="post-summary" aria-label="Stručne"><h2>Stručne</h2><p>Falošnú zľavu spoznáte podľa cenovky: musí na nej byť najnižšia cena za posledných 30 dní a percento zľavy sa smie počítať len z nej. Ak chýba alebo percento nesedí, zľava je podozrivá. Pri kontrole SOI v zime 2025/2026 mala chyby takmer každá šiesta prevádzka.</p></aside>
       <nav class="post-toc" aria-label="Obsah článku"><h2>Obsah článku</h2><ol><li><a href="#co-hovori-zakon-o-zlavach-na-slovensku">Čo hovorí zákon o zľavách na Slovensku?</a></li><li><a href="#ako-casto-su-zlavy-zle-uvedene">Ako často sú zľavy zle uvedené?</a></li><li><a href="#ako-si-zlavu-prepocitat-priamo-v-obchode">Ako si zľavu prepočítať priamo v obchode?</a></li><li><a href="#kedy-pravidlo-30-dni-neplati">Kedy pravidlo 30 dní neplatí?</a></li><li><a href="#kontrolny-zoznam-6-otazok-pred-kupou-tovaru-v-zlave">Kontrolný zoznam: 6 otázok pred kúpou tovaru v zľave</a></li><li><a href="#co-robit-ked-narazite-na-falosnu-zlavu">Čo robiť, keď narazíte na falošnú zľavu?</a></li><li><a href="#ako-nakupovat-v-akciach-so-shoppie">Ako nakupovať v akciách so Shoppie</a></li></ol></nav>
       <div class="post-body">
@@ -203,7 +208,7 @@
         </div>
       </section>
       <aside class="post-cta">
-        <img src="../../assets/logo.svg" data-xmas="../../assets/img/xmas/icon-christmas.png" alt="Logo aplikácie Shoppie" width="64" height="64">
+        <img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="Logo aplikácie Shoppie" width="64" height="64">
         <div><h2>Vyskúšajte Shoppie</h2><p>Nákupný zoznam pre iPhone, ktorý sa učí. Zadarmo, bez reklám a bez registrácie.</p></div>
         <a class="store-badge" href="https://apps.apple.com/sk/app/id6832107172?l=sk&amp;pt=129726386&amp;ct=blog-ako-spoznat-falosnu-zlavu-sk&amp;mt=8"><img src="../../assets/badges/app-store-sk.svg" alt="Stiahnuť v App Store" width="162" height="54"></a>
       </aside>

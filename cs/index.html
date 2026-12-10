@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Shoppie – nákupní seznam pro iPhone, který se učí</title>
-  <meta name="description" content="Nákupní seznam pro iPhone, který se učí z vašich nákupů. Sken účtenky, Spotřeba, záruky a sdílení s rodinou přes iCloud. Zdarma, bez reklam.">
+  <meta name="description" content="Nákupní seznam pro iPhone, který se učí z vašich nákupů. Režim v obchodě, štítky pro celou domácnost, věrnostní karty a sken účtenky. Zdarma, bez reklam.">
   <meta name="author" content="Christián Marušák">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#F2F2F7" media="(prefers-color-scheme: light)">
@@ -13,7 +13,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Shoppie">
   <meta property="og:title" content="Shoppie – nákupní seznam pro iPhone, který se učí">
-  <meta property="og:description" content="Nákupní seznam pro iPhone, který se učí z vašich nákupů. Sken účtenky, Spotřeba, záruky a sdílení s rodinou přes iCloud. Zdarma, bez reklam.">
+  <meta property="og:description" content="Nákupní seznam pro iPhone, který se učí z vašich nákupů. Režim v obchodě, štítky pro celou domácnost, věrnostní karty a sken účtenky. Zdarma, bez reklam.">
   <meta property="og:url" content="https://shoppieapp.eu/cs/">
   <meta property="og:image" content="https://shoppieapp.eu/assets/og-cs.png">
   <meta property="og:image:width" content="1200">
@@ -31,8 +31,9 @@
   <link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/">
   <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/en/">
   <link rel="stylesheet" href="../assets/style.css">
-  <script src="../assets/xmas.js"></script>
-  <script src="../assets/consent.js"></script>
+  <link rel="preload" href="../assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="../assets/xmas.js" defer></script>
+  <script src="../assets/consent.js" defer></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -50,6 +51,7 @@
       "description": "Shoppie je slovenská aplikace pro nákupní seznam na iPhone. Vydaná v App Store 20. listopadu 2026. Nesouvisí s bývalým e-shopem Shoppie.sk.",
       "founder": {
         "@type": "Person",
+        "@id": "https://shoppieapp.eu/#founder",
         "name": "Christián Marušák"
       },
       "sameAs": [
@@ -57,7 +59,20 @@
         "https://www.pinterest.com/shoppieapp/",
         "https://www.facebook.com/profile.php?id=61597168731425",
         "https://www.instagram.com/theshoppieapp/"
-      ]
+      ],
+      "foundingDate": "2026-11-20",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "url": "https://shoppieapp.eu/cs/support.html",
+        "email": "christianm@outlook.sk",
+        "availableLanguage": [
+          "sk",
+          "cs",
+          "en",
+          "de"
+        ]
+      }
     },
     {
       "@type": "WebSite",
@@ -80,9 +95,11 @@
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
+  "@id": "https://shoppieapp.eu/#app",
   "name": "Shoppie",
-  "description": "Nákupní seznam pro iPhone, který se učí z vašich nákupů. Sken účtenky, Spotřeba, záruky a sdílení s rodinou přes iCloud. Zdarma, bez reklam.",
+  "description": "Nákupní seznam pro iPhone, který se učí z vašich nákupů. Režim v obchodě, štítky pro celou domácnost, věrnostní karty a sken účtenky. Zdarma, bez reklam.",
   "operatingSystem": "iOS 26",
+  "softwareVersion": "1.2",
   "applicationCategory": "ShoppingApplication",
   "inLanguage": [
     "sk",
@@ -91,8 +108,8 @@
     "de"
   ],
   "url": "https://shoppieapp.eu/cs/",
-  "downloadUrl": "https://apps.apple.com/cz/app/id6832107172?l=cs",
-  "installUrl": "https://apps.apple.com/cz/app/id6832107172?l=cs",
+  "downloadUrl": "https://apps.apple.com/cz/app/id6832107172",
+  "installUrl": "https://apps.apple.com/cz/app/id6832107172",
   "image": "https://shoppieapp.eu/assets/icon-512.png",
   "screenshot": "https://shoppieapp.eu/assets/og-cs.png",
   "offers": {
@@ -101,13 +118,29 @@
     "priceCurrency": "EUR"
   },
   "author": {
-    "@type": "Person",
-    "name": "Christián Marušák"
+    "@id": "https://shoppieapp.eu/#founder"
   },
   "datePublished": "2026-11-20",
   "publisher": {
     "@id": "https://shoppieapp.eu/#organization"
-  }
+  },
+  "featureList": [
+    "Rychlé přidávání s kategoriemi",
+    "Návrhy podle vašich nákupů",
+    "Kolečko oblíbených",
+    "Jeden seznam se štítky pro celou domácnost",
+    "Režim v obchodě i na zamčené obrazovce",
+    "Věrnostní karty",
+    "Recept ze Safari i z fotky",
+    "Odhad ceny nákupu",
+    "Statistiky výdajů",
+    "Sken účtenky přímo v iPhonu",
+    "Spotřeba s připomínkami",
+    "Záruky s fotkou účtenky",
+    "Pravidelné položky",
+    "Společná domácnost přes iCloud",
+    "Widget"
+  ]
 }
   </script>
 </head>
@@ -115,7 +148,7 @@
 <a class="skip" href="#main">Přeskočit na obsah</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="./"><img src="../assets/logo.svg" data-xmas="../assets/img/xmas/icon-christmas.png" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
+    <a class="brand" href="./"><img src="../assets/logo-128.webp" data-xmas="../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="32" height="32"><span aria-hidden="true">Shoppie</span></a>
     <nav class="main-nav" aria-label="Hlavní menu"><a href="./" aria-current="page">Úvod</a><a href="funkcie/">Funkce</a><a href="./#roadmap">Co chystáme</a><a href="navody/">Návody</a><a href="blog/">Blog</a><a href="support.html">Podpora</a><a href="privacy.html">Soukromí</a></nav>
     <div class="header-end">
       <nav aria-label="Jazyk">
@@ -134,10 +167,10 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div class="hero-copy">
-        <p class="hero-brand"><img class="app-icon" src="../assets/logo.svg" data-xmas="../assets/img/xmas/icon-christmas.png" alt="Shoppie" width="52" height="52"><span aria-hidden="true">Shoppie</span></p>
+        <p class="hero-brand"><img class="app-icon" src="../assets/logo-128.webp" data-xmas="../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="52" height="52"><span aria-hidden="true">Shoppie</span></p>
         <p class="teaser-pill-wrap"><a class="teaser-pill" href="shoppie-1-2.html"><span class="teaser-dot" aria-hidden="true"></span>Novinky v Shoppie 1.2 <span aria-hidden="true">→</span></a></p>
         <h1>Nákupní seznam, který se <em>učí</em>.</h1>
-        <p class="lede">Rychlý seznam, návrhy podle vašich nákupů, sken účtenky a přehled o tom, co je potřeba sníst. Pro celou domácnost.</p>
+        <p class="lede">Jeden seznam pro celou domácnost, který se v obchodě seřadí podle uliček. Návrhy podle vašich nákupů, sken účtenky, věrnostní karty a přehled o tom, co je potřeba sníst.</p>
         <ul class="hero-chips"><li>Zdarma</li><li>Bez reklam</li><li>Bez registrace</li><li>Pro iPhone s iOS 26 a novějším</li></ul>
         <div class="hero-cta">
           <a class="store-badge" href="https://apps.apple.com/cz/app/id6832107172?l=cs&amp;pt=129726386&amp;ct=web-home-hero-cs&amp;mt=8"><img src="../assets/badges/app-store-cs.svg" alt="Stáhnout v App Store" width="162" height="54"></a>
@@ -172,7 +205,7 @@
     <div class="wrap">
       <div class="section-head"><p class="eyebrow">Funkce</p><h2 id="feat-h">Co Shoppie umí</h2></div>
       <ul class="features">
-        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#cart"/></svg></span><h3><a href="funkcie/aplikace-na-nakupni-seznam.html">Rychlé přidávání</a></h3><p>Ťukněte na + a napište, co je potřeba. Shoppie zná asi 540 běžných produktů a sám je zařadí do kategorie. Přidáte i množství.</p></li>
+        <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#cart"/></svg></span><h3><a href="funkcie/aplikace-na-nakupni-seznam.html">Rychlé přidávání</a></h3><p>Klepněte na + a napište, co je potřeba. Shoppie zná asi 540 běžných produktů a sám je zařadí do kategorie. Přidáte i množství.</p></li>
         <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#wheel"/></svg></span><h3><a href="funkcie/navrhy-a-kolecko-oblibenych.html">Kolečko oblíbených</a></h3><p>Podržte + a vyberte z kolečka, co kupujete nejčastěji. Co kolečko nabízí, si nastavíte sami.</p></li>
         <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#sparkles"/></svg></span><h3><a href="funkcie/navrhy-a-kolecko-oblibenych.html">Ví, co vám dochází</a></h3><p>Shoppie se učí z vašich nákupů a navrhne, co asi bude potřeba koupit.</p></li>
         <li class="card"><span class="emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#receipt"/></svg></span><h3><a href="funkcie/sken-uctenky.html">Sken účtenky</a></h3><p>Vyfoťte účtenku a Shoppie rozpozná produkty i ceny včetně slev. Přímo v iPhonu, i offline.</p></li>
@@ -220,7 +253,7 @@
       <div class="section-head"><p class="eyebrow">Detaily</p><h2 id="extras-h">A ještě</h2></div>
       <ul class="extras">
         <li>Slovenština, čeština, angličtina, němčina</li>
-        <li>Tmavý režim</li>
+        <li>Ceny v eurech i korunách <small>(odhad nákupu v měně země iPhonu)</small></li>
         <li>Velké písmo a VoiceOver</li>
         <li>Režim na šířku</li>
         <li>iPhone Duo</li>
@@ -249,8 +282,8 @@
           <h3>Dostupné nyní</h3>
           <ul>
           <li class="rm-item"><span class="rm-emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#cart"/></svg></span><div><h4>Verze 1.0 · Start <small>20. 11. 2026</small></h4><p>Shoppie přišel na svět rovnou s plnou výbavou: rychlý nákupní seznam s kategoriemi, kolečko oblíbených pod palcem, návrhy toho, co vám asi dochází, pravidelné položky, sken účtenky přímo v iPhonu, Historie nákupů, Spotřeba s ranní připomínkou, záruky i s účtenkou a společná domácnost přes iCloud. Slovensky, česky a anglicky – bez reklam, bez registrace a bez sledování.</p></div></li>
-          <li class="rm-item"><span class="rm-emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#check"/></svg></span><div><h4>Verze 1.1 · První update <small>23. 11. 2026</small></h4><p>Jen tři dny po startu přišla první nadílka: v prosinci na seznamu sněží a ikona si nasadí vánoční čepici (dá se vypnout), Shoppie pošlete rodině či kamarádům jedním ťuknutím a gramy či mililitry přidáváte jemněji, po 50 místo 100.</p></div></li>
-          <li class="rm-item"><span class="rm-emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#sparkles"/></svg></span><div><h4>Verze 1.2 · Velký update <small>10. 12. 2026</small></h4><p>Zatím největší aktualizace: jeden seznam se štítky pro celou domácnost, režim v obchodě, který seřadí nákup podle uliček a ukáže ho i na zamčené obrazovce, věrnostní karty u pokladny na jedno ťuknutí, recept ze Safari i z fotky rovnou do seznamu, widget, poznámky k položkám, odhad ceny nákupu a statistiky výdajů. K tomu němčina, ceny v korunách i v eurech pro Německo a Rakousko a světlý či tmavý vzhled. <a href="shoppie-1-2.html">Všechny novinky v 1.2 →</a></p></div></li>
+          <li class="rm-item"><span class="rm-emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#check"/></svg></span><div><h4>Verze 1.1 · První update <small>23. 11. 2026</small></h4><p>Jen tři dny po startu přišla první nadílka: v prosinci na seznamu sněží a ikona si nasadí vánoční čepici (dá se vypnout), Shoppie pošlete rodině či kamarádům jedním klepnutím a gramy či mililitry přidáváte jemněji, po 50 místo 100.</p></div></li>
+          <li class="rm-item"><span class="rm-emoji" aria-hidden="true"><svg class="ico"><use href="../assets/icons.svg#sparkles"/></svg></span><div><h4>Verze 1.2 · Velký update <small>10. 12. 2026</small></h4><p>Zatím největší aktualizace: jeden seznam se štítky pro celou domácnost, režim v obchodě, který seřadí nákup podle uliček a ukáže ho i na zamčené obrazovce, věrnostní karty u pokladny na jedno klepnutí, recept ze Safari i z fotky rovnou do seznamu, widget, poznámky k položkám, odhad ceny nákupu a statistiky výdajů. K tomu němčina, ceny v korunách i v eurech pro Německo a Rakousko a světlý či tmavý vzhled. <a href="shoppie-1-2.html">Všechny novinky v 1.2 →</a></p></div></li>
           </ul>
         </li>
         <li class="rm-stage rm-next">

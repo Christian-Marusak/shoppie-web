@@ -17,7 +17,7 @@
         ['Ako často vyhodíte zvyšky uvareného jedla?', ['Skoro nikdy', 'Občas', 'Často']],
         ['Pred nákupom si pozriete chladničku a píšete zoznam?', ['Vždy', 'Občas', 'Skoro nikdy']]
       ],
-      calc: 'Vypočítať',
+      calc: 'Vypočítať', err: 'Zadajte sumu, ktorú minie jeden človek mesačne na potraviny, napríklad 112.',
       res: 'Vaša domácnosť podľa odhadu vyhodí jedlo za', year: 'ročne', perPerson: 'na osobu', month: 'mesačne',
       kg: 'To je asi {kg} kg jedla na osobu za rok.',
       cmp: 'Pre porovnanie: podľa Eurostatu vyhodila domácnosť na Slovensku v roku 2024 priemerne 49 kg jedla na osobu (v predošlých rokoch 65 kg), v Česku 60 kg a v EÚ 69 kg.',
@@ -42,7 +42,7 @@
         ['Jak často vyhodíte zbytky uvařeného jídla?', ['Skoro nikdy', 'Občas', 'Často']],
         ['Před nákupem se podíváte do lednice a píšete seznam?', ['Vždy', 'Občas', 'Skoro nikdy']]
       ],
-      calc: 'Spočítat',
+      calc: 'Spočítat', err: 'Zadejte částku, kterou utratí jeden člověk měsíčně za potraviny, například 3 340.',
       res: 'Vaše domácnost podle odhadu vyhodí jídlo za', year: 'ročně', perPerson: 'na osobu', month: 'měsíčně',
       kg: 'To je asi {kg} kg jídla na osobu za rok.',
       cmp: 'Pro srovnání: podle Eurostatu vyhodila domácnost v Česku v roce 2024 průměrně 60 kg jídla na osobu, na Slovensku 49 kg a v EU 69 kg.',
@@ -67,7 +67,7 @@
         ['How often do you throw away cooked leftovers?', ['Hardly ever', 'Sometimes', 'Often']],
         ['Do you check the fridge and write a list before shopping?', ['Always', 'Sometimes', 'Hardly ever']]
       ],
-      calc: 'Calculate',
+      calc: 'Calculate', err: 'Please enter how much one person spends on food per month, for example 112.',
       res: 'Your household throws away food worth an estimated', year: 'a year', perPerson: 'per person', month: 'a month',
       kg: 'That is about {kg} kg of food per person a year.',
       cmp: 'For comparison, Eurostat puts average household food waste in 2024 at 69 kg per person in the EU, 60 kg in Czechia and 49 kg in Slovakia.',
@@ -92,7 +92,7 @@
         ['Wie oft werfen Sie gekochte Reste weg?', ['Fast nie', 'Manchmal', 'Oft']],
         ['Schauen Sie vor dem Einkauf in den Kühlschrank und schreiben eine Liste?', ['Immer', 'Manchmal', 'Fast nie']]
       ],
-      calc: 'Berechnen',
+      calc: 'Berechnen', err: 'Bitte geben Sie ein, wie viel eine Person im Monat für Lebensmittel ausgibt, zum Beispiel 167.',
       res: 'Ihr Haushalt wirft nach unserer Schätzung Lebensmittel in diesem Wert weg:', year: 'pro Jahr', perPerson: 'pro Person', month: 'pro Monat',
       kg: 'Das sind etwa {kg} kg Lebensmittel pro Person und Jahr.',
       cmp: 'Zum Vergleich: Laut Eurostat warfen Haushalte in der EU 2024 im Schnitt 69 kg Lebensmittel pro Person weg, in Österreich ebenfalls 69 kg. Für Deutschland gibt es für 2024 noch keinen Wert, 2023 waren es 76 kg.',
@@ -119,7 +119,7 @@
   root.innerHTML =
     '<div class="tool-grid">' +
     '<div><label for="fw-p">' + T.people + '</label><input type="number" id="fw-p" min="1" max="15" value="2" inputmode="numeric"></div>' +
-    '<div><label for="fw-s">' + T.spendL + '</label><input type="number" id="fw-s" min="1" step="1" value="' + T.spend + '" inputmode="decimal" aria-describedby="fw-sh">' +
+    '<div><label for="fw-s">' + T.spendL + '</label><input type="text" id="fw-s" value="' + T.spend + '" inputmode="decimal" autocomplete="off" aria-describedby="fw-sh">' +
     '<p class="meta" id="fw-sh">' + T.spendHint + '</p></div></div>' +
     T.q.map(function (q, i) {
       return '<fieldset><legend>' + q[0] + '</legend><div class="choice">' + q[1].map(function (o, j) {
@@ -127,11 +127,23 @@
       }).join('') + '</div></fieldset>';
     }).join('') +
     '<div class="tool-actions"><button type="button" class="btn" id="fw-go">' + T.calc + '</button></div>' +
-    '<div id="fw-out" class="tool-out" aria-live="polite"></div>';
+    '<div id="fw-out" class="tool-out"></div>';
 
   document.getElementById('fw-go').onclick = function () {
     var people = Math.max(1, Math.min(15, parseInt(document.getElementById('fw-p').value, 10) || 1));
-    var spend = Math.max(0, parseFloat(String(document.getElementById('fw-s').value).replace(',', '.')) || 0);
+    // Sumu berieme s desatinnou čiarkou aj bodkou (12,50 aj 12.50); medzery medzi tisícami ignorujeme.
+    var spendIn = document.getElementById('fw-s');
+    var spend = parseFloat(String(spendIn.value).replace(/\s/g, '').replace(',', '.'));
+    var out = document.getElementById('fw-out');
+    if (!(spend > 0)) {
+      // Výsledok aj chybu ohlásime raz – presunom fokusu na krátku správu (bez aria-live, aby sa neohlasovalo dvakrát).
+      spendIn.setAttribute('aria-invalid', 'true');
+      out.innerHTML = '<p class="tool-result" id="fw-err" tabindex="-1">' + T.err + '</p>';
+      out.querySelector('#fw-err').focus();
+      return;
+    }
+    spendIn.removeAttribute('aria-invalid');
+    if (window.shoppieTrack) shoppieTrack('tool_use', {tool: 'food_waste', action: 'calculate'});
     var share = BASE, worst = -1, worstAdj = -99, ans = [];
     for (var i = 0; i < 4; i++) {
       var v = +(root.querySelector('input[name="fw-q' + i + '"]:checked') || { value: 1 }).value;
@@ -146,7 +158,6 @@
     // Tipy: najprv oblasť s najhoršou odpoveďou, potom ostatné „často“ / „skoro nikdy“
     var order = [worst].concat([0, 1, 2, 3].filter(function (i) { return i !== worst && ans[i] === 2; }));
     if (order.length < 2) order = order.concat([0, 1, 2, 3].filter(function (i) { return order.indexOf(i) === -1; }).slice(0, 2 - order.length));
-    var out = document.getElementById('fw-out');
     out.innerHTML = '<p class="tool-result">' + T.res + '</p>' +
       '<p class="tool-big">' + money(yearly) + ' <span class="tl-count">' + T.year + '</span></p>' +
       '<p class="tool-result">' + money(yearly / 12) + ' ' + T.month + ' · ' + money(perPerson) + ' ' + T.perPerson + ' ' + T.year + '</p>' +
