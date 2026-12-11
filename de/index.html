@@ -149,7 +149,7 @@
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="./"><img src="../assets/logo-128.webp" data-xmas="../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="40" height="40"><span aria-hidden="true">Shoppie</span></a>
-    <nav class="main-nav" aria-label="Hauptmenü"><a href="./" aria-current="page">Startseite</a><a href="funkcie/">Funktionen</a><a href="./#roadmap">Was kommt</a><a href="navody/">Anleitungen</a><a href="blog/">Blog</a><a href="support.html">Hilfe</a><a href="privacy.html">Datenschutz</a></nav>
+    <nav class="main-nav" aria-label="Hauptmenü"><a href="./" aria-current="page">Startseite</a><a href="funkcie/">Funktionen</a><a href="navody/">Anleitungen</a><a href="blog/">Blog</a><a href="nastroje/">Tools</a><a href="trvanlivost/">Haltbarkeit</a><a href="support.html">Hilfe</a></nav>
     <div class="header-end">
       <a class="nav-get" href="https://apps.apple.com/de/app/id6832107172?l=de&amp;pt=129726386&amp;ct=web-head-de&amp;mt=8">Laden<span class="sr-only"> – Laden im App Store</span></a>
       <nav aria-label="Sprache">
@@ -160,7 +160,7 @@
       <details class="menu-toggle">
         <summary aria-label="Menü"><span class="burger" aria-hidden="true"></span></summary>
         <div class="menu-panel" onclick="this.parentNode.open = false">
-          <nav aria-label="Hauptmenü"><a href="./" aria-current="page">Startseite</a><a href="funkcie/">Funktionen</a><a href="./#roadmap">Was kommt</a><a href="navody/">Anleitungen</a><a href="blog/">Blog</a><a href="support.html">Hilfe</a><a href="privacy.html">Datenschutz</a></nav>
+          <nav aria-label="Hauptmenü"><a href="./" aria-current="page">Startseite</a><a href="funkcie/">Funktionen</a><a href="navody/">Anleitungen</a><a href="blog/">Blog</a><a href="nastroje/">Tools</a><a href="trvanlivost/">Haltbarkeit</a><a href="support.html">Hilfe</a></nav>
           <a class="menu-get" href="https://apps.apple.com/de/app/id6832107172?l=de&amp;pt=129726386&amp;ct=web-nav-de&amp;mt=8"><svg class="menu-get-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg>Laden im App Store</a>
         </div>
       </details>
@@ -176,7 +176,7 @@
         <p class="lede">Eine Liste für den ganzen Haushalt, die sich im Laden nach Gängen sortiert. Vorschläge aus Ihren Einkäufen, Kassenbon-Scan, Kundenkarten und ein klarer Überblick, was zuerst gegessen werden sollte.</p>
         <div class="hero-cta">
           <a class="store-badge" href="https://apps.apple.com/de/app/id6832107172?l=de&amp;pt=129726386&amp;ct=web-home-hero-de&amp;mt=8"><img src="../assets/badges/app-store-de.svg" alt="Laden im App Store" width="162" height="54"></a>
-          <p class="hero-links"><a href="support.html">Hilfe</a> <a href="privacy.html">Datenschutz</a></p>
+          <p class="hero-links"><a href="#shots-h">So sieht es aus ↓</a></p><div class="get-qr"><img src="../assets/qr/app-store-de.svg" alt="QR-Code zum Laden von Shoppie im App Store" width="96" height="96" loading="lazy"><span>Am Computer? Scannen Sie den Code mit dem iPhone.</span></div>
         </div>
         <ul class="hero-chips hero-chips-after"><li>Kostenlos</li><li>Ohne Werbung</li><li>Ohne Anmeldung</li><li>Für iPhone mit iOS 26 oder neuer</li></ul>
       </div>
@@ -221,20 +221,21 @@
     </div>
   </section>
 
-  <section aria-labelledby="priv-h">
-    <div class="wrap privacy-note">
+  <section class="maker" aria-labelledby="maker-h">
+    <div class="wrap maker-grid">
+      <div class="card maker-card">
+        <img class="maker-logo" src="../assets/logo-128.webp" alt="" width="56" height="56" loading="lazy">
+        <p class="eyebrow">Wer Shoppie macht</p>
+        <h2 id="maker-h">Ein unabhängiger Entwickler aus der Slowakei</h2>
+        <p>Shoppie wird von Christián Marušák aus der Slowakei entwickelt – allein und ohne Investoren. Deshalb gibt es keine Werbung und keine Datensammlung. Wir lesen jede Nachricht.</p>
+        <a href="about.html">Mehr über Shoppie</a>
+      </div>
+      <div class="card maker-card privacy-note">
       <p class="eyebrow">Datenschutz</p>
       <h2 id="priv-h">Ihre Daten gehören Ihnen</h2>
       <p>Shoppie erfasst keine Daten. Kein Konto, keine Werbung, kein Tracking. Alles bleibt auf Ihrem iPhone und in Ihrer iCloud.</p>
       <a href="privacy.html">Datenschutzerklärung</a>
-    </div>
-  </section>
-
-  <section class="get-app get-app-mid" aria-labelledby="get-mid-h">
-    <div class="wrap">
-      <h2 id="get-mid-h">Shoppie ausprobieren</h2>
-      <p>Kostenlos, ohne Werbung und ohne Anmeldung. Sie brauchen nur ein iPhone mit iOS 26 oder neuer.</p>
-      <a class="store-badge" href="https://apps.apple.com/de/app/id6832107172?l=de&amp;pt=129726386&amp;ct=web-home-mid-de&amp;mt=8"><img src="../assets/badges/app-store-de.svg" alt="Laden im App Store" width="162" height="54"></a>
+      </div>
     </div>
   </section>
 
@@ -263,7 +264,6 @@
         <li>Preise in Euro und Kronen <small>(Schätzung in der Währung des iPhone-Landes)</small></li>
         <li>Größerer Text und VoiceOver</li>
         <li>Querformat</li>
-        <li>iPhone Duo</li>
         <li>Synchronisierung über iCloud</li>
         <li>Animierte Einführung</li>
         <li>Ohne Werbung, ohne Anmeldung</li>
@@ -294,15 +294,12 @@
           </ul>
         </li>
         <li class="rm-stage rm-next">
-          <h3>Als Nächstes</h3>
+          <h3>Als Nächstes <span class="rm-soon">🔒 Bald verraten</span></h3>
           <ul>
           <li class="sr-only">Weitere neue Funktionen sind unterwegs – vorerst bleiben sie eine Überraschung.</li>
           <li class="rm-item rm-secret" aria-hidden="true"><span class="rm-emoji rm-emoji-blur">🎁</span><div><span class="rm-bar rm-bar-t" style="--w:58%"></span><span class="rm-bar" style="--w:92%"></span><span class="rm-bar" style="--w:70%"></span></div></li>
           <li class="rm-item rm-secret" aria-hidden="true"><span class="rm-emoji rm-emoji-blur">🍽️</span><div><span class="rm-bar rm-bar-t" style="--w:44%"></span><span class="rm-bar" style="--w:85%"></span><span class="rm-bar" style="--w:61%"></span></div></li>
           <li class="rm-item rm-secret" aria-hidden="true"><span class="rm-emoji rm-emoji-blur">🗓️</span><div><span class="rm-bar rm-bar-t" style="--w:66%"></span><span class="rm-bar" style="--w:95%"></span><span class="rm-bar" style="--w:52%"></span></div></li>
-          <li class="rm-item rm-secret" aria-hidden="true"><span class="rm-emoji rm-emoji-blur">🧠</span><div><span class="rm-bar rm-bar-t" style="--w:50%"></span><span class="rm-bar" style="--w:78%"></span><span class="rm-bar" style="--w:88%"></span></div></li>
-          <li class="rm-item rm-secret" aria-hidden="true"><span class="rm-emoji rm-emoji-blur">📦</span><div><span class="rm-bar rm-bar-t" style="--w:39%"></span><span class="rm-bar" style="--w:90%"></span><span class="rm-bar" style="--w:64%"></span></div></li>
-          <li class="rm-item rm-secret" aria-hidden="true"><span class="rm-emoji rm-emoji-blur">🎯</span><div><span class="rm-bar rm-bar-t" style="--w:61%"></span><span class="rm-bar" style="--w:83%"></span><span class="rm-bar" style="--w:47%"></span></div></li>
           </ul>
         </li>
         <li class="rm-stage rm-later">
@@ -324,7 +321,7 @@
       <p class="eyebrow">Kostenlos</p>
       <h2 id="get-h">Shoppie laden</h2>
       <p>Shoppie gibt es im App Store für das iPhone. Kostenlos, ohne Werbung und ohne Anmeldung.</p>
-      <a class="store-badge" href="https://apps.apple.com/de/app/id6832107172?l=de&amp;pt=129726386&amp;ct=web-home-end-de&amp;mt=8"><img src="../assets/badges/app-store-de.svg" alt="Laden im App Store" width="162" height="54"></a>
+      <div class="get-row"><a class="store-badge" href="https://apps.apple.com/de/app/id6832107172?l=de&amp;pt=129726386&amp;ct=web-home-end-de&amp;mt=8"><img src="../assets/badges/app-store-de.svg" alt="Laden im App Store" width="162" height="54"></a><div class="get-qr"><img src="../assets/qr/app-store-de.svg" alt="QR-Code zum Laden von Shoppie im App Store" width="96" height="96" loading="lazy"><span>Am Computer? Scannen Sie den Code mit dem iPhone.</span></div></div>
     </div>
   </section>
 </main>

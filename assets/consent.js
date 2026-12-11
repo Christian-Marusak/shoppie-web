@@ -45,6 +45,29 @@
   for (var j = 0; j < els.length; j++) io.observe(els[j]);
 })();
 
+/* Návštevníci s Androidom (11. 12. 2026): pri tlačidlách App Store vysvetlíme, že Shoppie je zatiaľ len pre iPhone,
+   a ponúkneme Facebook – inak by ťukli na App Store a odišli bez odpovede. */
+(function androidNote() {
+  if (!/Android/i.test(navigator.userAgent)) return;
+  if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', androidNote); return; }
+  var l = (document.documentElement.lang || 'sk').slice(0, 2);
+  var FB = 'https://www.facebook.com/profile.php?id=61597168731425';
+  var t = {
+    sk: ['Shoppie je zatiaľ len pre iPhone.', 'Sledujte nás na Facebooku'],
+    cs: ['Shoppie je zatím jen pro iPhone.', 'Sledujte nás na Facebooku'],
+    en: ['Shoppie is only for iPhone for now.', 'Follow us on Facebook'],
+    de: ['Shoppie gibt es derzeit nur fürs iPhone.', 'Folgen Sie uns auf Facebook']
+  }[l] || ['Shoppie is only for iPhone for now.', 'Follow us on Facebook'];
+  document.documentElement.classList.add('is-android');
+  var badges = document.querySelectorAll('main .store-badge, .site-footer .store-badge');
+  for (var i = 0; i < badges.length; i++) {
+    var p = document.createElement('p');
+    p.className = 'android-note';
+    p.innerHTML = t[0] + ' <a href="' + FB + '" rel="noopener">' + t[1] + '</a>';
+    badges[i].insertAdjacentElement('afterend', p);
+  }
+})();
+
 (function () {
   var GA_ID = 'G-L5L1CW94VC';          // napr. 'G-ABC123XYZ' z Google Analytics → Správca → Dátové toky
   var KEY = 'shoppie-consent';

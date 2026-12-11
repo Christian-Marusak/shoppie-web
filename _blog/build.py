@@ -293,6 +293,9 @@ def add_heading_ids(body):
     return body, toc
 
 
+SHELF_NAV = {"sk": "Trvanlivosť", "cs": "Trvanlivost", "en": "Shelf life", "de": "Haltbarkeit"}
+
+
 def header(lang, current, alt_links, up):
     t = T[lang]
     # Vlna 2 (10. 12. 2026): tlačidlo „Stiahnuť“ v mobilnom menu (ct=web-nav-<jazyk>) a na širokej obrazovke (ct=web-head-<jazyk>)
@@ -300,11 +303,12 @@ def header(lang, current, alt_links, up):
     items = [
         (f"{up or './'}", t["home"], current == "home"),
         (f"{up}funkcie/", t["features"], current == "features"),
-        (f"{up or './'}#roadmap", t["roadmap"], False),
         (f"{up}navody/", t["guides"], current == "guides"),
         *([(f"{up}blog/", t["blog"], current == "blog")] if lang not in BLOG_EMPTY else []),
+        # Skupina B (11. 12. 2026): Nástroje a Trvanlivosť v hlavnom menu; „Čo chystáme“ a „Súkromie“ ostávajú v päte.
+        (f"{up}nastroje/", t["tools"], current == "tools"),
+        *([(f"{up}trvanlivost/", SHELF_NAV[lang], current == "shelf")] if (ROOT / lang / "trvanlivost" / "index.html").is_file() else []),
         (f"{up}support.html", t["support"], current == "support"),
-        (f"{up}privacy.html", t["privacy"], current == "privacy"),
     ]
     nav = "".join(
         f'<a href="{h}"{CUR_PAGE if cur else ""}>{e(lbl)}</a>' for h, lbl, cur in items
@@ -610,6 +614,46 @@ def badge(lang, a, campaign="web"):
             f'alt="{T[lang]["badge_alt"]}" width="162" height="54"></a>')
 
 
+# Skupina B (11. 12. 2026): krátka ponuka aplikácie priamo v obsahu – nie až na konci stránky.
+PROMO = {
+    "general": {
+        "sk": "Na nákupy aj zásoby doma myslí aplikácia Shoppie: nákupný zoznam pre celú domácnosť, ktorý sa učí z vašich nákupov. Zadarmo pre iPhone.",
+        "cs": "Na nákupy i zásoby doma myslí aplikace Shoppie: nákupní seznam pro celou domácnost, který se učí z vašich nákupů. Zdarma pro iPhone.",
+        "en": "Shoppie helps with both shopping and what’s already at home: a shopping list for the whole household that learns from what you buy. Free for iPhone.",
+        "de": "Shoppie hilft beim Einkaufen und beim Vorrat zu Hause: eine Einkaufsliste für den ganzen Haushalt, die aus Ihren Einkäufen lernt. Kostenlos fürs iPhone.",
+    },
+    "shelf": {
+        "sk": "Shoppie si dátumy spotreby pamätá za vás a ráno pripomenie, čo treba zjesť. Zadarmo pre iPhone.",
+        "cs": "Shoppie si data spotřeby pamatuje za vás a ráno připomene, co je třeba sníst. Zdarma pro iPhone.",
+        "en": "Shoppie remembers best-before dates for you and reminds you each morning what to eat first. Free for iPhone.",
+        "de": "Shoppie merkt sich die Haltbarkeitsdaten für Sie und erinnert Sie morgens, was zuerst gegessen werden sollte. Kostenlos fürs iPhone.",
+    },
+    "guide": {
+        "sk": "<strong>Ešte nemáte Shoppie?</strong> Je zadarmo pre iPhone, bez reklám a bez registrácie.",
+        "cs": "<strong>Ještě nemáte Shoppie?</strong> Je zdarma pro iPhone, bez reklam a bez registrace.",
+        "en": "<strong>Don’t have Shoppie yet?</strong> It’s free for iPhone, with no ads and no sign-up.",
+        "de": "<strong>Noch kein Shoppie?</strong> Kostenlos fürs iPhone, ohne Werbung und ohne Anmeldung.",
+    },
+}
+
+
+def app_promo(lang, a, campaign, kind="general"):
+    """Malý pás s logom, jednou vetou a tlačidlom App Store (a = cesta ku koreňu webu, napr. "../../")."""
+    return (f'\n<aside class="app-promo app-promo-{kind}"><img src="{a}assets/{LOGO}" alt="" width="44" height="44" loading="lazy">'
+            f'<p>{PROMO[kind][lang]}</p>{badge(lang, a, campaign)}</aside>\n')
+
+
+def insert_promo(body, html):
+    """Vloží ponuku za prvú tabuľku; bez tabuľky za 3. odsek (len pri dlhšom texte)."""
+    m = re.search(r"</table>\s*(?:</div>)?", body)
+    if m:
+        return body[:m.end()] + html + body[m.end():]
+    ends = [m.end() for m in re.finditer(r"</p>", body)]
+    if len(ends) >= 6:
+        return body[:ends[2]] + html + body[ends[2]:]
+    return body
+
+
 def post_url(p, lang):
     return f"{SITE}/{lang}/blog/{p['langs'][lang]['slug']}.html"
 
@@ -640,6 +684,9 @@ def build_article(p, lang):
     L = p["langs"][lang]
     body, toc = add_heading_ids(L["body"])
     body = wrap_tables(body, lang)
+    if "app" not in post_cats(p):  # články o aplikácii majú vlastné odkazy
+        kind = "shelf" if "storage" in post_cats(p) else "general"
+        body = insert_promo(body, app_promo(lang, "../../", f"blog-inline-{p['id']}-{lang}"[:40], kind))
     faq = L.get("faq") or []
     total_words = words(L["summary"]) + words(body) + sum(words(q["q"]) + words(q["a"]) for q in faq)
     minutes = max(1, round(total_words / 200))
@@ -958,6 +1005,23 @@ def sync_static_blog_links():
                 f.write_text(new, encoding="utf-8")
 
 
+def sync_static_header_footer():
+    """Ručne písané stránky (úvod, podpora, súkromie…) dostanú rovnakú hlavičku a pätu ako generované stránky."""
+    cur = {"index.html": "home", "support.html": "support"}
+    for lang in LANGS:
+        for name in STATIC_PAGES:
+            f = ROOT / lang / name
+            if not f.is_file():
+                continue
+            s = f.read_text(encoding="utf-8")
+            page = "" if name == "index.html" else name
+            alt = {l: f"../{l}/{page}" for l in LANGS}
+            new = re.sub(r'<a class="skip" href="#main">.*?</header>', lambda m: header(lang, cur.get(name, ""), alt, ""), s, count=1, flags=re.S)
+            new = re.sub(r'<footer class="site-footer">.*?</footer>', lambda m: footer(lang, ""), new, count=1, flags=re.S)
+            if new != s:
+                f.write_text(new, encoding="utf-8")
+
+
 def main():
     posts = load_posts()
     pub = visible(posts)
@@ -982,6 +1046,7 @@ def main():
     for lang in LANGS:
         (ROOT / lang / "legal.html").write_text(build_legal(lang), encoding="utf-8")
     sync_static_blog_links()
+    sync_static_header_footer()
     import guides
     g_groups, g_lastmod = guides.build_all()
     import features

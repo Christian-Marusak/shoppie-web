@@ -180,7 +180,7 @@ def build_hub(tools, lang):
   <div class="wrap">
     <p class="eyebrow">{n['eyebrow']}</p>
     <h1>{n['h1']}</h1>
-    <p class="lead">{n['lead']}</p>
+    <p class="lead">{n['lead']}</p>{b.app_promo(lang, '../../', 'nastroje-hub-promo-' + lang, 'general')}
     <ul class="howto-list">{cards}
     </ul>
   </div>

@@ -251,8 +251,7 @@ def build_guide(g, lang, by_id):
     <nav class="crumbs" aria-label="Breadcrumb"><a href="../">{b.T[lang]['home']}</a> › <a href="./">{t['h1']}</a> › {e(t['groups'][g['group']])}</nav>
     <article>
       <h1>{e(L['title'])}{new_badge(g, lang)}</h1>
-      <p class="meta">{meta}{n_steps(len(L['steps']), lang)}</p>
-      <aside class="post-summary" aria-label="{t['summary']}"><h2>{t['summary']}</h2><p>{L['summary']}</p></aside>{note_html(lang)}{video_html}
+      <p class="meta">{meta}{n_steps(len(L['steps']), lang)}</p>{b.app_promo(lang, '../../', ('navod-top-' + g['id'] + '-' + lang)[:40], 'guide')}      <aside class="post-summary" aria-label="{t['summary']}"><h2>{t['summary']}</h2><p>{L['summary']}</p></aside>{note_html(lang)}{video_html}
       <ol class="howto-steps">{''.join(steps_html)}
       </ol>{feat_html}{faq_html}{rel_html}{rec_html}
       <p class="howto-more">{t['more']} <a href="../support.html">{t['support']}</a>.</p>

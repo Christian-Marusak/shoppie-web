@@ -162,6 +162,7 @@ def build_page(p, lang, items):
     alt_rel = {l: f"../../{l}/trvanlivost/{p['langs'][l]['slug']}.html" for l in b.LANGS}
     body, _ = b.add_heading_ids(L["body"])
     body = b.wrap_tables(body, lang)
+    body = b.insert_promo(body, b.app_promo(lang, '../../', ('trv-' + p['id'] + '-' + lang)[:40], 'shelf'))
     tool_url = f"{b.SITE}/{lang}/nastroje/{TOOL[lang]}"
     ld = [
         {"@context": "https://schema.org", "@type": "Article", "headline": L["title"], "description": L["description"],
@@ -183,7 +184,7 @@ def build_page(p, lang, items):
     upd = p.get("updated")
     meta = f'<p class="meta">{t["updated"]} <time datetime="{upd}">{b.fmt_date(upd, lang)}</time></p>' if upd else ""
     return b.head(lang, f'{L["title"]} – Shoppie', L["description"], canonical, alternates, "article",
-                  "".join(b.jsonld(x) for x in ld)) + b.header(lang, "tools", alt_rel, "../") + f"""
+                  "".join(b.jsonld(x) for x in ld)) + b.header(lang, "shelf", alt_rel, "../") + f"""
 <main id="main" class="page post">
   <div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="../">{b.T[lang]['home']}</a> › <a href="./">{HUB[lang]['h1']}</a></nav>
@@ -240,14 +241,14 @@ def build_hub(items, lang):
               {"@type": "ListItem", "position": 1, "name": b.T[lang]["home"], "item": f"{b.SITE}/{lang}/"},
               {"@type": "ListItem", "position": 2, "name": h["h1"], "item": canonical}]}]
     return b.head(lang, f'{h["title"]} – Shoppie', h["desc"], canonical, alternates, "website",
-                  "".join(b.jsonld(x) for x in ld)) + b.header(lang, "tools", alt_rel, "../") + f"""
+                  "".join(b.jsonld(x) for x in ld)) + b.header(lang, "shelf", alt_rel, "../") + f"""
 <main id="main" class="page howto-hub food-hub">
   <div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="../">{b.T[lang]['home']}</a></nav>
     <p class="eyebrow">{h['eyebrow']}</p>
     <h1>{h['h1']}</h1>
     <p class="lead">{h['lead']}</p>
-    <p class="food-hub-tool card">🔎 {h['tool'].format(tool=TOOL[lang])}</p>{sections}
+    <p class="food-hub-tool card">🔎 {h['tool'].format(tool=TOOL[lang])}</p>{b.app_promo(lang, '../../', 'trvanlivost-hub-promo-' + lang, 'shelf')}{sections}
     <p class="meta">{S[lang]['note']}</p>{b.food_note(lang, "../", upd or None)}
     {cta(lang, 'trvanlivost-rozcestnik-' + lang)}
   </div>
