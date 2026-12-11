@@ -71,6 +71,7 @@
 - [Blog (Čeština)](https://shoppieapp.eu/cs/blog/)
 - [Blog (English)](https://shoppieapp.eu/en/blog/)
 - [Blog (Deutsch)](https://shoppieapp.eu/de/blog/)
+- [Store brand vs name brand: who makes them and when to switch](https://shoppieapp.eu/en/blog/store-brand-vs-name-brand.html)
 - [How to Store Cheese: Fridge Times by Type and Mould Rules](https://shoppieapp.eu/en/blog/how-to-store-cheese.html)
 - [Grocery List App for Seniors: Set Up an iPhone for Your Parents](https://shoppieapp.eu/en/blog/grocery-list-app-for-seniors.html)
 - [Shared Grocery List App or Paper? 4 Ways for Couples and Families](https://shoppieapp.eu/en/blog/shared-grocery-list-app.html)
@@ -100,7 +101,6 @@
 - [Weekly meal plan for a family of 4: 7 meals from one shop](https://shoppieapp.eu/en/blog/weekly-meal-plan-family-of-4.html)
 - [How to Spot Fake Discounts: the EU 30-Day Price Rule](https://shoppieapp.eu/en/blog/how-to-spot-fake-discounts.html)
 - [What Christmas Food Can You Freeze Ahead? Table and Timeline](https://shoppieapp.eu/en/blog/what-christmas-food-can-you-freeze-ahead.html)
-- [Best before vs use by: what you can still eat after the date](https://shoppieapp.eu/en/blog/best-before-vs-use-by.html)
 
 ## Food shelf life
 
