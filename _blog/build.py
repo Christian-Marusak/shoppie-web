@@ -986,6 +986,8 @@ def build_llms(posts, guides_mod, features_mod, tools_mod, foods_mod):
     return "\n".join(out)
 
 
+# Stránky s odkazom z App Store / App Store Connect – bez odkazu na podporu kávou (pravidlá Apple 3.1.1/3.1.3)
+APPSTORE_PAGES = ("support.html", "accessibility.html", "privacy.html")
 STATIC_PAGES = ("index.html", "support.html", "privacy.html", "accessibility.html", "about.html", "shoppie-1-2.html", "podporte.html")
 
 
@@ -1019,8 +1021,8 @@ def sync_static_header_footer():
             alt = {l: f"../{l}/{page}" for l in LANGS}
             new = re.sub(r'<a class="skip" href="#main">.*?</header>', lambda m: header(lang, cur.get(name, ""), alt, ""), s, count=1, flags=re.S)
             new = re.sub(r'<footer class="site-footer">.*?</footer>', lambda m: footer(lang, ""), new, count=1, flags=re.S)
-            if name == "support.html":
-                # App Store Connect uvádza support.html ako stránku podpory aplikácie – žiadny odkaz na príspevky
+            if name in APPSTORE_PAGES:
+                # Stránky, na ktoré odkazuje App Store (podpora, prístupnosť, súkromie) – žiadny odkaz na príspevky
                 # (pravidlá Apple 3.1.1/3.1.3: recenzent by to mohol brať ako odkaz na platbu mimo App Store)
                 new = re.sub(r'<li><a href="podporte\.html">[^<]*</a></li>', "", new)
             if new != s:
