@@ -7,6 +7,13 @@
     <language>cs</language>
     <atom:link href="https://shoppieapp.eu/cs/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Jak skladovat sýr: tabulka podle druhu a co dělat s plísní</title>
+      <link>https://shoppieapp.eu/cs/blog/jak-skladovat-syr.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/jak-skladovat-syr.html</guid>
+      <pubDate>Fri, 11 Dec 2026 08:16:00 +0100</pubDate>
+      <description>Jak skladovat sýr v lednici, aby nevysychal ani neplesnivěl: tabulka podle druhu, do čeho ho zabalit, mrazení a kdy plesnivý sýr vyhodit.</description>
+    </item>
+    <item>
       <title>Nákupní seznam pro seniory: jak nastavit iPhone rodičům</title>
       <link>https://shoppieapp.eu/cs/blog/nakupni-seznam-pro-seniory.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/nakupni-seznam-pro-seniory.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/datum-minimalni-trvanlivosti-spotrebujte-do.html</guid>
       <pubDate>Wed, 02 Dec 2026 15:16:00 +0100</pubDate>
       <description>Datum minimální trvanlivosti a „spotřebujte do“: co lze sníst po datu, kdy potravinu vyhodit, proč jsou výjimkou vejce a pravidla prodeje po datu v ČR.</description>
-    </item>
-    <item>
-      <title>Bramborový salát na Vánoce: kolik surovin a jak dlouho vydrží</title>
-      <link>https://shoppieapp.eu/cs/blog/bramborovy-salat-na-vanoce-kolik-surovin.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/bramborovy-salat-na-vanoce-kolik-surovin.html</guid>
-      <pubDate>Wed, 02 Dec 2026 08:16:00 +0100</pubDate>
-      <description>Bramborový salát na Vánoce: tabulka surovin na 4 až 12 porcí, plán na Vánoce 2026 a jak dlouho vydrží v lednici a na stole.</description>
     </item>
   </channel>
 </rss>

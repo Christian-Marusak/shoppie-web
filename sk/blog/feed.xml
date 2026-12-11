@@ -7,6 +7,13 @@
     <language>sk</language>
     <atom:link href="https://shoppieapp.eu/sk/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Ako skladovať syr: tabuľka podľa druhu a čo robiť s plesňou</title>
+      <link>https://shoppieapp.eu/sk/blog/ako-skladovat-syr.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/ako-skladovat-syr.html</guid>
+      <pubDate>Fri, 11 Dec 2026 08:16:00 +0100</pubDate>
+      <description>Ako skladovať syr v chladničke, aby nevysychal ani neplesnivel: tabuľka podľa druhu, do čoho ho zabaliť, mrazenie a kedy plesnivý syr vyhodiť.</description>
+    </item>
+    <item>
       <title>Nákupný zoznam pre seniorov: ako nastaviť iPhone rodičom</title>
       <link>https://shoppieapp.eu/sk/blog/nakupny-zoznam-pre-seniorov.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/nakupny-zoznam-pre-seniorov.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/datum-minimalnej-trvanlivosti-spotrebujte-do.html</guid>
       <pubDate>Wed, 02 Dec 2026 15:16:00 +0100</pubDate>
       <description>Dátum minimálnej trvanlivosti a „spotrebujte do“: čo sa dá zjesť po dátume, kedy potravinu vyhodiť, výnimka vajec a pravidlá predaja po dátume v SR.</description>
-    </item>
-    <item>
-      <title>Zemiakový šalát na Vianoce: koľko surovín a ako dlho vydrží</title>
-      <link>https://shoppieapp.eu/sk/blog/zemiakovy-salat-na-vianoce-kolko-surovin.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/zemiakovy-salat-na-vianoce-kolko-surovin.html</guid>
-      <pubDate>Wed, 02 Dec 2026 08:16:00 +0100</pubDate>
-      <description>Zemiakový šalát na Vianoce: tabuľka surovín na 4 až 12 porcií, plán na Vianoce 2026 a ako dlho vydrží v chladničke a na stole.</description>
     </item>
   </channel>
 </rss>
