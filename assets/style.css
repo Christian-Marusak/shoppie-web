@@ -1608,3 +1608,4 @@ h1, h2, h3 { overflow-wrap: break-word; }
 .sup-note { font-size: 14px; color: var(--text-2); margin: 12px 0 0; }
 .sup-why { margin-top: 20px; }
 .sup-why li { margin-bottom: 6px; }
+.maker-links { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 0; }

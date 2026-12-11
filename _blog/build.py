@@ -34,6 +34,7 @@ AUTHOR = "Christián Marušák"
 EMAIL = "christianm@outlook.sk"
 LOGO = "logo-128.webp"  # assets/<LOGO> – logo v hlavičke a v CTA blokoch (128×128)
 LOGO_XMAS = "img/xmas/icon-christmas-128.webp"  # vianočná verzia (data-xmas, prepína assets/xmas.js)
+LINKEDIN = "https://www.linkedin.com/in/christi%C3%A1n-maru%C5%A1%C3%A1k-119b5319b/"  # profil autora (údaje o autorovi pre Google)
 FOUNDER_ID = "https://shoppieapp.eu/#founder"  # entita autora (Person) – plná definícia na úvode a v about.html
 ORG_ID = "https://shoppieapp.eu/#organization"
 APP_ID = "https://shoppieapp.eu/#app"
@@ -578,7 +579,7 @@ def cta_logo(lang, a="../../"):
 
 
 def author_ld(lang):
-    return {"@type": "Person", "@id": FOUNDER_ID, "name": AUTHOR, "url": f"{SITE}/{lang}/about.html"}
+    return {"@type": "Person", "@id": FOUNDER_ID, "name": AUTHOR, "url": f"{SITE}/{lang}/about.html", "sameAs": [LINKEDIN]}
 
 
 def publisher_ld():
