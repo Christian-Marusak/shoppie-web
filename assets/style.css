@@ -1455,3 +1455,64 @@ section.get-app-mid { padding: 0 20px 40px; }
 .free-card strong{color:var(--link);font-size:18px}
 .free-card span{color:var(--text-2)}
 .free-card:hover strong,.free-card:focus-visible strong{text-decoration:underline}
+
+/* ===== Dizajnové opravy 11. 12. 2026 (návrhy dizajnérov, skupina A) ===== */
+
+/* Cookie lišta na mobile: krátky text, tlačidlá vedľa seba na celú šírku – zaberie ~15 % obrazovky namiesto ~40 %. */
+.consent .c-short { display: none; }
+@media (max-width: 600px) {
+  .consent { left: 8px; right: 8px; bottom: 8px; padding: 12px 14px; gap: 10px; font-size: 14px; line-height: 1.4; border-radius: 16px; }
+  .consent p { flex-basis: 100%; }
+  .consent .c-long { display: none; }
+  .consent .c-short { display: inline; }
+  .consent-buttons { width: 100%; }
+  .consent button { flex: 1; min-height: 44px; padding: 0 12px; }
+}
+
+/* Karty: odkaz „Zistiť viac / Čítať / Otvoriť nástroj“ vždy na spodku karty, karty v rade rovnako vysoké. */
+.howto-card { display: flex; flex-direction: column; }
+.howto-card p { flex: 1 0 auto; }
+.howto-card .post-more { margin-top: auto; padding-top: 12px; }
+
+/* Osamotená posledná karta v trojstĺpcovej mriežke ide do stredu, nie vľavo s prázdnym miestom. */
+@media (min-width: 900px) {
+  .howto-list > li:last-child:nth-child(3n+1) { grid-column: 2; }
+}
+
+/* Odznak „Nové v 1.2“: keď sa nezmestí za nadpis, začne zarovno s nadpisom (nie odsadený na samostatnom riadku). */
+.features h3, .feature-card h3, .howto-card h3, .howto-card h2 { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }
+.features h3 .badge-new, .feature-card h3 .badge-new, .howto-card .badge-new { margin-left: 0; }
+/* „Vylepšené“ rovnaký tvar ako „Nové“, len jemnejšia výplň – jedna rodina odznakov. */
+.badge-new.badge-upd { background: color-mix(in srgb, var(--green) 16%, transparent); color: var(--green-strong); box-shadow: none; }
+@media (prefers-color-scheme: dark) { .badge-new.badge-upd { background: color-mix(in srgb, var(--mint) 18%, transparent); color: var(--mint); box-shadow: none; } }
+
+/* Návody: text kroku začína hore vedľa snímky (nie v strede s prázdnym miestom nad ním). */
+@media (min-width: 760px) {
+  .howto-step.has-shot .howto-body { align-self: start; }
+  .howto-step { padding: 26px 28px; }
+}
+/* Návody na mobile: menšia snímka (nezaberie celú obrazovku) a širší stĺpec textu. */
+@media (max-width: 759px) {
+  .howto-shot { max-width: 210px; margin-top: 14px; }
+  .howto-shot img { border-width: 5px; border-radius: 24px; }
+}
+@media (max-width: 480px) {
+  .wrap { padding-left: 16px; padding-right: 16px; }
+  .howto-step { padding: 18px 16px; }
+  .howto-text { font-size: 16.5px; line-height: 1.55; }
+}
+
+/* Sneh na mobile: len jedna redšia vrstva, aby vločky nesadali do textu. */
+@media (max-width: 600px) {
+  html.xmas body::after { display: none; }
+  html.xmas body::before { opacity: .5; }
+}
+
+/* Malé samostatné odkazy aspoň 44 px vysoké – pohodlné ťuknutie prstom. */
+.hero-links a, .crumbs a { display: inline-flex; align-items: center; min-height: 44px; }
+.post-cats a, .teaser-pill { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* Na dotykových zariadeniach karty po ťuknutí neostanú „nadvihnuté“ – efekt len pri myši. */
+@media (hover: none) {
+  .features > li:hover, .feature-card:hover, .howto-card:hover, .post-card:hover, .teaser-pill:hover { transform: none; box-shadow: none; }
+}

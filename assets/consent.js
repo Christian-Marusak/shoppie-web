@@ -31,6 +31,20 @@
   });
 })();
 
+/* Obrázky na pozadí, ktoré sú ďaleko dole (napr. iPhone Duo na úvodnej stránke), sa stiahnu až keď
+   sa k nim návštevník priblíži – nebrzdia zobrazenie vrchu stránky (11. 12. 2026). */
+(function lazyStyles() {
+  if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', lazyStyles); return; }
+  var els = document.querySelectorAll('[data-lazy-style]');
+  if (!els.length) return;
+  function apply(el) { el.setAttribute('style', el.getAttribute('data-lazy-style')); el.removeAttribute('data-lazy-style'); }
+  if (!('IntersectionObserver' in window)) { for (var i = 0; i < els.length; i++) apply(els[i]); return; }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { if (e.isIntersecting) { apply(e.target); io.unobserve(e.target); } });
+  }, { rootMargin: '900px 0px' });
+  for (var j = 0; j < els.length; j++) io.observe(els[j]);
+})();
+
 (function () {
   var GA_ID = 'G-L5L1CW94VC';          // napr. 'G-ABC123XYZ' z Google Analytics → Správca → Dátové toky
   var KEY = 'shoppie-consent';
@@ -38,13 +52,17 @@
 
   var lang = (document.documentElement.lang || 'sk').slice(0, 2);
   var T = {
-    sk: { text: 'Cookies nám pomáhajú zistiť, ktoré články a návody vás zaujímajú, aby sme mohli web robiť lepším. Používame na to Google Analytics. Bez súhlasu meriame len anonymne, bez cookies, a údaje nikomu nepredávame. Voľbu môžete kedykoľvek zmeniť odkazom „Cookies“ v pätičke.',
+    sk: { short: 'Google Analytics nám pomáha zlepšovať web. Údaje nikomu nepredávame.',
+          text: 'Cookies nám pomáhajú zistiť, ktoré články a návody vás zaujímajú, aby sme mohli web robiť lepším. Používame na to Google Analytics. Bez súhlasu meriame len anonymne, bez cookies, a údaje nikomu nepredávame. Voľbu môžete kedykoľvek zmeniť odkazom „Cookies“ v pätičke.',
           yes: 'Prijať', no: 'Odmietnuť', more: 'Viac o cookies', link: 'Cookies' },
-    cs: { text: 'Cookies nám pomáhají zjistit, které články a návody vás zajímají, abychom mohli web dělat lepším. Používáme k tomu Google Analytics. Bez souhlasu měříme jen anonymně, bez cookies, a údaje nikomu neprodáváme. Volbu můžete kdykoli změnit odkazem „Cookies“ v patičce.',
+    cs: { short: 'Google Analytics nám pomáhá zlepšovat web. Údaje nikomu neprodáváme.',
+          text: 'Cookies nám pomáhají zjistit, které články a návody vás zajímají, abychom mohli web dělat lepším. Používáme k tomu Google Analytics. Bez souhlasu měříme jen anonymně, bez cookies, a údaje nikomu neprodáváme. Volbu můžete kdykoli změnit odkazem „Cookies“ v patičce.',
           yes: 'Přijmout', no: 'Odmítnout', more: 'Více o cookies', link: 'Cookies' },
-    en: { text: 'Cookies help us see which articles and guides you find useful, so we can make the website better. We use Google Analytics for this. Without your consent we only measure anonymously, without cookies, and we never sell data. You can change your choice any time with the “Cookies” link in the footer.',
+    en: { short: 'Google Analytics helps us improve the website. We never sell data.',
+          text: 'Cookies help us see which articles and guides you find useful, so we can make the website better. We use Google Analytics for this. Without your consent we only measure anonymously, without cookies, and we never sell data. You can change your choice any time with the “Cookies” link in the footer.',
           yes: 'Accept', no: 'Reject', more: 'More about cookies', link: 'Cookies' },
-    de: { text: 'Cookies helfen uns zu erkennen, welche Artikel und Anleitungen Sie nützlich finden, damit wir die Website verbessern können. Dafür nutzen wir Google Analytics. Ohne Ihre Einwilligung messen wir nur anonym, ohne Cookies, und wir verkaufen keine Daten. Ihre Wahl können Sie jederzeit über den Link „Cookies“ in der Fußzeile ändern.',
+    de: { short: 'Google Analytics hilft uns, die Website zu verbessern. Wir verkaufen keine Daten.',
+          text: 'Cookies helfen uns zu erkennen, welche Artikel und Anleitungen Sie nützlich finden, damit wir die Website verbessern können. Dafür nutzen wir Google Analytics. Ohne Ihre Einwilligung messen wir nur anonym, ohne Cookies, und wir verkaufen keine Daten. Ihre Wahl können Sie jederzeit über den Link „Cookies“ in der Fußzeile ändern.',
           yes: 'Akzeptieren', no: 'Ablehnen', more: 'Mehr zu Cookies', link: 'Cookies' }
   }[lang] || null;
   if (!T) return;
@@ -78,10 +96,22 @@
     gtag('set', 'ads_data_redaction', true);
     gtag('js', new Date());
     gtag('config', GA_ID, { allow_google_signals: false, allow_ad_personalization_signals: false });
-    var s = document.createElement('script');
-    s.async = true;
-    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
-    document.head.appendChild(s);
+    // Samotný skript gtag.js (~186 KB) sa stiahne až po načítaní stránky, keď je prehliadač voľný,
+    // alebo pri prvom ťuknutí/posune – aby nebrzdil zobrazenie webu (11. 12. 2026). Udalosti dovtedy čakajú v dataLayer.
+    var injected = false;
+    function inject() {
+      if (injected) return;
+      injected = true;
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+      document.head.appendChild(s);
+    }
+    ['pointerdown', 'keydown', 'scroll'].forEach(function (ev) {
+      window.addEventListener(ev, inject, { once: true, passive: true });
+    });
+    function idle() { (window.requestIdleCallback || function (f) { setTimeout(f, 1500); })(inject, { timeout: 3000 }); }
+    if (document.readyState === 'complete') idle(); else window.addEventListener('load', idle);
   }
   function consent(v) { if (loaded) gtag('consent', 'update', { analytics_storage: v }); }
 
@@ -110,7 +140,7 @@
     bar.setAttribute('role', 'region');
     bar.setAttribute('aria-label', 'Cookies');
     bar.innerHTML =
-      '<p>' + T.text + ' <a href="' + privacyHref() + '">' + T.more + '</a></p>' +
+      '<p><span class="c-long">' + T.text + '</span><span class="c-short">' + T.short + '</span> <a href="' + privacyHref() + '">' + T.more + '</a></p>' +
       '<div class="consent-buttons">' +
       '<button type="button" class="consent-no">' + T.no + '</button>' +
       '<button type="button" class="consent-yes">' + T.yes + '</button></div>';

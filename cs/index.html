@@ -7,8 +7,8 @@
   <meta name="description" content="Nákupní seznam pro iPhone, který se učí z vašich nákupů. Režim v obchodě, štítky pro celou domácnost, věrnostní karty a sken účtenky. Zdarma, bez reklam.">
   <meta name="author" content="Christián Marušák">
   <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#F2F2F7" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F4F8F4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121A14" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://shoppieapp.eu/cs/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Shoppie">
@@ -32,6 +32,7 @@
   <link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/en/">
   <link rel="stylesheet" href="../assets/style.css">
   <link rel="preload" href="../assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/plus-jakarta-sans-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
   <script src="../assets/xmas.js" defer></script>
   <script src="../assets/consent.js" defer></script>
   <script type="application/ld+json">
@@ -181,8 +182,8 @@
         <ul class="hero-chips hero-chips-after"><li>Zdarma</li><li>Bez reklam</li><li>Bez registrace</li><li>Pro iPhone s iOS 26 a novějším</li></ul>
       </div>
       <div class="hero-visual" aria-hidden="true">
-        <img class="phone phone-back" src="../assets/navody/12-1-cs.webp" alt="Seznam Spotřeba v Shoppie s potravinami a počtem dní do konce spotřeby" width="600" height="1304">
-        <img class="phone phone-front" src="../assets/navody/01-1-cs.webp" alt="Nákupní seznam v Shoppie s položkami podle kategorií" width="600" height="1304" fetchpriority="high">
+        <img class="phone phone-back" src="../assets/navody/12-1-cs.webp" srcset="../assets/navody/12-1-cs-400.webp 400w, ../assets/navody/12-1-cs.webp 600w" sizes="(max-width: 860px) 180px, 225px" alt="Seznam Spotřeba v Shoppie s potravinami a počtem dní do konce spotřeby" width="600" height="1304">
+        <img class="phone phone-front" src="../assets/navody/01-1-cs.webp" srcset="../assets/navody/01-1-cs-400.webp 400w, ../assets/navody/01-1-cs.webp 600w" sizes="(max-width: 860px) 200px, 250px" alt="Nákupní seznam v Shoppie s položkami podle kategorií" width="600" height="1304" fetchpriority="high">
       </div>
     </div>
   </section>
@@ -246,7 +247,7 @@
       <p class="hint-static">Na rozloženém iPhonu Duo využije Shoppie celý velký vnitřní displej.</p>
       <div class="duo-scene" role="img" aria-label="3D model iPhonu Duo: zavřený telefon ukazuje Shoppie na vnějším displeji a při posouvání stránky se otevře jako kniha na velký vnitřní displej s nákupním seznamem">
         <div class="duo-floor"></div>
-        <div class="duo" style="--inner: url('../assets/img/cs/duo_inner.jpg'); --outer: url('../assets/img/cs/duo_outer.jpg')">
+        <div class="duo" data-lazy-style="--inner: url('../assets/img/cs/duo_inner.webp'); --outer: url('../assets/img/cs/duo_outer.webp')">
           <div class="duo-half duo-base"><i class="duo-slice" style="--k:0.042;--c:hsl(38 10% 96%)"></i><i class="duo-slice" style="--k:0.125;--c:hsl(38 10% 90%)"></i><i class="duo-slice" style="--k:0.208;--c:hsl(38 10% 70%)"></i><i class="duo-slice" style="--k:0.292;--c:hsl(38 10% 48%)"></i><i class="duo-slice" style="--k:0.375;--c:hsl(38 10% 62%)"></i><i class="duo-slice" style="--k:0.458;--c:hsl(38 10% 88%)"></i><i class="duo-slice" style="--k:0.542;--c:hsl(38 10% 88%)"></i><i class="duo-slice" style="--k:0.625;--c:hsl(38 10% 62%)"></i><i class="duo-slice" style="--k:0.708;--c:hsl(38 10% 48%)"></i><i class="duo-slice" style="--k:0.792;--c:hsl(38 10% 70%)"></i><i class="duo-slice" style="--k:0.875;--c:hsl(38 10% 90%)"></i><i class="duo-slice" style="--k:0.958;--c:hsl(38 10% 96%)"></i><div class="duo-back"></div><div class="duo-front"></div><i class="duo-btn"></i><i class="duo-btn"></i></div>
           <div class="duo-half duo-lid"><i class="duo-slice" style="--k:0.042;--c:hsl(38 10% 96%)"></i><i class="duo-slice" style="--k:0.125;--c:hsl(38 10% 90%)"></i><i class="duo-slice" style="--k:0.208;--c:hsl(38 10% 70%)"></i><i class="duo-slice" style="--k:0.292;--c:hsl(38 10% 48%)"></i><i class="duo-slice" style="--k:0.375;--c:hsl(38 10% 62%)"></i><i class="duo-slice" style="--k:0.458;--c:hsl(38 10% 88%)"></i><i class="duo-slice" style="--k:0.542;--c:hsl(38 10% 88%)"></i><i class="duo-slice" style="--k:0.625;--c:hsl(38 10% 62%)"></i><i class="duo-slice" style="--k:0.708;--c:hsl(38 10% 48%)"></i><i class="duo-slice" style="--k:0.792;--c:hsl(38 10% 70%)"></i><i class="duo-slice" style="--k:0.875;--c:hsl(38 10% 90%)"></i><i class="duo-slice" style="--k:0.958;--c:hsl(38 10% 96%)"></i><div class="duo-back"></div><div class="duo-front"></div></div>
           <div class="duo-spine"></div>

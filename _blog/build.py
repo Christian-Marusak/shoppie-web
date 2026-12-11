@@ -495,8 +495,8 @@ def head(lang, title, desc, canonical, alternates, og_type, extra="", up="../", 
   <meta name="description" content="{e(desc)}">
   <meta name="author" content="{AUTHOR}">
   <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#F2F2F7" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F4F8F4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121A14" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="{canonical}">
   <meta property="og:type" content="{og_type}">
   <meta property="og:site_name" content="Shoppie">
