@@ -228,3 +228,22 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', onReady);
   else onReady();
 })();
+
+/* Široké tabuľky (napr. Index košíka): keď sa na displej nezmestia, nad tabuľkou sa ukáže „posuňte do strany“ –
+   jemný tieň na okraji ľudia prehliadali a mysleli si, že tabuľka je orezaná. */
+(function tableHint() {
+  if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', tableHint); return; }
+  var l = (document.documentElement.lang || 'sk').slice(0, 2);
+  var txt = { sk: 'Tabuľku posuňte do strany →', cs: 'Tabulku posuňte do strany →', en: 'Swipe the table sideways →', de: 'Tabelle zur Seite wischen →' }[l] || 'Swipe the table sideways →';
+  function check() {
+    var ws = document.querySelectorAll('.table-wrap');
+    for (var i = 0; i < ws.length; i++) {
+      var w = ws[i], n = w.previousElementSibling, has = n && n.classList.contains('table-hint');
+      var over = w.scrollWidth > w.clientWidth + 4;
+      if (over && !has) { var p = document.createElement('p'); p.className = 'table-hint'; p.textContent = txt; w.parentNode.insertBefore(p, w); }
+      else if (!over && has) n.remove();
+    }
+  }
+  check();
+  var t; window.addEventListener('resize', function () { clearTimeout(t); t = setTimeout(check, 200); });
+})();

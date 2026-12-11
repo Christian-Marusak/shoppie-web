@@ -244,7 +244,7 @@ def build_hub(items, lang):
                   "".join(b.jsonld(x) for x in ld)) + b.header(lang, "shelf", alt_rel, "../") + f"""
 <main id="main" class="page howto-hub food-hub">
   <div class="wrap">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="../">{b.T[lang]['home']}</a></nav>
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../">{b.T[lang]['home']}</a> › <span aria-current="page">{HUB[lang]['h1']}</span></nav>
     <p class="eyebrow">{h['eyebrow']}</p>
     <h1>{h['h1']}</h1>
     <p class="lead">{h['lead']}</p>

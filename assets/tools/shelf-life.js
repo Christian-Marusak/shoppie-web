@@ -84,7 +84,7 @@
     if (!rows.length) { out.innerHTML = ''; return; }
     out.innerHTML = '<table><tr><th>' + T.food + '</th><th>' + T.fridge + '</th><th>' + T.freezer + '</th><th>' + T.pantry + '</th></tr>' +
       rows.map(function (r) {
-        return '<tr><td><strong>' + esc(name(r)) + '</strong></td><td>' + dur(r[4]) + '</td><td>' + dur(r[5]) + '</td><td>' + dur(r[6]) + '</td></tr>';
+        return '<tr><td><strong>' + esc(name(r)) + '</strong></td><td data-l="' + T.fridge + '">' + dur(r[4]) + '</td><td data-l="' + T.freezer + '">' + dur(r[5]) + '</td><td data-l="' + T.pantry + '">' + dur(r[6]) + '</td></tr>';
       }).join('') + '</table>';
   }
 
