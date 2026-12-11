@@ -7,6 +7,13 @@
     <language>sk</language>
     <atom:link href="https://shoppieapp.eu/sk/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Privátne značky potravín: kto ich vyrába a kedy sa oplatia</title>
+      <link>https://shoppieapp.eu/sk/blog/privatne-znacky-potravin.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/privatne-znacky-potravin.html</guid>
+      <pubDate>Fri, 11 Dec 2026 15:13:00 +0100</pubDate>
+      <description>Privátne značky potravín sú v testoch kvalitou na úrovni značiek a stoja menej. Ako podľa oválnej značky zistiť výrobcu a koľko ušetríte.</description>
+    </item>
+    <item>
       <title>Ako skladovať syr: tabuľka podľa druhu a čo robiť s plesňou</title>
       <link>https://shoppieapp.eu/sk/blog/ako-skladovat-syr.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/ako-skladovat-syr.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/co-sa-da-zamrazit-vopred-na-vianoce.html</guid>
       <pubDate>Thu, 03 Dec 2026 08:09:00 +0100</pubDate>
       <description>Čo sa dá zamraziť vopred na Vianoce: kapustnica, rezne, vianočka. Tabuľka s dobou v mrazničke, plán na dva víkendy a ako bezpečne rozmrazovať.</description>
-    </item>
-    <item>
-      <title>Dátum minimálnej trvanlivosti vs. spotrebujte do: čo ešte zjesť</title>
-      <link>https://shoppieapp.eu/sk/blog/datum-minimalnej-trvanlivosti-spotrebujte-do.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/datum-minimalnej-trvanlivosti-spotrebujte-do.html</guid>
-      <pubDate>Wed, 02 Dec 2026 15:16:00 +0100</pubDate>
-      <description>Dátum minimálnej trvanlivosti a „spotrebujte do“: čo sa dá zjesť po dátume, kedy potravinu vyhodiť, výnimka vajec a pravidlá predaja po dátume v SR.</description>
     </item>
   </channel>
 </rss>
