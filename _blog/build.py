@@ -1019,6 +1019,10 @@ def sync_static_header_footer():
             alt = {l: f"../{l}/{page}" for l in LANGS}
             new = re.sub(r'<a class="skip" href="#main">.*?</header>', lambda m: header(lang, cur.get(name, ""), alt, ""), s, count=1, flags=re.S)
             new = re.sub(r'<footer class="site-footer">.*?</footer>', lambda m: footer(lang, ""), new, count=1, flags=re.S)
+            if name == "support.html":
+                # App Store Connect uvádza support.html ako stránku podpory aplikácie – žiadny odkaz na príspevky
+                # (pravidlá Apple 3.1.1/3.1.3: recenzent by to mohol brať ako odkaz na platbu mimo App Store)
+                new = re.sub(r'<li><a href="podporte\.html">[^<]*</a></li>', "", new)
             if new != s:
                 f.write_text(new, encoding="utf-8")
 
