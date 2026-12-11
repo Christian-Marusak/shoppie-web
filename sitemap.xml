@@ -253,6 +253,42 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/en/shoppie-1-2.html"/>
   </url>
   <url>
+    <loc>https://shoppieapp.eu/sk/podporte.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/podporte.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/podporte.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/podporte.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/podporte.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/en/podporte.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/cs/podporte.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/podporte.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/podporte.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/podporte.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/podporte.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/en/podporte.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/en/podporte.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/podporte.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/podporte.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/podporte.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/podporte.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/en/podporte.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/podporte.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/podporte.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/podporte.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/podporte.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/podporte.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/en/podporte.html"/>
+  </url>
+  <url>
     <loc>https://shoppieapp.eu/sk/blog/</loc>
     <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/blog/"/>

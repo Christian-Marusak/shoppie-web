@@ -350,13 +350,13 @@ def footer(lang, up):
     # consent.js vkladá tlačidlo „Cookies“ do <li class="footer-cookies"> (inak na koniec .site-footer nav).
     f = {
         "sk": dict(app="Aplikácia", help="Pomoc", tips="Tipy a nástroje", legal_h="Súkromie a právne",
-                   new="Novinky v 1.2", write="Napíšte nám", kosik="Index košíka", shelf="Trvanlivosť potravín"),
+                   new="Novinky v 1.2", write="Napíšte nám", kosik="Index košíka", shelf="Trvanlivosť potravín", donate="☕ Podporte Shoppie"),
         "cs": dict(app="Aplikace", help="Pomoc", tips="Tipy a nástroje", legal_h="Soukromí a právní info",
-                   new="Novinky ve verzi 1.2", write="Napište nám", kosik="Index košíku", shelf="Trvanlivost potravin"),
+                   new="Novinky ve verzi 1.2", write="Napište nám", kosik="Index košíku", shelf="Trvanlivost potravin", donate="☕ Podpořte Shoppie"),
         "en": dict(app="App", help="Help", tips="Tips and tools", legal_h="Privacy and legal",
-                   new="What’s new in 1.2", write="Email us", kosik="Basket Index", shelf="Food shelf life"),
+                   new="What’s new in 1.2", write="Email us", kosik="Basket Index", shelf="Food shelf life", donate="☕ Support Shoppie"),
         "de": dict(app="App", help="Hilfe und Kontakt", tips="Tipps und Tools", legal_h="Datenschutz und Recht",
-                   new="Neu in 1.2", write="Schreiben Sie uns", kosik="Warenkorb-Index", shelf="Haltbarkeit von Lebensmitteln"),
+                   new="Neu in 1.2", write="Schreiben Sie uns", kosik="Warenkorb-Index", shelf="Haltbarkeit von Lebensmitteln", donate="☕ Shoppie unterstützen"),
     }[lang]
     a = "../" + up
     home = up or "./"
@@ -368,7 +368,8 @@ def footer(lang, up):
 
     cols = (
         col(f["app"], [(f"{up}funkcie/", t["features"]), (f"{up}shoppie-1-2.html", f["new"]),
-                       (f"{home}#roadmap", t["roadmap"]), (f"{up}about.html", t["about"])])
+                       (f"{home}#roadmap", t["roadmap"]), (f"{up}about.html", t["about"]),
+                       *([(f"{up}podporte.html", f["donate"])] if (ROOT / lang / "podporte.html").is_file() else [])])
         + col(f["help"], [(f"{up}navody/", t["guides"]), (f"{up}support.html", t["support"]),
                           (f"{up}accessibility.html", t["a11y"]), (f"mailto:{EMAIL}", f["write"])])
         + col(f["tips"], [*([(f"{up}blog/", t["blog"])] if lang not in BLOG_EMPTY else []),
@@ -898,7 +899,7 @@ def file_date(rel):
 
 def build_sitemap(posts, extra_groups=(), extra_lastmod=None):
     groups = [{l: f"{SITE}/{l}/" for l in LANGS}]
-    for page in ("support", "privacy", "accessibility", "about", "legal", "shoppie-1-2"):
+    for page in ("support", "privacy", "accessibility", "about", "legal", "shoppie-1-2", "podporte"):
         groups.append({l: f"{SITE}/{l}/{page}.html" for l in LANGS})
     groups.append({l: f"{SITE}/{l}/blog/" for l in LANGS if l not in BLOG_EMPTY})
     groups += list(extra_groups)
@@ -985,7 +986,7 @@ def build_llms(posts, guides_mod, features_mod, tools_mod, foods_mod):
     return "\n".join(out)
 
 
-STATIC_PAGES = ("index.html", "support.html", "privacy.html", "accessibility.html", "about.html", "shoppie-1-2.html")
+STATIC_PAGES = ("index.html", "support.html", "privacy.html", "accessibility.html", "about.html", "shoppie-1-2.html", "podporte.html")
 
 
 def sync_static_blog_links():
