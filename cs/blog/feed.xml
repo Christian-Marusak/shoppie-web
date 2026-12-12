@@ -7,6 +7,13 @@
     <language>cs</language>
     <atom:link href="https://shoppieapp.eu/cs/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Jak skladovat ořechy: ve skořápce, loupané i mleté (tabulka)</title>
+      <link>https://shoppieapp.eu/cs/blog/jak-skladovat-orechy.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/jak-skladovat-orechy.html</guid>
+      <pubDate>Sat, 12 Dec 2026 15:13:00 +0100</pubDate>
+      <description>Jak skladovat ořechy, aby před pečením cukroví nežlukly ani nezplesnivěly: tabulka pro ořechy ve skořápce, loupané a mleté, mražení a kdy je vyhodit.</description>
+    </item>
+    <item>
       <title>Spotřeba trouby: kolik stojí pečení cukroví a kdy fritéza</title>
       <link>https://shoppieapp.eu/cs/blog/spotreba-trouby-kolik-stoji-peceni.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/spotreba-trouby-kolik-stoji-peceni.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/jidelnicek-na-tyden-pro-rodinu.html</guid>
       <pubDate>Fri, 04 Dec 2026 08:13:00 +0100</pubDate>
       <description>Jídelníček na týden pro čtyřčlennou rodinu: 7 teplých jídel, nákupní seznam s množstvím a cena z oficiálních cen ČSÚ – asi 584 Kč.</description>
-    </item>
-    <item>
-      <title>Jak poznat falešnou slevu: pravidlo 30 dní a rychlý výpočet</title>
-      <link>https://shoppieapp.eu/cs/blog/jak-poznat-falesnou-slevu.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/jak-poznat-falesnou-slevu.html</guid>
-      <pubDate>Thu, 03 Dec 2026 15:14:00 +0100</pubDate>
-      <description>Jak poznat falešnou slevu v obchodě i na e-shopu: co musí být na cenovce, jak přepočítat skutečnou slevu a co zjistila ČOI při kontrolách.</description>
     </item>
   </channel>
 </rss>

@@ -7,6 +7,13 @@
     <language>en</language>
     <atom:link href="https://shoppieapp.eu/en/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>How to Store Nuts: In the Shell, Shelled and Ground (Table)</title>
+      <link>https://shoppieapp.eu/en/blog/how-to-store-nuts.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/en/blog/how-to-store-nuts.html</guid>
+      <pubDate>Sat, 12 Dec 2026 15:13:00 +0100</pubDate>
+      <description>How to store nuts so they don&#x27;t turn bitter or mouldy before baking: a table for nuts in the shell, shelled and ground, freezing tips and when to bin them.</description>
+    </item>
+    <item>
       <title>How much electricity does an oven use? Baking costs explained</title>
       <link>https://shoppieapp.eu/en/blog/how-much-electricity-does-an-oven-use.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/en/blog/how-much-electricity-does-an-oven-use.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/en/blog/weekly-meal-plan-family-of-4.html</guid>
       <pubDate>Fri, 04 Dec 2026 08:13:00 +0100</pubDate>
       <description>A weekly meal plan for a family of 4: 7 hot meals, a shopping list with quantities and the cost at official Slovak and Czech prices.</description>
-    </item>
-    <item>
-      <title>How to Spot Fake Discounts: the EU 30-Day Price Rule</title>
-      <link>https://shoppieapp.eu/en/blog/how-to-spot-fake-discounts.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/en/blog/how-to-spot-fake-discounts.html</guid>
-      <pubDate>Thu, 03 Dec 2026 15:14:00 +0100</pubDate>
-      <description>How to spot fake discounts in EU shops and online: what the price label must show, how to work out the real discount, and what inspectors found.</description>
     </item>
   </channel>
 </rss>
