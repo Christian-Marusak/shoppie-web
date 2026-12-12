@@ -7,6 +7,13 @@
     <language>en</language>
     <atom:link href="https://shoppieapp.eu/en/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>How much electricity does an oven use? Baking costs explained</title>
+      <link>https://shoppieapp.eu/en/blog/how-much-electricity-does-an-oven-use.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/en/blog/how-much-electricity-does-an-oven-use.html</guid>
+      <pubDate>Sat, 12 Dec 2026 08:13:00 +0100</pubDate>
+      <description>How much electricity does an oven use? kWh and costs for baking cookies, a chicken or a duck, how to read the EU label, and when an air fryer is cheaper.</description>
+    </item>
+    <item>
       <title>Store brand vs name brand: who makes them and when to switch</title>
       <link>https://shoppieapp.eu/en/blog/store-brand-vs-name-brand.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/en/blog/store-brand-vs-name-brand.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/en/blog/how-to-spot-fake-discounts.html</guid>
       <pubDate>Thu, 03 Dec 2026 15:14:00 +0100</pubDate>
       <description>How to spot fake discounts in EU shops and online: what the price label must show, how to work out the real discount, and what inspectors found.</description>
-    </item>
-    <item>
-      <title>What Christmas Food Can You Freeze Ahead? Table and Timeline</title>
-      <link>https://shoppieapp.eu/en/blog/what-christmas-food-can-you-freeze-ahead.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/en/blog/what-christmas-food-can-you-freeze-ahead.html</guid>
-      <pubDate>Thu, 03 Dec 2026 08:09:00 +0100</pubDate>
-      <description>What Christmas food can you freeze ahead: soups, breaded cutlets, bread. A freezer-time table, a two-weekend plan and safe thawing and refreezing rules.</description>
     </item>
   </channel>
 </rss>

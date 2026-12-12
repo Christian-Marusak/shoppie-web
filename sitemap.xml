@@ -290,7 +290,7 @@
   </url>
   <url>
     <loc>https://shoppieapp.eu/sk/blog/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/blog/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/blog/"/>
@@ -299,7 +299,7 @@
   </url>
   <url>
     <loc>https://shoppieapp.eu/cs/blog/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/blog/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/blog/"/>
@@ -308,7 +308,7 @@
   </url>
   <url>
     <loc>https://shoppieapp.eu/en/blog/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/blog/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/blog/"/>
@@ -317,7 +317,7 @@
   </url>
   <url>
     <loc>https://shoppieapp.eu/de/blog/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/blog/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/blog/"/>
@@ -2591,6 +2591,42 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/delete-several-items-at-once.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/mehrere-artikel-loeschen.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/en/navody/delete-several-items-at-once.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/sk/blog/spotreba-rury-kolko-stoji-pecenie.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/blog/spotreba-rury-kolko-stoji-pecenie.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/blog/spotreba-trouby-kolik-stoji-peceni.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/blog/how-much-electricity-does-an-oven-use.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/blog/backofen-stromverbrauch.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/en/blog/how-much-electricity-does-an-oven-use.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/cs/blog/spotreba-trouby-kolik-stoji-peceni.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/blog/spotreba-rury-kolko-stoji-pecenie.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/blog/spotreba-trouby-kolik-stoji-peceni.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/blog/how-much-electricity-does-an-oven-use.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/blog/backofen-stromverbrauch.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/en/blog/how-much-electricity-does-an-oven-use.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/en/blog/how-much-electricity-does-an-oven-use.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/blog/spotreba-rury-kolko-stoji-pecenie.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/blog/spotreba-trouby-kolik-stoji-peceni.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/blog/how-much-electricity-does-an-oven-use.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/blog/backofen-stromverbrauch.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/en/blog/how-much-electricity-does-an-oven-use.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/blog/backofen-stromverbrauch.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/blog/spotreba-rury-kolko-stoji-pecenie.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/blog/spotreba-trouby-kolik-stoji-peceni.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/blog/how-much-electricity-does-an-oven-use.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/blog/backofen-stromverbrauch.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/en/blog/how-much-electricity-does-an-oven-use.html"/>
   </url>
   <url>
     <loc>https://shoppieapp.eu/sk/blog/privatne-znacky-potravin.html</loc>

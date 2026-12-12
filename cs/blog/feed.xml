@@ -7,6 +7,13 @@
     <language>cs</language>
     <atom:link href="https://shoppieapp.eu/cs/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Spotřeba trouby: kolik stojí pečení cukroví a kdy fritéza</title>
+      <link>https://shoppieapp.eu/cs/blog/spotreba-trouby-kolik-stoji-peceni.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/spotreba-trouby-kolik-stoji-peceni.html</guid>
+      <pubDate>Sat, 12 Dec 2026 08:13:00 +0100</pubDate>
+      <description>Spotřeba trouby v číslech: kolik kWh a korun stojí pečení cukroví, kuřete či kachny, jak ji zjistit ze štítku a kdy se vyplatí horkovzdušná fritéza.</description>
+    </item>
+    <item>
       <title>Privátní značky potravin: kdo je vyrábí a kdy se vyplatí</title>
       <link>https://shoppieapp.eu/cs/blog/privatni-znacky-potravin.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/privatni-znacky-potravin.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/jak-poznat-falesnou-slevu.html</guid>
       <pubDate>Thu, 03 Dec 2026 15:14:00 +0100</pubDate>
       <description>Jak poznat falešnou slevu v obchodě i na e-shopu: co musí být na cenovce, jak přepočítat skutečnou slevu a co zjistila ČOI při kontrolách.</description>
-    </item>
-    <item>
-      <title>Co se dá zamrazit předem na Vánoce: tabulka a časový plán</title>
-      <link>https://shoppieapp.eu/cs/blog/co-se-da-zamrazit-predem-na-vanoce.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/co-se-da-zamrazit-predem-na-vanoce.html</guid>
-      <pubDate>Thu, 03 Dec 2026 08:09:00 +0100</pubDate>
-      <description>Co se dá zamrazit předem na Vánoce: rybí polévka, řízky, vánočka. Tabulka s dobou v mrazáku, plán na dva víkendy a jak bezpečně rozmrazovat.</description>
     </item>
   </channel>
 </rss>
