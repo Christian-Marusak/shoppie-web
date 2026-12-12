@@ -146,8 +146,9 @@
     <nav class="main-nav" aria-label="Hlavné menu"><a href="../">Úvod</a><a href="../funkcie/">Funkcie</a><a href="../navody/">Návody</a><a href="../blog/" aria-current="page">Blog</a><a href="../nastroje/">Nástroje</a><a href="../trvanlivost/">Trvanlivosť</a><a href="../support.html">Podpora</a></nav>
     <div class="header-end">
       <a class="nav-get" href="https://apps.apple.com/sk/app/id6832107172?l=sk&amp;pt=129726386&amp;ct=web-head-sk&amp;mt=8">Stiahnuť<span class="sr-only"> – Stiahnuť v App Store</span></a>
-      <nav aria-label="Jazyk">
-        <ul class="lang">
+      <nav class="lang-dd" aria-label="Jazyk">
+        <button type="button" class="lang-btn" aria-controls="lang-list" aria-expanded="false" aria-label="Jazyk: Slovenčina">SK</button>
+        <ul class="lang" id="lang-list">
           <li><a href="../../sk/blog/nakupny-zoznam-z-receptu.html" hreflang="sk" lang="sk" title="Slovenčina" aria-current="true"><span aria-hidden="true">SK</span><span class="sr-only">Slovenčina</span></a></li><li><a href="../../cs/blog/nakupni-seznam-z-receptu.html" hreflang="cs" lang="cs" title="Čeština"><span aria-hidden="true">CS</span><span class="sr-only">Čeština</span></a></li><li><a href="../../en/blog/recipe-to-grocery-list.html" hreflang="en" lang="en" title="English"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a></li><li><a href="../../de/blog/einkaufsliste-aus-rezept.html" hreflang="de" lang="de" title="Deutsch"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a></li>
         </ul>
       </nav>
@@ -168,7 +169,7 @@
       <p class="post-cats"><a href="./#cat-saving">Šetrenie a nákupy</a> <a href="./#cat-app">Aplikácia Shoppie</a></p>
       <h1>Nákupný zoznam z receptu: postup, prepočet porcií a týždeň</h1>
       <p class="meta">Autor <a href="../about.html" rel="author">Christián Marušák</a> · Publikované <time datetime="2026-12-10">10. decembra 2026</time> · 4 min čítania</p>
-      <figure class="post-hero"><img src="../../assets/blog/nakupny-zoznam-z-receptu.webp" srcset="../../assets/blog/nakupny-zoznam-z-receptu-640.webp 640w, ../../assets/blog/nakupny-zoznam-z-receptu-960.webp 960w, ../../assets/blog/nakupny-zoznam-z-receptu.webp 1600w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Ikony receptu do nákupného zoznamu: miska s jedlom, poznámka a nákupný košík." width="1600" height="900" fetchpriority="high"></figure>
+      <figure class="post-hero"><img src="../../assets/blog/nakupny-zoznam-z-receptu.webp" srcset="../../assets/blog/nakupny-zoznam-z-receptu-640.webp 640w, ../../assets/blog/nakupny-zoznam-z-receptu-960.webp 960w, ../../assets/blog/nakupny-zoznam-z-receptu-1100.webp 1100w, ../../assets/blog/nakupny-zoznam-z-receptu.webp 1600w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Ikony receptu do nákupného zoznamu: miska s jedlom, poznámka a nákupný košík." width="1600" height="900" fetchpriority="high"></figure>
       <aside class="post-summary" aria-label="Stručne"><h2>Stručne</h2><p>Nákupný zoznam z receptu urobíte v troch krokoch: vypíšte prísady, prepočítajte ich na svoj počet porcií a vyškrtnite, čo máte doma. Pri viacerých receptoch rovnaké prísady spočítajte do jedného riadku. V iPhone pomôže kopírovanie textu z fotky alebo aplikácia, ktorá prísady z receptu prečíta sama.</p></aside>
       <nav class="post-toc" aria-label="Obsah článku"><h2>Obsah článku</h2><ol><li><a href="#ako-urobit-nakupny-zoznam-z-receptu">Ako urobiť nákupný zoznam z receptu?</a></li><li><a href="#ako-prepocitat-recept-na-iny-pocet-porcii">Ako prepočítať recept na iný počet porcií?</a></li><li><a href="#ako-dostat-do-zoznamu-recept-z-kucharky-alebo-od-babky">Ako dostať do zoznamu recept z kuchárky alebo od babky?</a></li><li><a href="#ako-spojit-viac-receptov-na-tyzden-do-jedneho-zoznamu">Ako spojiť viac receptov na týždeň do jedného zoznamu?</a></li><li><a href="#ako-pridat-recept-do-zoznamu-v-shoppie">Ako pridať recept do zoznamu v Shoppie?</a></li></ol></nav>
       <div class="post-body">
@@ -182,11 +183,11 @@
 <h2 id="ako-prepocitat-recept-na-iny-pocet-porcii">Ako prepočítať recept na iný počet porcií?</h2>
 <p>Vydeľte počet porcií, ktoré chcete, počtom porcií v recepte. Výsledok je číslo, ktorým vynásobíte každú prísadu. Recept pre 4 osoby, ktorý chcete pre 6, násobíte 1,5. Pre 2 osoby násobíte 0,5. Kusové prísady, napríklad vajcia, zaokrúhlite podľa veľkosti.</p>
 <div class="table-wrap" role="region" aria-label="Tabuľka: Ako prepočítať recept na iný počet porcií?" tabindex="0" style="--tw: 32em"><table><tr><th>Prísada</th><th>Recept pre 4</th><th>Pre 2 (× 0,5)</th><th>Pre 6 (× 1,5)</th></tr>
-<tr><td>Hladká múka</td><td>400 g</td><td>200 g</td><td>600 g</td></tr>
-<tr><td>Mlieko</td><td>500 ml</td><td>250 ml</td><td>750 ml</td></tr>
-<tr><td>Vajcia</td><td>3 ks</td><td>1–2 ks</td><td>4–5 ks</td></tr>
-<tr><td>Maslo</td><td>50 g</td><td>25 g</td><td>75 g</td></tr>
-<tr><td>Soľ</td><td>1 lyžička</td><td>½ lyžičky</td><td>1 lyžička, dochutiť</td></tr></table></div>
+<tr><td class="nw">Hladká múka</td><td class="nw">400 g</td><td class="nw">200 g</td><td class="nw">600 g</td></tr>
+<tr><td class="nw">Mlieko</td><td class="nw">500 ml</td><td class="nw">250 ml</td><td class="nw">750 ml</td></tr>
+<tr><td class="nw">Vajcia</td><td class="nw">3 ks</td><td class="nw">1–2 ks</td><td class="nw">4–5 ks</td></tr>
+<tr><td class="nw">Maslo</td><td class="nw">50 g</td><td class="nw">25 g</td><td class="nw">75 g</td></tr>
+<tr><td class="nw">Soľ</td><td class="nw">1 lyžička</td><td class="nw">½ lyžičky</td><td>1 lyžička, dochutiť</td></tr></table></div>
 <p>Soľ, korenie a cesnak nenásobte naslepo, pridajte radšej menej a dochuťte. Pri koláčoch sa s počtom porcií mení aj veľkosť plechu a čas pečenia, preto je istejšie upiecť dva menšie ako jeden obrovský.</p>
 <h2 id="ako-dostat-do-zoznamu-recept-z-kucharky-alebo-od-babky">Ako dostať do zoznamu recept z kuchárky alebo od babky?</h2>
 <p>Recept na papieri nemusíte prepisovať ručne. iPhone vie skopírovať text z fotky funkciou Živý text: stránku odfotíte, podržíte prst na texte a prísady skopírujete do poznámok alebo do zoznamu. Rukou písaný text si po skopírovaní vždy skontrolujte.</p>

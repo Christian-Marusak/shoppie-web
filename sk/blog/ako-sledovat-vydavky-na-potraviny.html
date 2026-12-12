@@ -146,8 +146,9 @@
     <nav class="main-nav" aria-label="Hlavné menu"><a href="../">Úvod</a><a href="../funkcie/">Funkcie</a><a href="../navody/">Návody</a><a href="../blog/" aria-current="page">Blog</a><a href="../nastroje/">Nástroje</a><a href="../trvanlivost/">Trvanlivosť</a><a href="../support.html">Podpora</a></nav>
     <div class="header-end">
       <a class="nav-get" href="https://apps.apple.com/sk/app/id6832107172?l=sk&amp;pt=129726386&amp;ct=web-head-sk&amp;mt=8">Stiahnuť<span class="sr-only"> – Stiahnuť v App Store</span></a>
-      <nav aria-label="Jazyk">
-        <ul class="lang">
+      <nav class="lang-dd" aria-label="Jazyk">
+        <button type="button" class="lang-btn" aria-controls="lang-list" aria-expanded="false" aria-label="Jazyk: Slovenčina">SK</button>
+        <ul class="lang" id="lang-list">
           <li><a href="../../sk/blog/ako-sledovat-vydavky-na-potraviny.html" hreflang="sk" lang="sk" title="Slovenčina" aria-current="true"><span aria-hidden="true">SK</span><span class="sr-only">Slovenčina</span></a></li><li><a href="../../cs/blog/jak-sledovat-vydaje-za-potraviny.html" hreflang="cs" lang="cs" title="Čeština"><span aria-hidden="true">CS</span><span class="sr-only">Čeština</span></a></li><li><a href="../../en/blog/track-grocery-spending.html" hreflang="en" lang="en" title="English"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a></li><li><a href="../../de/blog/lebensmittelausgaben-pro-monat.html" hreflang="de" lang="de" title="Deutsch"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a></li>
         </ul>
       </nav>
@@ -168,7 +169,7 @@
       <p class="post-cats"><a href="./#cat-saving">Šetrenie a nákupy</a> <a href="./#cat-app">Aplikácia Shoppie</a></p>
       <h1>Ako sledovať výdavky na potraviny: 4 spôsoby porovnané</h1>
       <p class="meta">Autor <a href="../about.html" rel="author">Christián Marušák</a> · Publikované <time datetime="2026-12-10">10. decembra 2026</time> · 4 min čítania</p>
-      <figure class="post-hero"><img src="../../assets/blog/sledovat-vydavky-na-potraviny.webp" srcset="../../assets/blog/sledovat-vydavky-na-potraviny-640.webp 640w, ../../assets/blog/sledovat-vydavky-na-potraviny-960.webp 960w, ../../assets/blog/sledovat-vydavky-na-potraviny.webp 1600w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Ikony sledovania výdavkov na potraviny: graf, euro a bloček." width="1600" height="900" fetchpriority="high"></figure>
+      <figure class="post-hero"><img src="../../assets/blog/sledovat-vydavky-na-potraviny.webp" srcset="../../assets/blog/sledovat-vydavky-na-potraviny-640.webp 640w, ../../assets/blog/sledovat-vydavky-na-potraviny-960.webp 960w, ../../assets/blog/sledovat-vydavky-na-potraviny-1100.webp 1100w, ../../assets/blog/sledovat-vydavky-na-potraviny.webp 1600w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Ikony sledovania výdavkov na potraviny: graf, euro a bloček." width="1600" height="900" fetchpriority="high"></figure>
       <aside class="post-summary" aria-label="Stručne"><h2>Stručne</h2><p>Výdavky na potraviny môžete sledovať v zošite, v tabuľke, cez kategórie v internetovom bankovníctve alebo skenovaním bločkov. Najpresnejšie sú bločky, najmenej práce dá bankovníctvo. Po mesiaci sa porovnajte s priemerom 112 eur na osobu mesačne (ŠÚ SR, 2025).</p></aside>
       <nav class="post-toc" aria-label="Obsah článku"><h2>Obsah článku</h2><ol><li><a href="#preco-sledovat-vydavky-prave-na-jedlo">Prečo sledovať výdavky práve na jedlo?</a></li><li><a href="#4-sposoby-sledovania-porovnanie">4 spôsoby sledovania: porovnanie</a></li><li><a href="#zosit-alebo-tabulka-najlacnejsi-zaciatok">Zošit alebo tabuľka: najlacnejší začiatok</a></li><li><a href="#internetove-bankovnictvo-bez-namahy-ale-s-medzerami">Internetové bankovníctvo: bez námahy, ale s medzerami</a></li><li><a href="#co-z-cisel-po-mesiaci-zistite">Čo z čísel po mesiaci zistíte</a></li><li><a href="#ako-vydavky-ukaze-shoppie">Ako výdavky ukáže Shoppie</a></li></ol></nav>
       <div class="post-body">
@@ -179,9 +180,9 @@
 <h2 id="4-sposoby-sledovania-porovnanie">4 spôsoby sledovania: porovnanie</h2>
 <p>Každý spôsob má inú náročnosť aj presnosť. Zošit a tabuľka ukážu všetko, čo zapíšete, ale chcú disciplínu. Bankovníctvo nevyžaduje prácu, no nevidí hotovosť ani obsah nákupu. Skenovanie bločkov je rýchle a ukáže aj jednotlivé produkty.</p>
 <div class="table-wrap" role="region" aria-label="Tabuľka: 4 spôsoby sledovania: porovnanie" tabindex="0" style="--tw: 32em"><table><tr><th>Spôsob</th><th>Čas týždenne</th><th>Čo uvidíte</th><th>Slabina</th></tr>
-<tr><td>Zošit a bločky v obálke</td><td>asi 10 minút</td><td>sumy za nákupy</td><td>ľahko sa naň zabudne</td></tr>
-<tr><td>Tabuľka (Excel, Tabuľky Google)</td><td>10 až 15 minút</td><td>sumy, kategórie, grafy</td><td>prepisovanie z bločkov</td></tr>
-<tr><td>Kategórie v internetovom bankovníctve</td><td>takmer nič</td><td>koľko ste zaplatili v ktorom obchode</td><td>nevidí hotovosť ani to, čo ste kúpili</td></tr>
+<tr><td>Zošit a bločky v obálke</td><td class="nw">asi 10 minút</td><td class="nw">sumy za nákupy</td><td>ľahko sa naň zabudne</td></tr>
+<tr><td>Tabuľka (Excel, Tabuľky Google)</td><td class="nw">10 až 15 minút</td><td>sumy, kategórie, grafy</td><td>prepisovanie z bločkov</td></tr>
+<tr><td>Kategórie v internetovom bankovníctve</td><td class="nw">takmer nič</td><td>koľko ste zaplatili v ktorom obchode</td><td>nevidí hotovosť ani to, čo ste kúpili</td></tr>
 <tr><td>Skenovanie bločkov v mobile</td><td>pár sekúnd na nákup</td><td>produkty, ceny aj zľavy</td><td>bloček treba odfotiť hneď</td></tr></table></div>
 <p>Časy sú náš odhad pre domácnosť, ktorá nakupuje dva až štyrikrát týždenne.</p>
 <h2 id="zosit-alebo-tabulka-najlacnejsi-zaciatok">Zošit alebo tabuľka: najlacnejší začiatok</h2>

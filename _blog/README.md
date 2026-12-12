@@ -65,6 +65,13 @@ https://shoppieapp.eu/sk/blog/. Pravidlá tu sú záväzné.
 ## Postup pri každom článku
 
 1. **Prečítaj si existujúce články** v `_blog/posts/`, aby si neopakoval tému ani hlavné kľúčové slovo.
+   Pozri aj stránky trvanlivosti (`_trvanlivost/`), nástroje (`_nastroje/`) a návody (`_navody/`): článok nesmie súťažiť
+   o to isté hľadanie (napr. „ako dlho vydržia vajcia“ už má stránka trvanlivosti). Zvoľ iný uhol a na tú stránku odkáž.
+   `check.py` to kontroluje (audit 12. 12. 2026).
+   **Výber tém (audit 12. 12. 2026):** najviac návštev prinášajú otázky o potravinách, ktoré ľudia naozaj hľadajú
+   (najmä v Česku). Uprednostni praktické otázky o potravinách a sezónne témy; články o samotnej aplikácii najviac 1–2 za týždeň
+   a len k funkcii, ktorú ľudia hľadajú (zdieľaný zoznam, vernostné karty…). Po 26. 12. prejdi na januárové témy
+   (zvyšky po sviatkoch, rozpočet po Vianociach, upratanie chladničky).
 2. **Prieskum (webové vyhľadávanie):**
    - aktuálna sezóna a udalosti na Slovensku a v Česku (sviatky, ceny potravín, zľavové akcie, počasie),
    - **SEO kľúčové slová**: ako sa ľudia pýtajú v Google (návrhy pri písaní, „Ľudia sa tiež pýtajú“, súvisiace hľadania),

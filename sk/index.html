@@ -101,7 +101,8 @@
   "name": "Shoppie",
   "description": "Nákupný zoznam pre iPhone, ktorý sa učí z vašich nákupov. Režim v obchode, štítky pre celú domácnosť, vernostné karty a sken bločku. Zadarmo, bez reklám.",
   "operatingSystem": "iOS 26",
-  "softwareVersion": "1.2",
+  "softwareVersion": "1.2.1",
+  "countriesSupported": ["SK", "CZ", "DE", "AT", "PL", "HU", "US", "CA", "GB"],
   "applicationCategory": "ShoppingApplication",
   "inLanguage": [
     "sk",
@@ -154,8 +155,9 @@
     <nav class="main-nav" aria-label="Hlavné menu"><a href="./" aria-current="page">Úvod</a><a href="funkcie/">Funkcie</a><a href="navody/">Návody</a><a href="blog/">Blog</a><a href="nastroje/">Nástroje</a><a href="trvanlivost/">Trvanlivosť</a><a href="support.html">Podpora</a></nav>
     <div class="header-end">
       <a class="nav-get" href="https://apps.apple.com/sk/app/id6832107172?l=sk&amp;pt=129726386&amp;ct=web-head-sk&amp;mt=8">Stiahnuť<span class="sr-only"> – Stiahnuť v App Store</span></a>
-      <nav aria-label="Jazyk">
-        <ul class="lang">
+      <nav class="lang-dd" aria-label="Jazyk">
+        <button type="button" class="lang-btn" aria-controls="lang-list" aria-expanded="false" aria-label="Jazyk: Slovenčina">SK</button>
+        <ul class="lang" id="lang-list">
           <li><a href="../sk/" hreflang="sk" lang="sk" title="Slovenčina" aria-current="true"><span aria-hidden="true">SK</span><span class="sr-only">Slovenčina</span></a></li><li><a href="../cs/" hreflang="cs" lang="cs" title="Čeština"><span aria-hidden="true">CS</span><span class="sr-only">Čeština</span></a></li><li><a href="../en/" hreflang="en" lang="en" title="English"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a></li><li><a href="../de/" hreflang="de" lang="de" title="Deutsch"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a></li>
         </ul>
       </nav>
@@ -223,6 +225,11 @@
     </div>
   </section>
 
+  <section class="why-not" aria-labelledby="why-h">
+    <div class="wrap">
+      <div class="card why-card"><p class="eyebrow">Porovnanie</p><h2 id="why-h">Prečo nie Pripomienky alebo Poznámky?</h2><p>Tie si pamätajú len to, čo do nich napíšete. Shoppie navyše vie, čo vám asi dochádza, v obchode zoradí nákup podľa uličiek a stráži, čo treba doma zjesť ako prvé. A na rozdiel od mnohých iných aplikácií na nákupy je bez reklám, bez registrácie a nezbiera o vás žiadne údaje.</p><a href="blog/najlepsie-aplikacie-na-nakupny-zoznam.html">Porovnanie 9 aplikácií na nákupný zoznam →</a></div>
+    </div>
+  </section>
   <section class="maker" aria-labelledby="maker-h">
     <div class="wrap maker-grid">
       <div class="card maker-card">

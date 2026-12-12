@@ -145,8 +145,9 @@
     <nav class="main-nav" aria-label="Hauptmenü"><a href="../">Startseite</a><a href="../funkcie/">Funktionen</a><a href="../navody/">Anleitungen</a><a href="../blog/" aria-current="page">Blog</a><a href="../nastroje/">Tools</a><a href="../trvanlivost/">Haltbarkeit</a><a href="../support.html">Hilfe</a></nav>
     <div class="header-end">
       <a class="nav-get" href="https://apps.apple.com/de/app/id6832107172?l=de&amp;pt=129726386&amp;ct=web-head-de&amp;mt=8">Laden<span class="sr-only"> – Laden im App Store</span></a>
-      <nav aria-label="Sprache">
-        <ul class="lang">
+      <nav class="lang-dd" aria-label="Sprache">
+        <button type="button" class="lang-btn" aria-controls="lang-list" aria-expanded="false" aria-label="Sprache: Deutsch">DE</button>
+        <ul class="lang" id="lang-list">
           <li><a href="../../sk/blog/aplikacia-na-vernostne-karty-iphone.html" hreflang="sk" lang="sk" title="Slovenčina"><span aria-hidden="true">SK</span><span class="sr-only">Slovenčina</span></a></li><li><a href="../../cs/blog/aplikace-na-vernostni-karty-iphone.html" hreflang="cs" lang="cs" title="Čeština"><span aria-hidden="true">CS</span><span class="sr-only">Čeština</span></a></li><li><a href="../../en/blog/add-loyalty-cards-to-iphone.html" hreflang="en" lang="en" title="English"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a></li><li><a href="../../de/blog/kundenkarten-auf-dem-iphone-speichern.html" hreflang="de" lang="de" title="Deutsch" aria-current="true"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a></li>
         </ul>
       </nav>
@@ -167,7 +168,7 @@
       <p class="post-cats"><a href="./#cat-app">Die App Shoppie</a> <a href="./#cat-saving">Sparen und Einkaufen</a></p>
       <h1>Kundenkarten auf dem iPhone speichern: 4 Wege im Vergleich</h1>
       <p class="meta">Autor <a href="../about.html" rel="author">Christián Marušák</a> · Veröffentlicht am <time datetime="2026-12-10">10. Dezember 2026</time> · 4 Min. Lesezeit</p>
-      <figure class="post-hero"><img src="../../assets/blog/aplikacia-na-vernostne-karty.webp" srcset="../../assets/blog/aplikacia-na-vernostne-karty-640.webp 640w, ../../assets/blog/aplikacia-na-vernostne-karty-960.webp 960w, ../../assets/blog/aplikacia-na-vernostne-karty.webp 1600w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Symbole für Kundenkarten im Handy: Karte, Laden und Telefon." width="1600" height="900" fetchpriority="high"></figure>
+      <figure class="post-hero"><img src="../../assets/blog/aplikacia-na-vernostne-karty.webp" srcset="../../assets/blog/aplikacia-na-vernostne-karty-640.webp 640w, ../../assets/blog/aplikacia-na-vernostne-karty-960.webp 960w, ../../assets/blog/aplikacia-na-vernostne-karty-1100.webp 1100w, ../../assets/blog/aplikacia-na-vernostne-karty.webp 1600w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Symbole für Kundenkarten im Handy: Karte, Laden und Telefon." width="1600" height="900" fetchpriority="high"></figure>
       <aside class="post-summary" aria-label="Kurz gesagt"><h2>Kurz gesagt</h2><p>Kundenkarten auf dem iPhone speichern Sie in Apple Wallet, in der App des Geschäfts, in einer Karten-App wie Klarna oder in Shoppie. Eigene Karten erstellt Wallet nur mit Apple Intelligence ab dem iPhone 15 Pro. Karten aus einer anderen App übertragen Sie per Bildschirmfoto.</p></aside>
       <nav class="post-toc" aria-label="Inhalt"><h2>Inhalt</h2><ol><li><a href="#wie-verbreitet-sind-digitale-kundenkarten">Wie verbreitet sind digitale Kundenkarten?</a></li><li><a href="#welche-moglichkeiten-gibt-es-auf-dem-iphone">Welche Möglichkeiten gibt es auf dem iPhone?</a></li><li><a href="#kann-ich-kundenkarten-zu-apple-wallet-hinzufugen">Kann ich Kundenkarten zu Apple Wallet hinzufügen?</a></li><li><a href="#was-ist-mit-stocard-passiert">Was ist mit Stocard passiert?</a></li><li><a href="#wie-kommen-alle-karten-in-5-minuten-aufs-handy">Wie kommen alle Karten in 5 Minuten aufs Handy?</a></li><li><a href="#wie-erscheint-die-karte-an-der-kasse">Wie erscheint die Karte an der Kasse?</a></li><li><a href="#worauf-sie-achten-sollten">Worauf Sie achten sollten</a></li></ol></nav>
       <div class="post-body">
@@ -179,9 +180,9 @@
 <p>Jeder Weg hat andere Stärken. Die App des Geschäfts bietet Coupons und Punkte, aber für jeden Laden brauchen Sie eine eigene. Apple Wallet ist schon auf dem iPhone, eigene Karten erstellen Sie dort aber nur auf neueren Modellen. Eine Karten-App sammelt alles an einem Ort, meist mit Konto.</p>
 <div class="table-wrap" role="region" aria-label="Tabelle: Welche Möglichkeiten gibt es auf dem iPhone?" tabindex="0"><table><tr><th>Möglichkeit</th><th>Stärken</th><th>Worauf achten</th></tr>
 <tr><td>App des Geschäfts (z. B. Lidl Plus, Rewe)</td><td>Coupons, Punkte, Prospekte</td><td>Für jeden Laden eigene App und Registrierung</td></tr>
-<tr><td>Apple Wallet</td><td>Direkt auf dem iPhone</td><td>Eigene Karten nur mit Apple Intelligence (iPhone 15 Pro oder neuer)</td></tr>
+<tr><td class="nw">Apple Wallet</td><td>Direkt auf dem iPhone</td><td>Eigene Karten nur mit Apple Intelligence (iPhone 15 Pro oder neuer)</td></tr>
 <tr><td>Karten-App (z. B. Klarna)</td><td>Alle Karten an einem Ort</td><td>Meist mit Registrierung</td></tr>
-<tr><td>Shoppie</td><td>Karten bei der Einkaufsliste, für den ganzen Haushalt</td><td>Keine Punkte oder Coupons</td></tr></table></div>
+<tr><td class="nw">Shoppie</td><td>Karten bei der Einkaufsliste, für den ganzen Haushalt</td><td>Keine Punkte oder Coupons</td></tr></table></div>
 <h2 id="kann-ich-kundenkarten-zu-apple-wallet-hinzufugen">Kann ich Kundenkarten zu Apple Wallet hinzufügen?</h2>
 <p>Ja, wenn das Geschäft es anbietet, über „Zu Apple Wallet hinzufügen“ in seiner App oder E-Mail. Im neuesten iOS erstellen Sie auch selbst eine Karte: In Wallet auf „Karte hinzufügen“ und dann „Karte erstellen“ tippen. Apple nennt dafür ein iPhone 15 Pro oder neuer mit aktivierter Apple Intelligence.</p>
 <p>Apple Intelligence gibt es auf Deutsch, auf älteren iPhones aber nicht. Außerdem weist Apple darauf hin, dass Codes, die sich regelmäßig ändern, als Foto nicht funktionieren. Quelle: <a href="https://support.apple.com/de-de/127821">Apple Support</a>.</p>

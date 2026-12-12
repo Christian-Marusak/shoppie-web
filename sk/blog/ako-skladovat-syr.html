@@ -138,8 +138,9 @@
     <nav class="main-nav" aria-label="Hlavné menu"><a href="../">Úvod</a><a href="../funkcie/">Funkcie</a><a href="../navody/">Návody</a><a href="../blog/" aria-current="page">Blog</a><a href="../nastroje/">Nástroje</a><a href="../trvanlivost/">Trvanlivosť</a><a href="../support.html">Podpora</a></nav>
     <div class="header-end">
       <a class="nav-get" href="https://apps.apple.com/sk/app/id6832107172?l=sk&amp;pt=129726386&amp;ct=web-head-sk&amp;mt=8">Stiahnuť<span class="sr-only"> – Stiahnuť v App Store</span></a>
-      <nav aria-label="Jazyk">
-        <ul class="lang">
+      <nav class="lang-dd" aria-label="Jazyk">
+        <button type="button" class="lang-btn" aria-controls="lang-list" aria-expanded="false" aria-label="Jazyk: Slovenčina">SK</button>
+        <ul class="lang" id="lang-list">
           <li><a href="../../sk/blog/ako-skladovat-syr.html" hreflang="sk" lang="sk" title="Slovenčina" aria-current="true"><span aria-hidden="true">SK</span><span class="sr-only">Slovenčina</span></a></li><li><a href="../../cs/blog/jak-skladovat-syr.html" hreflang="cs" lang="cs" title="Čeština"><span aria-hidden="true">CS</span><span class="sr-only">Čeština</span></a></li><li><a href="../../en/blog/how-to-store-cheese.html" hreflang="en" lang="en" title="English"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a></li><li><a href="../../de/blog/kaese-richtig-lagern.html" hreflang="de" lang="de" title="Deutsch"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a></li>
         </ul>
       </nav>
@@ -160,7 +161,7 @@
       <p class="post-cats"><a href="./#cat-storage">Skladovanie a trvanlivosť</a></p>
       <h1>Ako skladovať syr: tabuľka podľa druhu a čo robiť s plesňou</h1>
       <p class="meta">Autor <a href="../about.html" rel="author">Christián Marušák</a> · Publikované <time datetime="2026-12-11">11. decembra 2026</time> · 5 min čítania</p>
-      <figure class="post-hero"><img src="../../assets/blog/ako-skladovat-syr.webp" srcset="../../assets/blog/ako-skladovat-syr-640.webp 640w, ../../assets/blog/ako-skladovat-syr-960.webp 960w, ../../assets/blog/ako-skladovat-syr.webp 1376w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Kúsky tvrdého a mäkkého syra v papieri na doske a syr nakrájaný na kocky v sklenených krabičkách pred otvorenou chladničkou." width="1376" height="768" fetchpriority="high"></figure>
+      <figure class="post-hero"><img src="../../assets/blog/ako-skladovat-syr.webp" srcset="../../assets/blog/ako-skladovat-syr-640.webp 640w, ../../assets/blog/ako-skladovat-syr-960.webp 960w, ../../assets/blog/ako-skladovat-syr-1100.webp 1100w, ../../assets/blog/ako-skladovat-syr.webp 1376w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Kúsky tvrdého a mäkkého syra v papieri na doske a syr nakrájaný na kocky v sklenených krabičkách pred otvorenou chladničkou." width="1376" height="768" fetchpriority="high"></figure>
       <aside class="post-summary" aria-label="Stručne"><h2>Stručne</h2><p>Ako skladovať syr? V chladničke, každý druh zvlášť v papieri alebo krabičke, nie vzduchotesne vo fólii. Mäkké a čerstvé syry na najchladnejšom mieste (najviac 4 °C). Tvrdý syr v kuse vydrží po otvorení do 3 týždňov, mäkký asi týždeň. Plesnivý mäkký syr vyhoďte celý.</p></aside>
       <nav class="post-toc" aria-label="Obsah článku"><h2>Obsah článku</h2><ol><li><a href="#ako-skladovat-syr-v-chladnicke">Ako skladovať syr v chladničke?</a></li><li><a href="#ako-dlho-vydrzi-syr-v-chladnicke-tabulka-podla-druhu">Ako dlho vydrží syr v chladničke? Tabuľka podľa druhu</a></li><li><a href="#do-coho-zabalit-syr-papier-folia-alebo-krabicka">Do čoho zabaliť syr: papier, fólia alebo krabička?</a></li><li><a href="#plesen-na-syre-odkrojit-alebo-vyhodit">Pleseň na syre: odkrojiť, alebo vyhodiť?</a></li><li><a href="#da-sa-syr-zamrazit">Dá sa syr zamraziť?</a></li><li><a href="#kto-by-mal-byt-pri-syroch-opatrnejsi">Kto by mal byť pri syroch opatrnejší?</a></li><li><a href="#ako-pomoze-shoppie">Ako pomôže Shoppie</a></li></ol></nav>
       <div class="post-body">
@@ -173,11 +174,11 @@
 <h2 id="ako-dlho-vydrzi-syr-v-chladnicke-tabulka-podla-druhu">Ako dlho vydrží syr v chladničke? Tabuľka podľa druhu</h2>
 <p>Čím je syr tvrdší a suchší, tým dlhšie vydrží. Tvrdý syr v kuse vydrží po otvorení až 3 týždne, nakrájaný tvrdý syr a mäkký syr asi týždeň. Hodnoty sú podľa nemeckého ministerstva výživy (<a href="https://www.zugutfuerdietonne.de/lebensmittel-az/k/kaese">Zu gut für die Tonne</a>). Ak je na obale pokyn „po otvorení spotrebujte do“ alebo dátum „spotrebujte do“, ten má vždy prednosť.</p>
 <div class="table-wrap" role="region" aria-label="Tabuľka: Ako dlho vydrží syr v chladničke? Tabuľka podľa druhu" tabindex="0"><table><tr><th>Druh syra</th><th>Príklady</th><th>Po otvorení v chladničke</th></tr>
-<tr><td>Tvrdý syr v kuse</td><td>parmezán, ementál, čedar</td><td>do 3 týždňov</td></tr>
-<tr><td>Nakrájaný tvrdý syr, syr v plátkoch</td><td>eidam, gouda, ementál v plátkoch</td><td>asi 1 týždeň</td></tr>
-<tr><td>Mäkký syr</td><td>hermelín, camembert, brie</td><td>asi 1 týždeň</td></tr>
-<tr><td>Čerstvý syr</td><td>mozzarella, smotanový syr, cottage</td><td>podľa obalu, najviac 1 týždeň</td></tr>
-<tr><td>Strúhaný syr</td><td>strúhaný eidam, parmezán vo vrecku</td><td>podľa obalu</td></tr></table></div>
+<tr><td class="nw">Tvrdý syr v kuse</td><td>parmezán, ementál, čedar</td><td class="nw">do 3 týždňov</td></tr>
+<tr><td>Nakrájaný tvrdý syr, syr v plátkoch</td><td>eidam, gouda, ementál v plátkoch</td><td class="nw">asi 1 týždeň</td></tr>
+<tr><td class="nw">Mäkký syr</td><td>hermelín, camembert, brie</td><td class="nw">asi 1 týždeň</td></tr>
+<tr><td class="nw">Čerstvý syr</td><td>mozzarella, smotanový syr, cottage</td><td>podľa obalu, najviac 1 týždeň</td></tr>
+<tr><td class="nw">Strúhaný syr</td><td>strúhaný eidam, parmezán vo vrecku</td><td class="nw">podľa obalu</td></tr></table></div>
 <aside class="app-promo app-promo-shelf"><img src="../../assets/logo-128.webp" alt="" width="44" height="44" loading="lazy"><p>Shoppie si dátumy spotreby pamätá za vás a ráno pripomenie, čo treba zjesť. Zadarmo pre iPhone.</p><a class="store-badge" href="https://apps.apple.com/sk/app/id6832107172?l=sk&amp;pt=129726386&amp;ct=blog-inline-ako-skladovat-syr-sk&amp;mt=8"><img src="../../assets/badges/app-store-sk.svg" alt="Stiahnuť v App Store" width="162" height="54"></a></aside>
 
 <h2 id="do-coho-zabalit-syr-papier-folia-alebo-krabicka">Do čoho zabaliť syr: papier, fólia alebo krabička?</h2>
@@ -211,7 +212,7 @@
         <details><summary>Dá sa zamraziť mozzarella alebo hermelín?</summary><div class="answer"><p>Dá, väčšina syrov vydrží v mrazničke 2–4 mesiace. Po rozmrazení sú však drobivejšie, hodia sa najmä na zapekanie.</p></div></details>
         </div>
       </section>
-      <aside class="food-note" aria-labelledby="food-note-h"><h2 id="food-note-h">Dôležité upozornenie</h2><p>Informácie na tejto stránke sú všeobecné a orientačné. Vychádzajú z odporúčaní európskych a národných úradov pre bezpečnosť potravín, ktoré uvádzame v texte. Nenahrádzajú pokyny výrobcu na obale ani radu lekára či iného odborníka. Ak potravina vyzerá, vonia alebo chutí inak ako zvyčajne, nejedzte ju. Tehotné ženy, malé deti, starší ľudia a ľudia s oslabenou imunitou by mali byť pri surových a nedostatočne tepelne upravených potravinách (mäso, ryby, vajcia, nepasterizované mlieko) obzvlášť opatrní. Viac v časti <a href="../legal.html">Právne upozornenie</a>.</p><p class="meta">Obsah sme naposledy skontrolovali <time datetime="2026-12-11">11. decembra 2026</time>.</p></aside>
+      <details class="food-note"><summary><h2 id="food-note-h">Dôležité upozornenie</h2><span class="fn-first">Informácie na tejto stránke sú všeobecné a orientačné. Ak potravina vyzerá, vonia alebo chutí inak ako zvyčajne, nejedzte ju.</span><span class="fn-more">Zobraziť celé upozornenie</span></summary><div><p>Vychádzajú z odporúčaní európskych a národných úradov pre bezpečnosť potravín, ktoré uvádzame v texte. Nenahrádzajú pokyny výrobcu na obale ani radu lekára či iného odborníka. Tehotné ženy, malé deti, starší ľudia a ľudia s oslabenou imunitou by mali byť pri surových a nedostatočne tepelne upravených potravinách (mäso, ryby, vajcia, nepasterizované mlieko) obzvlášť opatrní. Viac v časti <a href="../legal.html">Právne upozornenie</a>.</p><p class="meta">Obsah sme naposledy skontrolovali <time datetime="2026-12-11">11. decembra 2026</time>.</p></div></details>
       <aside class="post-cta">
         <img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="Logo aplikácie Shoppie" width="64" height="64">
         <div><h2>Vyskúšajte Shoppie</h2><p>Nákupný zoznam pre iPhone, ktorý sa učí. Zadarmo, bez reklám a bez registrácie.</p></div>
@@ -228,7 +229,7 @@
         </li>
         <li class="card post-card">
           <img class="post-thumb" src="../../assets/blog/ako-dlho-vydrzi-jedlo-v-chladnicke-640.webp" alt="" width="640" height="357" loading="lazy">
-          <h3><a href="ako-dlho-vydrzi-jedlo-v-chladnicke.html">Ako dlho vydrží jedlo v chladničke: zvyšky po Vianociach 2026</a></h3>
+          <h3><a href="ako-dlho-vydrzi-jedlo-v-chladnicke.html">Zvyšky po Vianociach: dokedy zjesť kapra, šalát a kapustnicu</a></h3>
           <p class="meta">Skladovanie a trvanlivosť</p>
         </li>
         <li class="card post-card">

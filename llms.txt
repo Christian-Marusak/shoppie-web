@@ -71,6 +71,7 @@
 - [Blog (Čeština)](https://shoppieapp.eu/cs/blog/)
 - [Blog (English)](https://shoppieapp.eu/en/blog/)
 - [Blog (Deutsch)](https://shoppieapp.eu/de/blog/)
+- [How much electricity does an oven use? Baking costs explained](https://shoppieapp.eu/en/blog/how-much-electricity-does-an-oven-use.html)
 - [Store brand vs name brand: who makes them and when to switch](https://shoppieapp.eu/en/blog/store-brand-vs-name-brand.html)
 - [How to Store Cheese: Fridge Times by Type and Mould Rules](https://shoppieapp.eu/en/blog/how-to-store-cheese.html)
 - [Grocery List App for Seniors: Set Up an iPhone for Your Parents](https://shoppieapp.eu/en/blog/grocery-list-app-for-seniors.html)
@@ -90,38 +91,37 @@
 - [Cabin Trip Grocery List: 6 People, 3 Days, With Quantities](https://shoppieapp.eu/en/blog/cabin-trip-grocery-list.html)
 - [How to Store Potatoes in Winter Without a Cellar](https://shoppieapp.eu/en/blog/how-to-store-potatoes.html)
 - [Shrinkflation: how to spot it using the unit price](https://shoppieapp.eu/en/blog/shrinkflation-how-to-spot.html)
-- [How Long Do Leftovers Last in the Fridge? Christmas 2026 Guide](https://shoppieapp.eu/en/blog/how-long-do-leftovers-last-in-the-fridge.html)
+- [Christmas Leftovers 2026: How Long They Keep and What to Freeze](https://shoppieapp.eu/en/blog/how-long-do-leftovers-last-in-the-fridge.html)
 - [72-Hour Emergency Food Supply List: What to Buy and How Much](https://shoppieapp.eu/en/blog/72-hour-emergency-food-supply-list.html)
 - [How Much Duck per Person? Christmas Duck and Goose Guide](https://shoppieapp.eu/en/blog/how-much-duck-per-person.html)
 - [Cash envelope method for groceries: weekly amounts](https://shoppieapp.eu/en/blog/cash-envelope-method-for-groceries.html)
 - [How to Defrost Meat: Thawing Times by Weight and Safety Rules](https://shoppieapp.eu/en/blog/how-to-defrost-meat.html)
-- [How Long Do Eggs Last? The Carton Date and the 28-Day Rule](https://shoppieapp.eu/en/blog/how-long-do-eggs-last.html)
+- [How to Tell If Eggs Are Fresh: Float Test, Date and Egg Code](https://shoppieapp.eu/en/blog/how-long-do-eggs-last.html)
 - [How much party food per person? New Year's Eve guide](https://shoppieapp.eu/en/blog/how-much-party-food-per-person.html)
 - [How to return a Christmas gift: EU deadlines and rules 2026](https://shoppieapp.eu/en/blog/how-to-return-a-christmas-gift.html)
 - [Weekly meal plan for a family of 4: 7 meals from one shop](https://shoppieapp.eu/en/blog/weekly-meal-plan-family-of-4.html)
 - [How to Spot Fake Discounts: the EU 30-Day Price Rule](https://shoppieapp.eu/en/blog/how-to-spot-fake-discounts.html)
-- [What Christmas Food Can You Freeze Ahead? Table and Timeline](https://shoppieapp.eu/en/blog/what-christmas-food-can-you-freeze-ahead.html)
 
 ## Food shelf life
 
 - [How long food lasts (all foods by category)](https://shoppieapp.eu/en/trvanlivost/)
 - [How long does food last (table of foods)](https://shoppieapp.eu/en/nastroje/how-long-does-food-last.html)
-- [How long do eggs last in the fridge (and boiled)](https://shoppieapp.eu/en/trvanlivost/how-long-do-eggs-last.html)
-- [How long does cooked rice last in the fridge and freezer](https://shoppieapp.eu/en/trvanlivost/how-long-does-cooked-rice-last.html)
-- [How long does chicken last in the fridge and freezer](https://shoppieapp.eu/en/trvanlivost/how-long-does-chicken-last.html)
-- [How long do soup, stock and goulash last in the fridge](https://shoppieapp.eu/en/trvanlivost/how-long-does-soup-last.html)
-- [How long does meat last in the fridge and freezer](https://shoppieapp.eu/en/trvanlivost/how-long-does-meat-last.html)
-- [How long does fish (and carp) last in the fridge and freezer](https://shoppieapp.eu/en/trvanlivost/how-long-does-fish-last.html)
-- [How long do mushrooms last in the fridge](https://shoppieapp.eu/en/trvanlivost/how-long-do-mushrooms-last.html)
-- [How long does cooked pasta last in the fridge](https://shoppieapp.eu/en/trvanlivost/how-long-does-cooked-pasta-last.html)
+- [How long do eggs last in the fridge? Raw and hard-boiled](https://shoppieapp.eu/en/trvanlivost/how-long-do-eggs-last.html)
+- [How long does cooked rice last in the fridge? Less than you think](https://shoppieapp.eu/en/trvanlivost/how-long-does-cooked-rice-last.html)
+- [How long does chicken last in the fridge and freezer (table)](https://shoppieapp.eu/en/trvanlivost/how-long-does-chicken-last.html)
+- [How long does soup last in the fridge? Stock, stew and goulash](https://shoppieapp.eu/en/trvanlivost/how-long-does-soup-last.html)
+- [How long does meat last in the fridge and freezer? Table](https://shoppieapp.eu/en/trvanlivost/how-long-does-meat-last.html)
+- [How long does fish last in the fridge and freezer? Carp, salmon](https://shoppieapp.eu/en/trvanlivost/how-long-does-fish-last.html)
+- [How long do mushrooms last in the fridge and freezer?](https://shoppieapp.eu/en/trvanlivost/how-long-do-mushrooms-last.html)
+- [How long does cooked pasta last in the fridge and freezer?](https://shoppieapp.eu/en/trvanlivost/how-long-does-cooked-pasta-last.html)
 - [How long does butter last in the fridge, freezer and out](https://shoppieapp.eu/en/trvanlivost/how-long-does-butter-last.html)
-- [How long do sausages and frankfurters last in the fridge](https://shoppieapp.eu/en/trvanlivost/how-long-do-sausages-last.html)
+- [How long do sausages last in the fridge and freezer? Table](https://shoppieapp.eu/en/trvanlivost/how-long-do-sausages-last.html)
 
 ## Tools
 
 - [All free tools](https://shoppieapp.eu/en/nastroje/)
 - [How much food do you waste](https://shoppieapp.eu/en/nastroje/food-waste-calculator.html): Find out in a minute how much money your household throws away in food each year and where you can save the most. Free, based on Eurostat data.
-- [How long does food last](https://shoppieapp.eu/en/nastroje/how-long-does-food-last.html): How long do ham, yogurt, cooked rice or opened ketchup last? Storage times for 42 foods in the fridge, freezer and at room temperature.
+- [How long does food last](https://shoppieapp.eu/en/nastroje/how-long-does-food-last.html): Type a food and see at once how long it keeps once opened, in the fridge and in the freezer. Ham, yogurt, rice, ketchup and many more.
 - [Shopping list from recipes](https://shoppieapp.eu/en/nastroje/shopping-list-from-recipes.html): Paste ingredients from one or more recipes and get a shopping list with quantities added up and sorted by supermarket aisle.
 
 ## Basket Index

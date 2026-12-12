@@ -146,8 +146,9 @@
     <nav class="main-nav" aria-label="Hlavní menu"><a href="../">Úvod</a><a href="../funkcie/">Funkce</a><a href="../navody/">Návody</a><a href="../blog/" aria-current="page">Blog</a><a href="../nastroje/">Nástroje</a><a href="../trvanlivost/">Trvanlivost</a><a href="../support.html">Podpora</a></nav>
     <div class="header-end">
       <a class="nav-get" href="https://apps.apple.com/cz/app/id6832107172?l=cs&amp;pt=129726386&amp;ct=web-head-cs&amp;mt=8">Stáhnout<span class="sr-only"> – Stáhnout v App Store</span></a>
-      <nav aria-label="Jazyk">
-        <ul class="lang">
+      <nav class="lang-dd" aria-label="Jazyk">
+        <button type="button" class="lang-btn" aria-controls="lang-list" aria-expanded="false" aria-label="Jazyk: Čeština">CS</button>
+        <ul class="lang" id="lang-list">
           <li><a href="../../sk/blog/ako-skladovat-chlieb.html" hreflang="sk" lang="sk" title="Slovenčina"><span aria-hidden="true">SK</span><span class="sr-only">Slovenčina</span></a></li><li><a href="../../cs/blog/jak-skladovat-chleba.html" hreflang="cs" lang="cs" title="Čeština" aria-current="true"><span aria-hidden="true">CS</span><span class="sr-only">Čeština</span></a></li><li><a href="../../en/blog/how-to-store-bread.html" hreflang="en" lang="en" title="English"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a></li><li><a href="../../de/blog/brot-richtig-lagern.html" hreflang="de" lang="de" title="Deutsch"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a></li>
         </ul>
       </nav>
@@ -168,7 +169,7 @@
       <p class="post-cats"><a href="./#cat-storage">Skladování a trvanlivost</a></p>
       <h1>Jak skladovat chleba: mrazák ano, lednice ne (tabulka)</h1>
       <p class="meta">Autor <a href="../about.html" rel="author">Christián Marušák</a> · Publikováno <time datetime="2026-12-10">10. prosince 2026</time> · 4 min čtení</p>
-      <figure class="post-hero"><img src="../../assets/blog/ako-skladovat-chlieb.webp" srcset="../../assets/blog/ako-skladovat-chlieb-640.webp 640w, ../../assets/blog/ako-skladovat-chlieb-960.webp 960w, ../../assets/blog/ako-skladovat-chlieb.webp 1376w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Bochník chleba a nakrájené plátky na dřevěném prkénku vedle dřevěného chlebníku a papírového sáčku v zimní kuchyni." width="1376" height="768" fetchpriority="high"></figure>
+      <figure class="post-hero"><img src="../../assets/blog/ako-skladovat-chlieb.webp" srcset="../../assets/blog/ako-skladovat-chlieb-640.webp 640w, ../../assets/blog/ako-skladovat-chlieb-960.webp 960w, ../../assets/blog/ako-skladovat-chlieb-1100.webp 1100w, ../../assets/blog/ako-skladovat-chlieb.webp 1376w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Bochník chleba a nakrájené plátky na dřevěném prkénku vedle dřevěného chlebníku a papírového sáčku v zimní kuchyni." width="1376" height="768" fetchpriority="high"></figure>
       <aside class="post-summary" aria-label="Stručně"><h2>Stručně</h2><p>Jak skladovat chleba? Při pokojové teplotě v chlebníku, nakrojenou stranou dolů, ne v lednici. Co nesníte do 2–3 dnů, nakrájejte a zamrazte, vydrží 1–3 měsíce. Plesnivý chléb vyhoďte celý, odkrojit plíseň nestačí.</p></aside>
       <nav class="post-toc" aria-label="Obsah článku"><h2>Obsah článku</h2><ol><li><a href="#jak-skladovat-chleba-aby-vydrzel-co-nejdele">Jak skladovat chleba, aby vydržel co nejdéle?</a></li><li><a href="#jak-dlouho-vydrzi-chleba-tabulka-podle-druhu">Jak dlouho vydrží chleba? Tabulka podle druhu</a></li><li><a href="#patri-chleba-do-lednice">Patří chleba do lednice?</a></li><li><a href="#jak-zamrazit-chleba-a-jak-ho-rozmrazit">Jak zamrazit chleba a jak ho rozmrazit</a></li><li><a href="#plesnivy-chleba-staci-odkrojit-plesnive-misto">Plesnivý chleba: stačí odkrojit plesnivé místo?</a></li><li><a href="#kolik-chleba-koupit-na-vanoce-2026">Kolik chleba koupit na Vánoce 2026?</a></li><li><a href="#jak-s-tim-pomuze-shoppie">Jak s tím pomůže Shoppie</a></li></ol></nav>
       <div class="post-body">
@@ -181,10 +182,10 @@
 <h2 id="jak-dlouho-vydrzi-chleba-tabulka-podle-druhu">Jak dlouho vydrží chleba? Tabulka podle druhu</h2>
 <p>Čím víc žitné a celozrnné mouky, tím déle chléb vydrží. Bílý pšeničný chléb je dobrý jen asi 2 dny, celozrnný i přes týden. Hodnoty platí při správném skladování při pokojové teplotě, podle <a href="https://www.verbraucherzentrale.de/wissen/lebensmittel/auswaehlen-zubereiten-aufbewahren/brot-und-broetchen-haltbarkeit-und-lagerung-58910">Verbraucherzentrale</a>. U baleného chleba se řiďte datem na obalu.</p>
 <div class="table-wrap" role="region" aria-label="Tabulka: Jak dlouho vydrží chleba? Tabulka podle druhu" tabindex="0"><table><tr><th>Druh chleba</th><th>Vydrží čerstvý</th><th>Co s ním</th></tr>
-<tr><td>Pšeničný chléb, bageta, rohlíky</td><td>do 2 dnů</td><td>zbytek zamrazte ještě v den nákupu</td></tr>
-<tr><td>Pšenično-žitný (běžný konzumní) chléb</td><td>2–4 dny</td><td>co nesníte do 2. dne, zamrazte</td></tr>
-<tr><td>Žitný chléb, kváskový chléb</td><td>4–6 dnů</td><td>chlebník nebo keramická nádoba</td></tr>
-<tr><td>Celozrnný chléb se zrny</td><td>7–9 dnů</td><td>chlebník, kontrolujte plíseň</td></tr></table></div>
+<tr><td>Pšeničný chléb, bageta, rohlíky</td><td class="nw">do 2 dnů</td><td>zbytek zamrazte ještě v den nákupu</td></tr>
+<tr><td>Pšenično-žitný (běžný konzumní) chléb</td><td class="nw">2–4 dny</td><td>co nesníte do 2. dne, zamrazte</td></tr>
+<tr><td>Žitný chléb, kváskový chléb</td><td class="nw">4–6 dnů</td><td>chlebník nebo keramická nádoba</td></tr>
+<tr><td>Celozrnný chléb se zrny</td><td class="nw">7–9 dnů</td><td>chlebník, kontrolujte plíseň</td></tr></table></div>
 <aside class="app-promo app-promo-shelf"><img src="../../assets/logo-128.webp" alt="" width="44" height="44" loading="lazy"><p>Shoppie si data spotřeby pamatuje za vás a ráno připomene, co je třeba sníst. Zdarma pro iPhone.</p><a class="store-badge" href="https://apps.apple.com/cz/app/id6832107172?l=cs&amp;pt=129726386&amp;ct=blog-inline-ako-skladovat-chlieb-cs&amp;mt=8"><img src="../../assets/badges/app-store-cs.svg" alt="Stáhnout v App Store" width="162" height="54"></a></aside>
 
 <h2 id="patri-chleba-do-lednice">Patří chleba do lednice?</h2>
@@ -202,9 +203,9 @@
 <h2 id="kolik-chleba-koupit-na-vanoce-2026">Kolik chleba koupit na Vánoce 2026?</h2>
 <p>Na Štědrý den mají velké obchody otevřeno nejvýš do 12:00, 25. a 26. prosince jsou zavřené a otevřou v neděli 27. prosince (viz <a href="oteviraci-doba-o-vanocich-2026.html">otevírací doba o Vánocích</a>). Chléb tedy kupujete na 3 dny. Podle <a href="https://csu.gov.cz/produkty/spotreba-potravin-v-cesku-dosahla-v-roce-2025-historickeho-maxima">Českého statistického úřadu</a> připadlo v roce 2025 na obyvatele 38,2 kg chleba, tedy asi 105 g denně (38,2 kg : 365).</p>
 <div class="table-wrap" role="region" aria-label="Tabulka: Kolik chleba koupit na Vánoce 2026?" tabindex="0"><table><tr><th>Domácnost</th><th>Chléb na 3 dny (průměr)</th><th>Jak nakoupit</th></tr>
-<tr><td>1 osoba</td><td>asi 315 g</td><td>malý chléb, zbytek zamrazit</td></tr>
-<tr><td>2 osoby</td><td>asi 630 g</td><td>půl kila chleba a pár rohlíků</td></tr>
-<tr><td>4 osoby</td><td>asi 1,26 kg</td><td>chléb 1 kg a k tomu pečivo</td></tr></table></div>
+<tr><td class="nw">1 osoba</td><td class="nw">asi 315 g</td><td>malý chléb, zbytek zamrazit</td></tr>
+<tr><td class="nw">2 osoby</td><td class="nw">asi 630 g</td><td>půl kila chleba a pár rohlíků</td></tr>
+<tr><td class="nw">4 osoby</td><td class="nw">asi 1,26 kg</td><td>chléb 1 kg a k tomu pečivo</td></tr></table></div>
 <p>Výpočet: 105 g × počet osob × 3 dny. Údaj ČSÚ je průměr na obyvatele a rohlíky ani jiné pečivo v něm nejsou. Pokud u vás chléb patří ke každé snídani, vezměte svou běžnou týdenní spotřebu a vydělte ji sedmi. O svátcích se ale jí i hodně cukroví, takže přidávat „pro jistotu“ se nevyplatí: podle průzkumu <a href="https://www.toogoodtogo.com/cs-cz/press/temer-polovina-ceskych-domacnosti-pripravuje-na-svatky-prilis-mnoho-jidla">Too Good To Go a agentury STEM/MARK</a> vyhodí o Vánocích pečivo 50 % Čechů. Pokud se bojíte, že chléb nevydrží, kupte ho 23. prosince a polovinu hned zamrazte v plátcích.</p>
 <h2 id="jak-s-tim-pomuze-shoppie">Jak s tím pomůže Shoppie</h2>
 <p>V aplikaci <a href="../">Shoppie</a> si chléb nastavte jako pravidelnou položku, která se ve zvolený den sama přidá do seznamu. Po nákupu se chléb objeví v části Spotřeba s odhadovaným datem spotřeby, které si můžete upravit třeba na 2 dny. Ráno vám Shoppie připomene, co je potřeba sníst, a vy víte, kdy chléb zamrazit.</p>
@@ -218,7 +219,7 @@
         <details><summary>Proč chleba v lednici tvrdne rychleji?</summary><div class="answer"><p>V chladu chléb rychleji ztrácí vlhkost a stárne, hlavně žitný. Lednice dává smysl jen v horkém a vlhkém létě u bílého a toustového chleba.</p></div></details>
         </div>
       </section>
-      <aside class="food-note" aria-labelledby="food-note-h"><h2 id="food-note-h">Důležité upozornění</h2><p>Informace na této stránce jsou obecné a orientační. Vycházejí z doporučení evropských a národních úřadů pro bezpečnost potravin, které uvádíme v textu. Nenahrazují pokyny výrobce na obalu ani radu lékaře či jiného odborníka. Pokud potravina vypadá, voní nebo chutná jinak než obvykle, nejezte ji. Těhotné ženy, malé děti, starší lidé a lidé s oslabenou imunitou by měli být u syrových a nedostatečně tepelně upravených potravin (maso, ryby, vejce, nepasterované mléko) obzvlášť opatrní. Více v části <a href="../legal.html">Právní upozornění</a>.</p><p class="meta">Obsah jsme naposledy zkontrolovali <time datetime="2026-12-10">10. prosince 2026</time>.</p></aside>
+      <details class="food-note"><summary><h2 id="food-note-h">Důležité upozornění</h2><span class="fn-first">Informace na této stránce jsou obecné a orientační. Pokud potravina vypadá, voní nebo chutná jinak než obvykle, nejezte ji.</span><span class="fn-more">Zobrazit celé upozornění</span></summary><div><p>Vycházejí z doporučení evropských a národních úřadů pro bezpečnost potravin, které uvádíme v textu. Nenahrazují pokyny výrobce na obalu ani radu lékaře či jiného odborníka. Těhotné ženy, malé děti, starší lidé a lidé s oslabenou imunitou by měli být u syrových a nedostatečně tepelně upravených potravin (maso, ryby, vejce, nepasterované mléko) obzvlášť opatrní. Více v části <a href="../legal.html">Právní upozornění</a>.</p><p class="meta">Obsah jsme naposledy zkontrolovali <time datetime="2026-12-10">10. prosince 2026</time>.</p></div></details>
       <aside class="post-cta">
         <img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="Logo aplikace Shoppie" width="64" height="64">
         <div><h2>Vyzkoušejte Shoppie</h2><p>Nákupní seznam pro iPhone, který se učí. Zdarma, bez reklam a bez registrace.</p></div>

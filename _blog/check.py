@@ -184,6 +184,7 @@ def check(path):
             if not target.exists() and Path(href).name not in slugs:
                 errors.append(f"[{l}] neplatný odkaz: {href}")
     errors += check_duplicates(p, others)
+    errors += check_pages(p)
     errors += check_social(p)
     errors += check_food(p)
     return errors
@@ -224,6 +225,32 @@ def check_duplicates(p, others):
             ob = _words(text(O.get("body", "")))
             if body and ob and len(body & ob) / len(body | ob) >= 0.5:
                 errors.append(f"[{l}] text je príliš podobný článku '{o['id']}' (rovnaká téma) – vyberte inú tému alebo uhol")
+    return errors
+
+
+def check_pages(p):
+    """Audit 12. 12. 2026: článok nesmie súťažiť so stránkou trvanlivosti, nástrojom ani návodom o tú istú tému
+    (Google potom nevie, ktorú ukázať, a obe sú nižšie). Vtedy treba iný uhol a odkaz na tú stránku."""
+    errors = []
+    pages = []
+    for folder, kind in (("_trvanlivost", "trvanlivosť"), ("_nastroje", "nástroj"), ("_navody", "návod")):
+        for f in sorted((ROOT / folder).glob("*.json")):
+            try:
+                pages.append((kind, json.loads(f.read_text(encoding="utf-8"))))
+            except ValueError:
+                continue
+    for l in langs_of(p):
+        L = p["langs"].get(l) or {}
+        if not L.get("title"):
+            continue
+        kw = (L.get("keywords") or [""])[0].strip().lower()
+        for kind, o in pages:
+            O = (o.get("langs") or {}).get(l) or {}
+            t = O.get("title") or O.get("h1") or ""
+            if not t:
+                continue
+            if _similar(L["title"], t) >= 0.5 or (kw and _similar(kw, t) >= 0.75):
+                errors.append(f"[{l}] téma sa kryje so stránkou ({kind}) „{t}“ – zvoľte iný uhol a na tú stránku odkážte")
     return errors
 
 

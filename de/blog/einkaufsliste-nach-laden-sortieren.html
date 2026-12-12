@@ -137,8 +137,9 @@
     <nav class="main-nav" aria-label="Hauptmenü"><a href="../">Startseite</a><a href="../funkcie/">Funktionen</a><a href="../navody/">Anleitungen</a><a href="../blog/" aria-current="page">Blog</a><a href="../nastroje/">Tools</a><a href="../trvanlivost/">Haltbarkeit</a><a href="../support.html">Hilfe</a></nav>
     <div class="header-end">
       <a class="nav-get" href="https://apps.apple.com/de/app/id6832107172?l=de&amp;pt=129726386&amp;ct=web-head-de&amp;mt=8">Laden<span class="sr-only"> – Laden im App Store</span></a>
-      <nav aria-label="Sprache">
-        <ul class="lang">
+      <nav class="lang-dd" aria-label="Sprache">
+        <button type="button" class="lang-btn" aria-controls="lang-list" aria-expanded="false" aria-label="Sprache: Deutsch">DE</button>
+        <ul class="lang" id="lang-list">
           <li><a href="../../sk/blog/nakupny-zoznam-podla-oddeleni-obchodu.html" hreflang="sk" lang="sk" title="Slovenčina"><span aria-hidden="true">SK</span><span class="sr-only">Slovenčina</span></a></li><li><a href="../../cs/blog/nakupni-seznam-podle-oddeleni.html" hreflang="cs" lang="cs" title="Čeština"><span aria-hidden="true">CS</span><span class="sr-only">Čeština</span></a></li><li><a href="../../en/blog/grocery-list-sorted-by-aisle.html" hreflang="en" lang="en" title="English"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a></li><li><a href="../../de/blog/einkaufsliste-nach-laden-sortieren.html" hreflang="de" lang="de" title="Deutsch" aria-current="true"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a></li>
         </ul>
       </nav>
@@ -159,7 +160,7 @@
       <p class="post-cats"><a href="./#cat-saving">Sparen und Einkaufen</a> <a href="./#cat-app">Die App Shoppie</a></p>
       <h1>Einkaufsliste nach Laden sortieren: schneller einkaufen</h1>
       <p class="meta">Autor <a href="../about.html" rel="author">Christián Marušák</a> · Veröffentlicht am <time datetime="2026-12-10">10. Dezember 2026</time> · 5 Min. Lesezeit</p>
-      <figure class="post-hero"><img src="../../assets/blog/nakupny-zoznam-podla-oddeleni.webp" srcset="../../assets/blog/nakupny-zoznam-podla-oddeleni-640.webp 640w, ../../assets/blog/nakupny-zoznam-podla-oddeleni-960.webp 960w, ../../assets/blog/nakupny-zoznam-podla-oddeleni.webp 1600w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Symbole für die Einkaufsliste nach Abteilungen: Laden, Einkaufswagen und abgehakter Artikel." width="1600" height="900" fetchpriority="high"></figure>
+      <figure class="post-hero"><img src="../../assets/blog/nakupny-zoznam-podla-oddeleni.webp" srcset="../../assets/blog/nakupny-zoznam-podla-oddeleni-640.webp 640w, ../../assets/blog/nakupny-zoznam-podla-oddeleni-960.webp 960w, ../../assets/blog/nakupny-zoznam-podla-oddeleni-1100.webp 1100w, ../../assets/blog/nakupny-zoznam-podla-oddeleni.webp 1600w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Symbole für die Einkaufsliste nach Abteilungen: Laden, Einkaufswagen und abgehakter Artikel." width="1600" height="900" fetchpriority="high"></figure>
       <aside class="post-summary" aria-label="Kurz gesagt"><h2>Kurz gesagt</h2><p>Wenn Sie Ihre Einkaufsliste nach Laden sortieren, folgt sie dem Weg durch den Markt: Obst und Gemüse, Backwaren, Fleisch, Milchprodukte, Vorräte, Getränke, Tiefkühlware, Drogerie. Sie laufen nicht zurück, sind schneller fertig und greifen seltener zu Spontankäufen. Es hilft eine Papiervorlage, Erinnerungen auf dem iPhone oder eine App, die die Reihenfolge jedes Ladens lernt.</p></aside>
       <nav class="post-toc" aria-label="Inhalt"><h2>Inhalt</h2><ol><li><a href="#warum-lohnt-sich-eine-sortierte-einkaufsliste">Warum lohnt sich eine sortierte Einkaufsliste?</a></li><li><a href="#welche-reihenfolge-haben-abteilungen-im-supermarkt">Welche Reihenfolge haben Abteilungen im Supermarkt?</a></li><li><a href="#wie-sortiert-man-eine-einkaufsliste-von-hand">Wie sortiert man eine Einkaufsliste von Hand?</a></li><li><a href="#kann-das-iphone-die-einkaufsliste-sortieren">Kann das iPhone die Einkaufsliste sortieren?</a></li><li><a href="#wie-sortiert-shoppie-die-liste">Wie sortiert Shoppie die Liste?</a></li><li><a href="#typische-fehler-bei-der-sortierten-liste">Typische Fehler bei der sortierten Liste</a></li></ol></nav>
       <div class="post-body">
@@ -170,15 +171,15 @@
 <h2 id="welche-reihenfolge-haben-abteilungen-im-supermarkt">Welche Reihenfolge haben Abteilungen im Supermarkt?</h2>
 <p>Viele Supermärkte in Deutschland und Österreich folgen einem ähnlichen Muster: am Eingang Obst und Gemüse, oft auch Backwaren, dann Fleisch, Wurst und Molkereiprodukte, in der Mitte Vorräte, danach Getränke und Tiefkühlware, Drogerieartikel hinten oder nahe der Kasse. Jede Filiale ist anders, die Tabelle ist also ein Ausgangspunkt für Ihre Vorlage.</p>
 <div class="table-wrap" role="region" aria-label="Tabelle: Welche Reihenfolge haben Abteilungen im Supermarkt?" tabindex="0"><table><tr><th>Reihenfolge</th><th>Abteilung</th><th>Was dazugehört</th></tr>
-<tr><td>1</td><td>Obst und Gemüse</td><td>Äpfel, Bananen, Zwiebeln, Kartoffeln, Kräuter</td></tr>
-<tr><td>2</td><td>Backwaren</td><td>Brot, Brötchen bzw. Semmeln, Brezeln</td></tr>
-<tr><td>3</td><td>Fleisch und Wurst</td><td>Hähnchen, Hackfleisch, Schinken, Salami</td></tr>
-<tr><td>4</td><td>Milchprodukte und Eier</td><td>Milch, Joghurt, Käse, Butter, Quark bzw. Topfen, Eier</td></tr>
-<tr><td>5</td><td>Vorräte</td><td>Nudeln, Reis, Mehl, Konserven, Öl, Gewürze</td></tr>
-<tr><td>6</td><td>Süßes und Knabbereien</td><td>Schokolade, Kekse, Nüsse</td></tr>
-<tr><td>7</td><td>Getränke</td><td>Wasser, Saft, Bier, Wein, Pfandflaschen zurückgeben</td></tr>
-<tr><td>8</td><td>Tiefkühlware</td><td>Gemüse, Fisch, Eis</td></tr>
-<tr><td>9</td><td>Drogerie und Haushalt</td><td>Toilettenpapier, Waschmittel, Zahnpasta</td></tr></table></div>
+<tr><td class="nw">1</td><td class="nw">Obst und Gemüse</td><td>Äpfel, Bananen, Zwiebeln, Kartoffeln, Kräuter</td></tr>
+<tr><td class="nw">2</td><td class="nw">Backwaren</td><td>Brot, Brötchen bzw. Semmeln, Brezeln</td></tr>
+<tr><td class="nw">3</td><td>Fleisch und Wurst</td><td>Hähnchen, Hackfleisch, Schinken, Salami</td></tr>
+<tr><td class="nw">4</td><td>Milchprodukte und Eier</td><td>Milch, Joghurt, Käse, Butter, Quark bzw. Topfen, Eier</td></tr>
+<tr><td class="nw">5</td><td class="nw">Vorräte</td><td>Nudeln, Reis, Mehl, Konserven, Öl, Gewürze</td></tr>
+<tr><td class="nw">6</td><td>Süßes und Knabbereien</td><td>Schokolade, Kekse, Nüsse</td></tr>
+<tr><td class="nw">7</td><td class="nw">Getränke</td><td>Wasser, Saft, Bier, Wein, Pfandflaschen zurückgeben</td></tr>
+<tr><td class="nw">8</td><td class="nw">Tiefkühlware</td><td>Gemüse, Fisch, Eis</td></tr>
+<tr><td class="nw">9</td><td>Drogerie und Haushalt</td><td>Toilettenpapier, Waschmittel, Zahnpasta</td></tr></table></div>
 <p>Schreiben Sie Tiefkühlware ans Ende der Liste, auch wenn sie im Markt früher kommt. So bleibt sie am kürzesten im Einkaufswagen.</p>
 <h2 id="wie-sortiert-man-eine-einkaufsliste-von-hand">Wie sortiert man eine Einkaufsliste von Hand?</h2>
 <p>Am einfachsten teilen Sie ein Blatt in Blöcke, einen für jede Abteilung Ihres Marktes, und schreiben die Artikel gleich in den richtigen Block. Das dauert nicht länger als eine normale Liste. Mit einer Vorlage müssen Sie nicht bei jedem Artikel überlegen, wohin er gehört, und im Laden arbeiten Sie die Liste einfach von oben nach unten ab.</p>

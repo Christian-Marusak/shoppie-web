@@ -71,14 +71,17 @@
     '<p id="sl-status" class="meta" role="status" aria-live="polite"></p>' +
     '<div id="sl-out" class="tool-out post-body"></div>';
 
-  var tracked = false;
+  var tracked = false, picked = false;
   function render() {
     if (!tracked && document.getElementById('sl-q').value.trim()) { tracked = true; if (window.shoppieTrack) shoppieTrack('tool_use', {tool: 'shelf_life', action: 'search'}); }
     var q = norm(document.getElementById('sl-q').value.trim());
+    var out = document.getElementById('sl-out');
+    // Audit 12. 12. 2026: kým nič nehľadáte ani nevyberiete kategóriu, zoznam sa neukazuje (stránka by poskočila
+    // o 43 kariet a celá tabuľka je aj nižšie v časti „Ako to funguje“).
+    if (!q && !cat && !picked) { out.innerHTML = ''; document.getElementById('sl-status').textContent = ''; return; }
     var rows = data.filter(function (r) {
       return (!cat || r[3] === cat) && (!q || norm(r[0] + ' ' + r[1] + ' ' + r[2] + ' ' + (r[7] || '')).indexOf(q) !== -1);
     });
-    var out = document.getElementById('sl-out');
     // Čítačka obrazovky ohlási len krátku správu s počtom výsledkov, nie celú tabuľku.
     document.getElementById('sl-status').textContent = rows.length ? T.count + ' ' + rows.length : T.none_found;
     if (!rows.length) { out.innerHTML = ''; return; }
@@ -90,7 +93,8 @@
 
   document.getElementById('sl-q').addEventListener('input', render);
   Array.prototype.forEach.call(root.querySelectorAll('input[name="sl-cat"]'), function (r) {
-    r.addEventListener('change', function () { cat = this.value; render(); });
+    r.addEventListener('change', function () { cat = this.value; picked = true; render(); });
+    r.addEventListener('click', function () { if (!picked) { picked = true; render(); } });
   });
   fetch(up + 'assets/tools/shelf-life.json').then(function (r) {
     if (!r.ok) throw new Error('HTTP ' + r.status);

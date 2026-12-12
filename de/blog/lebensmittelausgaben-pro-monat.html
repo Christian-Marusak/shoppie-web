@@ -145,8 +145,9 @@
     <nav class="main-nav" aria-label="Hauptmenü"><a href="../">Startseite</a><a href="../funkcie/">Funktionen</a><a href="../navody/">Anleitungen</a><a href="../blog/" aria-current="page">Blog</a><a href="../nastroje/">Tools</a><a href="../trvanlivost/">Haltbarkeit</a><a href="../support.html">Hilfe</a></nav>
     <div class="header-end">
       <a class="nav-get" href="https://apps.apple.com/de/app/id6832107172?l=de&amp;pt=129726386&amp;ct=web-head-de&amp;mt=8">Laden<span class="sr-only"> – Laden im App Store</span></a>
-      <nav aria-label="Sprache">
-        <ul class="lang">
+      <nav class="lang-dd" aria-label="Sprache">
+        <button type="button" class="lang-btn" aria-controls="lang-list" aria-expanded="false" aria-label="Sprache: Deutsch">DE</button>
+        <ul class="lang" id="lang-list">
           <li><a href="../../sk/blog/ako-sledovat-vydavky-na-potraviny.html" hreflang="sk" lang="sk" title="Slovenčina"><span aria-hidden="true">SK</span><span class="sr-only">Slovenčina</span></a></li><li><a href="../../cs/blog/jak-sledovat-vydaje-za-potraviny.html" hreflang="cs" lang="cs" title="Čeština"><span aria-hidden="true">CS</span><span class="sr-only">Čeština</span></a></li><li><a href="../../en/blog/track-grocery-spending.html" hreflang="en" lang="en" title="English"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a></li><li><a href="../../de/blog/lebensmittelausgaben-pro-monat.html" hreflang="de" lang="de" title="Deutsch" aria-current="true"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a></li>
         </ul>
       </nav>
@@ -167,7 +168,7 @@
       <p class="post-cats"><a href="./#cat-saving">Sparen und Einkaufen</a> <a href="./#cat-app">Die App Shoppie</a></p>
       <h1>Lebensmittelausgaben pro Monat: so behalten Sie den Überblick</h1>
       <p class="meta">Autor <a href="../about.html" rel="author">Christián Marušák</a> · Veröffentlicht am <time datetime="2026-12-10">10. Dezember 2026</time> · 4 Min. Lesezeit</p>
-      <figure class="post-hero"><img src="../../assets/blog/sledovat-vydavky-na-potraviny.webp" srcset="../../assets/blog/sledovat-vydavky-na-potraviny-640.webp 640w, ../../assets/blog/sledovat-vydavky-na-potraviny-960.webp 960w, ../../assets/blog/sledovat-vydavky-na-potraviny.webp 1600w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Symbole für Lebensmittelausgaben: Diagramm, Euro und Kassenbon." width="1600" height="900" fetchpriority="high"></figure>
+      <figure class="post-hero"><img src="../../assets/blog/sledovat-vydavky-na-potraviny.webp" srcset="../../assets/blog/sledovat-vydavky-na-potraviny-640.webp 640w, ../../assets/blog/sledovat-vydavky-na-potraviny-960.webp 960w, ../../assets/blog/sledovat-vydavky-na-potraviny-1100.webp 1100w, ../../assets/blog/sledovat-vydavky-na-potraviny.webp 1600w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Symbole für Lebensmittelausgaben: Diagramm, Euro und Kassenbon." width="1600" height="900" fetchpriority="high"></figure>
       <aside class="post-summary" aria-label="Kurz gesagt"><h2>Kurz gesagt</h2><p>Ihre Lebensmittelausgaben pro Monat können Sie im Notizbuch, in einer Tabelle, über Kategorien im Online-Banking oder per Kassenbon-Scan festhalten. Am genauesten sind Kassenbons, am wenigsten Arbeit macht das Banking. Zum Vergleich: Haushalte in Deutschland gaben 2023 im Schnitt rund 335 € im Monat für Nahrungsmittel aus.</p></aside>
       <nav class="post-toc" aria-label="Inhalt"><h2>Inhalt</h2><ol><li><a href="#wie-viel-geben-haushalte-fur-lebensmittel-aus">Wie viel geben Haushalte für Lebensmittel aus?</a></li><li><a href="#4-wege-im-vergleich">4 Wege im Vergleich</a></li><li><a href="#notizbuch-oder-tabelle-der-gunstigste-einstieg">Notizbuch oder Tabelle: der günstigste Einstieg</a></li><li><a href="#online-banking-ohne-aufwand-aber-mit-lucken">Online-Banking: ohne Aufwand, aber mit Lücken</a></li><li><a href="#was-sie-nach-einem-monat-erkennen">Was Sie nach einem Monat erkennen</a></li><li><a href="#so-zeigt-shoppie-ihre-ausgaben">So zeigt Shoppie Ihre Ausgaben</a></li></ol></nav>
       <div class="post-body">
@@ -178,9 +179,9 @@
 <h2 id="4-wege-im-vergleich">4 Wege im Vergleich</h2>
 <p>Jeder Weg kostet unterschiedlich viel Zeit und liefert unterschiedlich viele Details. Notizbuch und Tabelle zeigen alles, was Sie eintragen, verlangen aber Disziplin. Online-Banking macht keine Arbeit, sieht aber weder Bargeld noch den Inhalt des Einkaufs. Kassenbons scannen geht schnell und zeigt einzelne Produkte.</p>
 <div class="table-wrap" role="region" aria-label="Tabelle: 4 Wege im Vergleich" tabindex="0" style="--tw: 32em"><table><tr><th>Weg</th><th>Zeit pro Woche</th><th>Was Sie sehen</th><th>Schwachstelle</th></tr>
-<tr><td>Notizbuch und Bons im Umschlag</td><td>ca. 10 Minuten</td><td>Beträge pro Einkauf</td><td>wird leicht vergessen</td></tr>
+<tr><td>Notizbuch und Bons im Umschlag</td><td class="nw">ca. 10 Minuten</td><td>Beträge pro Einkauf</td><td>wird leicht vergessen</td></tr>
 <tr><td>Tabelle (Excel, Google Tabellen)</td><td>10 bis 15 Minuten</td><td>Beträge, Kategorien, Diagramme</td><td>Abtippen der Bons</td></tr>
-<tr><td>Kategorien im Online-Banking</td><td>fast keine</td><td>wie viel Sie in welchem Geschäft bezahlt haben</td><td>kein Bargeld, kein Inhalt des Einkaufs</td></tr>
+<tr><td>Kategorien im Online-Banking</td><td class="nw">fast keine</td><td>wie viel Sie in welchem Geschäft bezahlt haben</td><td>kein Bargeld, kein Inhalt des Einkaufs</td></tr>
 <tr><td>Kassenbons mit dem Handy scannen</td><td>wenige Sekunden pro Einkauf</td><td>Produkte, Preise, Rabatte</td><td>Bon muss gleich fotografiert werden</td></tr></table></div>
 <p>Die Zeiten sind unsere Schätzung für einen Haushalt, der zwei- bis viermal pro Woche einkauft.</p>
 <h2 id="notizbuch-oder-tabelle-der-gunstigste-einstieg">Notizbuch oder Tabelle: der günstigste Einstieg</h2>

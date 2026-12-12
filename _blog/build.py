@@ -44,7 +44,7 @@ FONTS_EXT = {"sk": ("plus-jakarta-sans-latin-ext.woff2",), "cs": ("plus-jakarta-
 STORE = {
     "sk": "https://apps.apple.com/sk/app/id6832107172?l=sk",
     "cs": "https://apps.apple.com/cz/app/id6832107172?l=cs",
-    "en": "https://apps.apple.com/sk/app/id6832107172",
+    "en": "https://apps.apple.com/app/id6832107172",  # bez krajiny – App Store otvorí obchod návštevníka (US, CA, UK od 12. 12. 2026)
     "de": "https://apps.apple.com/de/app/id6832107172?l=de",
 }
 MONTHS = {
@@ -183,8 +183,10 @@ def wrap_tables(body, lang):
         first = re.search(r"<tr>(.*?)</tr>", m.group(0), flags=re.S)
         cols = len(re.findall(r"<t[hd][\s>]", first.group(1))) if first else 0
         style = f' style="--tw: {cols * 8}em"' if cols >= 4 else ""
+        # Audit 12. 12. 2026: krátke bunky (čísla, „1–2 mesiace“, „4,80 €“) sa nelámu na dva riadky
+        tbl = re.sub(r"<td>([^<]{1,16})</td>", r'<td class="nw">\1</td>', m.group(0))
         return (f'<div class="table-wrap" role="region" aria-label="{e(label)}" tabindex="0"{style}>'
-                f'{m.group(0)}</div>')
+                f'{tbl}</div>')
     return re.sub(r"<table[\s>].*?</table>", rep, body, flags=re.S)
 
 
@@ -328,8 +330,9 @@ def header(lang, current, alt_links, up):
     <nav class="main-nav" aria-label="{t['menu']}">{nav}</nav>
     <div class="header-end">
       <a class="nav-get" href="{e(store_link(lang, f'web-head-{lang}'))}">{get}<span class="sr-only"> – {t['badge_alt']}</span></a>
-      <nav aria-label="{t['lang_label']}">
-        <ul class="lang">
+      <nav class="lang-dd" aria-label="{t['lang_label']}">
+        <button type="button" class="lang-btn" aria-controls="lang-list" aria-expanded="false" aria-label="{t['lang_label']}: {t['names'][lang]}">{lang.upper()}</button>
+        <ul class="lang" id="lang-list">
           {langs}
         </ul>
       </nav>
@@ -406,8 +409,15 @@ def food_note(lang, up, checked=None):
     t = T[lang]
     when = (f'<p class="meta">{t["checked"]} <time datetime="{checked}">{fmt_date(checked, lang)}</time>.</p>'
             if checked else "")
-    return (f'\n      <aside class="food-note" aria-labelledby="food-note-h"><h2 id="food-note-h">{t["food_h"]}</h2>'
-            f'<p>{t["food_p"]} {t["food_more"]} <a href="{up}legal.html">{t["legal"]}</a>.</p>{when}</aside>')
+    # Audit 12. 12. 2026: zbalené – viditeľná prvá veta a „ak potravina vonia inak, nejedzte ju“, zvyšok po ťuknutí.
+    sent = re.split(r"(?<=\.)\s+", t["food_p"])
+    show = [x for i, x in enumerate(sent) if i in (0, 3)]
+    rest = [x for i, x in enumerate(sent) if i not in (0, 3)]
+    more = {"sk": "Zobraziť celé upozornenie", "cs": "Zobrazit celé upozornění", "en": "Show the full notice",
+            "de": "Ganzen Hinweis anzeigen"}[lang]
+    return (f'\n      <details class="food-note"><summary><h2 id="food-note-h">{t["food_h"]}</h2>'
+            f'<span class="fn-first">{" ".join(show)}</span><span class="fn-more">{more}</span></summary>'
+            f'<div><p>{" ".join(rest)} {t["food_more"]} <a href="{up}legal.html">{t["legal"]}</a>.</p>{when}</div></details>')
 
 
 LEGAL_UPDATED = "2026-12-06"
@@ -630,6 +640,31 @@ PROMO = {
         "en": "Shoppie remembers best-before dates for you and reminds you each morning what to eat first. Free for iPhone.",
         "de": "Shoppie merkt sich die Haltbarkeitsdaten für Sie und erinnert Sie morgens, was zuerst gegessen werden sollte. Kostenlos fürs iPhone.",
     },
+    "receipt": {
+        "sk": "Bloček aj záruku máte v Shoppie: odfoťte ho a nič vám nevybledne. Mesiac pred koncom záruky vám aplikácia pripomenie, že ešte môžete reklamovať. Zadarmo pre iPhone.",
+        "cs": "Účtenku i záruku máte v Shoppie: vyfoťte ji a nic vám nevybledne. Měsíc před koncem záruky vám aplikace připomene, že ještě můžete reklamovat. Zdarma pro iPhone.",
+        "en": "Keep receipts and warranties in Shoppie: snap a photo and nothing fades. A month before a warranty ends, the app reminds you that you can still claim it. Free for iPhone.",
+        "de": "Kassenbon und Garantie in Shoppie: einfach fotografieren, nichts verblasst. Einen Monat vor Ablauf der Garantie erinnert die App Sie daran. Kostenlos fürs iPhone.",
+    },
+    "recipe": {
+        "sk": "Suroviny z receptu pridáte do zoznamu z fotky alebo cez Zdieľať → Shoppie. V obchode sa zoradia podľa oddelení. Zadarmo pre iPhone.",
+        "cs": "Suroviny z receptu přidáte na seznam z fotky nebo přes Sdílet → Shoppie. V obchodě se seřadí podle oddělení. Zdarma pro iPhone.",
+        "en": "Add a recipe’s ingredients to your list from a photo or via Share → Shoppie. In the store they’re sorted by aisle. Free for iPhone.",
+        "de": "Zutaten aus einem Rezept landen per Foto oder über Teilen → Shoppie auf der Liste – im Laden nach Abteilungen sortiert. Kostenlos fürs iPhone.",
+    },
+    "money": {
+        "sk": "Shoppie ukáže, koľko vás nákup asi vyjde, a v štatistikách vidíte, koľko mesačne miniete na jedlo. Zadarmo pre iPhone, bez reklám.",
+        "cs": "Shoppie ukáže, kolik vás nákup asi vyjde, a ve statistikách vidíte, kolik měsíčně utratíte za jídlo. Zdarma pro iPhone, bez reklam.",
+        "en": "Shoppie shows roughly what your shop will cost, and its statistics show how much you spend on food each month. Free for iPhone, no ads.",
+        "de": "Shoppie zeigt, was Ihr Einkauf ungefähr kostet, und in der Statistik sehen Sie, wie viel Sie monatlich für Lebensmittel ausgeben. Kostenlos fürs iPhone, ohne Werbung.",
+    },
+    # Stránky trvanlivosti: veta s názvom potraviny ({food}) – audit 12. 12. 2026
+    "food": {
+        "sk": "<strong>{food}:</strong> dátum si pamätať nemusíte. Čo kúpite, sa v Shoppie samo objaví v Spotrebe s dátumom a ráno vám aplikácia pripomenie, čo treba zjesť ako prvé. Zadarmo pre iPhone, bez registrácie.",
+        "cs": "<strong>{food}:</strong> datum si pamatovat nemusíte. Co koupíte, se v Shoppie samo objeví ve Spotřebě s datem a ráno vám aplikace připomene, co je potřeba sníst jako první. Zdarma pro iPhone, bez registrace.",
+        "en": "<strong>{food}:</strong> no need to remember the date. What you buy appears in Shoppie’s Pantry with a date, and each morning the app reminds you what to eat first. Free for iPhone, no sign-up.",
+        "de": "<strong>{food}:</strong> Sie müssen sich das Datum nicht merken. Was Sie kaufen, erscheint in Shoppie automatisch im Vorrat mit Datum, und morgens erinnert die App Sie, was zuerst gegessen werden sollte. Kostenlos fürs iPhone, ohne Anmeldung.",
+    },
     "guide": {
         "sk": "<strong>Ešte nemáte Shoppie?</strong> Je zadarmo pre iPhone, bez reklám a bez registrácie.",
         "cs": "<strong>Ještě nemáte Shoppie?</strong> Je zdarma pro iPhone, bez reklam a bez registrace.",
@@ -639,10 +674,32 @@ PROMO = {
 }
 
 
-def app_promo(lang, a, campaign, kind="general"):
-    """Malý pás s logom, jednou vetou a tlačidlom App Store (a = cesta ku koreňu webu, napr. "../../")."""
-    return (f'\n<aside class="app-promo app-promo-{kind}"><img src="{a}assets/{LOGO}" alt="" width="44" height="44" loading="lazy">'
-            f'<p>{PROMO[kind][lang]}</p>{badge(lang, a, campaign)}</aside>\n')
+def app_promo(lang, a, campaign, kind="general", food=None):
+    """Malý pás s logom, jednou vetou a tlačidlom App Store (a = cesta ku koreňu webu, napr. "../../").
+    kind="food" + food=názov potraviny: veta s potravinou a malý obrázok Spotreby namiesto loga."""
+    text = PROMO[kind][lang].replace("{food}", e(food or ""))
+    if kind == "food":
+        img = f'<img class="promo-shot" src="{a}assets/img/{lang}/pantry-thumb.webp" alt="" width="90" height="114" loading="lazy">'
+    else:
+        img = f'<img src="{a}assets/{LOGO}" alt="" width="44" height="44" loading="lazy">'
+    return f'\n<aside class="app-promo app-promo-{kind}">{img}<p>{text}</p>{badge(lang, a, campaign)}</aside>\n'
+
+
+# Ponuka aplikácie podľa témy článku (audit 12. 12. 2026). Pole "promo" v JSON článku má prednosť.
+PROMO_BY_ID = (
+    ("receipt", r"blocek|uctenk|vratenie|reklam|zaruk"),
+    ("recipe", r"recept|salat|raclette|pecenie|jedalnicek|kacica|silvest"),
+    ("money", r"minie|usetrit|vydavk|zlav|shrinkfl|privatne|spotreba-rury|drogeria"),
+)
+
+
+def promo_kind(p):
+    if p.get("promo") in PROMO:
+        return p["promo"]
+    for kind, rx in PROMO_BY_ID:
+        if re.search(rx, p["id"]):
+            return kind
+    return "shelf" if "storage" in post_cats(p) else "general"
 
 
 def insert_promo(body, html):
@@ -687,7 +744,7 @@ def build_article(p, lang):
     body, toc = add_heading_ids(L["body"])
     body = wrap_tables(body, lang)
     if "app" not in post_cats(p):  # články o aplikácii majú vlastné odkazy
-        kind = "shelf" if "storage" in post_cats(p) else "general"
+        kind = promo_kind(p)
         body = insert_promo(body, app_promo(lang, "../../", f"blog-inline-{p['id']}-{lang}"[:40], kind))
     faq = L.get("faq") or []
     total_words = words(L["summary"]) + words(body) + sum(words(q["q"]) + words(q["a"]) for q in faq)
@@ -750,7 +807,7 @@ def build_article(p, lang):
     if img:
         alt = L.get("image_alt", "")
         og = {"url": f"{SITE}/{img.get('share') or img['file']}", "w": img["width"], "h": img["height"], "alt": alt}
-        srcs = [(img.get("thumb"), 640), (variant(img["file"], 960), 960), (img["file"], img["width"])]
+        srcs = [(img.get("thumb"), 640), (variant(img["file"], 960), 960), (variant(img["file"], 1100), 1100), (img["file"], img["width"])]
         srcset = ", ".join(f"../../{f} {w}w" for f, w in srcs if f)
         hero = (f'\n      <figure class="post-hero"><img src="../../{img["file"]}" srcset="{srcset}" '
                 f'sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="{e(alt)}" '
@@ -898,6 +955,29 @@ def file_date(rel):
     return date.fromtimestamp(f.stat().st_mtime).isoformat() if f.is_file() else None
 
 
+LASTMOD_CACHE = ROOT / "_blog" / "lastmod.json"
+
+
+def content_date(url, rel, fallback):
+    """Audit 12. 12. 2026: dátum zmeny ručne písanej stránky len pri zmene obsahu (<main>), nie pri zmene
+    hlavičky či päty – inak by Google prestal dátumom v sitemap veriť. Odtlačky sú v _blog/lastmod.json."""
+    import hashlib, datetime
+    try:
+        cache = json.loads(LASTMOD_CACHE.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        cache = {}
+    txt = (ROOT / rel).read_text(encoding="utf-8")
+    m = re.search(r"<main.*?</main>", txt, flags=re.S)
+    h = hashlib.sha1((m.group(0) if m else txt).encode("utf-8")).hexdigest()[:16]
+    old = cache.get(url)
+    if old and old[0] == h:
+        return old[1]
+    d = fallback if not old else datetime.date.today().isoformat()
+    cache[url] = [h, d]
+    LASTMOD_CACHE.write_text(json.dumps(cache, indent=1, sort_keys=True), encoding="utf-8")
+    return d
+
+
 def build_sitemap(posts, extra_groups=(), extra_lastmod=None):
     groups = [{l: f"{SITE}/{l}/" for l in LANGS}]
     for page in ("support", "privacy", "accessibility", "about", "legal", "shoppie-1-2", "podporte"):
@@ -916,7 +996,7 @@ def build_sitemap(posts, extra_groups=(), extra_lastmod=None):
         for name in STATIC_PAGES:
             u = f"{SITE}/{l}/" + ("" if name == "index.html" else name)
             if u not in lastmod:
-                d = file_date(f"{l}/{name}")
+                d = content_date(u, f"{l}/{name}", file_date(f"{l}/{name}"))
                 if d:
                     lastmod[u] = d
     # zoznamy (…/blog/, …/funkcie/, …/navody/, …/nastroje/): najnovší dátum položky v nich

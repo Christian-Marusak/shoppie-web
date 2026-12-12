@@ -146,8 +146,9 @@
     <nav class="main-nav" aria-label="Hlavní menu"><a href="../">Úvod</a><a href="../funkcie/">Funkce</a><a href="../navody/">Návody</a><a href="../blog/" aria-current="page">Blog</a><a href="../nastroje/">Nástroje</a><a href="../trvanlivost/">Trvanlivost</a><a href="../support.html">Podpora</a></nav>
     <div class="header-end">
       <a class="nav-get" href="https://apps.apple.com/cz/app/id6832107172?l=cs&amp;pt=129726386&amp;ct=web-head-cs&amp;mt=8">Stáhnout<span class="sr-only"> – Stáhnout v App Store</span></a>
-      <nav aria-label="Jazyk">
-        <ul class="lang">
+      <nav class="lang-dd" aria-label="Jazyk">
+        <button type="button" class="lang-btn" aria-controls="lang-list" aria-expanded="false" aria-label="Jazyk: Čeština">CS</button>
+        <ul class="lang" id="lang-list">
           <li><a href="../../sk/blog/shoppie-1-2-co-je-nove.html" hreflang="sk" lang="sk" title="Slovenčina"><span aria-hidden="true">SK</span><span class="sr-only">Slovenčina</span></a></li><li><a href="../../cs/blog/shoppie-1-2-co-je-noveho.html" hreflang="cs" lang="cs" title="Čeština" aria-current="true"><span aria-hidden="true">CS</span><span class="sr-only">Čeština</span></a></li><li><a href="../../en/blog/whats-new-in-shoppie-1-2.html" hreflang="en" lang="en" title="English"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a></li><li><a href="../../de/blog/shoppie-1-2-was-ist-neu.html" hreflang="de" lang="de" title="Deutsch"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a></li>
         </ul>
       </nav>
@@ -168,7 +169,7 @@
       <p class="post-cats"><a href="./#cat-app">Aplikace Shoppie</a></p>
       <h1>Shoppie 1.2: co je nového v nákupním seznamu pro iPhone</h1>
       <p class="meta">Autor <a href="../about.html" rel="author">Christián Marušák</a> · Publikováno <time datetime="2026-12-10">10. prosince 2026</time> · 5 min čtení</p>
-      <figure class="post-hero"><img src="../../assets/blog/shoppie-1-2-novinky.webp" srcset="../../assets/blog/shoppie-1-2-novinky-640.webp 640w, ../../assets/blog/shoppie-1-2-novinky-960.webp 960w, ../../assets/blog/shoppie-1-2-novinky.webp 1600w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Ikony novinek v Shoppie 1.2: hvězdičky, věrnostní karta a recept." width="1600" height="900" fetchpriority="high"></figure>
+      <figure class="post-hero"><img src="../../assets/blog/shoppie-1-2-novinky.webp" srcset="../../assets/blog/shoppie-1-2-novinky-640.webp 640w, ../../assets/blog/shoppie-1-2-novinky-960.webp 960w, ../../assets/blog/shoppie-1-2-novinky-1100.webp 1100w, ../../assets/blog/shoppie-1-2-novinky.webp 1600w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Ikony novinek v Shoppie 1.2: hvězdičky, věrnostní karta a recept." width="1600" height="900" fetchpriority="high"></figure>
       <aside class="post-summary" aria-label="Stručně"><h2>Stručně</h2><p>Shoppie 1.2 je největší aktualizace aplikace na nákupní seznam pro iPhone. Přibyly štítky místo více seznamů, režim v obchodě, nákup na zamčené obrazovce, věrnostní karty, recept do seznamu, widget, statistiky výdajů a odhad nákupu. Aktualizace je zdarma a ve společné domácnosti ji potřebují všichni.</p></aside>
       <nav class="post-toc" aria-label="Obsah článku"><h2>Obsah článku</h2><ol><li><a href="#co-je-noveho-v-shoppie-1-2-ve-zkratce">Co je nového v Shoppie 1.2 ve zkratce?</a></li><li><a href="#co-se-stalo-s-dalsimi-seznamy">Co se stalo s dalšími seznamy?</a></li><li><a href="#jak-funguje-rezim-v-obchode">Jak funguje režim v obchodě?</a></li><li><a href="#kde-jsou-vernostni-karty-a-jak-je-prenest">Kde jsou věrnostní karty a jak je přenést?</a></li><li><a href="#jak-dostat-recept-do-nakupniho-seznamu">Jak dostat recept do nákupního seznamu?</a></li><li><a href="#kolik-utratite-za-nakupy-statistiky-a-odhad-nakupu">Kolik utratíte za nákupy? Statistiky a odhad nákupu</a></li><li><a href="#co-dalsiho-je-ve-verzi-1-2-nove">Co dalšího je ve verzi 1.2 nové?</a></li><li><a href="#jak-aktualizovat-na-shoppie-1-2">Jak aktualizovat na Shoppie 1.2?</a></li></ol></nav>
       <div class="post-body">
@@ -176,14 +177,14 @@
 <h2 id="co-je-noveho-v-shoppie-1-2-ve-zkratce">Co je nového v Shoppie 1.2 ve zkratce?</h2>
 <p>Shoppie 1.2 přináší štítky místo více seznamů, režim v obchodě, nákup na zamčené obrazovce, věrnostní karty, recept do seznamu, widget na plochu, poznámky k položkám, statistiky výdajů a odhad ceny nákupu. Aplikace je navíc i německy. Všechno je zdarma, bez reklam a bez registrace.</p>
 <div class="table-wrap" role="region" aria-label="Tabulka: Co je nového v Shoppie 1.2 ve zkratce?" tabindex="0"><table><tr><th>Novinka</th><th>Co dělá</th><th>Kde ji najdete</th></tr>
-<tr><td>Štítky</td><td>Jeden seznam na všechno, věci rozlišíte štítkem</td><td>Řada štítků nad seznamem</td></tr>
-<tr><td>Režim v obchodě</td><td>Seřadí seznam podle oddělení prodejny</td><td>Tlačítko Spustit režim v obchodě</td></tr>
+<tr><td class="nw">Štítky</td><td>Jeden seznam na všechno, věci rozlišíte štítkem</td><td>Řada štítků nad seznamem</td></tr>
+<tr><td class="nw">Režim v obchodě</td><td>Seřadí seznam podle oddělení prodejny</td><td>Tlačítko Spustit režim v obchodě</td></tr>
 <tr><td>Zamčená obrazovka</td><td>Další položky odškrtnete bez odemčení</td><td>Během režimu v obchodě</td></tr>
-<tr><td>Věrnostní karty</td><td>Karty obchodů přímo v Shoppie</td><td>Nastavení → Věrnostní karty</td></tr>
+<tr><td class="nw">Věrnostní karty</td><td>Karty obchodů přímo v Shoppie</td><td>Nastavení → Věrnostní karty</td></tr>
 <tr><td>Recept do seznamu</td><td>Suroviny z receptu bez přepisování</td><td>Recept z fotky nebo Sdílet → Shoppie</td></tr>
-<tr><td>Widget</td><td>Seznam na ploše iPhonu</td><td>Plocha iPhonu → přidat widget</td></tr>
-<tr><td>Statistiky</td><td>Kolik nakupujete a kolik utratíte</td><td>Historie → ikona grafu</td></tr>
-<tr><td>Odhad nákupu</td><td>Kolik asi zaplatíte za aktuální seznam</td><td>Pod seznamem</td></tr></table></div>
+<tr><td class="nw">Widget</td><td>Seznam na ploše iPhonu</td><td>Plocha iPhonu → přidat widget</td></tr>
+<tr><td class="nw">Statistiky</td><td>Kolik nakupujete a kolik utratíte</td><td>Historie → ikona grafu</td></tr>
+<tr><td class="nw">Odhad nákupu</td><td>Kolik asi zaplatíte za aktuální seznam</td><td class="nw">Pod seznamem</td></tr></table></div>
 <p>Přehled novinek si kdykoli znovu otevřete v <strong>Nastavení → O aplikaci → Co je nového v Shoppie 1.2</strong>.</p>
 <h2 id="co-se-stalo-s-dalsimi-seznamy">Co se stalo s dalšími seznamy?</h2>
 <p>Další seznamy se v Shoppie 1.2 změnily na štítky a nic se nesmazalo. Domácnost má teď jeden nákupní seznam a věci z drogerie, na zahradu nebo na chatu označíte štítkem. Klepnutím na štítek nad seznamem uvidíte jen jeho věci, dalším klepnutím zase všechno.</p>

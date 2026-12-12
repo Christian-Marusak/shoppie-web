@@ -146,8 +146,9 @@
     <nav class="main-nav" aria-label="Hlavní menu"><a href="../">Úvod</a><a href="../funkcie/">Funkce</a><a href="../navody/">Návody</a><a href="../blog/" aria-current="page">Blog</a><a href="../nastroje/">Nástroje</a><a href="../trvanlivost/">Trvanlivost</a><a href="../support.html">Podpora</a></nav>
     <div class="header-end">
       <a class="nav-get" href="https://apps.apple.com/cz/app/id6832107172?l=cs&amp;pt=129726386&amp;ct=web-head-cs&amp;mt=8">Stáhnout<span class="sr-only"> – Stáhnout v App Store</span></a>
-      <nav aria-label="Jazyk">
-        <ul class="lang">
+      <nav class="lang-dd" aria-label="Jazyk">
+        <button type="button" class="lang-btn" aria-controls="lang-list" aria-expanded="false" aria-label="Jazyk: Čeština">CS</button>
+        <ul class="lang" id="lang-list">
           <li><a href="../../sk/blog/ako-sledovat-vydavky-na-potraviny.html" hreflang="sk" lang="sk" title="Slovenčina"><span aria-hidden="true">SK</span><span class="sr-only">Slovenčina</span></a></li><li><a href="../../cs/blog/jak-sledovat-vydaje-za-potraviny.html" hreflang="cs" lang="cs" title="Čeština" aria-current="true"><span aria-hidden="true">CS</span><span class="sr-only">Čeština</span></a></li><li><a href="../../en/blog/track-grocery-spending.html" hreflang="en" lang="en" title="English"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a></li><li><a href="../../de/blog/lebensmittelausgaben-pro-monat.html" hreflang="de" lang="de" title="Deutsch"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a></li>
         </ul>
       </nav>
@@ -168,7 +169,7 @@
       <p class="post-cats"><a href="./#cat-saving">Šetření a nákupy</a> <a href="./#cat-app">Aplikace Shoppie</a></p>
       <h1>Jak sledovat výdaje za potraviny: 4 způsoby porovnané</h1>
       <p class="meta">Autor <a href="../about.html" rel="author">Christián Marušák</a> · Publikováno <time datetime="2026-12-10">10. prosince 2026</time> · 4 min čtení</p>
-      <figure class="post-hero"><img src="../../assets/blog/sledovat-vydavky-na-potraviny.webp" srcset="../../assets/blog/sledovat-vydavky-na-potraviny-640.webp 640w, ../../assets/blog/sledovat-vydavky-na-potraviny-960.webp 960w, ../../assets/blog/sledovat-vydavky-na-potraviny.webp 1600w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Ikony sledování výdajů za potraviny: graf, euro a účtenka." width="1600" height="900" fetchpriority="high"></figure>
+      <figure class="post-hero"><img src="../../assets/blog/sledovat-vydavky-na-potraviny.webp" srcset="../../assets/blog/sledovat-vydavky-na-potraviny-640.webp 640w, ../../assets/blog/sledovat-vydavky-na-potraviny-960.webp 960w, ../../assets/blog/sledovat-vydavky-na-potraviny-1100.webp 1100w, ../../assets/blog/sledovat-vydavky-na-potraviny.webp 1600w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Ikony sledování výdajů za potraviny: graf, euro a účtenka." width="1600" height="900" fetchpriority="high"></figure>
       <aside class="post-summary" aria-label="Stručně"><h2>Stručně</h2><p>Výdaje za potraviny můžete sledovat v sešitu, v tabulce, přes kategorie v internetovém bankovnictví nebo skenováním účtenek. Nejpřesnější jsou účtenky, nejméně práce dá bankovnictví. Po měsíci se porovnejte s průměrem zhruba 3 340 Kč na osobu měsíčně (ČSÚ, 2025).</p></aside>
       <nav class="post-toc" aria-label="Obsah článku"><h2>Obsah článku</h2><ol><li><a href="#proc-sledovat-vydaje-prave-za-jidlo">Proč sledovat výdaje právě za jídlo?</a></li><li><a href="#4-zpusoby-sledovani-porovnani">4 způsoby sledování: porovnání</a></li><li><a href="#sesit-nebo-tabulka-nejlevnejsi-zacatek">Sešit nebo tabulka: nejlevnější začátek</a></li><li><a href="#internetove-bankovnictvi-bez-namahy-ale-s-mezerami">Internetové bankovnictví: bez námahy, ale s mezerami</a></li><li><a href="#co-z-cisel-po-mesici-zjistite">Co z čísel po měsíci zjistíte</a></li><li><a href="#jak-vydaje-ukaze-shoppie">Jak výdaje ukáže Shoppie</a></li></ol></nav>
       <div class="post-body">
@@ -179,9 +180,9 @@
 <h2 id="4-zpusoby-sledovani-porovnani">4 způsoby sledování: porovnání</h2>
 <p>Každý způsob má jinou náročnost i přesnost. Sešit a tabulka ukážou všechno, co zapíšete, ale chtějí disciplínu. Bankovnictví nevyžaduje práci, nevidí však hotovost ani obsah nákupu. Skenování účtenek je rychlé a ukáže i jednotlivé produkty.</p>
 <div class="table-wrap" role="region" aria-label="Tabulka: 4 způsoby sledování: porovnání" tabindex="0" style="--tw: 32em"><table><tr><th>Způsob</th><th>Čas týdně</th><th>Co uvidíte</th><th>Slabina</th></tr>
-<tr><td>Sešit a účtenky v obálce</td><td>asi 10 minut</td><td>částky za nákupy</td><td>snadno se na něj zapomene</td></tr>
-<tr><td>Tabulka (Excel, Tabulky Google)</td><td>10 až 15 minut</td><td>částky, kategorie, grafy</td><td>přepisování z účtenek</td></tr>
-<tr><td>Kategorie v internetovém bankovnictví</td><td>skoro nic</td><td>kolik jste zaplatili ve kterém obchodě</td><td>nevidí hotovost ani to, co jste koupili</td></tr>
+<tr><td>Sešit a účtenky v obálce</td><td class="nw">asi 10 minut</td><td class="nw">částky za nákupy</td><td>snadno se na něj zapomene</td></tr>
+<tr><td>Tabulka (Excel, Tabulky Google)</td><td class="nw">10 až 15 minut</td><td>částky, kategorie, grafy</td><td>přepisování z účtenek</td></tr>
+<tr><td>Kategorie v internetovém bankovnictví</td><td class="nw">skoro nic</td><td>kolik jste zaplatili ve kterém obchodě</td><td>nevidí hotovost ani to, co jste koupili</td></tr>
 <tr><td>Skenování účtenek v mobilu</td><td>pár vteřin na nákup</td><td>produkty, ceny i slevy</td><td>účtenku je třeba vyfotit hned</td></tr></table></div>
 <p>Časy jsou náš odhad pro domácnost, která nakupuje dvakrát až čtyřikrát týdně.</p>
 <h2 id="sesit-nebo-tabulka-nejlevnejsi-zacatek">Sešit nebo tabulka: nejlevnější začátek</h2>

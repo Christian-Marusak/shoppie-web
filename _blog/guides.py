@@ -224,6 +224,15 @@ def build_guide(g, lang, by_id):
             href, name, kl = f"../funkcie/{R['slug']}.html", R.get("name") or R["title"], t["kind_feature"]
         cards.append(f'''
           <li><a class="card howto-card rec-card" href="{href}"><span class="rec-kind">{kl}</span><h3>{e(name)}</h3><p>{e(R['description'])}</p></a></li>''')
+    # Audit 12. 12. 2026: jeden blok na konci – súvisiace návody pridáme ku kartám „Odporúčame“ (spolu max. 4)
+    seen = {r["id"] for r in rel} & set(g.get("recommended", []))
+    for r in rel:
+        if len(cards) >= 3 or r["id"] in seen or any(f'href="{r["langs"][lang]["slug"]}.html"' in c for c in cards):
+            continue
+        R = r["langs"][lang]
+        cards.append(f'''
+          <li><a class="card howto-card rec-card" href="{R['slug']}.html"><span class="rec-kind">{t["kind_guide"]}</span><h3>{e(R['title'])}</h3><p>{e(R['description'])}</p></a></li>''')
+    cards = cards[:3]
     if cards:
         rec_html = (f'\n      <section class="howto-rec" aria-labelledby="rec-h">\n        <h2 id="rec-h">{t["rec"]}</h2>'
                     f'\n        <ul class="howto-list">{"".join(cards)}\n        </ul>\n      </section>')
@@ -251,9 +260,10 @@ def build_guide(g, lang, by_id):
     <nav class="crumbs" aria-label="Breadcrumb"><a href="../">{b.T[lang]['home']}</a> › <a href="./">{t['h1']}</a> › {e(t['groups'][g['group']])}</nav>
     <article>
       <h1>{e(L['title'])}{new_badge(g, lang)}</h1>
-      <p class="meta">{meta}{n_steps(len(L['steps']), lang)}</p>{b.app_promo(lang, '../../', ('navod-top-' + g['id'] + '-' + lang)[:40], 'guide')}      <aside class="post-summary" aria-label="{t['summary']}"><h2>{t['summary']}</h2><p>{L['summary']}</p></aside>{note_html(lang)}{video_html}
+      <p class="meta">{meta}{n_steps(len(L['steps']), lang)}</p>
+      <aside class="post-summary" aria-label="{t['summary']}"><h2>{t['summary']}</h2><p>{L['summary']}</p></aside>{note_html(lang)}{video_html}{b.app_promo(lang, '../../', ('navod-top-' + g['id'] + '-' + lang)[:40], 'guide')}
       <ol class="howto-steps">{''.join(steps_html)}
-      </ol>{feat_html}{faq_html}{rel_html}{rec_html}
+      </ol>{feat_html}{faq_html}{rec_html or rel_html}
       <p class="howto-more">{t['more']} <a href="../support.html">{t['support']}</a>.</p>
       <aside class="post-cta">
         {b.cta_logo(lang)}

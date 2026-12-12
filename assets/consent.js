@@ -1,6 +1,6 @@
-/* Cookie lišta a Google Analytics 4.
-   GA sa načíta AŽ po kliknutí na „Prijať“. Bez súhlasu sa nič nenačíta a nič sa neukladá okrem voľby
-   v localStorage. Voľbu zmeníte odkazom „Cookies“ v pätičke. Meriace ID je nižšie (GA_ID). */
+/* Cookie lišta a Google Analytics 4 v rozšírenom režime súhlasu (od 10. 12. 2026): GA sa načíta vždy, ale kým
+   návštevník neklikne „Prijať“, nepoužíva cookies ani identifikátory (len anonymné signály). Voľba sa ukladá
+   v localStorage a zmeníte ju odkazom „Cookies“ v pätičke. Meriace ID je nižšie (GA_ID). */
 /* Výber jazyka: z tlačidiel SK/CS/EN/DE urobí rozbaľovacie menu (6. 12. 2026, aby sa hlavička zmestila na mobil). */
 (function langMenu() {
   if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', langMenu); return; }
@@ -9,7 +9,8 @@
   var cur = ul.querySelector('a[aria-current="true"]');
   var code = cur ? (cur.querySelector('[aria-hidden="true"]') || cur).textContent.trim() : 'Lang';
   var nav = ul.parentNode;
-  var btn = document.createElement('button');
+  // Tlačidlo už býva priamo v HTML (build.py, 12. 12. 2026 – hlavička neposkočí); inak ho vytvoríme.
+  var btn = nav.querySelector('.lang-btn') || document.createElement('button');
   btn.type = 'button'; btn.className = 'lang-btn';
   // Vzor „disclosure“: tlačidlo len ukáže/skryje zoznam odkazov (nie je to menu s šípkami, preto bez aria-haspopup).
   if (!ul.id) ul.id = 'lang-list';
@@ -17,7 +18,7 @@
   btn.setAttribute('aria-label', (nav.getAttribute('aria-label') || 'Language') + ': ' + (cur ? cur.title : code));
   btn.textContent = code;
   nav.classList.add('lang-dd');
-  nav.insertBefore(btn, ul);
+  if (!btn.parentNode) nav.insertBefore(btn, ul);
   function set(open) { ul.classList.toggle('open', open); btn.setAttribute('aria-expanded', open ? 'true' : 'false'); }
   btn.addEventListener('click', function (e) { e.stopPropagation(); set(!ul.classList.contains('open')); });
   document.addEventListener('click', function (e) { if (!nav.contains(e.target)) set(false); });
@@ -59,7 +60,8 @@
     de: ['Shoppie gibt es derzeit nur fürs iPhone.', 'Folgen Sie uns auf Facebook']
   }[l] || ['Shoppie is only for iPhone for now.', 'Follow us on Facebook'];
   document.documentElement.classList.add('is-android');
-  var badges = document.querySelectorAll('main .store-badge, .site-footer .store-badge');
+  // Len pri prvom tlačidle na stránke (audit 12. 12. 2026: trikrát tá istá veta pôsobila ako spam).
+  var badges = [document.querySelector('main .store-badge') || document.querySelector('.site-footer .store-badge')].filter(Boolean);
   for (var i = 0; i < badges.length; i++) {
     var p = document.createElement('p');
     p.className = 'android-note';
@@ -120,7 +122,7 @@
     gtag('js', new Date());
     gtag('config', GA_ID, { allow_google_signals: false, allow_ad_personalization_signals: false });
     // Samotný skript gtag.js (~186 KB) sa stiahne až po načítaní stránky, keď je prehliadač voľný,
-    // alebo pri prvom ťuknutí/posune – aby nebrzdil zobrazenie webu (11. 12. 2026). Udalosti dovtedy čakajú v dataLayer.
+    // alebo pri prvom posune (nie pri ťuknutí – nebrzdí ho) – aby nebrzdil zobrazenie webu (11. 12. 2026). Udalosti dovtedy čakajú v dataLayer.
     var injected = false;
     function inject() {
       if (injected) return;
@@ -130,7 +132,7 @@
       s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
       document.head.appendChild(s);
     }
-    ['pointerdown', 'keydown', 'scroll'].forEach(function (ev) {
+    ['keydown', 'scroll'].forEach(function (ev) {
       window.addEventListener(ev, inject, { once: true, passive: true });
     });
     function idle() { (window.requestIdleCallback || function (f) { setTimeout(f, 1500); })(inject, { timeout: 3000 }); }

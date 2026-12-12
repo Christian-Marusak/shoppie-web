@@ -146,8 +146,9 @@
     <nav class="main-nav" aria-label="Hlavní menu"><a href="../">Úvod</a><a href="../funkcie/">Funkce</a><a href="../navody/">Návody</a><a href="../blog/" aria-current="page">Blog</a><a href="../nastroje/">Nástroje</a><a href="../trvanlivost/">Trvanlivost</a><a href="../support.html">Podpora</a></nav>
     <div class="header-end">
       <a class="nav-get" href="https://apps.apple.com/cz/app/id6832107172?l=cs&amp;pt=129726386&amp;ct=web-head-cs&amp;mt=8">Stáhnout<span class="sr-only"> – Stáhnout v App Store</span></a>
-      <nav aria-label="Jazyk">
-        <ul class="lang">
+      <nav class="lang-dd" aria-label="Jazyk">
+        <button type="button" class="lang-btn" aria-controls="lang-list" aria-expanded="false" aria-label="Jazyk: Čeština">CS</button>
+        <ul class="lang" id="lang-list">
           <li><a href="../../sk/blog/nakupny-zoznam-z-receptu.html" hreflang="sk" lang="sk" title="Slovenčina"><span aria-hidden="true">SK</span><span class="sr-only">Slovenčina</span></a></li><li><a href="../../cs/blog/nakupni-seznam-z-receptu.html" hreflang="cs" lang="cs" title="Čeština" aria-current="true"><span aria-hidden="true">CS</span><span class="sr-only">Čeština</span></a></li><li><a href="../../en/blog/recipe-to-grocery-list.html" hreflang="en" lang="en" title="English"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a></li><li><a href="../../de/blog/einkaufsliste-aus-rezept.html" hreflang="de" lang="de" title="Deutsch"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a></li>
         </ul>
       </nav>
@@ -168,7 +169,7 @@
       <p class="post-cats"><a href="./#cat-saving">Šetření a nákupy</a> <a href="./#cat-app">Aplikace Shoppie</a></p>
       <h1>Nákupní seznam z receptu: postup, přepočet porcí a týden</h1>
       <p class="meta">Autor <a href="../about.html" rel="author">Christián Marušák</a> · Publikováno <time datetime="2026-12-10">10. prosince 2026</time> · 4 min čtení</p>
-      <figure class="post-hero"><img src="../../assets/blog/nakupny-zoznam-z-receptu.webp" srcset="../../assets/blog/nakupny-zoznam-z-receptu-640.webp 640w, ../../assets/blog/nakupny-zoznam-z-receptu-960.webp 960w, ../../assets/blog/nakupny-zoznam-z-receptu.webp 1600w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Ikony receptu do nákupního seznamu: miska s jídlem, poznámka a nákupní košík." width="1600" height="900" fetchpriority="high"></figure>
+      <figure class="post-hero"><img src="../../assets/blog/nakupny-zoznam-z-receptu.webp" srcset="../../assets/blog/nakupny-zoznam-z-receptu-640.webp 640w, ../../assets/blog/nakupny-zoznam-z-receptu-960.webp 960w, ../../assets/blog/nakupny-zoznam-z-receptu-1100.webp 1100w, ../../assets/blog/nakupny-zoznam-z-receptu.webp 1600w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Ikony receptu do nákupního seznamu: miska s jídlem, poznámka a nákupní košík." width="1600" height="900" fetchpriority="high"></figure>
       <aside class="post-summary" aria-label="Stručně"><h2>Stručně</h2><p>Nákupní seznam z receptu uděláte ve třech krocích: vypište suroviny, přepočítejte je na svůj počet porcí a vyškrtněte, co máte doma. U více receptů stejné suroviny sečtěte do jednoho řádku. V iPhonu pomůže kopírování textu z fotky nebo aplikace, která suroviny z receptu přečte sama.</p></aside>
       <nav class="post-toc" aria-label="Obsah článku"><h2>Obsah článku</h2><ol><li><a href="#jak-udelat-nakupni-seznam-z-receptu">Jak udělat nákupní seznam z receptu?</a></li><li><a href="#jak-prepocitat-recept-na-jiny-pocet-porci">Jak přepočítat recept na jiný počet porcí?</a></li><li><a href="#jak-dostat-do-seznamu-recept-z-kucharky-nebo-od-babicky">Jak dostat do seznamu recept z kuchařky nebo od babičky?</a></li><li><a href="#jak-spojit-vic-receptu-na-tyden-do-jednoho-seznamu">Jak spojit víc receptů na týden do jednoho seznamu?</a></li><li><a href="#jak-pridat-recept-do-seznamu-v-shoppie">Jak přidat recept do seznamu v Shoppie?</a></li></ol></nav>
       <div class="post-body">
@@ -182,11 +183,11 @@
 <h2 id="jak-prepocitat-recept-na-jiny-pocet-porci">Jak přepočítat recept na jiný počet porcí?</h2>
 <p>Vydělte počet porcí, které chcete, počtem porcí v receptu. Výsledek je číslo, kterým vynásobíte každou surovinu. Recept pro 4 osoby, který chcete pro 6, násobíte 1,5. Pro 2 osoby násobíte 0,5. Kusové suroviny, třeba vejce, zaokrouhlete podle velikosti.</p>
 <div class="table-wrap" role="region" aria-label="Tabulka: Jak přepočítat recept na jiný počet porcí?" tabindex="0" style="--tw: 32em"><table><tr><th>Surovina</th><th>Recept pro 4</th><th>Pro 2 (× 0,5)</th><th>Pro 6 (× 1,5)</th></tr>
-<tr><td>Hladká mouka</td><td>400 g</td><td>200 g</td><td>600 g</td></tr>
-<tr><td>Mléko</td><td>500 ml</td><td>250 ml</td><td>750 ml</td></tr>
-<tr><td>Vejce</td><td>3 ks</td><td>1–2 ks</td><td>4–5 ks</td></tr>
-<tr><td>Máslo</td><td>50 g</td><td>25 g</td><td>75 g</td></tr>
-<tr><td>Sůl</td><td>1 lžička</td><td>½ lžičky</td><td>1 lžička, dochutit</td></tr></table></div>
+<tr><td class="nw">Hladká mouka</td><td class="nw">400 g</td><td class="nw">200 g</td><td class="nw">600 g</td></tr>
+<tr><td class="nw">Mléko</td><td class="nw">500 ml</td><td class="nw">250 ml</td><td class="nw">750 ml</td></tr>
+<tr><td class="nw">Vejce</td><td class="nw">3 ks</td><td class="nw">1–2 ks</td><td class="nw">4–5 ks</td></tr>
+<tr><td class="nw">Máslo</td><td class="nw">50 g</td><td class="nw">25 g</td><td class="nw">75 g</td></tr>
+<tr><td class="nw">Sůl</td><td class="nw">1 lžička</td><td class="nw">½ lžičky</td><td>1 lžička, dochutit</td></tr></table></div>
 <p>Sůl, koření a česnek nenásobte naslepo, přidejte raději méně a dochuťte. U koláčů a buchet se s počtem porcí mění i velikost plechu a doba pečení, proto je jistější upéct dva menší plechy než jeden obří.</p>
 <h2 id="jak-dostat-do-seznamu-recept-z-kucharky-nebo-od-babicky">Jak dostat do seznamu recept z kuchařky nebo od babičky?</h2>
 <p>Recept na papíře nemusíte přepisovat ručně. iPhone umí zkopírovat text z fotky funkcí Živý text: stránku vyfotíte, podržíte prst na textu a suroviny zkopírujete do poznámek nebo do seznamu. Text psaný rukou si po zkopírování vždy zkontrolujte.</p>

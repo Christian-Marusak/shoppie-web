@@ -145,8 +145,9 @@
     <nav class="main-nav" aria-label="Hauptmenü"><a href="../">Startseite</a><a href="../funkcie/">Funktionen</a><a href="../navody/">Anleitungen</a><a href="../blog/" aria-current="page">Blog</a><a href="../nastroje/">Tools</a><a href="../trvanlivost/">Haltbarkeit</a><a href="../support.html">Hilfe</a></nav>
     <div class="header-end">
       <a class="nav-get" href="https://apps.apple.com/de/app/id6832107172?l=de&amp;pt=129726386&amp;ct=web-head-de&amp;mt=8">Laden<span class="sr-only"> – Laden im App Store</span></a>
-      <nav aria-label="Sprache">
-        <ul class="lang">
+      <nav class="lang-dd" aria-label="Sprache">
+        <button type="button" class="lang-btn" aria-controls="lang-list" aria-expanded="false" aria-label="Sprache: Deutsch">DE</button>
+        <ul class="lang" id="lang-list">
           <li><a href="../../sk/blog/shoppie-1-2-co-je-nove.html" hreflang="sk" lang="sk" title="Slovenčina"><span aria-hidden="true">SK</span><span class="sr-only">Slovenčina</span></a></li><li><a href="../../cs/blog/shoppie-1-2-co-je-noveho.html" hreflang="cs" lang="cs" title="Čeština"><span aria-hidden="true">CS</span><span class="sr-only">Čeština</span></a></li><li><a href="../../en/blog/whats-new-in-shoppie-1-2.html" hreflang="en" lang="en" title="English"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a></li><li><a href="../../de/blog/shoppie-1-2-was-ist-neu.html" hreflang="de" lang="de" title="Deutsch" aria-current="true"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a></li>
         </ul>
       </nav>
@@ -167,7 +168,7 @@
       <p class="post-cats"><a href="./#cat-app">Die App Shoppie</a></p>
       <h1>Shoppie 1.2: Das ist neu in der Einkaufsliste-App fürs iPhone</h1>
       <p class="meta">Autor <a href="../about.html" rel="author">Christián Marušák</a> · Veröffentlicht am <time datetime="2026-12-10">10. Dezember 2026</time> · 5 Min. Lesezeit</p>
-      <figure class="post-hero"><img src="../../assets/blog/shoppie-1-2-novinky.webp" srcset="../../assets/blog/shoppie-1-2-novinky-640.webp 640w, ../../assets/blog/shoppie-1-2-novinky-960.webp 960w, ../../assets/blog/shoppie-1-2-novinky.webp 1600w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Symbole für die Neuerungen in Shoppie 1.2: Sterne, Kundenkarte und Rezept." width="1600" height="900" fetchpriority="high"></figure>
+      <figure class="post-hero"><img src="../../assets/blog/shoppie-1-2-novinky.webp" srcset="../../assets/blog/shoppie-1-2-novinky-640.webp 640w, ../../assets/blog/shoppie-1-2-novinky-960.webp 960w, ../../assets/blog/shoppie-1-2-novinky-1100.webp 1100w, ../../assets/blog/shoppie-1-2-novinky.webp 1600w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Symbole für die Neuerungen in Shoppie 1.2: Sterne, Kundenkarte und Rezept." width="1600" height="900" fetchpriority="high"></figure>
       <aside class="post-summary" aria-label="Kurz gesagt"><h2>Kurz gesagt</h2><p>Shoppie 1.2 ist das größte Update der Einkaufsliste-App fürs iPhone und die erste Version auf Deutsch. Neu sind Tags statt mehrerer Listen, der Einkaufsmodus, Einkaufen vom Sperrbildschirm, Kundenkarten, Rezepte auf die Liste, ein Widget, eine Ausgaben-Statistik und eine Kostenschätzung. Das Update ist kostenlos.</p></aside>
       <nav class="post-toc" aria-label="Inhalt"><h2>Inhalt</h2><ol><li><a href="#was-ist-neu-in-shoppie-1-2">Was ist neu in Shoppie 1.2?</a></li><li><a href="#was-ist-mit-meinen-anderen-listen-passiert">Was ist mit meinen anderen Listen passiert?</a></li><li><a href="#wie-funktioniert-der-einkaufsmodus">Wie funktioniert der Einkaufsmodus?</a></li><li><a href="#wo-sind-die-kundenkarten-und-wie-ubertrage-ich-sie">Wo sind die Kundenkarten und wie übertrage ich sie?</a></li><li><a href="#wie-kommt-ein-rezept-auf-die-einkaufsliste">Wie kommt ein Rezept auf die Einkaufsliste?</a></li><li><a href="#wie-viel-geben-sie-fur-lebensmittel-aus-statistik-und-kostenschatzung">Wie viel geben Sie für Lebensmittel aus? Statistik und Kostenschätzung</a></li><li><a href="#was-ist-in-1-2-noch-neu">Was ist in 1.2 noch neu?</a></li><li><a href="#wie-aktualisiere-ich-auf-shoppie-1-2">Wie aktualisiere ich auf Shoppie 1.2?</a></li></ol></nav>
       <div class="post-body">
@@ -175,14 +176,14 @@
 <h2 id="was-ist-neu-in-shoppie-1-2">Was ist neu in Shoppie 1.2?</h2>
 <p>Shoppie 1.2 bringt Tags statt mehrerer Listen, den Einkaufsmodus, Einkaufen vom Sperrbildschirm, Kundenkarten, Rezepte auf die Liste, ein Widget für den Home-Bildschirm, Notizen zu Artikeln, eine Ausgaben-Statistik und eine Kostenschätzung für den Einkauf. Außerdem spricht Shoppie jetzt Deutsch. Alles ist kostenlos, ohne Werbung und ohne Anmeldung.</p>
 <div class="table-wrap" role="region" aria-label="Tabelle: Was ist neu in Shoppie 1.2?" tabindex="0"><table><tr><th>Neu</th><th>Was es macht</th><th>Wo Sie es finden</th></tr>
-<tr><td>Tags</td><td>Eine Liste für alles, sortiert nach Tag</td><td>Reihe mit Tags über der Liste</td></tr>
-<tr><td>Einkaufsmodus</td><td>Sortiert die Liste nach den Gängen im Laden</td><td>Taste Einkaufsmodus starten</td></tr>
-<tr><td>Sperrbildschirm</td><td>Nächste Artikel abhaken, ohne zu entsperren</td><td>Während des Einkaufsmodus</td></tr>
-<tr><td>Kundenkarten</td><td>Karten der Geschäfte direkt in Shoppie</td><td>Einstellungen → Kundenkarten</td></tr>
+<tr><td class="nw">Tags</td><td>Eine Liste für alles, sortiert nach Tag</td><td>Reihe mit Tags über der Liste</td></tr>
+<tr><td class="nw">Einkaufsmodus</td><td>Sortiert die Liste nach den Gängen im Laden</td><td>Taste Einkaufsmodus starten</td></tr>
+<tr><td class="nw">Sperrbildschirm</td><td>Nächste Artikel abhaken, ohne zu entsperren</td><td>Während des Einkaufsmodus</td></tr>
+<tr><td class="nw">Kundenkarten</td><td>Karten der Geschäfte direkt in Shoppie</td><td>Einstellungen → Kundenkarten</td></tr>
 <tr><td>Rezept auf die Liste</td><td>Zutaten ohne Abtippen</td><td>Rezept vom Foto oder Teilen → Shoppie</td></tr>
-<tr><td>Widget</td><td>Die Liste auf dem Home-Bildschirm</td><td>Home-Bildschirm → Widget hinzufügen</td></tr>
-<tr><td>Statistik</td><td>Wie oft Sie einkaufen und was Sie ausgeben</td><td>Verlauf → Diagramm-Symbol</td></tr>
-<tr><td>Kostenschätzung</td><td>Was die aktuelle Liste ungefähr kostet</td><td>Unter der Liste</td></tr></table></div>
+<tr><td class="nw">Widget</td><td>Die Liste auf dem Home-Bildschirm</td><td>Home-Bildschirm → Widget hinzufügen</td></tr>
+<tr><td class="nw">Statistik</td><td>Wie oft Sie einkaufen und was Sie ausgeben</td><td>Verlauf → Diagramm-Symbol</td></tr>
+<tr><td class="nw">Kostenschätzung</td><td>Was die aktuelle Liste ungefähr kostet</td><td class="nw">Unter der Liste</td></tr></table></div>
 <p>Den Überblick öffnen Sie jederzeit wieder unter <strong>Einstellungen → Über die App → Neues in Shoppie 1.2</strong>.</p>
 <h2 id="was-ist-mit-meinen-anderen-listen-passiert">Was ist mit meinen anderen Listen passiert?</h2>
 <p>In Shoppie 1.2 sind aus weiteren Listen Tags geworden, gelöscht wurde nichts. Ihr Haushalt hat jetzt eine Einkaufsliste, und Sachen aus der Drogerie, für den Garten oder fürs Wochenende markieren Sie mit einem Tag. Tippen Sie über der Liste auf einen Tag, sehen Sie nur seine Artikel, mit einem weiteren Tippen wieder alles.</p>

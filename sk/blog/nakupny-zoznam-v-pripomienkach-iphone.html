@@ -146,8 +146,9 @@
     <nav class="main-nav" aria-label="Hlavné menu"><a href="../">Úvod</a><a href="../funkcie/">Funkcie</a><a href="../navody/">Návody</a><a href="../blog/" aria-current="page">Blog</a><a href="../nastroje/">Nástroje</a><a href="../trvanlivost/">Trvanlivosť</a><a href="../support.html">Podpora</a></nav>
     <div class="header-end">
       <a class="nav-get" href="https://apps.apple.com/sk/app/id6832107172?l=sk&amp;pt=129726386&amp;ct=web-head-sk&amp;mt=8">Stiahnuť<span class="sr-only"> – Stiahnuť v App Store</span></a>
-      <nav aria-label="Jazyk">
-        <ul class="lang">
+      <nav class="lang-dd" aria-label="Jazyk">
+        <button type="button" class="lang-btn" aria-controls="lang-list" aria-expanded="false" aria-label="Jazyk: Slovenčina">SK</button>
+        <ul class="lang" id="lang-list">
           <li><a href="../../sk/blog/nakupny-zoznam-v-pripomienkach-iphone.html" hreflang="sk" lang="sk" title="Slovenčina" aria-current="true"><span aria-hidden="true">SK</span><span class="sr-only">Slovenčina</span></a></li><li><a href="../../cs/blog/nakupni-seznam-v-pripominkach-iphone.html" hreflang="cs" lang="cs" title="Čeština"><span aria-hidden="true">CS</span><span class="sr-only">Čeština</span></a></li><li><a href="../../en/blog/grocery-list-in-reminders-iphone.html" hreflang="en" lang="en" title="English"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a></li><li><a href="../../de/blog/einkaufsliste-in-erinnerungen-iphone.html" hreflang="de" lang="de" title="Deutsch"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a></li>
         </ul>
       </nav>
@@ -168,7 +169,7 @@
       <p class="post-cats"><a href="./#cat-app">Aplikácia Shoppie</a></p>
       <h1>Nákupný zoznam v Pripomienkach na iPhone: návod a háčiky</h1>
       <p class="meta">Autor <a href="../about.html" rel="author">Christián Marušák</a> · Publikované <time datetime="2026-12-10">10. decembra 2026</time> · 4 min čítania</p>
-      <figure class="post-hero"><img src="../../assets/blog/nakupny-zoznam-v-pripomienkach.webp" srcset="../../assets/blog/nakupny-zoznam-v-pripomienkach-640.webp 640w, ../../assets/blog/nakupny-zoznam-v-pripomienkach-960.webp 960w, ../../assets/blog/nakupny-zoznam-v-pripomienkach.webp 1600w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Ikony nákupného zoznamu v Pripomienkach: odškrtnutá položka, rodina a zoznamy." width="1600" height="900" fetchpriority="high"></figure>
+      <figure class="post-hero"><img src="../../assets/blog/nakupny-zoznam-v-pripomienkach.webp" srcset="../../assets/blog/nakupny-zoznam-v-pripomienkach-640.webp 640w, ../../assets/blog/nakupny-zoznam-v-pripomienkach-960.webp 960w, ../../assets/blog/nakupny-zoznam-v-pripomienkach-1100.webp 1100w, ../../assets/blog/nakupny-zoznam-v-pripomienkach.webp 1600w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Ikony nákupného zoznamu v Pripomienkach: odškrtnutá položka, rodina a zoznamy." width="1600" height="900" fetchpriority="high"></figure>
       <aside class="post-summary" aria-label="Stručne"><h2>Stručne</h2><p>Nákupný zoznam v Pripomienkach vytvoríte cez Pridať zoznam → Typ zoznamu → Potraviny (iOS 17 a novší). Zdieľať ho môžete s každým, kto má iCloud. Automatické triedenie do kategórií však slovenčinu zatiaľ nepodporuje, preto slovenské položky ostanú nezoradené.</p></aside>
       <nav class="post-toc" aria-label="Obsah článku"><h2>Obsah článku</h2><ol><li><a href="#ako-vytvorit-nakupny-zoznam-v-pripomienkach">Ako vytvoriť nákupný zoznam v Pripomienkach?</a></li><li><a href="#triedi-iphone-nakupne-polozky-aj-po-slovensky">Triedi iPhone nákupné položky aj po slovensky?</a></li><li><a href="#ako-zdielat-nakupny-zoznam-v-pripomienkach-s-rodinou">Ako zdieľať nákupný zoznam v Pripomienkach s rodinou?</a></li><li><a href="#co-robit-ked-nakupny-zoznam-v-pripomienkach-nefunguje">Čo robiť, keď nákupný zoznam v Pripomienkach nefunguje?</a></li><li><a href="#kedy-pripomienky-stacia-a-kedy-pomoze-ina-aplikacia">Kedy Pripomienky stačia a kedy pomôže iná aplikácia?</a></li><li><a href="#ako-prejst-z-pripomienok-do-shoppie">Ako prejsť z Pripomienok do Shoppie?</a></li></ol></nav>
       <div class="post-body">
@@ -199,12 +200,12 @@
 <h2 id="kedy-pripomienky-stacia-a-kedy-pomoze-ina-aplikacia">Kedy Pripomienky stačia a kedy pomôže iná aplikácia?</h2>
 <p>Pripomienky stačia, ak nakupujete sami alebo vo dvojici, zoznam je krátky a triedenie nepotrebujete. Ich veľká výhoda je, že fungujú aj na iPade a počítači. Aplikácia na nákupy sa oplatí, keď chcete zoznam zoradený po slovensky, návrhy, čo dochádza, alebo poradie podľa vašej predajne.</p>
 <div class="table-wrap" role="region" aria-label="Tabuľka: Kedy Pripomienky stačia a kedy pomôže iná aplikácia?" tabindex="0"><table><tr><th>Čo potrebujete</th><th>Pripomienky</th><th>Shoppie</th></tr>
-<tr><td>Cena</td><td>Zadarmo, už v iPhone</td><td>Zadarmo, bez reklám</td></tr>
-<tr><td>Kategórie po slovensky</td><td>Nie</td><td>Áno, asi 540 bežných produktov</td></tr>
-<tr><td>Zdieľanie s domácnosťou</td><td>Áno, cez iCloud</td><td>Áno, cez iCloud</td></tr>
-<tr><td>Poradie podľa konkrétnej predajne</td><td>Nie</td><td>Áno, v režime v obchode</td></tr>
-<tr><td>Návrhy, čo dochádza</td><td>Nie</td><td>Áno, z vašich nákupov</td></tr>
-<tr><td>Zariadenia</td><td>iPhone, iPad a ďalšie</td><td>Len iPhone s iOS 26</td></tr></table></div>
+<tr><td class="nw">Cena</td><td>Zadarmo, už v iPhone</td><td>Zadarmo, bez reklám</td></tr>
+<tr><td>Kategórie po slovensky</td><td class="nw">Nie</td><td>Áno, asi 540 bežných produktov</td></tr>
+<tr><td>Zdieľanie s domácnosťou</td><td class="nw">Áno, cez iCloud</td><td class="nw">Áno, cez iCloud</td></tr>
+<tr><td>Poradie podľa konkrétnej predajne</td><td class="nw">Nie</td><td>Áno, v režime v obchode</td></tr>
+<tr><td>Návrhy, čo dochádza</td><td class="nw">Nie</td><td>Áno, z vašich nákupov</td></tr>
+<tr><td class="nw">Zariadenia</td><td>iPhone, iPad a ďalšie</td><td>Len iPhone s iOS 26</td></tr></table></div>
 <p>Poctivo: ak vám stačí obyčajný zoznam, ďalšiu aplikáciu nepotrebujete. Ako spoznať aplikáciu, ktorá je naozaj bez reklám, píšeme v článku <a href="aplikacia-nakupny-zoznam-bez-reklam.html">nákupný zoznam bez reklám</a>.</p>
 <h2 id="ako-prejst-z-pripomienok-do-shoppie">Ako prejsť z Pripomienok do Shoppie?</h2>
 <p>Najjednoduchšie je položky prepísať, pri bežnom zozname to trvá pár minút. Shoppie bežné produkty sám zaradí do kategórie po slovensky, takže triedenie riešiť nemusíte. Pripomienky si pritom môžete nechať na iné veci.</p>

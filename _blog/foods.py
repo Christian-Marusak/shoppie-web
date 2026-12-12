@@ -162,7 +162,7 @@ def build_page(p, lang, items):
     alt_rel = {l: f"../../{l}/trvanlivost/{p['langs'][l]['slug']}.html" for l in b.LANGS}
     body, _ = b.add_heading_ids(L["body"])
     body = b.wrap_tables(body, lang)
-    body = b.insert_promo(body, b.app_promo(lang, '../../', ('trv-' + p['id'] + '-' + lang)[:40], 'shelf'))
+    body = b.insert_promo(body, b.app_promo(lang, '../../', ('trv-' + p['id'] + '-' + lang)[:40], 'food', p['langs'][lang]['name']))
     tool_url = f"{b.SITE}/{lang}/nastroje/{TOOL[lang]}"
     ld = [
         {"@context": "https://schema.org", "@type": "Article", "headline": L["title"], "description": L["description"],
@@ -182,7 +182,9 @@ def build_page(p, lang, items):
     others = "".join(f'<li><a href="{o["langs"][lang]["slug"]}.html">{e(o["langs"][lang]["name"])}</a></li>'
                      for o in items if o["id"] != p["id"])
     upd = p.get("updated")
-    meta = f'<p class="meta">{t["updated"]} <time datetime="{upd}">{b.fmt_date(upd, lang)}</time></p>' if upd else ""
+    # Audit 12. 12. 2026: viditeľný autor aj na stránkach trvanlivosti (ako pri článkoch)
+    meta = (f'<p class="meta">{b.author_html(lang, "../")} · {t["updated"]} <time datetime="{upd}">{b.fmt_date(upd, lang)}</time></p>'
+            if upd else f'<p class="meta">{b.author_html(lang, "../")}</p>')
     return b.head(lang, f'{L["title"]} – Shoppie', L["description"], canonical, alternates, "article",
                   "".join(b.jsonld(x) for x in ld)) + b.header(lang, "shelf", alt_rel, "../") + f"""
 <main id="main" class="page post">

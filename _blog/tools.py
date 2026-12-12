@@ -131,10 +131,10 @@ def build_page(t, lang, tools):
     <nav class="crumbs" aria-label="Breadcrumb"><a href="../">{b.T[lang]['home']}</a> › <a href="./">{n['h1']}</a></nav>
     <h1>{e(L['h1'])}</h1>
     <p class="lead">{L['lead']}</p>{meta}
-    <div class="card tool" id="tool" data-lang="{lang}" data-up="../../">
+    <div class="card tool tool-{t['script']}" id="tool" data-lang="{lang}" data-up="../../">
       <noscript><p>{n['noscript']}</p></noscript>
     </div>
-    <p class="tool-private">🔒 {n['private']}</p>
+    <p class="tool-private">🔒 {n['private']}</p>{b.app_promo(lang, '../../', ('nastroj-top-' + t['id'] + '-' + lang)[:40], 'shelf') if t.get("children") == "foods" else ""}
     <section class="post-body tool-how" aria-labelledby="how-h">
       <h2 id="how-h">{n['how']}</h2>
 {b.wrap_tables(L['how'], lang)}
@@ -180,9 +180,9 @@ def build_hub(tools, lang):
   <div class="wrap">
     <p class="eyebrow">{n['eyebrow']}</p>
     <h1>{n['h1']}</h1>
-    <p class="lead">{n['lead']}</p>{b.app_promo(lang, '../../', 'nastroje-hub-promo-' + lang, 'general')}
+    <p class="lead">{n['lead']}</p>
     <ul class="howto-list">{cards}
-    </ul>
+    </ul>{b.app_promo(lang, '../../', 'nastroje-hub-promo-' + lang, 'general')}
   </div>
 </main>
 """ + b.footer(lang, "../") + "\n</body>\n</html>\n"

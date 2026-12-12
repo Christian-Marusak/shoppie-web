@@ -145,8 +145,9 @@
     <nav class="main-nav" aria-label="Hlavní menu"><a href="../">Úvod</a><a href="../funkcie/">Funkce</a><a href="../navody/">Návody</a><a href="../blog/" aria-current="page">Blog</a><a href="../nastroje/">Nástroje</a><a href="../trvanlivost/">Trvanlivost</a><a href="../support.html">Podpora</a></nav>
     <div class="header-end">
       <a class="nav-get" href="https://apps.apple.com/cz/app/id6832107172?l=cs&amp;pt=129726386&amp;ct=web-head-cs&amp;mt=8">Stáhnout<span class="sr-only"> – Stáhnout v App Store</span></a>
-      <nav aria-label="Jazyk">
-        <ul class="lang">
+      <nav class="lang-dd" aria-label="Jazyk">
+        <button type="button" class="lang-btn" aria-controls="lang-list" aria-expanded="false" aria-label="Jazyk: Čeština">CS</button>
+        <ul class="lang" id="lang-list">
           <li><a href="../../sk/blog/ako-upratat-chladnicku-pred-vianocami.html" hreflang="sk" lang="sk" title="Slovenčina"><span aria-hidden="true">SK</span><span class="sr-only">Slovenčina</span></a></li><li><a href="../../cs/blog/jak-uklidit-lednici-pred-vanoci.html" hreflang="cs" lang="cs" title="Čeština" aria-current="true"><span aria-hidden="true">CS</span><span class="sr-only">Čeština</span></a></li><li><a href="../../en/blog/make-room-in-the-fridge-for-christmas.html" hreflang="en" lang="en" title="English"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a></li><li><a href="../../de/blog/" hreflang="de" lang="de" title="Deutsch"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a></li>
         </ul>
       </nav>
@@ -167,7 +168,7 @@
       <p class="post-cats"><a href="./#cat-holidays">Svátky</a> <a href="./#cat-storage">Skladování a trvanlivost</a></p>
       <h1>Jak uklidit lednici před Vánoci a udělat místo na jídlo</h1>
       <p class="meta">Autor <a href="../about.html" rel="author">Christián Marušák</a> · Publikováno <time datetime="2026-11-27">27. listopadu 2026</time> · Aktualizováno <time datetime="2026-12-06">6. prosince 2026</time> · 4 min čtení</p>
-      <figure class="post-hero"><img src="../../assets/blog/upratat-chladnicku-pred-vianocami.webp" srcset="../../assets/blog/upratat-chladnicku-pred-vianocami-640.webp 640w, ../../assets/blog/upratat-chladnicku-pred-vianocami-960.webp 960w, ../../assets/blog/upratat-chladnicku-pred-vianocami.webp 1376w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Čistá, pootevřená lednice s urovnanými zavařeninami, sýry, zeleninou a skleněnými dózami v útulné kuchyni." width="1376" height="768" fetchpriority="high"></figure>
+      <figure class="post-hero"><img src="../../assets/blog/upratat-chladnicku-pred-vianocami.webp" srcset="../../assets/blog/upratat-chladnicku-pred-vianocami-640.webp 640w, ../../assets/blog/upratat-chladnicku-pred-vianocami-960.webp 960w, ../../assets/blog/upratat-chladnicku-pred-vianocami-1100.webp 1100w, ../../assets/blog/upratat-chladnicku-pred-vianocami.webp 1376w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Čistá, pootevřená lednice s urovnanými zavařeninami, sýry, zeleninou a skleněnými dózami v útulné kuchyni." width="1376" height="768" fetchpriority="high"></figure>
       <aside class="post-summary" aria-label="Stručně"><h2>Stručně</h2><p>Jak uklidit lednici před Vánoci? Začněte 2 až 3 týdny předem: snězte, co dochází, vyhoďte zkažené a prošlé, lednici umyjte a nápoje či odolnější potraviny přesuňte jinam. Před velkým nákupem tak budete mít přehled o zásobách i volné police.</p></aside>
       <nav class="post-toc" aria-label="Obsah článku"><h2>Obsah článku</h2><ol><li><a href="#kdy-zacit-2-az-3-tydny-pred-svatky">Kdy začít: 2 až 3 týdny před svátky</a></li><li><a href="#krok-1-vyndejte-vsechno-a-roztridte">Krok 1: Vyndejte všechno a roztřiďte</a></li><li><a href="#krok-2-umyjte-police-a-zkontrolujte-teplotu">Krok 2: Umyjte police a zkontrolujte teplotu</a></li><li><a href="#krok-3-uvolnete-misto-pro-svatecni-jidlo">Krok 3: Uvolněte místo pro sváteční jídlo</a></li><li><a href="#krok-4-ukladejte-s-rozmyslem">Krok 4: Ukládejte s rozmyslem</a></li><li><a href="#krok-5-nakupte-jen-to-co-opravdu-chybi">Krok 5: Nakupte jen to, co opravdu chybí</a></li><li><a href="#jak-pomuze-shoppie">Jak pomůže Shoppie</a></li></ol></nav>
       <div class="post-body">
@@ -184,7 +185,7 @@
         <details><summary>Můžu dát teplou rybí polévku rovnou do lednice?</summary><div class="answer"><p>Horkou ne, teplý hrnec ohřívá i ostatní potraviny. Polévku ale nenechávejte chladnout na sporáku celé hodiny: rychle ji zchlaďte ve studené vodě nebo rozdělte do menších nádob a do lednice ji dejte nejpozději do 2 hodin.</p></div></details>
         </div>
       </section>
-      <aside class="food-note" aria-labelledby="food-note-h"><h2 id="food-note-h">Důležité upozornění</h2><p>Informace na této stránce jsou obecné a orientační. Vycházejí z doporučení evropských a národních úřadů pro bezpečnost potravin, které uvádíme v textu. Nenahrazují pokyny výrobce na obalu ani radu lékaře či jiného odborníka. Pokud potravina vypadá, voní nebo chutná jinak než obvykle, nejezte ji. Těhotné ženy, malé děti, starší lidé a lidé s oslabenou imunitou by měli být u syrových a nedostatečně tepelně upravených potravin (maso, ryby, vejce, nepasterované mléko) obzvlášť opatrní. Více v části <a href="../legal.html">Právní upozornění</a>.</p><p class="meta">Obsah jsme naposledy zkontrolovali <time datetime="2026-12-06">6. prosince 2026</time>.</p></aside>
+      <details class="food-note"><summary><h2 id="food-note-h">Důležité upozornění</h2><span class="fn-first">Informace na této stránce jsou obecné a orientační. Pokud potravina vypadá, voní nebo chutná jinak než obvykle, nejezte ji.</span><span class="fn-more">Zobrazit celé upozornění</span></summary><div><p>Vycházejí z doporučení evropských a národních úřadů pro bezpečnost potravin, které uvádíme v textu. Nenahrazují pokyny výrobce na obalu ani radu lékaře či jiného odborníka. Těhotné ženy, malé děti, starší lidé a lidé s oslabenou imunitou by měli být u syrových a nedostatečně tepelně upravených potravin (maso, ryby, vejce, nepasterované mléko) obzvlášť opatrní. Více v části <a href="../legal.html">Právní upozornění</a>.</p><p class="meta">Obsah jsme naposledy zkontrolovali <time datetime="2026-12-06">6. prosince 2026</time>.</p></div></details>
       <aside class="post-cta">
         <img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="Logo aplikace Shoppie" width="64" height="64">
         <div><h2>Vyzkoušejte Shoppie</h2><p>Nákupní seznam pro iPhone, který se učí. Zdarma, bez reklam a bez registrace.</p></div>
@@ -201,12 +202,12 @@
         </li>
         <li class="card post-card">
           <img class="post-thumb" src="../../assets/blog/zemiakovy-salat-na-vianoce-640.webp" alt="" width="640" height="357" loading="lazy">
-          <h3><a href="bramborovy-salat-na-vanoce-kolik-surovin.html">Bramborový salát na Vánoce: kolik surovin a jak dlouho vydrží</a></h3>
+          <h3><a href="bramborovy-salat-na-vanoce-kolik-surovin.html">Bramborový salát na Vánoce: kolik brambor na osobu (4–12 porcí)</a></h3>
           <p class="meta">Svátky</p>
         </li>
         <li class="card post-card">
           <img class="post-thumb" src="../../assets/blog/vianocny-kapor-640.webp" alt="" width="640" height="357" loading="lazy">
-          <h3><a href="vanocni-kapr-kdy-koupit-jak-skladovat.html">Vánoční kapr: kdy ho koupit a jak ho skladovat do Štědrého dne</a></h3>
+          <h3><a href="vanocni-kapr-kdy-koupit-jak-skladovat.html">Vánoční kapr: kdy ho koupit, jak vybrat a kdy připravit</a></h3>
           <p class="meta">Svátky</p>
         </li>
       </ul>

@@ -146,8 +146,9 @@
     <nav class="main-nav" aria-label="Hlavné menu"><a href="../">Úvod</a><a href="../funkcie/">Funkcie</a><a href="../navody/">Návody</a><a href="../blog/" aria-current="page">Blog</a><a href="../nastroje/">Nástroje</a><a href="../trvanlivost/">Trvanlivosť</a><a href="../support.html">Podpora</a></nav>
     <div class="header-end">
       <a class="nav-get" href="https://apps.apple.com/sk/app/id6832107172?l=sk&amp;pt=129726386&amp;ct=web-head-sk&amp;mt=8">Stiahnuť<span class="sr-only"> – Stiahnuť v App Store</span></a>
-      <nav aria-label="Jazyk">
-        <ul class="lang">
+      <nav class="lang-dd" aria-label="Jazyk">
+        <button type="button" class="lang-btn" aria-controls="lang-list" aria-expanded="false" aria-label="Jazyk: Slovenčina">SK</button>
+        <ul class="lang" id="lang-list">
           <li><a href="../../sk/blog/aplikacia-na-vernostne-karty-iphone.html" hreflang="sk" lang="sk" title="Slovenčina" aria-current="true"><span aria-hidden="true">SK</span><span class="sr-only">Slovenčina</span></a></li><li><a href="../../cs/blog/aplikace-na-vernostni-karty-iphone.html" hreflang="cs" lang="cs" title="Čeština"><span aria-hidden="true">CS</span><span class="sr-only">Čeština</span></a></li><li><a href="../../en/blog/add-loyalty-cards-to-iphone.html" hreflang="en" lang="en" title="English"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a></li><li><a href="../../de/blog/kundenkarten-auf-dem-iphone-speichern.html" hreflang="de" lang="de" title="Deutsch"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a></li>
         </ul>
       </nav>
@@ -168,7 +169,7 @@
       <p class="post-cats"><a href="./#cat-app">Aplikácia Shoppie</a> <a href="./#cat-saving">Šetrenie a nákupy</a></p>
       <h1>Aplikácia na vernostné karty v iPhone: 4 možnosti porovnané</h1>
       <p class="meta">Autor <a href="../about.html" rel="author">Christián Marušák</a> · Publikované <time datetime="2026-12-10">10. decembra 2026</time> · 4 min čítania</p>
-      <figure class="post-hero"><img src="../../assets/blog/aplikacia-na-vernostne-karty.webp" srcset="../../assets/blog/aplikacia-na-vernostne-karty-640.webp 640w, ../../assets/blog/aplikacia-na-vernostne-karty-960.webp 960w, ../../assets/blog/aplikacia-na-vernostne-karty.webp 1600w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Ikony vernostných kariet v mobile: karta, obchod a telefón." width="1600" height="900" fetchpriority="high"></figure>
+      <figure class="post-hero"><img src="../../assets/blog/aplikacia-na-vernostne-karty.webp" srcset="../../assets/blog/aplikacia-na-vernostne-karty-640.webp 640w, ../../assets/blog/aplikacia-na-vernostne-karty-960.webp 960w, ../../assets/blog/aplikacia-na-vernostne-karty-1100.webp 1100w, ../../assets/blog/aplikacia-na-vernostne-karty.webp 1600w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Ikony vernostných kariet v mobile: karta, obchod a telefón." width="1600" height="900" fetchpriority="high"></figure>
       <aside class="post-summary" aria-label="Stručne"><h2>Stručne</h2><p>Aplikácia na vernostné karty v iPhone môže byť Apple Peňaženka, aplikácia obchodu, aplikácia na karty ako Klarna alebo Shoppie. Peňaženka vytvorí vlastnú kartu len s Apple Intelligence, ktorá nepodporuje slovenčinu. Karty z inej aplikácie prenesiete cez snímky obrazovky.</p></aside>
       <nav class="post-toc" aria-label="Obsah článku"><h2>Obsah článku</h2><ol><li><a href="#kolko-vernostnych-kariet-ludia-maju">Koľko vernostných kariet ľudia majú?</a></li><li><a href="#ake-su-moznosti-na-iphone">Aké sú možnosti na iPhone?</a></li><li><a href="#da-sa-vernostna-karta-pridat-do-apple-penazenky">Dá sa vernostná karta pridať do Apple Peňaženky?</a></li><li><a href="#co-sa-stalo-s-aplikaciou-stocard">Čo sa stalo s aplikáciou Stocard?</a></li><li><a href="#ako-preniest-vsetky-karty-do-mobilu-za-5-minut">Ako preniesť všetky karty do mobilu za 5 minút?</a></li><li><a href="#ako-sa-karta-ukaze-pri-pokladni">Ako sa karta ukáže pri pokladni?</a></li><li><a href="#na-co-si-dat-pozor">Na čo si dať pozor</a></li></ol></nav>
       <div class="post-body">
@@ -180,9 +181,9 @@
 <p>Každá možnosť má iné výhody. Aplikácia obchodu dá kupóny aj body, ale na každý obchod potrebujete inú. Apple Peňaženka je priamo v iPhone, no vlastnú kartu si v nej vytvoríte len na novších iPhonoch. Aplikácia na karty zhromaždí všetko na jedno miesto, často s účtom.</p>
 <div class="table-wrap" role="region" aria-label="Tabuľka: Aké sú možnosti na iPhone?" tabindex="0"><table><tr><th>Možnosť</th><th>Výhody</th><th>Na čo si dať pozor</th></tr>
 <tr><td>Aplikácia obchodu (napr. Lidl Plus, Kaufland Card)</td><td>Kupóny, body, letáky</td><td>Na každý obchod iná aplikácia a registrácia</td></tr>
-<tr><td>Apple Peňaženka</td><td>Priamo v iPhone</td><td>Vlastnú kartu len s Apple Intelligence (iPhone 15 Pro a novší)</td></tr>
+<tr><td class="nw">Apple Peňaženka</td><td class="nw">Priamo v iPhone</td><td>Vlastnú kartu len s Apple Intelligence (iPhone 15 Pro a novší)</td></tr>
 <tr><td>Aplikácia na karty (napr. Klarna)</td><td>Všetky karty na jednom mieste</td><td>Zvyčajne treba registráciu</td></tr>
-<tr><td>Shoppie</td><td>Karty pri nákupnom zozname, pre celú domácnosť</td><td>Nezbiera body ani kupóny</td></tr></table></div>
+<tr><td class="nw">Shoppie</td><td>Karty pri nákupnom zozname, pre celú domácnosť</td><td>Nezbiera body ani kupóny</td></tr></table></div>
 <h2 id="da-sa-vernostna-karta-pridat-do-apple-penazenky">Dá sa vernostná karta pridať do Apple Peňaženky?</h2>
 <p>Áno, ak ju ponúka obchod (tlačidlo Pridať do Peňaženky v jeho aplikácii alebo e-maile). Vlastnú kartu z čiarového kódu si v najnovšom iOS vytvoríte cez Pridať kartu → Vytvoriť lístok. Apple na to však uvádza iPhone 15 Pro alebo novší so zapnutou Apple Intelligence.</p>
 <p>Háčik pre Slovensko a Česko: Apple Intelligence funguje, len keď sú Siri a jazyk iPhonu nastavené na jeden z podporovaných jazykov a slovenčina ani čeština medzi nimi zatiaľ nie sú. Apple tiež upozorňuje, že kódy, ktoré sa pravidelne menia, z fotky fungovať nebudú. Zdroj: <a href="https://support.apple.com/sk-sk/127821">podpora Apple</a>.</p>

@@ -145,8 +145,9 @@
     <nav class="main-nav" aria-label="Hauptmenü"><a href="../">Startseite</a><a href="../funkcie/">Funktionen</a><a href="../navody/">Anleitungen</a><a href="../blog/" aria-current="page">Blog</a><a href="../nastroje/">Tools</a><a href="../trvanlivost/">Haltbarkeit</a><a href="../support.html">Hilfe</a></nav>
     <div class="header-end">
       <a class="nav-get" href="https://apps.apple.com/de/app/id6832107172?l=de&amp;pt=129726386&amp;ct=web-head-de&amp;mt=8">Laden<span class="sr-only"> – Laden im App Store</span></a>
-      <nav aria-label="Sprache">
-        <ul class="lang">
+      <nav class="lang-dd" aria-label="Sprache">
+        <button type="button" class="lang-btn" aria-controls="lang-list" aria-expanded="false" aria-label="Sprache: Deutsch">DE</button>
+        <ul class="lang" id="lang-list">
           <li><a href="../../sk/blog/nakupny-zoznam-z-receptu.html" hreflang="sk" lang="sk" title="Slovenčina"><span aria-hidden="true">SK</span><span class="sr-only">Slovenčina</span></a></li><li><a href="../../cs/blog/nakupni-seznam-z-receptu.html" hreflang="cs" lang="cs" title="Čeština"><span aria-hidden="true">CS</span><span class="sr-only">Čeština</span></a></li><li><a href="../../en/blog/recipe-to-grocery-list.html" hreflang="en" lang="en" title="English"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a></li><li><a href="../../de/blog/einkaufsliste-aus-rezept.html" hreflang="de" lang="de" title="Deutsch" aria-current="true"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a></li>
         </ul>
       </nav>
@@ -167,7 +168,7 @@
       <p class="post-cats"><a href="./#cat-saving">Sparen und Einkaufen</a> <a href="./#cat-app">Die App Shoppie</a></p>
       <h1>Einkaufsliste nach Rezept: so geht&#x27;s, auch für mehr Portionen</h1>
       <p class="meta">Autor <a href="../about.html" rel="author">Christián Marušák</a> · Veröffentlicht am <time datetime="2026-12-10">10. Dezember 2026</time> · 5 Min. Lesezeit</p>
-      <figure class="post-hero"><img src="../../assets/blog/nakupny-zoznam-z-receptu.webp" srcset="../../assets/blog/nakupny-zoznam-z-receptu-640.webp 640w, ../../assets/blog/nakupny-zoznam-z-receptu-960.webp 960w, ../../assets/blog/nakupny-zoznam-z-receptu.webp 1600w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Symbole für Rezept zur Einkaufsliste: dampfende Schüssel, Notiz und Einkaufswagen." width="1600" height="900" fetchpriority="high"></figure>
+      <figure class="post-hero"><img src="../../assets/blog/nakupny-zoznam-z-receptu.webp" srcset="../../assets/blog/nakupny-zoznam-z-receptu-640.webp 640w, ../../assets/blog/nakupny-zoznam-z-receptu-960.webp 960w, ../../assets/blog/nakupny-zoznam-z-receptu-1100.webp 1100w, ../../assets/blog/nakupny-zoznam-z-receptu.webp 1600w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Symbole für Rezept zur Einkaufsliste: dampfende Schüssel, Notiz und Einkaufswagen." width="1600" height="900" fetchpriority="high"></figure>
       <aside class="post-summary" aria-label="Kurz gesagt"><h2>Kurz gesagt</h2><p>Eine Einkaufsliste nach Rezept entsteht in drei Schritten: Zutaten herausschreiben, auf Ihre Portionenzahl umrechnen und streichen, was Sie schon haben. Bei mehreren Rezepten fassen Sie gleiche Zutaten in einer Zeile zusammen. Auf dem iPhone hilft Text aus Fotos kopieren oder eine App, die Zutaten selbst aus dem Rezept liest.</p></aside>
       <nav class="post-toc" aria-label="Inhalt"><h2>Inhalt</h2><ol><li><a href="#wie-macht-man-aus-einem-rezept-eine-einkaufsliste">Wie macht man aus einem Rezept eine Einkaufsliste?</a></li><li><a href="#wie-rechnet-man-ein-rezept-auf-mehr-portionen-um">Wie rechnet man ein Rezept auf mehr Portionen um?</a></li><li><a href="#wie-kommt-ein-rezept-aus-dem-kochbuch-oder-von-oma-auf-die-liste">Wie kommt ein Rezept aus dem Kochbuch oder von Oma auf die Liste?</a></li><li><a href="#wie-wird-aus-mehreren-rezepten-ein-wocheneinkauf">Wie wird aus mehreren Rezepten ein Wocheneinkauf?</a></li><li><a href="#wie-kommt-ein-rezept-in-shoppie-auf-die-liste">Wie kommt ein Rezept in Shoppie auf die Liste?</a></li></ol></nav>
       <div class="post-body">
@@ -181,11 +182,11 @@
 <h2 id="wie-rechnet-man-ein-rezept-auf-mehr-portionen-um">Wie rechnet man ein Rezept auf mehr Portionen um?</h2>
 <p>Teilen Sie die gewünschte Portionenzahl durch die Portionen im Rezept. Mit dem Ergebnis multiplizieren Sie jede Zutat. Ein Rezept für 4 Personen, das Sie für 6 brauchen, nehmen Sie mal 1,5; für 2 Personen mal 0,5. Ganze Zutaten wie Eier runden Sie je nach Größe.</p>
 <div class="table-wrap" role="region" aria-label="Tabelle: Wie rechnet man ein Rezept auf mehr Portionen um?" tabindex="0" style="--tw: 32em"><table><tr><th>Zutat</th><th>Rezept für 4</th><th>Für 2 (× 0,5)</th><th>Für 6 (× 1,5)</th></tr>
-<tr><td>Mehl (Type 405)</td><td>400 g</td><td>200 g</td><td>600 g</td></tr>
-<tr><td>Milch</td><td>500 ml</td><td>250 ml</td><td>750 ml</td></tr>
-<tr><td>Eier</td><td>3</td><td>1–2</td><td>4–5</td></tr>
-<tr><td>Butter</td><td>50 g</td><td>25 g</td><td>75 g</td></tr>
-<tr><td>Salz</td><td>1 TL</td><td>½ TL</td><td>1 TL, abschmecken</td></tr></table></div>
+<tr><td class="nw">Mehl (Type 405)</td><td class="nw">400 g</td><td class="nw">200 g</td><td class="nw">600 g</td></tr>
+<tr><td class="nw">Milch</td><td class="nw">500 ml</td><td class="nw">250 ml</td><td class="nw">750 ml</td></tr>
+<tr><td class="nw">Eier</td><td class="nw">3</td><td class="nw">1–2</td><td class="nw">4–5</td></tr>
+<tr><td class="nw">Butter</td><td class="nw">50 g</td><td class="nw">25 g</td><td class="nw">75 g</td></tr>
+<tr><td class="nw">Salz</td><td class="nw">1 TL</td><td class="nw">½ TL</td><td>1 TL, abschmecken</td></tr></table></div>
 <p>Salz, Gewürze und Knoblauch nicht blind multiplizieren, lieber weniger nehmen und abschmecken. Bei Kuchen ändern sich mit der Menge auch Backform und Backzeit, zwei kleinere Bleche sind daher sicherer als ein riesiges.</p>
 <h2 id="wie-kommt-ein-rezept-aus-dem-kochbuch-oder-von-oma-auf-die-liste">Wie kommt ein Rezept aus dem Kochbuch oder von Oma auf die Liste?</h2>
 <p>Ein Rezept auf Papier müssen Sie nicht abtippen. Das iPhone kopiert Text aus Fotos mit Live Text: Seite fotografieren, auf dem Text gedrückt halten und die Zutaten in Notizen oder die Liste kopieren. Handschrift sollten Sie nach dem Kopieren immer prüfen.</p>

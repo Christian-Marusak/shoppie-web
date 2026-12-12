@@ -146,8 +146,9 @@
     <nav class="main-nav" aria-label="Hlavní menu"><a href="../">Úvod</a><a href="../funkcie/">Funkce</a><a href="../navody/">Návody</a><a href="../blog/" aria-current="page">Blog</a><a href="../nastroje/">Nástroje</a><a href="../trvanlivost/">Trvanlivost</a><a href="../support.html">Podpora</a></nav>
     <div class="header-end">
       <a class="nav-get" href="https://apps.apple.com/cz/app/id6832107172?l=cs&amp;pt=129726386&amp;ct=web-head-cs&amp;mt=8">Stáhnout<span class="sr-only"> – Stáhnout v App Store</span></a>
-      <nav aria-label="Jazyk">
-        <ul class="lang">
+      <nav class="lang-dd" aria-label="Jazyk">
+        <button type="button" class="lang-btn" aria-controls="lang-list" aria-expanded="false" aria-label="Jazyk: Čeština">CS</button>
+        <ul class="lang" id="lang-list">
           <li><a href="../../sk/blog/nakupny-zoznam-v-pripomienkach-iphone.html" hreflang="sk" lang="sk" title="Slovenčina"><span aria-hidden="true">SK</span><span class="sr-only">Slovenčina</span></a></li><li><a href="../../cs/blog/nakupni-seznam-v-pripominkach-iphone.html" hreflang="cs" lang="cs" title="Čeština" aria-current="true"><span aria-hidden="true">CS</span><span class="sr-only">Čeština</span></a></li><li><a href="../../en/blog/grocery-list-in-reminders-iphone.html" hreflang="en" lang="en" title="English"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a></li><li><a href="../../de/blog/einkaufsliste-in-erinnerungen-iphone.html" hreflang="de" lang="de" title="Deutsch"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a></li>
         </ul>
       </nav>
@@ -168,7 +169,7 @@
       <p class="post-cats"><a href="./#cat-app">Aplikace Shoppie</a></p>
       <h1>Nákupní seznam v Připomínkách na iPhonu: návod a háčky</h1>
       <p class="meta">Autor <a href="../about.html" rel="author">Christián Marušák</a> · Publikováno <time datetime="2026-12-10">10. prosince 2026</time> · 4 min čtení</p>
-      <figure class="post-hero"><img src="../../assets/blog/nakupny-zoznam-v-pripomienkach.webp" srcset="../../assets/blog/nakupny-zoznam-v-pripomienkach-640.webp 640w, ../../assets/blog/nakupny-zoznam-v-pripomienkach-960.webp 960w, ../../assets/blog/nakupny-zoznam-v-pripomienkach.webp 1600w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Ikony nákupního seznamu v Připomínkách: odškrtnutá položka, rodina a seznamy." width="1600" height="900" fetchpriority="high"></figure>
+      <figure class="post-hero"><img src="../../assets/blog/nakupny-zoznam-v-pripomienkach.webp" srcset="../../assets/blog/nakupny-zoznam-v-pripomienkach-640.webp 640w, ../../assets/blog/nakupny-zoznam-v-pripomienkach-960.webp 960w, ../../assets/blog/nakupny-zoznam-v-pripomienkach-1100.webp 1100w, ../../assets/blog/nakupny-zoznam-v-pripomienkach.webp 1600w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Ikony nákupního seznamu v Připomínkách: odškrtnutá položka, rodina a seznamy." width="1600" height="900" fetchpriority="high"></figure>
       <aside class="post-summary" aria-label="Stručně"><h2>Stručně</h2><p>Nákupní seznam v Připomínkách vytvoříte přes Přidat seznam → Typ seznamu → Nákupy (iOS 17 a novější). Sdílet ho můžete s každým, kdo má iCloud. Automatické řazení do kategorií ale češtinu zatím nepodporuje, takže české položky zůstanou neseřazené.</p></aside>
       <nav class="post-toc" aria-label="Obsah článku"><h2>Obsah článku</h2><ol><li><a href="#jak-vytvorit-nakupni-seznam-v-pripominkach">Jak vytvořit nákupní seznam v Připomínkách?</a></li><li><a href="#radi-iphone-nakupni-polozky-i-cesky">Řadí iPhone nákupní položky i česky?</a></li><li><a href="#jak-sdilet-nakupni-seznam-v-pripominkach-s-rodinou">Jak sdílet nákupní seznam v Připomínkách s rodinou?</a></li><li><a href="#co-delat-kdyz-nakupni-seznam-v-pripominkach-nefunguje">Co dělat, když nákupní seznam v Připomínkách nefunguje?</a></li><li><a href="#kdy-pripominky-staci-a-kdy-pomuze-jina-aplikace">Kdy Připomínky stačí a kdy pomůže jiná aplikace?</a></li><li><a href="#jak-prejit-z-pripominek-do-shoppie">Jak přejít z Připomínek do Shoppie?</a></li></ol></nav>
       <div class="post-body">
@@ -199,12 +200,12 @@
 <h2 id="kdy-pripominky-staci-a-kdy-pomuze-jina-aplikace">Kdy Připomínky stačí a kdy pomůže jiná aplikace?</h2>
 <p>Připomínky stačí, když nakupujete sami nebo ve dvou, seznam je krátký a řazení nepotřebujete. Jejich velká výhoda je, že fungují i na iPadu a počítači. Aplikace na nákupy se vyplatí, když chcete seznam seřazený česky, návrhy, co dochází, nebo pořadí podle vaší prodejny, třeba Albertu nebo Penny.</p>
 <div class="table-wrap" role="region" aria-label="Tabulka: Kdy Připomínky stačí a kdy pomůže jiná aplikace?" tabindex="0"><table><tr><th>Co potřebujete</th><th>Připomínky</th><th>Shoppie</th></tr>
-<tr><td>Cena</td><td>Zdarma, už v iPhonu</td><td>Zdarma, bez reklam</td></tr>
-<tr><td>Kategorie česky</td><td>Ne</td><td>Ano, asi 540 běžných produktů</td></tr>
-<tr><td>Sdílení s domácností</td><td>Ano, přes iCloud</td><td>Ano, přes iCloud</td></tr>
-<tr><td>Pořadí podle konkrétní prodejny</td><td>Ne</td><td>Ano, v režimu v obchodě</td></tr>
-<tr><td>Návrhy, co dochází</td><td>Ne</td><td>Ano, z vašich nákupů</td></tr>
-<tr><td>Zařízení</td><td>iPhone, iPad a další</td><td>Jen iPhone s iOS 26</td></tr></table></div>
+<tr><td class="nw">Cena</td><td>Zdarma, už v iPhonu</td><td>Zdarma, bez reklam</td></tr>
+<tr><td class="nw">Kategorie česky</td><td class="nw">Ne</td><td>Ano, asi 540 běžných produktů</td></tr>
+<tr><td>Sdílení s domácností</td><td class="nw">Ano, přes iCloud</td><td class="nw">Ano, přes iCloud</td></tr>
+<tr><td>Pořadí podle konkrétní prodejny</td><td class="nw">Ne</td><td>Ano, v režimu v obchodě</td></tr>
+<tr><td>Návrhy, co dochází</td><td class="nw">Ne</td><td>Ano, z vašich nákupů</td></tr>
+<tr><td class="nw">Zařízení</td><td>iPhone, iPad a další</td><td>Jen iPhone s iOS 26</td></tr></table></div>
 <p>Upřímně: pokud vám stačí obyčejný seznam, další aplikaci nepotřebujete. Jak poznat aplikaci, která je opravdu bez reklam, píšeme v článku <a href="aplikace-nakupni-seznam-bez-reklam.html">nákupní seznam bez reklam</a>.</p>
 <h2 id="jak-prejit-z-pripominek-do-shoppie">Jak přejít z Připomínek do Shoppie?</h2>
 <p>Nejjednodušší je položky přepsat, u běžného seznamu to trvá pár minut. Shoppie běžné produkty sám zařadí do kategorie česky, takže řazení řešit nemusíte. Připomínky si přitom můžete nechat na jiné věci.</p>

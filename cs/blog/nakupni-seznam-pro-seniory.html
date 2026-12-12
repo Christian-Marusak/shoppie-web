@@ -146,8 +146,9 @@
     <nav class="main-nav" aria-label="Hlavní menu"><a href="../">Úvod</a><a href="../funkcie/">Funkce</a><a href="../navody/">Návody</a><a href="../blog/" aria-current="page">Blog</a><a href="../nastroje/">Nástroje</a><a href="../trvanlivost/">Trvanlivost</a><a href="../support.html">Podpora</a></nav>
     <div class="header-end">
       <a class="nav-get" href="https://apps.apple.com/cz/app/id6832107172?l=cs&amp;pt=129726386&amp;ct=web-head-cs&amp;mt=8">Stáhnout<span class="sr-only"> – Stáhnout v App Store</span></a>
-      <nav aria-label="Jazyk">
-        <ul class="lang">
+      <nav class="lang-dd" aria-label="Jazyk">
+        <button type="button" class="lang-btn" aria-controls="lang-list" aria-expanded="false" aria-label="Jazyk: Čeština">CS</button>
+        <ul class="lang" id="lang-list">
           <li><a href="../../sk/blog/nakupny-zoznam-pre-seniorov.html" hreflang="sk" lang="sk" title="Slovenčina"><span aria-hidden="true">SK</span><span class="sr-only">Slovenčina</span></a></li><li><a href="../../cs/blog/nakupni-seznam-pro-seniory.html" hreflang="cs" lang="cs" title="Čeština" aria-current="true"><span aria-hidden="true">CS</span><span class="sr-only">Čeština</span></a></li><li><a href="../../en/blog/grocery-list-app-for-seniors.html" hreflang="en" lang="en" title="English"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a></li><li><a href="../../de/blog/einkaufsliste-app-fuer-senioren.html" hreflang="de" lang="de" title="Deutsch"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a></li>
         </ul>
       </nav>
@@ -168,7 +169,7 @@
       <p class="post-cats"><a href="./#cat-app">Aplikace Shoppie</a></p>
       <h1>Nákupní seznam pro seniory: jak nastavit iPhone rodičům</h1>
       <p class="meta">Autor <a href="../about.html" rel="author">Christián Marušák</a> · Publikováno <time datetime="2026-12-10">10. prosince 2026</time> · 4 min čtení</p>
-      <figure class="post-hero"><img src="../../assets/blog/nakupny-zoznam-pre-seniorov.webp" srcset="../../assets/blog/nakupny-zoznam-pre-seniorov-640.webp 640w, ../../assets/blog/nakupny-zoznam-pre-seniorov-960.webp 960w, ../../assets/blog/nakupny-zoznam-pre-seniorov.webp 1600w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Ikony nákupního seznamu pro seniory: přístupnost, rodina a zámek." width="1600" height="900" fetchpriority="high"></figure>
+      <figure class="post-hero"><img src="../../assets/blog/nakupny-zoznam-pre-seniorov.webp" srcset="../../assets/blog/nakupny-zoznam-pre-seniorov-640.webp 640w, ../../assets/blog/nakupny-zoznam-pre-seniorov-960.webp 960w, ../../assets/blog/nakupny-zoznam-pre-seniorov-1100.webp 1100w, ../../assets/blog/nakupny-zoznam-pre-seniorov.webp 1600w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Ikony nákupního seznamu pro seniory: přístupnost, rodina a zámek." width="1600" height="900" fetchpriority="high"></figure>
       <aside class="post-summary" aria-label="Stručně"><h2>Stručně</h2><p>Nákupní seznam pro seniory má být čitelný a jednoduchý. Na iPhonu zvětšete a zesilte písmo v Nastavení → Zpřístupnění → Zobrazení a velikost textu, zapněte diktování a přidejte seznam na plochu. Se společným seznamem můžou děti přidávat položky na dálku a rodič jen nakoupí.</p></aside>
       <nav class="post-toc" aria-label="Obsah článku"><h2>Obsah článku</h2><ol><li><a href="#jak-zvetsit-pismo-na-iphonu">Jak zvětšit písmo na iPhonu?</a></li><li><a href="#jak-psat-nakupni-seznam-hlasem">Jak psát nákupní seznam hlasem?</a></li><li><a href="#co-pomuze-kdyz-zrak-opravdu-nestaci">Co pomůže, když zrak opravdu nestačí?</a></li><li><a href="#jak-pomoct-s-nakupem-na-dalku">Jak pomoct s nákupem na dálku?</a></li><li><a href="#jak-to-nastavit-v-shoppie">Jak to nastavit v Shoppie?</a></li><li><a href="#na-co-si-dat-pozor">Na co si dát pozor</a></li></ol></nav>
       <div class="post-body">
@@ -185,9 +186,9 @@
 <h2 id="jak-pomoct-s-nakupem-na-dalku">Jak pomoct s nákupem na dálku?</h2>
 <p>Nejvíc pomůže společný nákupní seznam: dítě doma nebo v práci přidá položky a rodič je v obchodě jen odškrtává. Funguje to i obráceně, když nakupujete vy a rodiče si přes týden zapisují, co jim chybí. Důležité je domluvit se, kdo píše a kdo nakupuje.</p>
 <div class="table-wrap" role="region" aria-label="Tabulka: Jak pomoct s nákupem na dálku?" tabindex="0" style="--tw: 32em"><table><tr><th>Situace</th><th>Kdo píše</th><th>Kdo nakupuje</th><th>Co nastavit</th></tr>
-<tr><td>Rodič nakupuje sám, děti pomáhají</td><td>rodič i děti</td><td>rodič</td><td>společný seznam, větší písmo</td></tr>
-<tr><td>Dítě nakupuje pro rodiče</td><td>rodič, klidně hlasem</td><td>dítě</td><td>diktování, štítek pro rodiče</td></tr>
-<tr><td>Rodič nerad píše</td><td>dítě</td><td>rodič</td><td>seznam na ploše (widget)</td></tr></table></div>
+<tr><td>Rodič nakupuje sám, děti pomáhají</td><td class="nw">rodič i děti</td><td class="nw">rodič</td><td>společný seznam, větší písmo</td></tr>
+<tr><td>Dítě nakupuje pro rodiče</td><td>rodič, klidně hlasem</td><td class="nw">dítě</td><td>diktování, štítek pro rodiče</td></tr>
+<tr><td class="nw">Rodič nerad píše</td><td class="nw">dítě</td><td class="nw">rodič</td><td>seznam na ploše (widget)</td></tr></table></div>
 <p>Jak se domluvit, aby se nic nekupovalo dvakrát, píšeme v článku <a href="sdileny-nakupni-seznam-iphone.html">sdílený nákupní seznam</a>.</p>
 <h2 id="jak-to-nastavit-v-shoppie">Jak to nastavit v Shoppie?</h2>
 <p>Shoppie přebírá velikost písma z iPhonu a podporuje VoiceOver, takže v aplikaci není potřeba nic hledat. Při velmi velkém písmu se tlačítko Dokončit změní na ikonu ✓, aby zůstalo víc místa na názvy položek.</p>

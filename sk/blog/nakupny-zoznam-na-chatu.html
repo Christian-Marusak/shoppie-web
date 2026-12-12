@@ -138,8 +138,9 @@
     <nav class="main-nav" aria-label="Hlavné menu"><a href="../">Úvod</a><a href="../funkcie/">Funkcie</a><a href="../navody/">Návody</a><a href="../blog/" aria-current="page">Blog</a><a href="../nastroje/">Nástroje</a><a href="../trvanlivost/">Trvanlivosť</a><a href="../support.html">Podpora</a></nav>
     <div class="header-end">
       <a class="nav-get" href="https://apps.apple.com/sk/app/id6832107172?l=sk&amp;pt=129726386&amp;ct=web-head-sk&amp;mt=8">Stiahnuť<span class="sr-only"> – Stiahnuť v App Store</span></a>
-      <nav aria-label="Jazyk">
-        <ul class="lang">
+      <nav class="lang-dd" aria-label="Jazyk">
+        <button type="button" class="lang-btn" aria-controls="lang-list" aria-expanded="false" aria-label="Jazyk: Slovenčina">SK</button>
+        <ul class="lang" id="lang-list">
           <li><a href="../../sk/blog/nakupny-zoznam-na-chatu.html" hreflang="sk" lang="sk" title="Slovenčina" aria-current="true"><span aria-hidden="true">SK</span><span class="sr-only">Slovenčina</span></a></li><li><a href="../../cs/blog/jidlo-na-chatu-nakupni-seznam.html" hreflang="cs" lang="cs" title="Čeština"><span aria-hidden="true">CS</span><span class="sr-only">Čeština</span></a></li><li><a href="../../en/blog/cabin-trip-grocery-list.html" hreflang="en" lang="en" title="English"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a></li><li><a href="../../de/blog/einkaufsliste-skiurlaub.html" hreflang="de" lang="de" title="Deutsch"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a></li>
         </ul>
       </nav>
@@ -160,7 +161,7 @@
       <p class="post-cats"><a href="./#cat-saving">Šetrenie a nákupy</a> <a href="./#cat-holidays">Sviatky</a></p>
       <h1>Nákupný zoznam na chatu: 6 ľudí na 3 dni s množstvami</h1>
       <p class="meta">Autor <a href="../about.html" rel="author">Christián Marušák</a> · Publikované <time datetime="2026-12-09">9. decembra 2026</time> · 5 min čítania</p>
-      <figure class="post-hero"><img src="../../assets/blog/nakupny-zoznam-na-chatu.webp" srcset="../../assets/blog/nakupny-zoznam-na-chatu-640.webp 640w, ../../assets/blog/nakupny-zoznam-na-chatu-960.webp 960w, ../../assets/blog/nakupny-zoznam-na-chatu.webp 1376w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Chladiaca taška, bochník chleba, zemiaky, jablká a balenia cestovín na drevenom stole v horskej chate" width="1376" height="768" fetchpriority="high"></figure>
+      <figure class="post-hero"><img src="../../assets/blog/nakupny-zoznam-na-chatu.webp" srcset="../../assets/blog/nakupny-zoznam-na-chatu-640.webp 640w, ../../assets/blog/nakupny-zoznam-na-chatu-960.webp 960w, ../../assets/blog/nakupny-zoznam-na-chatu-1100.webp 1100w, ../../assets/blog/nakupny-zoznam-na-chatu.webp 1376w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Chladiaca taška, bochník chleba, zemiaky, jablká a balenia cestovín na drevenom stole v horskej chate" width="1376" height="768" fetchpriority="high"></figure>
       <aside class="post-summary" aria-label="Stručne"><h2>Stručne</h2><p>Nákupný zoznam na chatu počítajte na osobu a deň: 150 g chleba, 150 g mäsa na teplé jedlo, 100 g cestovín, 400 g ovocia a zeleniny a 2 litre nápojov. Pre 6 ľudí na 3 dni to je asi 3 kg chleba, 3,5 kg mäsa a údenín a 36 litrov nápojov, ak voda nie je pitná.</p></aside>
       <nav class="post-toc" aria-label="Obsah článku"><h2>Obsah článku</h2><ol><li><a href="#kolko-jedla-pocitat-na-osobu-a-den">Koľko jedla počítať na osobu a deň?</a></li><li><a href="#nakupny-zoznam-na-chatu-pre-6-ludi-na-3-dni">Nákupný zoznam na chatu pre 6 ľudí na 3 dni</a></li><li><a href="#ako-prepravit-jedlo-na-chatu-a-kde-ho-skladovat">Ako prepraviť jedlo na chatu a kde ho skladovať?</a></li><li><a href="#kedy-nakupit-ak-idete-na-chatu-cez-sviatky">Kedy nakúpiť, ak idete na chatu cez sviatky?</a></li><li><a href="#ako-rozpocitat-nakup-na-chatu-medzi-viac-ludi">Ako rozpočítať nákup na chatu medzi viac ľudí?</a></li><li><a href="#ako-vam-pomoze-shoppie">Ako vám pomôže Shoppie</a></li></ol></nav>
       <div class="post-body">
@@ -169,12 +170,12 @@
 <p>Na dospelého počítajte za deň asi 150 g chleba, jedno teplé jedlo so 150 g mäsa a 100 g cestovín alebo 250 g zemiakov, raňajky s 2 vajcami alebo 100 g syra a šunky, 400 g ovocia a zeleniny a 2 litre nápojov. Pri lyžovaní a túrach pridajte desiatu.</p>
 <div class="table-wrap" role="region" aria-label="Tabuľka: Koľko jedla počítať na osobu a deň?" tabindex="0"><table>
 <tr><th>Potravina</th><th>Na dospelého</th><th>Odkiaľ číslo je</th></tr>
-<tr><td>Cestoviny (suché)</td><td>100 g na porciu</td><td><a href="https://lovefoodhatewaste.ca/plan-it-out/portion-sizes/">Love Food Hate Waste</a></td></tr>
-<tr><td>Ovocie a zelenina</td><td>400 g na deň</td><td>odporúčanie <a href="https://www.who.int/news-room/fact-sheets/detail/healthy-diet">WHO</a></td></tr>
-<tr><td>Nápoje</td><td>2 l na deň</td><td><a href="https://www.efsa.europa.eu/en/efsajournal/pub/1459">EFSA</a>: ženy 2 l, muži 2,5 l vody denne vrátane vody z jedla</td></tr>
-<tr><td>Mäso (surové)</td><td>150 g na teplé jedlo</td><td>naša bežná porcia</td></tr>
-<tr><td>Chlieb</td><td>150 g na deň (3 krajce)</td><td>naša bežná porcia</td></tr>
-<tr><td>Slané a sladké</td><td>50 g na deň</td><td>naša bežná porcia</td></tr>
+<tr><td>Cestoviny (suché)</td><td class="nw">100 g na porciu</td><td><a href="https://lovefoodhatewaste.ca/plan-it-out/portion-sizes/">Love Food Hate Waste</a></td></tr>
+<tr><td>Ovocie a zelenina</td><td class="nw">400 g na deň</td><td>odporúčanie <a href="https://www.who.int/news-room/fact-sheets/detail/healthy-diet">WHO</a></td></tr>
+<tr><td class="nw">Nápoje</td><td class="nw">2 l na deň</td><td><a href="https://www.efsa.europa.eu/en/efsajournal/pub/1459">EFSA</a>: ženy 2 l, muži 2,5 l vody denne vrátane vody z jedla</td></tr>
+<tr><td class="nw">Mäso (surové)</td><td>150 g na teplé jedlo</td><td>naša bežná porcia</td></tr>
+<tr><td class="nw">Chlieb</td><td>150 g na deň (3 krajce)</td><td>naša bežná porcia</td></tr>
+<tr><td class="nw">Slané a sladké</td><td class="nw">50 g na deň</td><td>naša bežná porcia</td></tr>
 </table></div>
 <aside class="app-promo app-promo-general"><img src="../../assets/logo-128.webp" alt="" width="44" height="44" loading="lazy"><p>Na nákupy aj zásoby doma myslí aplikácia Shoppie: nákupný zoznam pre celú domácnosť, ktorý sa učí z vašich nákupov. Zadarmo pre iPhone.</p><a class="store-badge" href="https://apps.apple.com/sk/app/id6832107172?l=sk&amp;pt=129726386&amp;ct=blog-inline-nakupny-zoznam-na-chatu-sk&amp;mt=8"><img src="../../assets/badges/app-store-sk.svg" alt="Stiahnuť v App Store" width="162" height="54"></a></aside>
 
@@ -222,7 +223,7 @@
 <div class="table-wrap" role="region" aria-label="Tabuľka: Ako rozpočítať nákup na chatu medzi viac ľudí?" tabindex="0"><table>
 <tr><th>Príklad</th><th>Výpočet</th></tr>
 <tr><td>6 dospelých na 3 dni</td><td>6 × 3 = 18 osobodní</td></tr>
-<tr><td>2 deti na 3 dni</td><td>2 × 3 × 0,5 = 3 osobodni</td></tr>
+<tr><td class="nw">2 deti na 3 dni</td><td>2 × 3 × 0,5 = 3 osobodni</td></tr>
 <tr><td>Bločky spolu 231 €</td><td>231 € : 21 = 11 € na osobodeň</td></tr>
 <tr><td>Kto koľko zaplatí</td><td>dospelý 33 €, dieťa 16,50 €</td></tr>
 </table></div>
@@ -237,7 +238,7 @@
         <details><summary>Ako rozdeliť peniaze za jedlo na chate?</summary><div class="answer"><p>Podľa osobodní: sumu z bločkov vydeľte počtom dní, ktoré spolu strávili všetci na chate, deti rátajte polovicou. Alkohol rozdeľte zvlášť.</p></div></details>
         </div>
       </section>
-      <aside class="food-note" aria-labelledby="food-note-h"><h2 id="food-note-h">Dôležité upozornenie</h2><p>Informácie na tejto stránke sú všeobecné a orientačné. Vychádzajú z odporúčaní európskych a národných úradov pre bezpečnosť potravín, ktoré uvádzame v texte. Nenahrádzajú pokyny výrobcu na obale ani radu lekára či iného odborníka. Ak potravina vyzerá, vonia alebo chutí inak ako zvyčajne, nejedzte ju. Tehotné ženy, malé deti, starší ľudia a ľudia s oslabenou imunitou by mali byť pri surových a nedostatočne tepelne upravených potravinách (mäso, ryby, vajcia, nepasterizované mlieko) obzvlášť opatrní. Viac v časti <a href="../legal.html">Právne upozornenie</a>.</p><p class="meta">Obsah sme naposledy skontrolovali <time datetime="2026-12-09">9. decembra 2026</time>.</p></aside>
+      <details class="food-note"><summary><h2 id="food-note-h">Dôležité upozornenie</h2><span class="fn-first">Informácie na tejto stránke sú všeobecné a orientačné. Ak potravina vyzerá, vonia alebo chutí inak ako zvyčajne, nejedzte ju.</span><span class="fn-more">Zobraziť celé upozornenie</span></summary><div><p>Vychádzajú z odporúčaní európskych a národných úradov pre bezpečnosť potravín, ktoré uvádzame v texte. Nenahrádzajú pokyny výrobcu na obale ani radu lekára či iného odborníka. Tehotné ženy, malé deti, starší ľudia a ľudia s oslabenou imunitou by mali byť pri surových a nedostatočne tepelne upravených potravinách (mäso, ryby, vajcia, nepasterizované mlieko) obzvlášť opatrní. Viac v časti <a href="../legal.html">Právne upozornenie</a>.</p><p class="meta">Obsah sme naposledy skontrolovali <time datetime="2026-12-09">9. decembra 2026</time>.</p></div></details>
       <aside class="post-cta">
         <img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="Logo aplikácie Shoppie" width="64" height="64">
         <div><h2>Vyskúšajte Shoppie</h2><p>Nákupný zoznam pre iPhone, ktorý sa učí. Zadarmo, bez reklám a bez registrácie.</p></div>

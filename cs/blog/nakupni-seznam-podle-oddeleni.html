@@ -138,8 +138,9 @@
     <nav class="main-nav" aria-label="Hlavní menu"><a href="../">Úvod</a><a href="../funkcie/">Funkce</a><a href="../navody/">Návody</a><a href="../blog/" aria-current="page">Blog</a><a href="../nastroje/">Nástroje</a><a href="../trvanlivost/">Trvanlivost</a><a href="../support.html">Podpora</a></nav>
     <div class="header-end">
       <a class="nav-get" href="https://apps.apple.com/cz/app/id6832107172?l=cs&amp;pt=129726386&amp;ct=web-head-cs&amp;mt=8">Stáhnout<span class="sr-only"> – Stáhnout v App Store</span></a>
-      <nav aria-label="Jazyk">
-        <ul class="lang">
+      <nav class="lang-dd" aria-label="Jazyk">
+        <button type="button" class="lang-btn" aria-controls="lang-list" aria-expanded="false" aria-label="Jazyk: Čeština">CS</button>
+        <ul class="lang" id="lang-list">
           <li><a href="../../sk/blog/nakupny-zoznam-podla-oddeleni-obchodu.html" hreflang="sk" lang="sk" title="Slovenčina"><span aria-hidden="true">SK</span><span class="sr-only">Slovenčina</span></a></li><li><a href="../../cs/blog/nakupni-seznam-podle-oddeleni.html" hreflang="cs" lang="cs" title="Čeština" aria-current="true"><span aria-hidden="true">CS</span><span class="sr-only">Čeština</span></a></li><li><a href="../../en/blog/grocery-list-sorted-by-aisle.html" hreflang="en" lang="en" title="English"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a></li><li><a href="../../de/blog/einkaufsliste-nach-laden-sortieren.html" hreflang="de" lang="de" title="Deutsch"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a></li>
         </ul>
       </nav>
@@ -160,7 +161,7 @@
       <p class="post-cats"><a href="./#cat-saving">Šetření a nákupy</a> <a href="./#cat-app">Aplikace Shoppie</a></p>
       <h1>Nákupní seznam podle oddělení: rychlejší nákup bez vracení</h1>
       <p class="meta">Autor <a href="../about.html" rel="author">Christián Marušák</a> · Publikováno <time datetime="2026-12-10">10. prosince 2026</time> · 4 min čtení</p>
-      <figure class="post-hero"><img src="../../assets/blog/nakupny-zoznam-podla-oddeleni.webp" srcset="../../assets/blog/nakupny-zoznam-podla-oddeleni-640.webp 640w, ../../assets/blog/nakupny-zoznam-podla-oddeleni-960.webp 960w, ../../assets/blog/nakupny-zoznam-podla-oddeleni.webp 1600w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Ikony nákupního seznamu podle oddělení: obchod, nákupní košík a odškrtnutá položka." width="1600" height="900" fetchpriority="high"></figure>
+      <figure class="post-hero"><img src="../../assets/blog/nakupny-zoznam-podla-oddeleni.webp" srcset="../../assets/blog/nakupny-zoznam-podla-oddeleni-640.webp 640w, ../../assets/blog/nakupny-zoznam-podla-oddeleni-960.webp 960w, ../../assets/blog/nakupny-zoznam-podla-oddeleni-1100.webp 1100w, ../../assets/blog/nakupny-zoznam-podla-oddeleni.webp 1600w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Ikony nákupního seznamu podle oddělení: obchod, nákupní košík a odškrtnutá položka." width="1600" height="900" fetchpriority="high"></figure>
       <aside class="post-summary" aria-label="Stručně"><h2>Stručně</h2><p>Nákupní seznam podle oddělení píšete v pořadí, jak procházíte obchodem: ovoce a zelenina, pečivo, maso, mléčné výrobky, trvanlivé potraviny, nápoje, mražené, drogerie. Nemusíte se vracet, nakoupíte rychleji a méně často sáhnete po něčem navíc. Pomůže šablona na papíře, Připomínky v iPhonu nebo aplikace, která se pořadí prodejny naučí.</p></aside>
       <nav class="post-toc" aria-label="Obsah článku"><h2>Obsah článku</h2><ol><li><a href="#proc-se-vyplati-seradit-seznam-podle-oddeleni">Proč se vyplatí seřadit seznam podle oddělení?</a></li><li><a href="#jake-je-typicke-poradi-oddeleni-v-supermarketu">Jaké je typické pořadí oddělení v supermarketu?</a></li><li><a href="#jak-udelat-nakupni-seznam-podle-oddeleni-rucne">Jak udělat nákupní seznam podle oddělení ručně?</a></li><li><a href="#da-se-seznam-podle-oddeleni-udelat-v-iphonu">Dá se seznam podle oddělení udělat v iPhonu?</a></li><li><a href="#jak-seradi-seznam-shoppie">Jak seřadí seznam Shoppie?</a></li><li><a href="#nejcastejsi-chyby-u-serazeneho-seznamu">Nejčastější chyby u seřazeného seznamu</a></li></ol></nav>
       <div class="post-body">
@@ -171,15 +172,15 @@
 <h2 id="jake-je-typicke-poradi-oddeleni-v-supermarketu">Jaké je typické pořadí oddělení v supermarketu?</h2>
 <p>Mnohé supermarkety v Česku mají podobnou logiku: u vchodu ovoce a zelenina, pak pečivo, maso a mléčné výrobky, uprostřed trvanlivé potraviny, dál nápoje a mražené, drogerie bývá vzadu nebo u pokladen. Přesné pořadí se liší v každé prodejně, proto berte tabulku jako výchozí bod pro vlastní šablonu.</p>
 <div class="table-wrap" role="region" aria-label="Tabulka: Jaké je typické pořadí oddělení v supermarketu?" tabindex="0"><table><tr><th>Pořadí</th><th>Oddělení</th><th>Co sem patří</th></tr>
-<tr><td>1</td><td>Ovoce a zelenina</td><td>jablka, banány, cibule, brambory, bylinky</td></tr>
-<tr><td>2</td><td>Pečivo</td><td>chleba, rohlíky, koláče</td></tr>
-<tr><td>3</td><td>Maso a uzeniny</td><td>kuřecí, mleté, šunka, salám</td></tr>
-<tr><td>4</td><td>Mléčné výrobky a vejce</td><td>mléko, jogurty, sýr, máslo, tvaroh, vejce</td></tr>
-<tr><td>5</td><td>Suché potraviny a konzervy</td><td>těstoviny, rýže, mouka, konzervy, olej, koření</td></tr>
-<tr><td>6</td><td>Sladkosti a slané pochutiny</td><td>čokoláda, sušenky, oříšky</td></tr>
-<tr><td>7</td><td>Nápoje</td><td>voda, džusy, pivo, víno</td></tr>
-<tr><td>8</td><td>Mražené potraviny</td><td>zelenina, ryby, zmrzlina</td></tr>
-<tr><td>9</td><td>Drogerie a domácnost</td><td>toaletní papír, prací prášek, zubní pasta</td></tr></table></div>
+<tr><td class="nw">1</td><td class="nw">Ovoce a zelenina</td><td>jablka, banány, cibule, brambory, bylinky</td></tr>
+<tr><td class="nw">2</td><td class="nw">Pečivo</td><td>chleba, rohlíky, koláče</td></tr>
+<tr><td class="nw">3</td><td class="nw">Maso a uzeniny</td><td>kuřecí, mleté, šunka, salám</td></tr>
+<tr><td class="nw">4</td><td>Mléčné výrobky a vejce</td><td>mléko, jogurty, sýr, máslo, tvaroh, vejce</td></tr>
+<tr><td class="nw">5</td><td>Suché potraviny a konzervy</td><td>těstoviny, rýže, mouka, konzervy, olej, koření</td></tr>
+<tr><td class="nw">6</td><td>Sladkosti a slané pochutiny</td><td>čokoláda, sušenky, oříšky</td></tr>
+<tr><td class="nw">7</td><td class="nw">Nápoje</td><td>voda, džusy, pivo, víno</td></tr>
+<tr><td class="nw">8</td><td>Mražené potraviny</td><td>zelenina, ryby, zmrzlina</td></tr>
+<tr><td class="nw">9</td><td>Drogerie a domácnost</td><td>toaletní papír, prací prášek, zubní pasta</td></tr></table></div>
 <p>Mražené věci dávejte na konec seznamu, i když jsou v prodejně dřív. V košíku tak budou co nejkratší dobu.</p>
 <h2 id="jak-udelat-nakupni-seznam-podle-oddeleni-rucne">Jak udělat nákupní seznam podle oddělení ručně?</h2>
 <p>Nejjednodušší je rozdělit papír na bloky podle oddělení ve vaší prodejně a položky psát rovnou do správného bloku. Trvá to stejně dlouho jako běžný seznam. Když máte šablonu, nemusíte u každé položky přemýšlet, kam patří, a v obchodě jen jdete shora dolů.</p>

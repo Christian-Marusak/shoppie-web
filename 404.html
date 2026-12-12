@@ -10,8 +10,11 @@
     GitHub Pages zobrazí túto stránku pre akúkoľvek neexistujúcu adresu, aj hlboko vnorenú,
     preto je štýl vložený priamo a odkazy sú absolútne (web beží v koreni domény shoppieapp.eu).
   -->
+  <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <style>
-    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif;
+    @font-face { font-family:"Plus Jakarta Sans"; src:url(/assets/fonts/plus-jakarta-sans-latin.woff2) format("woff2"); font-weight:400 800; font-display:swap; }
+    @font-face { font-family:"Plus Jakarta Sans"; src:url(/assets/fonts/plus-jakarta-sans-latin-ext.woff2) format("woff2"); font-weight:400 800; font-display:swap; unicode-range:U+0100-024F, U+1E00-1EFF; }
+    body { margin:0; font-family:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif;
       background:#F6F9F6; color:#12261A; min-height:100vh; display:grid; place-items:center; text-align:center; padding:24px; box-sizing:border-box; }
     a { color:#2E7540; font-weight:600; text-decoration:none; }
     a:hover { text-decoration:underline; }
@@ -39,6 +42,7 @@
       <li><a href="/en/" lang="en">English</a></li>
       <li><a href="/de/" lang="de">Deutsch</a></li>
     </ul>
+    <p style="margin-top:22px"><a href="/sk/blog/" lang="sk">Blog</a> · <a href="/sk/navody/" lang="sk">Návody</a> · <a href="/sk/trvanlivost/" lang="sk">Trvanlivosť potravín</a> · <a href="/cs/trvanlivost/" lang="cs">Trvanlivost potravin</a></p>
   </main>
 </body>
 </html>

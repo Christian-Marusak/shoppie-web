@@ -56,7 +56,7 @@
         "sameAs": ["https://www.linkedin.com/in/christi%C3%A1n-maru%C5%A1%C3%A1k-119b5319b/"]
       },
       "sameAs": [
-        "https://apps.apple.com/sk/app/id6832107172",
+        "https://apps.apple.com/app/id6832107172",
         "https://www.pinterest.com/shoppieapp/",
         "https://www.facebook.com/profile.php?id=61597168731425",
         "https://www.instagram.com/theshoppieapp/"
@@ -100,7 +100,8 @@
   "name": "Shoppie",
   "description": "The iPhone shopping list that learns from your shopping. Store mode, tags for the whole household, loyalty cards and receipt scanning. Free, no ads.",
   "operatingSystem": "iOS 26",
-  "softwareVersion": "1.2",
+  "softwareVersion": "1.2.1",
+  "countriesSupported": ["SK", "CZ", "DE", "AT", "PL", "HU", "US", "CA", "GB"],
   "applicationCategory": "ShoppingApplication",
   "inLanguage": [
     "sk",
@@ -152,9 +153,10 @@
     <a class="brand" href="./"><img src="../assets/logo-128.webp" data-xmas="../assets/img/xmas/icon-christmas-128.webp" alt="Shoppie" width="40" height="40"><span aria-hidden="true">Shoppie</span></a>
     <nav class="main-nav" aria-label="Main menu"><a href="./" aria-current="page">Home</a><a href="funkcie/">Features</a><a href="navody/">Guides</a><a href="blog/">Blog</a><a href="nastroje/">Tools</a><a href="trvanlivost/">Shelf life</a><a href="support.html">Support</a></nav>
     <div class="header-end">
-      <a class="nav-get" href="https://apps.apple.com/sk/app/id6832107172?pt=129726386&amp;ct=web-head-en&amp;mt=8">Download<span class="sr-only"> – Download on the App Store</span></a>
-      <nav aria-label="Language">
-        <ul class="lang">
+      <a class="nav-get" href="https://apps.apple.com/app/id6832107172?pt=129726386&amp;ct=web-head-en&amp;mt=8">Download<span class="sr-only"> – Download on the App Store</span></a>
+      <nav class="lang-dd" aria-label="Language">
+        <button type="button" class="lang-btn" aria-controls="lang-list" aria-expanded="false" aria-label="Language: English">EN</button>
+        <ul class="lang" id="lang-list">
           <li><a href="../sk/" hreflang="sk" lang="sk" title="Slovenčina"><span aria-hidden="true">SK</span><span class="sr-only">Slovenčina</span></a></li><li><a href="../cs/" hreflang="cs" lang="cs" title="Čeština"><span aria-hidden="true">CS</span><span class="sr-only">Čeština</span></a></li><li><a href="../en/" hreflang="en" lang="en" title="English" aria-current="true"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a></li><li><a href="../de/" hreflang="de" lang="de" title="Deutsch"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a></li>
         </ul>
       </nav>
@@ -162,7 +164,7 @@
         <summary aria-label="Menu"><span class="burger" aria-hidden="true"></span></summary>
         <div class="menu-panel" onclick="this.parentNode.open = false">
           <nav aria-label="Main menu"><a href="./" aria-current="page">Home</a><a href="funkcie/">Features</a><a href="navody/">Guides</a><a href="blog/">Blog</a><a href="nastroje/">Tools</a><a href="trvanlivost/">Shelf life</a><a href="support.html">Support</a></nav>
-          <a class="menu-get" href="https://apps.apple.com/sk/app/id6832107172?pt=129726386&amp;ct=web-nav-en&amp;mt=8"><svg class="menu-get-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg>Download on the App Store</a>
+          <a class="menu-get" href="https://apps.apple.com/app/id6832107172?pt=129726386&amp;ct=web-nav-en&amp;mt=8"><svg class="menu-get-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg>Download on the App Store</a>
         </div>
       </details>
     </div>
@@ -176,7 +178,7 @@
         <h1>The shopping list that <em>learns</em>.</h1>
         <p class="lede">One list for the whole household that sorts itself by aisle in the store. Suggestions based on your shopping, receipt scanning, loyalty cards and a clear view of what to eat first.</p>
         <div class="hero-cta">
-          <a class="store-badge" href="https://apps.apple.com/sk/app/id6832107172?pt=129726386&amp;ct=web-home-hero-en&amp;mt=8"><img src="../assets/badges/app-store-en.svg" alt="Download on the App Store" width="162" height="54"></a>
+          <a class="store-badge" href="https://apps.apple.com/app/id6832107172?pt=129726386&amp;ct=web-home-hero-en&amp;mt=8"><img src="../assets/badges/app-store-en.svg" alt="Download on the App Store" width="162" height="54"></a>
           <p class="hero-links"><a href="#shots-h">See what it looks like ↓</a></p><div class="get-qr"><img src="../assets/qr/app-store-en.svg" alt="QR code to download Shoppie on the App Store" width="96" height="96" loading="lazy"><span>On a computer? Scan the code with your iPhone.</span></div>
         </div>
         <ul class="hero-chips hero-chips-after"><li>Free</li><li>No ads</li><li>No sign-up</li><li>For iPhone with iOS 26 or later</li></ul>
@@ -222,6 +224,11 @@
     </div>
   </section>
 
+  <section class="why-not" aria-labelledby="why-h">
+    <div class="wrap">
+      <div class="card why-card"><p class="eyebrow">Comparison</p><h2 id="why-h">Why not just Reminders or Notes?</h2><p>They only remember what you type in. Shoppie also knows what you’re probably running low on, sorts your shop by aisle in the store and keeps an eye on what needs eating first at home. And unlike many other shopping apps, it has no ads, no sign-up and collects no data about you.</p><a href="blog/best-shopping-list-apps.html">Comparison of 9 shopping list apps →</a></div>
+    </div>
+  </section>
   <section class="maker" aria-labelledby="maker-h">
     <div class="wrap maker-grid">
       <div class="card maker-card">
@@ -322,7 +329,7 @@
       <p class="eyebrow">Free</p>
       <h2 id="get-h">Get Shoppie</h2>
       <p>Shoppie is available on the App Store for iPhone. Free, no ads and no sign-up.</p>
-      <div class="get-row"><a class="store-badge" href="https://apps.apple.com/sk/app/id6832107172?pt=129726386&amp;ct=web-home-end-en&amp;mt=8"><img src="../assets/badges/app-store-en.svg" alt="Download on the App Store" width="162" height="54"></a><div class="get-qr"><img src="../assets/qr/app-store-en.svg" alt="QR code to download Shoppie on the App Store" width="96" height="96" loading="lazy"><span>On a computer? Scan the code with your iPhone.</span></div></div>
+      <div class="get-row"><a class="store-badge" href="https://apps.apple.com/app/id6832107172?pt=129726386&amp;ct=web-home-end-en&amp;mt=8"><img src="../assets/badges/app-store-en.svg" alt="Download on the App Store" width="162" height="54"></a><div class="get-qr"><img src="../assets/qr/app-store-en.svg" alt="QR code to download Shoppie on the App Store" width="96" height="96" loading="lazy"><span>On a computer? Scan the code with your iPhone.</span></div></div>
     </div>
   </section>
 </main>
@@ -332,7 +339,7 @@
       <div class="footer-about">
         <a class="brand" href="./"><img src="../assets/logo-128.webp" data-xmas="../assets/img/xmas/icon-christmas-128.webp" alt="" width="40" height="40" loading="lazy">Shoppie</a>
         <p>The iPhone shopping list that learns. Free, no ads and no sign-up.</p>
-        <a class="store-badge" href="https://apps.apple.com/sk/app/id6832107172?pt=129726386&amp;ct=web-footer-en&amp;mt=8"><img src="../assets/badges/app-store-en.svg" alt="Download on the App Store" width="162" height="54"></a>
+        <a class="store-badge" href="https://apps.apple.com/app/id6832107172?pt=129726386&amp;ct=web-footer-en&amp;mt=8"><img src="../assets/badges/app-store-en.svg" alt="Download on the App Store" width="162" height="54"></a>
         <p class="footer-social"><span>Follow us:</span> <a href="https://www.facebook.com/profile.php?id=61597168731425" rel="me noopener">Facebook</a><a href="https://www.instagram.com/theshoppieapp/" rel="me noopener">Instagram</a><a href="https://www.pinterest.com/shoppieapp/" rel="me noopener">Pinterest</a></p>
       </div>
       <nav class="footer-nav" aria-label="Shoppie">

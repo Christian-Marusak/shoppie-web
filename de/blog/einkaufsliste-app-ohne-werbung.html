@@ -145,8 +145,9 @@
     <nav class="main-nav" aria-label="Hauptmenü"><a href="../">Startseite</a><a href="../funkcie/">Funktionen</a><a href="../navody/">Anleitungen</a><a href="../blog/" aria-current="page">Blog</a><a href="../nastroje/">Tools</a><a href="../trvanlivost/">Haltbarkeit</a><a href="../support.html">Hilfe</a></nav>
     <div class="header-end">
       <a class="nav-get" href="https://apps.apple.com/de/app/id6832107172?l=de&amp;pt=129726386&amp;ct=web-head-de&amp;mt=8">Laden<span class="sr-only"> – Laden im App Store</span></a>
-      <nav aria-label="Sprache">
-        <ul class="lang">
+      <nav class="lang-dd" aria-label="Sprache">
+        <button type="button" class="lang-btn" aria-controls="lang-list" aria-expanded="false" aria-label="Sprache: Deutsch">DE</button>
+        <ul class="lang" id="lang-list">
           <li><a href="../../sk/blog/aplikacia-nakupny-zoznam-bez-reklam.html" hreflang="sk" lang="sk" title="Slovenčina"><span aria-hidden="true">SK</span><span class="sr-only">Slovenčina</span></a></li><li><a href="../../cs/blog/aplikace-nakupni-seznam-bez-reklam.html" hreflang="cs" lang="cs" title="Čeština"><span aria-hidden="true">CS</span><span class="sr-only">Čeština</span></a></li><li><a href="../../en/blog/grocery-list-app-without-ads.html" hreflang="en" lang="en" title="English"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a></li><li><a href="../../de/blog/einkaufsliste-app-ohne-werbung.html" hreflang="de" lang="de" title="Deutsch" aria-current="true"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a></li>
         </ul>
       </nav>
@@ -167,7 +168,7 @@
       <p class="post-cats"><a href="./#cat-app">Die App Shoppie</a></p>
       <h1>Einkaufsliste App ohne Werbung: So prüfen Sie den App Store</h1>
       <p class="meta">Autor <a href="../about.html" rel="author">Christián Marušák</a> · Veröffentlicht am <time datetime="2026-12-10">10. Dezember 2026</time> · 4 Min. Lesezeit</p>
-      <figure class="post-hero"><img src="../../assets/blog/nakupny-zoznam-bez-reklam.webp" srcset="../../assets/blog/nakupny-zoznam-bez-reklam-640.webp 640w, ../../assets/blog/nakupny-zoznam-bez-reklam-960.webp 960w, ../../assets/blog/nakupny-zoznam-bez-reklam.webp 1600w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Symbole für eine Einkaufsliste ohne Werbung: Schild mit Haken, Häkchen und Schloss." width="1600" height="900" fetchpriority="high"></figure>
+      <figure class="post-hero"><img src="../../assets/blog/nakupny-zoznam-bez-reklam.webp" srcset="../../assets/blog/nakupny-zoznam-bez-reklam-640.webp 640w, ../../assets/blog/nakupny-zoznam-bez-reklam-960.webp 960w, ../../assets/blog/nakupny-zoznam-bez-reklam-1100.webp 1100w, ../../assets/blog/nakupny-zoznam-bez-reklam.webp 1600w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Symbole für eine Einkaufsliste ohne Werbung: Schild mit Haken, Häkchen und Schloss." width="1600" height="900" fetchpriority="high"></figure>
       <aside class="post-summary" aria-label="Kurz gesagt"><h2>Kurz gesagt</h2><p>Eine Einkaufsliste App ohne Werbung erkennen Sie an den Datenschutzangaben im App Store: am besten ist „Keine Daten erfasst“. Warnzeichen sind der Abschnitt „Für Tracking verwendete Daten“ und ein Abo, das Werbung entfernt. Die Angaben macht der Entwickler selbst, sie sind also ein erster Filter, keine Garantie.</p></aside>
       <nav class="post-toc" aria-label="Inhalt"><h2>Inhalt</h2><ol><li><a href="#woran-erkennen-sie-ob-eine-app-wirklich-werbefrei-ist">Woran erkennen Sie, ob eine App wirklich werbefrei ist?</a></li><li><a href="#was-bedeuten-die-datenschutzangaben-im-app-store">Was bedeuten die Datenschutzangaben im App Store?</a></li><li><a href="#kann-man-den-datenschutzangaben-trauen">Kann man den Datenschutzangaben trauen?</a></li><li><a href="#wie-schalten-sie-tracking-am-iphone-ab">Wie schalten Sie Tracking am iPhone ab?</a></li><li><a href="#checkliste-vor-dem-laden">Checkliste vor dem Laden</a></li><li><a href="#warum-wollen-manche-einkaufslisten-eine-registrierung">Warum wollen manche Einkaufslisten eine Registrierung?</a></li><li><a href="#so-machen-wir-es-bei-shoppie">So machen wir es bei Shoppie</a></li></ol></nav>
       <div class="post-body">
@@ -179,7 +180,7 @@
 <p>Das ist der Bereich auf der App-Seite, in dem der Entwickler angibt, welche Daten er erfasst und wofür. Sie finden ihn bei jeder App im App Store. Tippen Sie auf die Details, sehen Sie auch den Zweck, etwa Werbung von Drittanbietern.</p>
 <div class="table-wrap" role="region" aria-label="Tabelle: Was bedeuten die Datenschutzangaben im App Store?" tabindex="0"><table><tr><th>Abschnitt</th><th>Was er bedeutet</th></tr>
 <tr><td>Für Tracking verwendete Daten</td><td>Daten werden für Werbung mit Daten aus Apps und Websites anderer Firmen verknüpft oder an Datenhändler weitergegeben</td></tr>
-<tr><td>Verknüpfte Daten</td><td>Daten werden mit Ihrer Identität gespeichert, etwa mit Ihrer E-Mail-Adresse</td></tr>
+<tr><td class="nw">Verknüpfte Daten</td><td>Daten werden mit Ihrer Identität gespeichert, etwa mit Ihrer E-Mail-Adresse</td></tr>
 <tr><td>Nicht verknüpfte Daten</td><td>Werden erfasst, aber ohne direkten Bezug zu Ihnen, etwa Absturzberichte</td></tr>
 <tr><td>Keine Daten erfasst</td><td>Der Entwickler erklärt, dass er nichts erfasst</td></tr></table></div>
 <p>Quellen: <a href="https://support.apple.com/de-de/102399">Apple Support zum Datenschutz im App Store</a> und <a href="https://developer.apple.com/support/app-privacy-on-the-app-store/">Apples Regeln für Entwickler</a>.</p>

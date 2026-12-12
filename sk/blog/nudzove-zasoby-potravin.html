@@ -146,8 +146,9 @@
     <nav class="main-nav" aria-label="Hlavné menu"><a href="../">Úvod</a><a href="../funkcie/">Funkcie</a><a href="../navody/">Návody</a><a href="../blog/" aria-current="page">Blog</a><a href="../nastroje/">Nástroje</a><a href="../trvanlivost/">Trvanlivosť</a><a href="../support.html">Podpora</a></nav>
     <div class="header-end">
       <a class="nav-get" href="https://apps.apple.com/sk/app/id6832107172?l=sk&amp;pt=129726386&amp;ct=web-head-sk&amp;mt=8">Stiahnuť<span class="sr-only"> – Stiahnuť v App Store</span></a>
-      <nav aria-label="Jazyk">
-        <ul class="lang">
+      <nav class="lang-dd" aria-label="Jazyk">
+        <button type="button" class="lang-btn" aria-controls="lang-list" aria-expanded="false" aria-label="Jazyk: Slovenčina">SK</button>
+        <ul class="lang" id="lang-list">
           <li><a href="../../sk/blog/nudzove-zasoby-potravin.html" hreflang="sk" lang="sk" title="Slovenčina" aria-current="true"><span aria-hidden="true">SK</span><span class="sr-only">Slovenčina</span></a></li><li><a href="../../cs/blog/nouzove-zasoby-potravin.html" hreflang="cs" lang="cs" title="Čeština"><span aria-hidden="true">CS</span><span class="sr-only">Čeština</span></a></li><li><a href="../../en/blog/72-hour-emergency-food-supply-list.html" hreflang="en" lang="en" title="English"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a></li><li><a href="../../de/blog/notvorrat-liste.html" hreflang="de" lang="de" title="Deutsch"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a></li>
         </ul>
       </nav>
@@ -168,7 +169,7 @@
       <p class="post-cats"><a href="./#cat-saving">Šetrenie a nákupy</a> <a href="./#cat-storage">Skladovanie a trvanlivosť</a></p>
       <h1>Núdzové zásoby potravín: nákupný zoznam na 72 hodín</h1>
       <p class="meta">Autor <a href="../about.html" rel="author">Christián Marušák</a> · Publikované <time datetime="2026-12-07">7. decembra 2026</time> · 4 min čítania</p>
-      <figure class="post-hero"><img src="../../assets/blog/nudzove-zasoby-potravin.webp" srcset="../../assets/blog/nudzove-zasoby-potravin-640.webp 640w, ../../assets/blog/nudzove-zasoby-potravin-960.webp 960w, ../../assets/blog/nudzove-zasoby-potravin.webp 1376w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Polica v špajze s pohármi strukovín a orechov, fľašami vody, krabicami trvanlivého mlieka, otváračom na konzervy a baterkou" width="1376" height="768" fetchpriority="high"></figure>
+      <figure class="post-hero"><img src="../../assets/blog/nudzove-zasoby-potravin.webp" srcset="../../assets/blog/nudzove-zasoby-potravin-640.webp 640w, ../../assets/blog/nudzove-zasoby-potravin-960.webp 960w, ../../assets/blog/nudzove-zasoby-potravin-1100.webp 1100w, ../../assets/blog/nudzove-zasoby-potravin.webp 1376w" sizes="(max-width: 800px) calc(100vw - 40px), 720px" alt="Polica v špajze s pohármi strukovín a orechov, fľašami vody, krabicami trvanlivého mlieka, otváračom na konzervy a baterkou" width="1376" height="768" fetchpriority="high"></figure>
       <aside class="post-summary" aria-label="Stručne"><h2>Stručne</h2><p>Núdzové zásoby potravín by mali vystačiť aspoň na 72 hodín, ako odporúča Európska komisia. Na osobu počítajte aspoň 6 litrov vody na pitie, 3 konzervy mäsa či rýb, 2 konzervy strukovín, trvanlivé pečivo, vločky, orechy a sušené ovocie. Kupujte to, čo bežne jete, a zásoby priebežne obmieňajte.</p></aside>
       <nav class="post-toc" aria-label="Obsah článku"><h2>Obsah článku</h2><ol><li><a href="#kolko-zasob-odporucaju-urady">Koľko zásob odporúčajú úrady?</a></li><li><a href="#kolko-vody-potrebujete-na-72-hodin">Koľko vody potrebujete na 72 hodín?</a></li><li><a href="#nakupny-zoznam-na-72-hodin-pre-1-osobu">Nákupný zoznam na 72 hodín pre 1 osobu</a></li><li><a href="#ako-zasoby-obmienat-aby-ste-ich-nevyhodili">Ako zásoby obmieňať, aby ste ich nevyhodili?</a></li><li><a href="#co-jest-ako-prve-ked-vypadne-prud">Čo jesť ako prvé, keď vypadne prúd?</a></li><li><a href="#ako-vam-pomoze-shoppie">Ako vám pomôže Shoppie</a></li></ol></nav>
       <div class="post-body">
@@ -176,17 +177,17 @@
 <h2 id="kolko-zasob-odporucaju-urady">Koľko zásob odporúčajú úrady?</h2>
 <p>Minimum je 72 hodín, teda tri dni. Toto číslo odporúča Európska komisia aj česká príručka 72 hodin. Slovenské ministerstvo vnútra ide ďalej: pri dlhšom výpadku elektriny radí mať jedlo a pitie na 14 dní. Začnite troma dňami a zásobu postupne zväčšujte.</p>
 <div class="table-wrap" role="region" aria-label="Tabuľka: Koľko zásob odporúčajú úrady?" tabindex="0"><table><tr><th>Kto</th><th>Odporúčaná zásoba</th><th>Voda</th></tr>
-<tr><td><a href="https://ec.europa.eu/echo/files/policies/preparedness/guidelines_preparedness_selfsufficiency.pdf">Európska komisia</a></td><td>aspoň 72 hodín</td><td>litre neuvádza</td></tr>
-<tr><td><a href="https://www.72h.gov.cz/public/files/2025-09/72-hodin-Jak-se-pripravit-na-krizove-situace-a-spolecne-je-zvladnout_.pdf">ČR – príručka 72 hodin</a></td><td>72 hodín</td><td>2 l na dospelého denne</td></tr>
+<tr><td><a href="https://ec.europa.eu/echo/files/policies/preparedness/guidelines_preparedness_selfsufficiency.pdf">Európska komisia</a></td><td class="nw">aspoň 72 hodín</td><td class="nw">litre neuvádza</td></tr>
+<tr><td><a href="https://www.72h.gov.cz/public/files/2025-09/72-hodin-Jak-se-pripravit-na-krizove-situace-a-spolecne-je-zvladnout_.pdf">ČR – príručka 72 hodin</a></td><td class="nw">72 hodín</td><td>2 l na dospelého denne</td></tr>
 <tr><td><a href="https://www.minv.sk/swift_data/source/images/co-robit-v-pripade-krizy-alebo-ozbrojeneho-konfliktu.pdf">SR – ministerstvo vnútra</a></td><td>14 dní (dlhý blackout)</td><td>3–5 l na osobu denne</td></tr></table></div>
 <aside class="app-promo app-promo-shelf"><img src="../../assets/logo-128.webp" alt="" width="44" height="44" loading="lazy"><p>Shoppie si dátumy spotreby pamätá za vás a ráno pripomenie, čo treba zjesť. Zadarmo pre iPhone.</p><a class="store-badge" href="https://apps.apple.com/sk/app/id6832107172?l=sk&amp;pt=129726386&amp;ct=blog-inline-nudzove-zasoby-potravin-sk&amp;mt=8"><img src="../../assets/badges/app-store-sk.svg" alt="Stiahnuť v App Store" width="162" height="54"></a></aside>
 
 <h2 id="kolko-vody-potrebujete-na-72-hodin">Koľko vody potrebujete na 72 hodín?</h2>
 <p>Na pitie počítajte aspoň 2 litre na dospelého denne, teda 6 litrov na tri dni. Ak chcete mať vodu aj na varenie a umytie, slovenské ministerstvo vnútra odporúča 3–5 litrov na osobu denne. Pre štvorčlennú rodinu to znamená 24 až 60 litrov.</p>
 <div class="table-wrap" role="region" aria-label="Tabuľka: Koľko vody potrebujete na 72 hodín?" tabindex="0"><table><tr><th>Domácnosť</th><th>Len pitie (2 l/deň)</th><th>Pitie, varenie, hygiena (3–5 l/deň)</th></tr>
-<tr><td>1 osoba</td><td>6 l</td><td>9–15 l</td></tr>
-<tr><td>2 osoby</td><td>12 l</td><td>18–30 l</td></tr>
-<tr><td>4 osoby</td><td>24 l</td><td>36–60 l</td></tr></table></div>
+<tr><td class="nw">1 osoba</td><td class="nw">6 l</td><td class="nw">9–15 l</td></tr>
+<tr><td class="nw">2 osoby</td><td class="nw">12 l</td><td class="nw">18–30 l</td></tr>
+<tr><td class="nw">4 osoby</td><td class="nw">24 l</td><td class="nw">36–60 l</td></tr></table></div>
 <p>Výpočet: litre na deň × 3 dni × počet osôb. Balená voda má dátum na obale, preto ju kupujte v baleniach, ktoré bežne pijete, a obmieňajte ju.</p>
 <h2 id="nakupny-zoznam-na-72-hodin-pre-1-osobu">Nákupný zoznam na 72 hodín pre 1 osobu</h2>
 <p>Pri výpadku elektriny nefunguje elektrický sporák ani indukcia, preto zoznam stavia na jedle, ktoré sa dá zjesť studené alebo zaliať studenou vodou. Množstvá sú náš príklad na tri dni pre dospelého, nie úradná norma. Pre rodinu ich vynásobte počtom osôb.</p>
@@ -229,7 +230,7 @@
         <details><summary>Je odporúčanie zásob na 72 hodín povinné?</summary><div class="answer"><p>Nie. Usmernenia Európskej komisie sú odporúčanie pre štáty a domácnosti, nie povinnosť. Slúžia na to, aby ste zvládli prvé dni krízy, kým pomoc dorazí.</p></div></details>
         </div>
       </section>
-      <aside class="food-note" aria-labelledby="food-note-h"><h2 id="food-note-h">Dôležité upozornenie</h2><p>Informácie na tejto stránke sú všeobecné a orientačné. Vychádzajú z odporúčaní európskych a národných úradov pre bezpečnosť potravín, ktoré uvádzame v texte. Nenahrádzajú pokyny výrobcu na obale ani radu lekára či iného odborníka. Ak potravina vyzerá, vonia alebo chutí inak ako zvyčajne, nejedzte ju. Tehotné ženy, malé deti, starší ľudia a ľudia s oslabenou imunitou by mali byť pri surových a nedostatočne tepelne upravených potravinách (mäso, ryby, vajcia, nepasterizované mlieko) obzvlášť opatrní. Viac v časti <a href="../legal.html">Právne upozornenie</a>.</p><p class="meta">Obsah sme naposledy skontrolovali <time datetime="2026-12-07">7. decembra 2026</time>.</p></aside>
+      <details class="food-note"><summary><h2 id="food-note-h">Dôležité upozornenie</h2><span class="fn-first">Informácie na tejto stránke sú všeobecné a orientačné. Ak potravina vyzerá, vonia alebo chutí inak ako zvyčajne, nejedzte ju.</span><span class="fn-more">Zobraziť celé upozornenie</span></summary><div><p>Vychádzajú z odporúčaní európskych a národných úradov pre bezpečnosť potravín, ktoré uvádzame v texte. Nenahrádzajú pokyny výrobcu na obale ani radu lekára či iného odborníka. Tehotné ženy, malé deti, starší ľudia a ľudia s oslabenou imunitou by mali byť pri surových a nedostatočne tepelne upravených potravinách (mäso, ryby, vajcia, nepasterizované mlieko) obzvlášť opatrní. Viac v časti <a href="../legal.html">Právne upozornenie</a>.</p><p class="meta">Obsah sme naposledy skontrolovali <time datetime="2026-12-07">7. decembra 2026</time>.</p></div></details>
       <aside class="post-cta">
         <img src="../../assets/logo-128.webp" data-xmas="../../assets/img/xmas/icon-christmas-128.webp" alt="Logo aplikácie Shoppie" width="64" height="64">
         <div><h2>Vyskúšajte Shoppie</h2><p>Nákupný zoznam pre iPhone, ktorý sa učí. Zadarmo, bez reklám a bez registrácie.</p></div>
