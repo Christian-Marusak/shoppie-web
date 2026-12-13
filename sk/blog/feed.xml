@@ -7,6 +7,13 @@
     <language>sk</language>
     <atom:link href="https://shoppieapp.eu/sk/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Darčeky z kuchyne: čo pripraviť vopred a čo radšej nedarovať</title>
+      <link>https://shoppieapp.eu/sk/blog/darceky-z-kuchyne.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/darceky-z-kuchyne.html</guid>
+      <pubDate>Sun, 13 Dec 2026 15:16:00 +0100</pubDate>
+      <description>Darčeky z kuchyne na Vianoce: ktoré sa dajú pripraviť vopred, prečo olej s cesnakom ani pesto nie sú dobrý darček a čo napísať na štítok.</description>
+    </item>
+    <item>
       <title>Ako skladovať mandarínky: kde vydržia dlhšie a čo s plesňou</title>
       <link>https://shoppieapp.eu/sk/blog/ako-skladovat-mandarinky.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/ako-skladovat-mandarinky.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/jedlo-na-silvestra-kolko-na-osobu.html</guid>
       <pubDate>Sat, 05 Dec 2026 08:14:00 +0100</pubDate>
       <description>Jedlo na Silvestra bez prebytkov: koľko chlebíčkov, jednohubiek a sektu na osobu, nákupný zoznam pre 10 hostí a plán nákupu pred 1. januárom.</description>
-    </item>
-    <item>
-      <title>Vrátenie darčeka po Vianociach: lehoty a pravidlá 2026</title>
-      <link>https://shoppieapp.eu/sk/blog/vratenie-darceka-po-vianociach.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/vratenie-darceka-po-vianociach.html</guid>
-      <pubDate>Fri, 04 Dec 2026 15:12:00 +0100</pubDate>
-      <description>Vrátenie darčeka: kedy platí 14 dní, prečo e-shopová lehota často skončí pred Vianocami a čo robiť pri kamennom obchode či reklamácii.</description>
     </item>
   </channel>
 </rss>

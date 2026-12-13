@@ -7,6 +7,13 @@
     <language>cs</language>
     <atom:link href="https://shoppieapp.eu/cs/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Dárky z kuchyně: co připravit dopředu a co raději nedarovat</title>
+      <link>https://shoppieapp.eu/cs/blog/darky-z-kuchyne.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/darky-z-kuchyne.html</guid>
+      <pubDate>Sun, 13 Dec 2026 15:16:00 +0100</pubDate>
+      <description>Dárky z kuchyně na Vánoce: které jde připravit dopředu, proč olej s česnekem ani pesto nejsou dobrý dárek a co napsat na štítek.</description>
+    </item>
+    <item>
       <title>Jak skladovat mandarinky: kde vydrží déle a co s plísní</title>
       <link>https://shoppieapp.eu/cs/blog/jak-skladovat-mandarinky.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/jak-skladovat-mandarinky.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/kolik-chlebicku-na-osobu-silvestr.html</guid>
       <pubDate>Sat, 05 Dec 2026 08:14:00 +0100</pubDate>
       <description>Kolik chlebíčků na osobu, kolik jednohubek a sektu: tabulka pro oslavu, nákupní seznam pro 10 hostů a plán nákupu před zavřenými obchody 1. ledna.</description>
-    </item>
-    <item>
-      <title>Vrácení dárku po Vánocích: lhůty a pravidla 2026</title>
-      <link>https://shoppieapp.eu/cs/blog/vraceni-darku-po-vanocich.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/vraceni-darku-po-vanocich.html</guid>
-      <pubDate>Fri, 04 Dec 2026 15:12:00 +0100</pubDate>
-      <description>Vrácení dárku: kdy platí 14 dní, proč lhůta z e-shopu často skončí před Vánoci a co dělat v kamenné prodejně nebo při reklamaci.</description>
     </item>
   </channel>
 </rss>
