@@ -72,6 +72,19 @@ https://shoppieapp.eu/sk/blog/. Pravidlá tu sú záväzné.
    (najmä v Česku). Uprednostni praktické otázky o potravinách a sezónne témy; články o samotnej aplikácii najviac 1–2 za týždeň
    a len k funkcii, ktorú ľudia hľadajú (zdieľaný zoznam, vernostné karty…). Po 26. 12. prejdi na januárové témy
    (zvyšky po sviatkoch, rozpočet po Vianociach, upratanie chladničky).
+   **Schválené témy od používateľa (13. 12. 2026) – ber ich prednostne, v tomto poradí.** Pri každej si aj tak over
+   dopyt v Google a prekryv s našimi stránkami (`check.py`). Spracovanú tému už nepíš znova; keď sú všetky hotové, pokračuj bežne.
+   1. **Ako dlho vydrží šunka** – otvorená, nakrájaná, z pultu, mimo chladničky (pred Vianocami najaktuálnejšie). Bezpečnosť potravín.
+   2. **Ako skladovať cesnak a cibuľu, aby neklíčili** – byt bez pivnice, prečo nie chladnička a nie vedľa zemiakov, čo s naklíčeným;
+      olúpaný cesnak v oleji len s jasným bezpečnostným upozornením. Vhodné aj pre DE. Odkáž na článok o zemiakoch.
+   3. **Ako dlho vydrží bryndza** – v chladničke, v mrazničke, mimo chladničky, na čo použiť rozmrazenú. Len SK a CS (bez DE);
+      v EN len ak dáva zmysel. Článok o syre bryndzu nerieši – odkáž naň.
+   4. **Konzervy po dátume minimálnej trvanlivosti: kedy áno a kedy vyhodiť** – vydutá, hrdzavá, preliačená konzerva, orientačne podľa
+      druhu, sladené kondenzované mlieko, po otvorení. Iný uhol a iné kľúčové slovo ako článok o dátume minimálnej trvanlivosti, odkáž naň.
+   5. **Ako dlho vydrží otvorená smotana, majonéza a tatárska omáčka.**
+   6. **Až po 26. 12.: Varenie pre jedného alebo dvoch bez zvyškov** – suroviny do 2–3 jedál, čo kupovať po kusoch, čo zamraziť po porciách;
+      ceny len overené.
+   **Nepísať:** vývar a huspenina (vývar už má stránka trvanlivosti o polievke a guláši).
 2. **Prieskum (webové vyhľadávanie):**
    - aktuálna sezóna a udalosti na Slovensku a v Česku (sviatky, ceny potravín, zľavové akcie, počasie),
    - **SEO kľúčové slová**: ako sa ľudia pýtajú v Google (návrhy pri písaní, „Ľudia sa tiež pýtajú“, súvisiace hľadania),
