@@ -7,6 +7,13 @@
     <language>sk</language>
     <atom:link href="https://shoppieapp.eu/sk/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Ako skladovať mandarínky: kde vydržia dlhšie a čo s plesňou</title>
+      <link>https://shoppieapp.eu/sk/blog/ako-skladovat-mandarinky.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/ako-skladovat-mandarinky.html</guid>
+      <pubDate>Sun, 13 Dec 2026 08:16:00 +0100</pubDate>
+      <description>Ako skladovať mandarínky a klementínky: špajza alebo chladnička, čo s plesnivým kusom v sieťke a ako na obale spoznať kôru vhodnú na pečenie.</description>
+    </item>
+    <item>
       <title>Ako skladovať orechy: v škrupine, lúpané aj mleté (tabuľka)</title>
       <link>https://shoppieapp.eu/sk/blog/ako-skladovat-orechy.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/ako-skladovat-orechy.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/vratenie-darceka-po-vianociach.html</guid>
       <pubDate>Fri, 04 Dec 2026 15:12:00 +0100</pubDate>
       <description>Vrátenie darčeka: kedy platí 14 dní, prečo e-shopová lehota často skončí pred Vianocami a čo robiť pri kamennom obchode či reklamácii.</description>
-    </item>
-    <item>
-      <title>Jedálniček na týždeň pre rodinu: 7 jedál z jedného nákupu</title>
-      <link>https://shoppieapp.eu/sk/blog/jedalnicek-na-tyzden-pre-rodinu.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/jedalnicek-na-tyzden-pre-rodinu.html</guid>
-      <pubDate>Fri, 04 Dec 2026 08:13:00 +0100</pubDate>
-      <description>Jedálniček na týždeň pre 4-člennú rodinu: 7 teplých jedál, nákupný zoznam s množstvami a cena z oficiálnych cien ŠÚ SR – asi 28 eur.</description>
     </item>
   </channel>
 </rss>
