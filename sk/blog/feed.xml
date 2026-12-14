@@ -7,6 +7,13 @@
     <language>sk</language>
     <atom:link href="https://shoppieapp.eu/sk/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Ako dlho vydrží šunka: otvorená, z pultu aj mimo chladničky</title>
+      <link>https://shoppieapp.eu/sk/blog/ako-dlho-vydrzi-sunka.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/ako-dlho-vydrzi-sunka.html</guid>
+      <pubDate>Mon, 14 Dec 2026 08:12:00 +0100</pubDate>
+      <description>Ako dlho vydrží šunka po otvorení, z pultu, v kuse aj sušená: tabuľka, koľko môže byť mimo chladničky, mrazenie a na čo si dať pozor pred Vianocami.</description>
+    </item>
+    <item>
       <title>Darčeky z kuchyne: čo pripraviť vopred a čo radšej nedarovať</title>
       <link>https://shoppieapp.eu/sk/blog/darceky-z-kuchyne.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/darceky-z-kuchyne.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/ako-dlho-vydrzia-vajcia.html</guid>
       <pubDate>Sat, 05 Dec 2026 15:40:00 +0100</pubDate>
       <description>Ako zistiť, či je vajce čerstvé: test v pohári vody, výpočet veku vajca z dátumu na obale a čo prezradí kód na škrupine. Jednoduchý postup s tabuľkou.</description>
-    </item>
-    <item>
-      <title>Jedlo na Silvestra: koľko čoho kúpiť na osobu (tabuľka)</title>
-      <link>https://shoppieapp.eu/sk/blog/jedlo-na-silvestra-kolko-na-osobu.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/jedlo-na-silvestra-kolko-na-osobu.html</guid>
-      <pubDate>Sat, 05 Dec 2026 08:14:00 +0100</pubDate>
-      <description>Jedlo na Silvestra bez prebytkov: koľko chlebíčkov, jednohubiek a sektu na osobu, nákupný zoznam pre 10 hostí a plán nákupu pred 1. januárom.</description>
     </item>
   </channel>
 </rss>

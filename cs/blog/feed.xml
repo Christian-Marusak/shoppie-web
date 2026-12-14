@@ -7,6 +7,13 @@
     <language>cs</language>
     <atom:link href="https://shoppieapp.eu/cs/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Jak dlouho vydrží šunka: otevřená, od pultu i mimo lednici</title>
+      <link>https://shoppieapp.eu/cs/blog/jak-dlouho-vydrzi-sunka.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/jak-dlouho-vydrzi-sunka.html</guid>
+      <pubDate>Mon, 14 Dec 2026 08:12:00 +0100</pubDate>
+      <description>Jak dlouho vydrží šunka po otevření, od pultu, v kuse i sušená: tabulka, jak dlouho může být mimo lednici, mražení a na co si dát pozor před Vánoci.</description>
+    </item>
+    <item>
       <title>Dárky z kuchyně: co připravit dopředu a co raději nedarovat</title>
       <link>https://shoppieapp.eu/cs/blog/darky-z-kuchyne.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/darky-z-kuchyne.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/jak-dlouho-vydrzi-vejce.html</guid>
       <pubDate>Sat, 05 Dec 2026 15:40:00 +0100</pubDate>
       <description>Jak poznat čerstvé vejce: test ve sklenici vody, výpočet stáří vejce z data na obalu a co prozradí kód na skořápce. Jednoduchý postup s tabulkou.</description>
-    </item>
-    <item>
-      <title>Kolik chlebíčků na osobu? Nákup na Silvestra v tabulce</title>
-      <link>https://shoppieapp.eu/cs/blog/kolik-chlebicku-na-osobu-silvestr.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/kolik-chlebicku-na-osobu-silvestr.html</guid>
-      <pubDate>Sat, 05 Dec 2026 08:14:00 +0100</pubDate>
-      <description>Kolik chlebíčků na osobu, kolik jednohubek a sektu: tabulka pro oslavu, nákupní seznam pro 10 hostů a plán nákupu před zavřenými obchody 1. ledna.</description>
     </item>
   </channel>
 </rss>

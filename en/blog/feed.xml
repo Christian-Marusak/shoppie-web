@@ -7,6 +7,13 @@
     <language>en</language>
     <atom:link href="https://shoppieapp.eu/en/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>How long does ham last? Opened, deli-sliced and out of the fridge</title>
+      <link>https://shoppieapp.eu/en/blog/how-long-does-ham-last.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/en/blog/how-long-does-ham-last.html</guid>
+      <pubDate>Mon, 14 Dec 2026 08:12:00 +0100</pubDate>
+      <description>How long ham lasts once opened, from the deli counter, in one piece or dry-cured: a table, how long it can sit out, freezing and what to watch at Christmas.</description>
+    </item>
+    <item>
       <title>Homemade edible gifts: what to make ahead and what to skip</title>
       <link>https://shoppieapp.eu/en/blog/homemade-edible-gifts.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/en/blog/homemade-edible-gifts.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/en/blog/how-long-do-eggs-last.html</guid>
       <pubDate>Sat, 05 Dec 2026 15:40:00 +0100</pubDate>
       <description>How to tell if eggs are fresh: the cold-water float test, working out an egg&#x27;s age from the carton date and what the code on the shell means. Simple table.</description>
-    </item>
-    <item>
-      <title>How much party food per person? New Year&#x27;s Eve guide</title>
-      <link>https://shoppieapp.eu/en/blog/how-much-party-food-per-person.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/en/blog/how-much-party-food-per-person.html</guid>
-      <pubDate>Sat, 05 Dec 2026 08:14:00 +0100</pubDate>
-      <description>How much party food per person: open sandwiches, canapés and sparkling wine, a shopping list for 10 guests and a New Year&#x27;s Eve shopping timeline.</description>
     </item>
   </channel>
 </rss>
