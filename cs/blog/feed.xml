@@ -7,6 +7,13 @@
     <language>cs</language>
     <atom:link href="https://shoppieapp.eu/cs/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Kolik masa na osobu: tabulka na sváteční oběd i řízky</title>
+      <link>https://shoppieapp.eu/cs/blog/kolik-masa-na-osobu.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/kolik-masa-na-osobu.html</guid>
+      <pubDate>Mon, 14 Dec 2026 15:15:00 +0100</pubDate>
+      <description>Kolik masa na osobu koupit: 125–150 g bez kosti, 150–250 g s kostí. Tabulka podle jídla, přílohy a přepočet pro rodinu se 6 lidmi.</description>
+    </item>
+    <item>
       <title>Jak dlouho vydrží šunka: otevřená, od pultu i mimo lednici</title>
       <link>https://shoppieapp.eu/cs/blog/jak-dlouho-vydrzi-sunka.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/jak-dlouho-vydrzi-sunka.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/jak-rozmrazit-maso.html</guid>
       <pubDate>Sun, 06 Dec 2026 08:14:00 +0100</pubDate>
       <description>Jak rozmrazit maso bezpečně: tabulka časů v lednici a ve studené vodě podle váhy, opětovné zmrazení a plán na Vánoce 2026.</description>
-    </item>
-    <item>
-      <title>Jak poznat čerstvé vejce: test ve vodě, datum a kód na skořápce</title>
-      <link>https://shoppieapp.eu/cs/blog/jak-dlouho-vydrzi-vejce.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/jak-dlouho-vydrzi-vejce.html</guid>
-      <pubDate>Sat, 05 Dec 2026 15:40:00 +0100</pubDate>
-      <description>Jak poznat čerstvé vejce: test ve sklenici vody, výpočet stáří vejce z data na obalu a co prozradí kód na skořápce. Jednoduchý postup s tabulkou.</description>
     </item>
   </channel>
 </rss>

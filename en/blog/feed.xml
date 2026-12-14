@@ -7,6 +7,13 @@
     <language>en</language>
     <atom:link href="https://shoppieapp.eu/en/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>How Much Meat per Person: Table for Roasts, Schnitzel and Sides</title>
+      <link>https://shoppieapp.eu/en/blog/how-much-meat-per-person.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/en/blog/how-much-meat-per-person.html</guid>
+      <pubDate>Mon, 14 Dec 2026 15:15:00 +0100</pubDate>
+      <description>How much meat per person to buy: 125–150 g boneless, 150–250 g on the bone. A table by dish, side dish amounts and a worked example for 6.</description>
+    </item>
+    <item>
       <title>How long does ham last? Opened, deli-sliced and out of the fridge</title>
       <link>https://shoppieapp.eu/en/blog/how-long-does-ham-last.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/en/blog/how-long-does-ham-last.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/en/blog/how-to-defrost-meat.html</guid>
       <pubDate>Sun, 06 Dec 2026 08:14:00 +0100</pubDate>
       <description>How to defrost meat safely: fridge and cold-water thawing times by weight, refreezing rules and a Christmas 2026 thawing plan.</description>
-    </item>
-    <item>
-      <title>How to Tell If Eggs Are Fresh: Float Test, Date and Egg Code</title>
-      <link>https://shoppieapp.eu/en/blog/how-long-do-eggs-last.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/en/blog/how-long-do-eggs-last.html</guid>
-      <pubDate>Sat, 05 Dec 2026 15:40:00 +0100</pubDate>
-      <description>How to tell if eggs are fresh: the cold-water float test, working out an egg&#x27;s age from the carton date and what the code on the shell means. Simple table.</description>
     </item>
   </channel>
 </rss>
