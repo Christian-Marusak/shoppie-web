@@ -1,6 +1,6 @@
 # Zadanie naplánovanej cloudovej úlohy „Shoppie blog“
 
-Spúšťa sa každý deň o 8:00 a 15:00 (Europe/Bratislava; cron `0 7,14 * * *` v UTC,
+Spúšťa sa každý deň o 8:00 (Europe/Bratislava; od 15. 12. 2026 len raz denne, cron `CRON_TZ=Europe/Bratislava 0 8 * * *`;
 v letnom čase teda o 9:00 a 16:00). Nižšie je presný text, ktorý úloha dostane.
 
 ---

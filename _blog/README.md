@@ -5,6 +5,10 @@ https://shoppieapp.eu/sk/blog/. Pravidlá tu sú záväzné.
 
 ## Ako blog funguje
 
+> **Od 15. 12. 2026 (pokyn používateľa): 1 článok denne, úloha beží len raz o 8:00.** Veta v zadaní úlohy o behu
+> „2-krát denne (8:00 a 15:00)“ a o „druhom článku“ už neplatí. Menej článkov = viac času na každý: každé číslo
+> over priamo v zdroji, prepočty prepočítaj a odborné slová vysvetli aj v zhrnutí (`summary`). Večer článok kontroluje úloha Kontrola.
+
 - Každý článok je **jeden súbor** `_blog/posts/RRRR-MM-DD-<id>.json` so slovenčinou, češtinou a angličtinou (povinné)
   a **voliteľne nemčinou** (`de`) – len ak téma naozaj platí aj pre čitateľov v Nemecku a Rakúsku
   (pozri sekciu „Nemecká verzia (DE)“ nižšie). Staršie články sa do nemčiny neprekladajú. Nemecké články sú na `/de/blog/`.
