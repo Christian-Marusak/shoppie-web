@@ -7,6 +7,13 @@
     <language>cs</language>
     <atom:link href="https://shoppieapp.eu/cs/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Jak skladovat česnek a cibuli, aby neklíčily (i v bytě)</title>
+      <link>https://shoppieapp.eu/cs/blog/jak-skladovat-cesnek-a-cibuli.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/jak-skladovat-cesnek-a-cibuli.html</guid>
+      <pubDate>Tue, 15 Dec 2026 08:09:00 +0100</pubDate>
+      <description>Jak skladovat česnek a cibuli v bytě bez sklepa: tabulka míst, proč ne lednice, kolik koupit najednou a proč nedělat česnek v oleji do zásoby.</description>
+    </item>
+    <item>
       <title>Kolik masa na osobu: tabulka na sváteční oběd i řízky</title>
       <link>https://shoppieapp.eu/cs/blog/kolik-masa-na-osobu.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/kolik-masa-na-osobu.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/obalkova-metoda-na-jidlo.html</guid>
       <pubDate>Sun, 06 Dec 2026 15:12:00 +0100</pubDate>
       <description>Obálková metoda na potraviny krok za krokem: kolik korun dát do obálky na týden podle počtu členů, proč ne měsíčně a jak na to při platbě kartou.</description>
-    </item>
-    <item>
-      <title>Jak rozmrazit maso: časy podle váhy a co je bezpečné</title>
-      <link>https://shoppieapp.eu/cs/blog/jak-rozmrazit-maso.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/jak-rozmrazit-maso.html</guid>
-      <pubDate>Sun, 06 Dec 2026 08:14:00 +0100</pubDate>
-      <description>Jak rozmrazit maso bezpečně: tabulka časů v lednici a ve studené vodě podle váhy, opětovné zmrazení a plán na Vánoce 2026.</description>
     </item>
   </channel>
 </rss>

@@ -7,6 +7,13 @@
     <language>sk</language>
     <atom:link href="https://shoppieapp.eu/sk/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Ako skladovať cesnak a cibuľu, aby neklíčili (aj v byte)</title>
+      <link>https://shoppieapp.eu/sk/blog/ako-skladovat-cesnak-a-cibulu.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/ako-skladovat-cesnak-a-cibulu.html</guid>
+      <pubDate>Tue, 15 Dec 2026 08:09:00 +0100</pubDate>
+      <description>Ako skladovať cesnak a cibuľu v byte bez pivnice: tabuľka miest, prečo nie chladnička, koľko kúpiť naraz a prečo nerobiť cesnak v oleji do zásoby.</description>
+    </item>
+    <item>
       <title>Koľko mäsa na osobu: tabuľka na sviatočný obed aj rezne</title>
       <link>https://shoppieapp.eu/sk/blog/kolko-masa-na-osobu.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/kolko-masa-na-osobu.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/metoda-obalok-na-potraviny.html</guid>
       <pubDate>Sun, 06 Dec 2026 15:12:00 +0100</pubDate>
       <description>Metóda obálok na potraviny krok za krokom: koľko eur dať do obálky na týždeň podľa počtu členov, prečo nie mesačne a ako na to pri platbe kartou.</description>
-    </item>
-    <item>
-      <title>Ako rozmraziť mäso: časy podľa váhy a čo je bezpečné</title>
-      <link>https://shoppieapp.eu/sk/blog/ako-rozmrazit-maso.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/ako-rozmrazit-maso.html</guid>
-      <pubDate>Sun, 06 Dec 2026 08:14:00 +0100</pubDate>
-      <description>Ako rozmraziť mäso bezpečne: tabuľka časov v chladničke a studenej vode podľa váhy, opätovné zamrazenie a plán na Vianoce 2026.</description>
     </item>
   </channel>
 </rss>
