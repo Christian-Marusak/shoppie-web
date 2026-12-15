@@ -1672,3 +1672,44 @@ main:has(.get-app) ~ .site-footer .store-badge { display: none; }
 @media (min-width: 700px) { .tool-shelf-life { min-height: 252px; } }
 .howto-rec .rec-card p { flex: none; line-height: 1.45; max-height: 2.9em; }
 .blog .post-list > .post-card:nth-child(n+7) { margin: 0; }
+
+/* Google Play „Čoskoro“ (15. 12. 2026): oficiálny odznak zošednutý so štítkom vedľa App Store.
+   Dvojica .store-pair preberá okraje, ktoré mal predtým samotný .store-badge. */
+.store-pair { display: inline-flex; align-items: center; gap: 16px 14px; flex-wrap: wrap; margin: 14px; vertical-align: middle; }
+.store-pair .store-badge { margin: 0; flex: none; }
+.play-soon { position: relative; display: inline-block; line-height: 0; flex: none; }
+.play-soon img { display: block; height: 54px; width: auto; filter: grayscale(1); opacity: .45; }
+.play-soon span { position: absolute; top: -11px; right: -8px; line-height: 1; padding: 5px 10px; border-radius: 999px;
+  background: var(--green); color: #fff; font-size: 12.5px; font-weight: 700; white-space: nowrap; box-shadow: 0 4px 14px rgba(0,0,0,.25); }
+.support-get .store-pair { margin-left: 0; }
+.post-cta .store-pair, .hero-cta .store-pair, .get-row .store-pair, .app-promo .store-pair { margin: 0; }
+.footer-about .store-pair { margin: 18px 0 0; }
+.app-promo .play-soon img { height: 44px; }
+.app-promo .play-soon span { font-size: 11px; padding: 4px 8px; top: -9px; right: -6px; }
+.app-promo-food .store-pair { grid-column: 2; }
+main:has(.get-app) ~ .site-footer .store-pair { display: none; }
+@media (max-width: 860px) { .hero-cta .store-pair { justify-content: center; align-self: center; } }
+@media (max-width: 480px) {
+  .store-pair { gap: 14px 10px; }
+  .store-pair .store-badge img { height: 46px; min-height: 0; }
+  .play-soon img { height: 46px; }
+  .play-soon span { font-size: 11.5px; padding: 4px 8px; top: -10px; right: -6px; }
+  .app-promo .store-pair .store-badge img, .app-promo .play-soon img { height: 40px; }
+}
+
+/* Úvod (15. 12. 2026, návrh 4): iPhone a rozložený iPhone Duo vedľa seba namiesto sekcie s animáciou Duo */
+.hero-visual{--s:clamp(1.3px,0.17vw,2.3px);display:flex;flex-direction:column;align-items:flex-start;justify-content:center;height:560px}
+.hero-visual::before{inset:14% 2% 10%;opacity:.4}
+.hv-pair{position:relative;z-index:1;display:flex;align-items:flex-end;justify-content:center;gap:calc(var(--s)*12)}
+.hv-dev{display:flex;flex-direction:column;align-items:center;gap:calc(var(--s)*9)}
+.hv-dev figcaption{font-size:13px;font-weight:600;letter-spacing:.02em;color:var(--text-2);white-space:nowrap}
+.hv-dev figcaption b{color:var(--text);font-weight:700}
+.hv-dev{margin:0;flex:none}
+.hero-visual .hv-phone{position:static;transform:none;display:block;width:calc(var(--s)*71.5);height:auto;border-width:calc(var(--s)*2.6);border-radius:calc(var(--s)*13);box-shadow:0 calc(var(--s)*10) calc(var(--s)*22) rgba(0,0,0,.35),0 0 0 1px rgba(255,255,255,.08)}
+.hv-duo .duo-scene{--h:calc(var(--s)*117.8);margin:0}
+.hv-duo .duo, .hv-duo .duo-lid, .hv-duo .duo-floor, .hv-duo .duo-spine{animation:none!important}
+.hv-duo .duo{transform:rotateX(-8deg) rotateY(-12deg)!important;--glare:-60%}
+.hv-duo .duo-lid{transform:rotateY(22deg)!important}
+.hv-duo .duo-spine{display:none!important}
+.hv-duo .duo-floor{left:4%;right:4%;bottom:calc(var(--h)*-0.12);height:calc(var(--h)*0.1);transform:none!important}
+@media (max-width:860px){.hero-visual{--s:min(1.9px,0.34vw);align-items:center;height:auto;max-width:none;padding:8px 0 4px}}

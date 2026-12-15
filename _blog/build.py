@@ -621,9 +621,18 @@ def variant(path, w):
     return str(dst.relative_to(ROOT))
 
 
+# Google Play „Čoskoro“ (15. 12. 2026): zošednutý oficiálny odznak vedľa App Store, zatiaľ bez odkazu.
+PLAY_SOON = {"sk": ("Čoskoro", "Google Play – čoskoro"), "cs": ("Již brzy", "Google Play – již brzy"),
+             "en": ("Coming soon", "Google Play – coming soon"), "de": ("Demnächst", "Google Play – demnächst")}
+PLAY_W = {"en": 181}
+
+
 def badge(lang, a, campaign="web"):
-    return (f'<a class="store-badge" href="{e(store_link(lang, campaign))}"><img src="{a}assets/badges/app-store-{BADGE_LANG.get(lang, lang)}.svg" '
-            f'alt="{T[lang]["badge_alt"]}" width="162" height="54"></a>')
+    bl = BADGE_LANG.get(lang, lang)
+    soon, alt = PLAY_SOON[bl]
+    return (f'<span class="store-pair"><a class="store-badge" href="{e(store_link(lang, campaign))}"><img src="{a}assets/badges/app-store-{bl}.svg" '
+            f'alt="{T[lang]["badge_alt"]}" width="162" height="54"></a>'
+            f'<span class="play-soon"><img src="{a}assets/badges/google-play-{bl}.png" alt="{alt}" width="{PLAY_W.get(bl, 182)}" height="54"><span>{soon}</span></span></span>')
 
 
 # Skupina B (11. 12. 2026): krátka ponuka aplikácie priamo v obsahu – nie až na konci stránky.

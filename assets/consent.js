@@ -66,7 +66,7 @@
     var p = document.createElement('p');
     p.className = 'android-note';
     p.innerHTML = t[0] + ' <a href="' + FB + '" rel="noopener">' + t[1] + '</a>';
-    badges[i].insertAdjacentElement('afterend', p);
+    (badges[i].closest('.store-pair') || badges[i]).insertAdjacentElement('afterend', p);
   }
 })();
 
