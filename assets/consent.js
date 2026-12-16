@@ -81,17 +81,17 @@
 
   var lang = (document.documentElement.lang || 'sk').slice(0, 2);
   var T = {
-    sk: { text: 'Cookies používame na meranie návštevnosti a zlepšovanie webu (Google Analytics, Microsoft Clarity). Údaje sa môžu preniesť aj do USA. Bez súhlasu dostane Google len základné údaje o návšteve bez cookies. Súhlas môžete kedykoľvek odvolať v pätičke.',
-          short: 'Cookies používame na meranie návštevnosti (Google, Microsoft). Bez súhlasu len základné údaje bez cookies. Súhlas odvoláte v pätičke.',
+    sk: { text: 'Shoppie s vaším súhlasom používa analytické cookies (Google Analytics, Microsoft Clarity) na meranie návštevnosti. Bez súhlasu dostane Google len základné údaje bez cookies. Súhlas môžete kedykoľvek zmeniť v pätičke.',
+          short: 'Shoppie s vaším súhlasom používa analytické cookies (Google Analytics, Microsoft Clarity) na meranie návštevnosti. Bez súhlasu dostane Google len základné údaje bez cookies. Súhlas môžete kedykoľvek zmeniť v pätičke.',
           yes: 'Prijať', no: 'Odmietnuť', more: 'Viac o cookies', link: 'Cookies' },
-    cs: { text: 'Cookies používáme k měření návštěvnosti a zlepšování webu (Google Analytics, Microsoft Clarity). Údaje se mohou přenést i do USA. Bez souhlasu dostane Google jen základní údaje o návštěvě bez cookies. Souhlas můžete kdykoli odvolat v patičce.',
-          short: 'Cookies používáme k měření návštěvnosti (Google, Microsoft). Bez souhlasu jen základní údaje bez cookies. Souhlas odvoláte v patičce.',
+    cs: { text: 'Shoppie s vaším souhlasem používá analytické cookies (Google Analytics, Microsoft Clarity) k měření návštěvnosti. Bez souhlasu dostane Google jen základní údaje bez cookies. Souhlas můžete kdykoli změnit v patičce.',
+          short: 'Shoppie s vaším souhlasem používá analytické cookies (Google Analytics, Microsoft Clarity) k měření návštěvnosti. Bez souhlasu dostane Google jen základní údaje bez cookies. Souhlas můžete kdykoli změnit v patičce.',
           yes: 'Přijmout', no: 'Odmítnout', more: 'Více o cookies', link: 'Cookies' },
-    en: { text: 'We use cookies to measure visits and improve this website (Google Analytics, Microsoft Clarity). Data may be transferred to the USA. Without consent, Google only receives basic visit data without cookies. You can withdraw consent at any time in the footer.',
-          short: 'We use cookies to measure visits (Google, Microsoft). Without consent, only basic data without cookies. Withdraw consent in the footer.',
+    en: { text: 'With your consent, Shoppie uses analytics cookies (Google Analytics, Microsoft Clarity) to measure visits. Without consent, Google only receives basic data without cookies. You can change your consent any time in the footer.',
+          short: 'With your consent, Shoppie uses analytics cookies (Google Analytics, Microsoft Clarity) to measure visits. Without consent, Google only receives basic data without cookies. You can change your consent any time in the footer.',
           yes: 'Accept', no: 'Reject', more: 'More about cookies', link: 'Cookies' },
-    de: { text: 'Wir verwenden Cookies, um Besuche zu messen und die Website zu verbessern (Google Analytics, Microsoft Clarity). Daten können in die USA übermittelt werden. Ohne Einwilligung erhält Google nur grundlegende Besuchsdaten ohne Cookies. Ihre Einwilligung können Sie jederzeit in der Fußzeile widerrufen.',
-          short: 'Wir verwenden Cookies zur Besuchsmessung (Google, Microsoft). Ohne Einwilligung nur Basisdaten ohne Cookies. Widerruf jederzeit in der Fußzeile.',
+    de: { text: 'Mit Ihrer Einwilligung verwendet Shoppie Analyse-Cookies (Google Analytics, Microsoft Clarity) zur Besuchsmessung. Ohne Einwilligung erhält Google nur Basisdaten ohne Cookies. Ihre Einwilligung können Sie jederzeit in der Fußzeile ändern.',
+          short: 'Mit Ihrer Einwilligung verwendet Shoppie Analyse-Cookies (Google Analytics, Microsoft Clarity) zur Besuchsmessung. Ohne Einwilligung erhält Google nur Basisdaten ohne Cookies. Ihre Einwilligung können Sie jederzeit in der Fußzeile ändern.',
           yes: 'Akzeptieren', no: 'Ablehnen', more: 'Mehr zu Cookies', link: 'Cookies' }
   }[lang] || null;
   if (!T) return;
