@@ -7,6 +7,13 @@
     <language>sk</language>
     <atom:link href="https://shoppieapp.eu/sk/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Ako dlho vydrží bryndza: otvorená, mimo chladničky aj zamrazená</title>
+      <link>https://shoppieapp.eu/sk/blog/ako-dlho-vydrzi-bryndza.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/ako-dlho-vydrzi-bryndza.html</guid>
+      <pubDate>Wed, 16 Dec 2026 08:16:00 +0100</pubDate>
+      <description>Ako dlho vydrží bryndza po otvorení, mimo chladničky a v mrazničke? Tabuľka, postup na zamrazenie po porciách a čo s rozmrazenou bryndzou.</description>
+    </item>
+    <item>
       <title>Ako skladovať cesnak a cibuľu, aby neklíčili (aj v byte)</title>
       <link>https://shoppieapp.eu/sk/blog/ako-skladovat-cesnak-a-cibulu.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/ako-skladovat-cesnak-a-cibulu.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/kacica-na-vianoce.html</guid>
       <pubDate>Mon, 07 Dec 2026 08:14:00 +0100</pubDate>
       <description>Kačica na Vianoce bez hádania: 0,6 kg na osobu, tabuľka pre 2–10 ľudí, kedy ju kúpiť a rozmraziť a na koľko °C ju prepiecť.</description>
-    </item>
-    <item>
-      <title>Metóda obálok na potraviny: koľko dať do obálky na týždeň</title>
-      <link>https://shoppieapp.eu/sk/blog/metoda-obalok-na-potraviny.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/metoda-obalok-na-potraviny.html</guid>
-      <pubDate>Sun, 06 Dec 2026 15:12:00 +0100</pubDate>
-      <description>Metóda obálok na potraviny krok za krokom: koľko eur dať do obálky na týždeň podľa počtu členov, prečo nie mesačne a ako na to pri platbe kartou.</description>
     </item>
   </channel>
 </rss>
