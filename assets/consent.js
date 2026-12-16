@@ -81,34 +81,21 @@
 
   var lang = (document.documentElement.lang || 'sk').slice(0, 2);
   var T = {
-    sk: { q: 'Smieme merať, ako sa web používa?', why: 'Pomôže nám to zistiť, ktoré články a návody sú užitočné.',
-          ga: 'Používame na to Google Analytics.', gaC: 'Používame na to Google Analytics a Microsoft Clarity, ktorý ukazuje, kam sa na stránkach kliká (napísaný text skrýva).',
-          rest: 'Ak kliknete na „Prijať“, uložia sa cookies a údaje spracuje {who} – môžu sa preniesť aj do USA. Ak kliknete na „Odmietnuť“, neukladáme žiadne cookies a Google dostane len základné signály bez cookies (napríklad, že niekto otvoril stránku), podľa ktorých nevie, kto ste. Údaje nepredávame ani nepoužívame na reklamu. Voľbu môžete kedykoľvek zmeniť odkazom „Cookies“ v pätičke.',
-          who: 'Google', whoC: 'Google a Microsoft',
-          short: 'Smieme merať návštevnosť cez cookies ({tools}, aj prenos do USA)? Bez súhlasu len základné signály bez cookies.',
+    sk: { text: 'Cookies používame na meranie návštevnosti a zlepšovanie webu (Google Analytics, Microsoft Clarity). Údaje sa môžu preniesť aj do USA. Bez súhlasu dostane Google len základné údaje o návšteve bez cookies. Súhlas môžete kedykoľvek odvolať v pätičke.',
+          short: 'Cookies používame na meranie návštevnosti (Google, Microsoft). Bez súhlasu len základné údaje bez cookies. Súhlas odvoláte v pätičke.',
           yes: 'Prijať', no: 'Odmietnuť', more: 'Viac o cookies', link: 'Cookies' },
-    cs: { q: 'Smíme měřit, jak se web používá?', why: 'Pomůže nám to zjistit, které články a návody jsou užitečné.',
-          ga: 'Používáme k tomu Google Analytics.', gaC: 'Používáme k tomu Google Analytics a Microsoft Clarity, který ukazuje, kam se na stránkách kliká (napsaný text skrývá).',
-          rest: 'Když kliknete na „Přijmout“, uloží se cookies a údaje zpracuje {who} – mohou se přenést i do USA. Když kliknete na „Odmítnout“, neukládáme žádné cookies a Google dostane jen základní signály bez cookies (například že někdo otevřel stránku), podle kterých neví, kdo jste. Údaje neprodáváme ani nepoužíváme k reklamě. Volbu můžete kdykoli změnit odkazem „Cookies“ v patičce.',
-          who: 'Google', whoC: 'Google a Microsoft',
-          short: 'Smíme měřit návštěvnost pomocí cookies ({tools}, i přenos do USA)? Bez souhlasu jen základní signály bez cookies.',
+    cs: { text: 'Cookies používáme k měření návštěvnosti a zlepšování webu (Google Analytics, Microsoft Clarity). Údaje se mohou přenést i do USA. Bez souhlasu dostane Google jen základní údaje o návštěvě bez cookies. Souhlas můžete kdykoli odvolat v patičce.',
+          short: 'Cookies používáme k měření návštěvnosti (Google, Microsoft). Bez souhlasu jen základní údaje bez cookies. Souhlas odvoláte v patičce.',
           yes: 'Přijmout', no: 'Odmítnout', more: 'Více o cookies', link: 'Cookies' },
-    en: { q: 'May we measure how the website is used?', why: 'It helps us see which articles and guides are useful.',
-          ga: 'We use Google Analytics for this.', gaC: 'We use Google Analytics and Microsoft Clarity for this, which shows where people click on our pages (it hides anything typed).',
-          rest: 'If you click “Accept”, cookies are stored and the data is processed by {who} – it may also be transferred to the USA. If you click “Reject”, no cookies are stored and Google only receives basic signals without cookies (for example that someone opened a page), which don’t tell it who you are. We never sell data or use it for ads. You can change your choice any time with the “Cookies” link in the footer.',
-          who: 'Google', whoC: 'Google and Microsoft',
-          short: 'May we measure visits with cookies ({tools}, incl. transfer to the USA)? Without consent, only basic signals without cookies.',
+    en: { text: 'We use cookies to measure visits and improve this website (Google Analytics, Microsoft Clarity). Data may be transferred to the USA. Without consent, Google only receives basic visit data without cookies. You can withdraw consent at any time in the footer.',
+          short: 'We use cookies to measure visits (Google, Microsoft). Without consent, only basic data without cookies. Withdraw consent in the footer.',
           yes: 'Accept', no: 'Reject', more: 'More about cookies', link: 'Cookies' },
-    de: { q: 'Dürfen wir messen, wie die Website genutzt wird?', why: 'So sehen wir, welche Artikel und Anleitungen nützlich sind.',
-          ga: 'Dafür nutzen wir Google Analytics.', gaC: 'Dafür nutzen wir Google Analytics und Microsoft Clarity, das zeigt, wohin auf unseren Seiten geklickt wird (Eingaben werden ausgeblendet).',
-          rest: 'Wenn Sie auf „Akzeptieren“ klicken, werden Cookies gespeichert und die Daten von {who} verarbeitet – auch in den USA. Wenn Sie auf „Ablehnen“ klicken, speichern wir keine Cookies, und Google erhält nur einfache Signale ohne Cookies (zum Beispiel, dass jemand eine Seite geöffnet hat), aus denen nicht hervorgeht, wer Sie sind. Wir verkaufen keine Daten und nutzen sie nicht für Werbung. Ihre Wahl können Sie jederzeit über den Link „Cookies“ in der Fußzeile ändern.',
-          who: 'Google', whoC: 'Google und Microsoft',
-          short: 'Dürfen wir Besuche mit Cookies messen ({tools}, auch Übermittlung in die USA)? Ohne Einwilligung nur einfache Signale ohne Cookies.',
+    de: { text: 'Wir verwenden Cookies, um Besuche zu messen und die Website zu verbessern (Google Analytics, Microsoft Clarity). Daten können in die USA übermittelt werden. Ohne Einwilligung erhält Google nur grundlegende Besuchsdaten ohne Cookies. Ihre Einwilligung können Sie jederzeit in der Fußzeile widerrufen.',
+          short: 'Wir verwenden Cookies zur Besuchsmessung (Google, Microsoft). Ohne Einwilligung nur Basisdaten ohne Cookies. Widerruf jederzeit in der Fußzeile.',
           yes: 'Akzeptieren', no: 'Ablehnen', more: 'Mehr zu Cookies', link: 'Cookies' }
   }[lang] || null;
   if (!T) return;
-  T.text = T.q + ' ' + T.why + ' ' + (CLARITY_ID ? T.gaC : T.ga) + ' ' + T.rest.replace('{who}', CLARITY_ID ? T.whoC : T.who);
-  T.short = T.short.replace('{tools}', CLARITY_ID ? 'Google Analytics, Microsoft Clarity' : 'Google Analytics');
+  // Krátke texty lišty po právnej kontrole (16. 12. 2026): text = počítač, short = mobil.
 
   // Voľba platí 12 mesiacov (bežná lehota), potom sa lišta ukáže znova.
   var VALID_MS = 365 * 24 * 3600 * 1000;
