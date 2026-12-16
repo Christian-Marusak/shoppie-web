@@ -4,10 +4,13 @@
 Použitie:
   python3 _blog/indexnow.py                 # všetky adresy zo sitemap.xml
   python3 _blog/indexnow.py <url> [<url>…]  # len vybrané adresy (napr. nový článok v SK, CS, EN)
+  python3 _blog/indexnow.py --dnes          # adresy zo sitemap.xml s dnešným lastmod (článok aj zmenené
+                                            # nástroje, trvanlivosť, návody…; 16. 12. 2026)
 Kľúč je súbor <kľúč>.txt v koreni webu (musí byť naživo).
 """
 import json
 import re
+from datetime import date
 import sys
 import urllib.request
 from pathlib import Path
@@ -24,7 +27,14 @@ def key():
 
 
 def main():
-    urls = sys.argv[1:] or re.findall(r"<loc>([^<]+)</loc>", (ROOT / "sitemap.xml").read_text())
+    sm = (ROOT / "sitemap.xml").read_text()
+    if sys.argv[1:] == ["--dnes"]:
+        today = date.today().isoformat()
+        urls = [u for u, d in re.findall(r"<loc>([^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>", sm) if d.startswith(today)]
+        if not urls:
+            sys.exit("IndexNow: dnes sa nič nezmenilo.")
+    else:
+        urls = sys.argv[1:] or re.findall(r"<loc>([^<]+)</loc>", sm)
     k = key()
     body = {"host": HOST, "key": k, "keyLocation": f"https://{HOST}/{k}.txt", "urlList": urls}
     req = urllib.request.Request("https://api.indexnow.org/indexnow", data=json.dumps(body).encode(),
