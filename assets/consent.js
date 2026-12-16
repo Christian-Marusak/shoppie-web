@@ -1,6 +1,6 @@
-/* Cookie lišta a Google Analytics 4 v rozšírenom režime súhlasu (od 10. 12. 2026): GA sa načíta vždy, ale kým
-   návštevník neklikne „Prijať“, nepoužíva cookies ani identifikátory (len anonymné signály). Voľba sa ukladá
-   v localStorage a zmeníte ju odkazom „Cookies“ v pätičke. Meriace ID je nižšie (GA_ID). */
+/* Cookie lišta, Google Analytics 4 a Microsoft Clarity. Od 16. 12. 2026 (po právnej kontrole, pokyn používateľa)
+   sa meranie NAČÍTA AŽ PO „Prijať“ – bez súhlasu neodchádza Googlu ani Microsoftu nič. Voľba sa ukladá
+   v localStorage na 12 mesiacov a zmeníte ju odkazom „Cookies“ v pätičke. Meriace ID sú nižšie (GA_ID, CLARITY_ID). */
 /* Výber jazyka: z tlačidiel SK/CS/EN/DE urobí rozbaľovacie menu (6. 12. 2026, aby sa hlavička zmestila na mobil). */
 (function langMenu() {
   if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', langMenu); return; }
@@ -71,28 +71,45 @@
 })();
 
 (function () {
-  var GA_ID = 'G-L5L1CW94VC';          // napr. 'G-ABC123XYZ' z Google Analytics → Správca → Dátové toky
+  var GA_ID = 'G-L5L1CW94VC';
+  // Microsoft Clarity (mapy kliknutí a záznamy návštev, napísaný text skrýva) – načíta sa LEN po „Prijať“.
+  // ID projektu (krátky kód, napr. 'abcd1234ef') z clarity.microsoft.com → Settings → Overview.
+  var CLARITY_ID = '';          // napr. 'G-ABC123XYZ' z Google Analytics → Správca → Dátové toky
   var KEY = 'shoppie-consent';
   if (!GA_ID) return;
 
   var lang = (document.documentElement.lang || 'sk').slice(0, 2);
   var T = {
-    sk: { short: 'Google Analytics nám pomáha zlepšovať web. Údaje nikomu nepredávame.',
-          text: 'Cookies nám pomáhajú zistiť, ktoré články a návody vás zaujímajú, aby sme mohli web robiť lepším. Používame na to Google Analytics. Bez súhlasu meriame len anonymne, bez cookies, a údaje nikomu nepredávame. Voľbu môžete kedykoľvek zmeniť odkazom „Cookies“ v pätičke.',
+    sk: { q: 'Smieme merať, ako sa web používa?', why: 'Pomôže nám to zistiť, ktoré články a návody sú užitočné.',
+          ga: 'Používame na to Google Analytics.', gaC: 'Používame na to Google Analytics a Microsoft Clarity, ktorý ukazuje, kam sa na stránkach kliká (napísaný text skrýva).',
+          rest: 'Ak kliknete na „Prijať“, uložia sa cookies a údaje spracuje {who} – môžu sa preniesť aj do USA. Ak kliknete na „Odmietnuť“, nemeriame nič. Údaje nepredávame ani nepoužívame na reklamu. Voľbu môžete kedykoľvek zmeniť odkazom „Cookies“ v pätičke.',
+          who: 'Google', whoC: 'Google a Microsoft',
+          short: 'Smieme merať návštevnosť cez cookies ({tools}, aj prenos do USA)? Bez súhlasu nemeriame nič.',
           yes: 'Prijať', no: 'Odmietnuť', more: 'Viac o cookies', link: 'Cookies' },
-    cs: { short: 'Google Analytics nám pomáhá zlepšovat web. Údaje nikomu neprodáváme.',
-          text: 'Cookies nám pomáhají zjistit, které články a návody vás zajímají, abychom mohli web dělat lepším. Používáme k tomu Google Analytics. Bez souhlasu měříme jen anonymně, bez cookies, a údaje nikomu neprodáváme. Volbu můžete kdykoli změnit odkazem „Cookies“ v patičce.',
+    cs: { q: 'Smíme měřit, jak se web používá?', why: 'Pomůže nám to zjistit, které články a návody jsou užitečné.',
+          ga: 'Používáme k tomu Google Analytics.', gaC: 'Používáme k tomu Google Analytics a Microsoft Clarity, který ukazuje, kam se na stránkách kliká (napsaný text skrývá).',
+          rest: 'Když kliknete na „Přijmout“, uloží se cookies a údaje zpracuje {who} – mohou se přenést i do USA. Když kliknete na „Odmítnout“, neměříme nic. Údaje neprodáváme ani nepoužíváme k reklamě. Volbu můžete kdykoli změnit odkazem „Cookies“ v patičce.',
+          who: 'Google', whoC: 'Google a Microsoft',
+          short: 'Smíme měřit návštěvnost pomocí cookies ({tools}, i přenos do USA)? Bez souhlasu neměříme nic.',
           yes: 'Přijmout', no: 'Odmítnout', more: 'Více o cookies', link: 'Cookies' },
-    en: { short: 'Google Analytics helps us improve the website. We never sell data.',
-          text: 'Cookies help us see which articles and guides you find useful, so we can make the website better. We use Google Analytics for this. Without your consent we only measure anonymously, without cookies, and we never sell data. You can change your choice any time with the “Cookies” link in the footer.',
+    en: { q: 'May we measure how the website is used?', why: 'It helps us see which articles and guides are useful.',
+          ga: 'We use Google Analytics for this.', gaC: 'We use Google Analytics and Microsoft Clarity for this, which shows where people click on our pages (it hides anything typed).',
+          rest: 'If you click “Accept”, cookies are stored and the data is processed by {who} – it may also be transferred to the USA. If you click “Reject”, we measure nothing. We never sell data or use it for ads. You can change your choice any time with the “Cookies” link in the footer.',
+          who: 'Google', whoC: 'Google and Microsoft',
+          short: 'May we measure visits with cookies ({tools}, incl. transfer to the USA)? Without consent we measure nothing.',
           yes: 'Accept', no: 'Reject', more: 'More about cookies', link: 'Cookies' },
-    de: { short: 'Google Analytics hilft uns, die Website zu verbessern. Wir verkaufen keine Daten.',
-          text: 'Cookies helfen uns zu erkennen, welche Artikel und Anleitungen Sie nützlich finden, damit wir die Website verbessern können. Dafür nutzen wir Google Analytics. Ohne Ihre Einwilligung messen wir nur anonym, ohne Cookies, und wir verkaufen keine Daten. Ihre Wahl können Sie jederzeit über den Link „Cookies“ in der Fußzeile ändern.',
+    de: { q: 'Dürfen wir messen, wie die Website genutzt wird?', why: 'So sehen wir, welche Artikel und Anleitungen nützlich sind.',
+          ga: 'Dafür nutzen wir Google Analytics.', gaC: 'Dafür nutzen wir Google Analytics und Microsoft Clarity, das zeigt, wohin auf unseren Seiten geklickt wird (Eingaben werden ausgeblendet).',
+          rest: 'Wenn Sie auf „Akzeptieren“ klicken, werden Cookies gespeichert und die Daten von {who} verarbeitet – auch in den USA. Wenn Sie auf „Ablehnen“ klicken, messen wir nichts. Wir verkaufen keine Daten und nutzen sie nicht für Werbung. Ihre Wahl können Sie jederzeit über den Link „Cookies“ in der Fußzeile ändern.',
+          who: 'Google', whoC: 'Google und Microsoft',
+          short: 'Dürfen wir Besuche mit Cookies messen ({tools}, auch Übermittlung in die USA)? Ohne Einwilligung messen wir nichts.',
           yes: 'Akzeptieren', no: 'Ablehnen', more: 'Mehr zu Cookies', link: 'Cookies' }
   }[lang] || null;
   if (!T) return;
+  T.text = T.q + ' ' + T.why + ' ' + (CLARITY_ID ? T.gaC : T.ga) + ' ' + T.rest.replace('{who}', CLARITY_ID ? T.whoC : T.who);
+  T.short = T.short.replace('{tools}', CLARITY_ID ? 'Google Analytics, Microsoft Clarity' : 'Google Analytics');
 
-  // Voľba platí 12 mesiacov (odporúčanie Úradu pre reguláciu elektronických komunikácií, 2025), potom sa lišta ukáže znova.
+  // Voľba platí 12 mesiacov (bežná lehota), potom sa lišta ukáže znova.
   var VALID_MS = 365 * 24 * 3600 * 1000;
   function get() {
     try {
@@ -103,10 +120,8 @@
   }
   function set(v) { try { localStorage.setItem(KEY, JSON.stringify({ choice: v, at: Date.now() })); } catch (e) {} }
 
-  // Rozšírený režim súhlasu Google (Consent Mode v2, pokyn používateľa 10. 12. 2026):
-  // GA sa načíta vždy, ale bez súhlasu nepoužíva cookies ani identifikátory – posiela len anonymné signály
-  // (napr. „niekto zobrazil stránku“), z ktorých Google dopočíta štatistiku. Po „Prijať“ sa povolia cookies GA.
-  // Reklamné údaje sú vypnuté vždy (ad_storage, ad_user_data, ad_personalization = denied) – nič nepredávame.
+  // Základný režim súhlasu (od 16. 12. 2026): GA sa načíta LEN po „Prijať“ (alebo pri skoršom „Prijať“).
+  // Pred tým sa nič neposiela. Reklamné údaje sú vypnuté vždy (ad_storage, ad_user_data, ad_personalization = denied).
   var loaded = false;
   function loadGA() {
     if (loaded) return;
@@ -114,7 +129,7 @@
     window.dataLayer = window.dataLayer || [];
     window.gtag = function () { dataLayer.push(arguments); };
     gtag('consent', 'default', {
-      analytics_storage: get() === 'granted' ? 'granted' : 'denied',
+      analytics_storage: 'granted',
       ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
       functionality_storage: 'denied', personalization_storage: 'denied', security_storage: 'granted'
     });
@@ -138,13 +153,28 @@
     function idle() { (window.requestIdleCallback || function (f) { setTimeout(f, 1500); })(inject, { timeout: 3000 }); }
     if (document.readyState === 'complete') idle(); else window.addEventListener('load', idle);
   }
-  function consent(v) { if (loaded) gtag('consent', 'update', { analytics_storage: v }); }
+  function consent(v) {
+    window['ga-disable-' + GA_ID] = v !== 'granted';   // po odvolaní GA v tejto stránke úplne stíchne
+    if (v === 'granted') { if (loaded) gtag('consent', 'update', { analytics_storage: 'granted' }); else loadGA(); if (window.clarity) clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'granted' }); else loadClarity(); }
+    else if (loaded) gtag('consent', 'update', { analytics_storage: 'denied' });
+    if (v === 'granted') return;
+    if (window.clarity) { clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'denied' }); clarity('consent', false); }
+  }
+  function loadClarity() {
+    if (!CLARITY_ID || window.clarity) return;
+    (function (c, l, a, r, i, t, y) {
+      c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
+      t = l.createElement(r); t.async = 1; t.src = 'https://www.clarity.ms/tag/' + i;
+      y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+    })(window, document, 'clarity', 'script', CLARITY_ID);
+    clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'granted' });
+  }
 
   function clearGA() {
-    // Odstráni cookies Google Analytics (_ga, _ga_XXXX) pre túto doménu.
+    // Odstráni cookies Google Analytics (_ga, _ga_XXXX) a Microsoft Clarity (_clck, _clsk) pre túto doménu.
     document.cookie.split(';').forEach(function (c) {
       var name = c.split('=')[0].trim();
-      if (/^_ga/.test(name)) {
+      if (/^(_ga|_cl)/.test(name)) {
         ['', '; domain=' + location.hostname, '; domain=.' + location.hostname.replace(/^www\./, '')].forEach(function (d) {
           document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + d;
         });
@@ -179,22 +209,156 @@
     else document.body.insertBefore(bar, document.body.firstChild);
   }
 
-  loadGA();
+  if (get() === 'granted') loadGA();
 
-  // Udalosti pre Google Analytics – bez súhlasu idú ako anonymné signály bez cookies (rozšírený režim súhlasu).
+  // Udalosti pre Google Analytics – odchádzajú len po súhlase („Prijať“).
   // Hlavné udalosti v GA: app_store_click, tool_use, social_click (označiť v GA → Správca → Udalosti).
   window.shoppieTrack = function (name, params) {
-    if (!loaded) return;
+    if (!loaded || get() !== 'granted') return;
     var p = { page_language: lang };
     for (var k in params || {}) p[k] = params[k];
     gtag('event', name, p);
   };
+  var track = window.shoppieTrack;
+
+  // ===== Viac údajov z webu (16. 12. 2026, pokyn používateľa): čo ľudí zaujíma, kde sa zasekávajú, čo chcú v aplikácii.
+  // Všetko ide do Google Analytics rovnako ako app_store_click – len po súhlase.
+  // Žiadne mená, e-maily ani voľný text od návštevníka (v nástroji Trvanlivosť len názov potraviny zo zoznamu).
+  var is404 = !!document.querySelector('meta[name="shoppie-page"][content="404"]');
+  function area(el) {
+    if (el.closest('.lang, .lang-dd')) return 'lang';
+    if (el.closest('.site-header, header')) return 'header';
+    if (el.closest('.site-footer')) return 'footer';
+    if (el.closest('.howto-rec, .rec-card, .related, .post-related, [class*="rec-"]')) return 'recommended';
+    if (el.closest('.app-promo, .post-cta, .hero-cta, .get-app, .get-row')) return 'cta';
+    return 'content';
+  }
+  // A1 Google Play „Čoskoro“ – záujem o Android. A5 kliknutia na odkazy v menu, pätičke, odporúčaných článkoch a jazyk.
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest) return;
+    var soon = e.target.closest('.play-soon');
+    if (soon) { track('play_soon_click', { area: area(soon), page_path: location.pathname }); return; }
+    var a = e.target.closest('a[href]');
+    if (!a || a.href.indexOf('apps.apple.com/') !== -1) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (err) { return; }
+    if (u.protocol === 'mailto:') { track('contact_click', { area: area(a), page_path: location.pathname }); return; }
+    if (u.host !== location.host) return;
+    if (u.pathname === location.pathname && u.hash) return;
+    track('nav_click', { area: area(a), link_path: u.pathname, page_path: location.pathname, transport_type: 'beacon' });
+  }, true);
+
+  // A3 Videá (keď pribudnú): spustenie a dopozeranie.
+  ['play', 'ended'].forEach(function (ev) {
+    document.addEventListener(ev, function (e) {
+      var v = e.target;
+      if (!v || v.tagName !== 'VIDEO' || (ev === 'play' && v._shoppiePlayed)) return;
+      if (ev === 'play') v._shoppiePlayed = true;
+      var src = (v.currentSrc || v.src || '').split('/').pop().split('?')[0];
+      track(ev === 'play' ? 'video_start' : 'video_complete', { video: src, page_path: location.pathname });
+    }, true);
+  });
+
+  // A4 Ako ďaleko ľudia čítajú (25 / 50 / 75 / 100 % stránky), každý prah raz za návštevu stránky.
+  (function readDepth() {
+    var marks = [25, 50, 75, 100], sent = {}, ticking = false;
+    function check() {
+      ticking = false;
+      var h = document.documentElement.scrollHeight - window.innerHeight;
+      if (h < 200) return;
+      var pct = Math.round(window.scrollY / h * 100);
+      marks.forEach(function (m) {
+        if (pct >= m - (m === 100 ? 2 : 0) && !sent[m]) { sent[m] = true; track('read_depth', { percent: m, page_path: location.pathname }); }
+      });
+    }
+    window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(check); } }, { passive: true });
+  })();
+
+  // A7 Stránka sa nenašla – kam chceli ísť a odkiaľ prišli.
+  if (is404) {
+    var ref = '';
+    try { if (document.referrer) { var r = new URL(document.referrer); ref = r.host + r.pathname; } } catch (err) {}
+    track('not_found', { page_path: location.pathname, from: ref });
+  }
+
+  var LS = function (k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (err) { return null; } };
+
+  // A2 „Pomohol vám tento návod?“ pod každým návodom. Pri „Nie“ ešte dôvod (len výber, bez písania).
+  // Odpoveď sa odošle len so súhlasom; bez neho sa otázka aj tak zobrazí a poďakuje (nič sa nemeria).
+  (function guideFeedback() {
+    var main = document.querySelector('main.howto');
+    var art = main && main.querySelector('article');
+    if (!art) return;
+    var G = {
+      sk: ['Pomohol vám tento návod?', 'Áno', 'Nie', 'Čo nebolo v poriadku?', ['Chýba mi tu odpoveď', 'V aplikácii to vyzerá inak', 'Je to príliš zložité', 'Funkcia mi nefunguje'], 'Ďakujeme, pomôže nám to zlepšiť návody aj aplikáciu.', 'Nepýtame sa na meno ani e-mail.'],
+      cs: ['Pomohl vám tento návod?', 'Ano', 'Ne', 'Co nebylo v pořádku?', ['Chybí mi tu odpověď', 'V aplikaci to vypadá jinak', 'Je to příliš složité', 'Funkce mi nefunguje'], 'Děkujeme, pomůže nám to zlepšit návody i aplikaci.', 'Neptáme se na jméno ani e-mail.'],
+      en: ['Did this guide help you?', 'Yes', 'No', 'What went wrong?', ['My question isn’t answered', 'The app looks different', 'It’s too complicated', 'The feature doesn’t work for me'], 'Thank you – this helps us improve the guides and the app.', 'We don’t ask for your name or email.'],
+      de: ['Hat Ihnen diese Anleitung geholfen?', 'Ja', 'Nein', 'Was hat nicht gepasst?', ['Meine Frage wird nicht beantwortet', 'In der App sieht es anders aus', 'Es ist zu kompliziert', 'Die Funktion funktioniert bei mir nicht'], 'Danke – das hilft uns, die Anleitungen und die App zu verbessern.', 'Wir fragen nicht nach Namen oder E-Mail.']
+    }[lang];
+    if (!G) return;
+    var key = 'shoppie-guide:' + location.pathname;
+    var box = document.createElement('section');
+    box.className = 'guide-feedback card';
+    box.setAttribute('aria-label', G[0]);
+    function thanks() { box.innerHTML = '<p class="gf-thanks" role="status">' + G[5] + '</p>'; }
+    if (LS(key)) thanks();
+    else {
+      box.innerHTML = '<p class="gf-q">' + G[0] + '</p><div class="gf-buttons"><button type="button" class="btn btn-secondary" data-v="yes">' + G[1] +
+        '</button><button type="button" class="btn btn-secondary" data-v="no">' + G[2] + '</button></div><p class="gf-note">' + G[6] + '</p>';
+      box.addEventListener('click', function (e) {
+        var b = e.target.closest && e.target.closest('button');
+        if (!b) return;
+        if (b.dataset.v === 'yes') { track('guide_feedback', { helpful: 'yes', page_path: location.pathname }); LS(key, 'yes'); thanks(); return; }
+        if (b.dataset.v === 'no') {
+          track('guide_feedback', { helpful: 'no', page_path: location.pathname }); LS(key, 'no');
+          box.innerHTML = '<p class="gf-q">' + G[3] + '</p><div class="gf-buttons gf-reasons">' + G[4].map(function (t, i) {
+            return '<button type="button" class="btn btn-secondary" data-r="' + ['no_answer', 'app_differs', 'too_complicated', 'not_working'][i] + '">' + t + '</button>';
+          }).join('') + '</div>';
+          box.querySelector('button').focus();
+          return;
+        }
+        if (b.dataset.r) { track('guide_feedback_reason', { reason: b.dataset.r, page_path: location.pathname }); thanks(); box.querySelector('.gf-thanks').setAttribute('tabindex', '-1'); box.querySelector('.gf-thanks').focus(); }
+      });
+    }
+    var rec = art.querySelector('.howto-rec');
+    if (rec) rec.parentNode.insertBefore(box, rec); else art.appendChild(box);
+  })();
+
+  // Anketa „Čo by ste chceli v Shoppie?“ (úvodná stránka, časť Čo chystáme) – len výber možností, odošle sa len so súhlasom.
+  (function survey() {
+    var slot = document.getElementById('anketa');
+    if (!slot) return;
+    var S = {
+      sk: ['Čo by ste chceli v Shoppie ako ďalšie?', 'Vyberte jednu alebo viac možností. Nepýtame sa na meno ani e-mail.', ['Verziu pre Android', 'Apple Watch', 'Mesačný rozpočet', 'Plánovanie jedál na týždeň', 'Porovnanie cien medzi obchodmi', 'Viac receptov a nápadov na varenie'], 'Odoslať', 'Ďakujeme! Vaše hlasy nám pomôžu rozhodnúť, čo urobíme skôr.', 'Vyberte aspoň jednu možnosť.'],
+      cs: ['Co byste chtěli v Shoppie jako další?', 'Vyberte jednu nebo více možností. Neptáme se na jméno ani e-mail.', ['Verzi pro Android', 'Apple Watch', 'Měsíční rozpočet', 'Plánování jídel na týden', 'Porovnání cen mezi obchody', 'Více receptů a nápadů na vaření'], 'Odeslat', 'Děkujeme! Vaše hlasy nám pomohou rozhodnout, co uděláme dřív.', 'Vyberte aspoň jednu možnost.'],
+      en: ['What would you like in Shoppie next?', 'Pick one or more. We don’t ask for your name or email.', ['An Android version', 'Apple Watch', 'A monthly budget', 'Weekly meal planning', 'Price comparison between shops', 'More recipes and cooking ideas'], 'Send', 'Thank you! Your votes help us decide what to build first.', 'Please pick at least one option.'],
+      de: ['Was wünschen Sie sich als Nächstes in Shoppie?', 'Wählen Sie eine oder mehrere Möglichkeiten. Wir fragen nicht nach Namen oder E-Mail.', ['Eine Android-Version', 'Apple Watch', 'Ein Monatsbudget', 'Wochenplanung für Mahlzeiten', 'Preisvergleich zwischen Geschäften', 'Mehr Rezepte und Kochideen'], 'Senden', 'Danke! Ihre Stimmen helfen uns zu entscheiden, was wir zuerst bauen.', 'Bitte wählen Sie mindestens eine Möglichkeit.']
+    }[lang];
+    if (!S) return;
+    var keys = ['android', 'apple_watch', 'budget', 'meal_plan', 'price_compare', 'recipes'];
+    slot.className = 'rm-survey card';
+    function thanks() { slot.innerHTML = '<h3>' + S[0] + '</h3><p class="gf-thanks" role="status" tabindex="-1">' + S[4] + '</p>'; }
+    if (LS('shoppie-survey')) { thanks(); return; }
+    slot.innerHTML = '<form><fieldset><legend><h3>' + S[0] + '</h3></legend><p class="meta">' + S[1] + '</p><div class="survey-options">' +
+      S[2].map(function (t, i) { return '<label><input type="checkbox" value="' + keys[i] + '"> <span>' + t + '</span></label>'; }).join('') +
+      '</div></fieldset><p class="survey-err" role="alert"></p><button type="submit" class="btn">' + S[3] + '</button></form>';
+    slot.querySelector('form').addEventListener('change', function () { slot.querySelector('.survey-err').textContent = ''; });
+    slot.querySelector('form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var picked = [].slice.call(slot.querySelectorAll('input:checked')).map(function (i) { return i.value; });
+      if (!picked.length) { slot.querySelector('.survey-err').textContent = S[5]; return; }
+      picked.forEach(function (k) { track('survey_vote', { choice: k }); });
+      LS('shoppie-survey', picked.join(','));
+      thanks();
+      slot.querySelector('.gf-thanks').focus();
+    });
+  })();
 
   // Kliknutie na App Store (len aplikácia Shoppie) → app_store_click; campaign = parameter ct (napr. web-home-hero-de).
   // Na iPhone sa App Store otvorí hneď a stránka zanikne skôr, než sa udalosť odošle – preto navigáciu
   // pozdržíme, kým GA potvrdí odoslanie (najviac 400 ms).
   document.addEventListener('click', function (e) {
-    if (!loaded || !e.target.closest) return;
+    if (!loaded || get() !== 'granted' || !e.target.closest) return;
     var a = e.target.closest('a[href]');
     if (!a) return;
     var href = a.href;
@@ -212,6 +376,8 @@
 
   // Skript sa načítava s „defer“ – DOM už môže byť hotový, preto nečakáme slepo na DOMContentLoaded.
   function onReady() {
+    if (get() === 'granted') (window.requestIdleCallback || function (f) { setTimeout(f, 2000); })(loadClarity);
+    if (is404) return;  // stránka 404 nemá štýly ani pätičku – lištu neukazujeme, meria sa len pri skoršom „Prijať“
     if (!get()) show();
     // Päta (vlna 2): tlačidlo patrí do <li class="footer-cookies"> v stĺpci Súkromie; staršia päta – na koniec .site-footer nav.
     var slot = document.querySelector('.site-footer .footer-cookies');

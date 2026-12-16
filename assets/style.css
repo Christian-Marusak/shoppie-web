@@ -1713,3 +1713,28 @@ main:has(.get-app) ~ .site-footer .store-pair { display: none; }
 .hv-duo .duo-spine{display:none!important}
 .hv-duo .duo-floor{left:4%;right:4%;bottom:calc(var(--h)*-0.12);height:calc(var(--h)*0.1);transform:none!important}
 @media (max-width:860px){.hero-visual{--s:min(1.9px,0.34vw);align-items:center;height:auto;max-width:none;padding:8px 0 4px}}
+
+/* Hodnotenie návodov a anketa (16. 12. 2026) – vkladá ich consent.js. */
+.guide-feedback { margin: 32px 0; padding: 20px 22px; text-align: center; }
+.guide-feedback .gf-q { font-weight: 700; margin: 0 0 12px; }
+.gf-buttons { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+.gf-buttons .btn { min-width: 96px; }
+.gf-note { font-size: 13px; color: var(--text-2); margin: 10px 0 0; }
+.gf-thanks { margin: 0; font-weight: 600; }
+.rm-survey { max-width: 640px; margin: 36px auto 0; padding: 24px; }
+.rm-survey fieldset { border: 0; margin: 0; padding: 0; }
+.rm-survey legend { padding: 0; }
+.rm-survey h3 { margin: 0 0 4px; }
+.survey-options { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 8px; margin: 14px 0 6px; }
+.survey-options label { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 12px; cursor: pointer; }
+.survey-options input { width: 20px; height: 20px; accent-color: var(--green); flex: none; }
+.survey-options label:has(input:checked) { border-color: var(--green); }
+.survey-err { color: #c0392b; min-height: 1em; margin: 4px 0 10px; font-size: 14px; }
+.guide-feedback .btn, .rm-survey .btn {
+  font: inherit; font-weight: 600; padding: 11px 20px; min-height: 44px; border-radius: 14px; cursor: pointer;
+  border: 1.5px solid var(--link); background: var(--link); color: #fff;
+}
+@media (prefers-color-scheme: dark) { .guide-feedback .btn, .rm-survey .btn { color: #000; } }
+.guide-feedback .btn-secondary { background: transparent; color: var(--link); }
+@media (prefers-color-scheme: dark) { .guide-feedback .btn-secondary { color: var(--link); } }
+.guide-feedback .btn:focus-visible, .rm-survey .btn:focus-visible, .survey-options label:has(input:focus-visible) { outline: 3px solid var(--link); outline-offset: 2px; }

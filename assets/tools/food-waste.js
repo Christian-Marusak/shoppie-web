@@ -143,7 +143,7 @@
       return;
     }
     spendIn.removeAttribute('aria-invalid');
-    if (window.shoppieTrack) shoppieTrack('tool_use', {tool: 'food_waste', action: 'calculate'});
+    if (window.shoppieTrack) shoppieTrack('tool_use', {tool: 'food_waste', action: 'calculate', people: people, spend_eur: (function (e) { return e < 100 ? 'do 100' : e < 200 ? '100-199' : e < 400 ? '200-399' : '400+'; })(T.cur === '€' ? spend : spend / 25)});
     var share = BASE, worst = -1, worstAdj = -99, ans = [];
     for (var i = 0; i < 4; i++) {
       var v = +(root.querySelector('input[name="fw-q' + i + '"]:checked') || { value: 1 }).value;
@@ -153,6 +153,7 @@
     }
     share = Math.max(4, Math.min(25, share));
     var yearly = people * spend * 12 * share / 100;
+    if (window.shoppieTrack) shoppieTrack('tool_result', {tool: 'food_waste', share: Math.round(share)});
     var perPerson = yearly / people;
     var kg = perPerson / T.perKg;
     // Tipy: najprv oblasť s najhoršou odpoveďou, potom ostatné „často“ / „skoro nikdy“

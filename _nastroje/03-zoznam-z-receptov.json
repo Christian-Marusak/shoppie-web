@@ -19,7 +19,7 @@
         },
         {
           "q": "Ukladáte niekde moje recepty?",
-          "a": "Nie. Všetko sa spracuje priamo vo vašom prehliadači a nič sa neodosiela ani neukladá."
+          "a": "Nie. Všetko sa spracuje priamo vo vašom prehliadači a recepty sa nikam neposielajú ani neukladajú. Ak ste v lište povolili meranie, zaznamenáme len počet položiek v zozname."
         },
         {
           "q": "Ktoré jednotky nástroj pozná?",
@@ -48,7 +48,7 @@
         },
         {
           "q": "Ukládáte někde moje recepty?",
-          "a": "Ne. Vše se zpracuje přímo ve vašem prohlížeči a nic se neodesílá ani neukládá."
+          "a": "Ne. Vše se zpracuje přímo ve vašem prohlížeči a recepty se nikam neposílají ani neukládají. Pokud jste v liště povolili měření, zaznamenáme jen počet položek v seznamu."
         },
         {
           "q": "Které jednotky nástroj zná?",
@@ -77,7 +77,7 @@
         },
         {
           "q": "Do you store my recipes?",
-          "a": "No. Everything is processed in your browser and nothing is sent or saved."
+          "a": "No. Everything is processed in your browser and your recipes are never sent or saved. If you allowed measuring in the banner, we only record the number of items in the list."
         },
         {
           "q": "Which units does it understand?",
@@ -106,7 +106,7 @@
         },
         {
           "q": "Speichern Sie meine Rezepte?",
-          "a": "Nein. Alles wird in Ihrem Browser verarbeitet, es wird nichts gesendet oder gespeichert."
+          "a": "Nein. Alles wird in Ihrem Browser verarbeitet, Ihre Rezepte werden nicht gesendet oder gespeichert. Wenn Sie im Banner die Messung erlaubt haben, erfassen wir nur die Anzahl der Zutaten in der Liste."
         },
         {
           "q": "Welche Einheiten versteht das Tool?",

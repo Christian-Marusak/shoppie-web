@@ -22,44 +22,44 @@ N = {
                desc="Bezplatné nástroje do prehliadača: koľko jedla vyhadzujete, ako dlho vydržia potraviny "
                     "a nákupný zoznam z receptov. Bez registrácie, nič neukladáme.",
                lead="Praktickí pomocníci na nákupy a potraviny. Fungujú priamo v prehliadači, bez registrácie, "
-                    "a nič z toho, čo zadáte, neodchádza z vášho zariadenia.",
+                    "a to, čo zadáte, neukladáme.",
                eyebrow="Zadarmo, bez registrácie", open="Otvoriť nástroj", all="Všetky nástroje",
                faq="Časté otázky", how="Ako to funguje", detail="Podrobne o jednotlivých potravinách", others="Ďalšie nástroje", updated="Aktualizované",
                noscript="Tento nástroj potrebuje zapnutý JavaScript.",
-               private="Všetko sa počíta vo vašom prehliadači. Nič z toho, čo zadáte, neposielame ani neukladáme.",
+               private="Všetko sa počíta vo vašom prehliadači a to, čo zadáte, neukladáme. Ak ste v lište povolili meranie, zaznamenáme len to, ako sa nástroj používa (napríklad počet ľudí v domácnosti), nie vaše texty ani recepty.",
                cta_h="Nákupy v poriadku aj v iPhone", cta_p="Shoppie je nákupný zoznam, ktorý sa učí z vašich nákupov "
                "a stráži dátumy spotreby. Zadarmo, bez reklám a bez registrácie."),
     "cs": dict(h1="Nástroje zdarma", title="Nástroje zdarma na nákupy a potraviny – Shoppie",
                desc="Nástroje zdarma v prohlížeči: kolik jídla vyhazujete, jak dlouho vydrží potraviny "
                     "a nákupní seznam z receptů. Bez registrace, nic neukládáme.",
                lead="Praktičtí pomocníci na nákupy a potraviny. Fungují přímo v prohlížeči, bez registrace, "
-                    "a nic z toho, co zadáte, neodchází z vašeho zařízení.",
+                    "a to, co zadáte, neukládáme.",
                eyebrow="Zdarma, bez registrace", open="Otevřít nástroj", all="Všechny nástroje",
                faq="Časté otázky", how="Jak to funguje", detail="Podrobně o jednotlivých potravinách", others="Další nástroje", updated="Aktualizováno",
                noscript="Tento nástroj potřebuje zapnutý JavaScript.",
-               private="Vše se počítá ve vašem prohlížeči. Nic z toho, co zadáte, neposíláme ani neukládáme.",
+               private="Vše se počítá ve vašem prohlížeči a to, co zadáte, neukládáme. Pokud jste v liště povolili měření, zaznamenáme jen to, jak se nástroj používá (například počet lidí v domácnosti), ne vaše texty ani recepty.",
                cta_h="Nákupy v pořádku i v iPhonu", cta_p="Shoppie je nákupní seznam, který se učí z vašich nákupů "
                "a hlídá data spotřeby. Zdarma, bez reklam a bez registrace."),
     "en": dict(h1="Free tools", title="Free grocery and food tools – Shoppie",
                desc="Free in-browser tools: how much food you throw away, how long food lasts "
                     "and a shopping list from recipes. No sign-up, nothing stored.",
                lead="Practical helpers for shopping and food. They run right in your browser, with no sign-up, "
-                    "and nothing you enter leaves your device.",
+                    "and we never store what you enter.",
                eyebrow="Free, no sign-up", open="Open tool", all="All tools",
                faq="Frequently asked questions", how="How it works", detail="More detail on each food", others="More tools", updated="Updated",
                noscript="This tool needs JavaScript turned on.",
-               private="Everything is calculated in your browser. We never send or store what you enter.",
+               private="Everything is calculated in your browser and we never store what you enter. If you allowed measuring in the banner, we only record how the tool is used (for example the number of people in a household), never your text or recipes.",
                cta_h="Keep your shopping in order on iPhone", cta_p="Shoppie is a shopping list that learns from your "
                "shopping and keeps an eye on best-before dates. Free, no ads, no sign-up."),
     "de": dict(h1="Kostenlose Tools", title="Kostenlose Tools für Einkauf und Lebensmittel – Shoppie",
                desc="Kostenlose Tools im Browser: wie viel Essen Sie wegwerfen, wie lange Lebensmittel halten "
                     "und eine Einkaufsliste aus Rezepten. Ohne Anmeldung, ohne Speicherung.",
                lead="Praktische Helfer für Einkauf und Lebensmittel. Sie laufen direkt im Browser, ohne Anmeldung, "
-                    "und nichts, was Sie eingeben, verlässt Ihr Gerät.",
+                    "und was Sie eingeben, speichern wir nicht.",
                eyebrow="Kostenlos, ohne Anmeldung", open="Tool öffnen", all="Alle Tools",
                faq="Häufige Fragen", how="So funktioniert es", detail="Mehr zu einzelnen Lebensmitteln", others="Weitere Tools", updated="Aktualisiert am",
                noscript="Dieses Tool benötigt JavaScript.",
-               private="Alles wird in Ihrem Browser berechnet. Was Sie eingeben, senden und speichern wir nicht.",
+               private="Alles wird in Ihrem Browser berechnet, und was Sie eingeben, speichern wir nicht. Wenn Sie im Banner die Messung erlaubt haben, erfassen wir nur, wie das Tool genutzt wird (zum Beispiel die Personenzahl im Haushalt), nie Ihre Texte oder Rezepte.",
                cta_h="Einkäufe im Griff – auch auf dem iPhone", cta_p="Shoppie ist eine Einkaufsliste, die aus Ihren Einkäufen "
                "lernt und Haltbarkeitsdaten im Blick behält. Kostenlos, ohne Werbung und ohne Anmeldung."),
 }

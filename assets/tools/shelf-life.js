@@ -71,8 +71,17 @@
     '<p id="sl-status" class="meta" role="status" aria-live="polite"></p>' +
     '<div id="sl-out" class="tool-out post-body"></div>';
 
-  var tracked = false, picked = false;
+  var tracked = false, picked = false, qTimer, lastQ = '';
   function render() {
+    // Čo ľudia hľadajú (16. 12. 2026, po právnej kontrole): NIKDY nie napísaný text – len názov prvej nájdenej potraviny
+    // zo zoznamu, alebo „nenájdené“. Po 1,5 s bez písania, bez opakovania. Odíde len so súhlasom (shoppieTrack).
+    clearTimeout(qTimer);
+    qTimer = setTimeout(function () {
+      var first = document.querySelector('#sl-out tr:nth-child(2) strong');
+      var hit = first ? first.textContent.slice(0, 40) : '(nenájdené)';
+      var n = Math.max(0, document.querySelectorAll('#sl-out tr').length - 1);
+      if (document.getElementById('sl-q').value.trim().length >= 2 && hit !== lastQ && window.shoppieTrack) { lastQ = hit; shoppieTrack('shelf_life_search', {food: hit, results: n}); }
+    }, 1500);
     if (!tracked && document.getElementById('sl-q').value.trim()) { tracked = true; if (window.shoppieTrack) shoppieTrack('tool_use', {tool: 'shelf_life', action: 'search'}); }
     var q = norm(document.getElementById('sl-q').value.trim());
     var out = document.getElementById('sl-out');

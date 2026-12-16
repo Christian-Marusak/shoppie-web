@@ -27,7 +27,7 @@
         },
         {
           "q": "Ukladáte niekde moje odpovede?",
-          "a": "Nie. Kalkulačka počíta priamo vo vašom prehliadači a nič neodosiela ani neukladá."
+          "a": "Nie. Kalkulačka počíta priamo vo vašom prehliadači a vaše odpovede neukladá. Ak ste v lište povolili meranie, zaznamenáme len počet ľudí v domácnosti, približnú útratu a výsledok, bez vášho mena."
         }
       ],
       "cta_h": "Menej vyhodeného jedla s pomocou Shoppie",
@@ -56,7 +56,7 @@
         },
         {
           "q": "Ukládáte někde moje odpovědi?",
-          "a": "Ne. Kalkulačka počítá přímo ve vašem prohlížeči a nic neodesílá ani neukládá."
+          "a": "Ne. Kalkulačka počítá přímo ve vašem prohlížeči a vaše odpovědi neukládá. Pokud jste v liště povolili měření, zaznamenáme jen počet lidí v domácnosti, přibližnou útratu a výsledek, bez vašeho jména."
         }
       ],
       "cta_h": "Méně vyhozeného jídla s pomocí Shoppie",
@@ -85,7 +85,7 @@
         },
         {
           "q": "Do you store my answers?",
-          "a": "No. The calculator runs in your browser and nothing is sent or saved."
+          "a": "No. The calculator runs in your browser and doesn’t save your answers. If you allowed measuring in the banner, we only record the number of people in your household, your approximate spending and the result, never your name."
         }
       ],
       "cta_h": "Waste less food with Shoppie",
@@ -114,7 +114,7 @@
         },
         {
           "q": "Speichern Sie meine Antworten?",
-          "a": "Nein. Der Rechner läuft in Ihrem Browser, es wird nichts gesendet oder gespeichert."
+          "a": "Nein. Der Rechner läuft in Ihrem Browser und speichert Ihre Antworten nicht. Wenn Sie im Banner die Messung erlaubt haben, erfassen wir nur die Personenzahl im Haushalt, die ungefähren Ausgaben und das Ergebnis, nie Ihren Namen."
         }
       ],
       "cta_h": "Weniger wegwerfen mit Shoppie",

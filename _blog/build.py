@@ -1077,7 +1077,7 @@ def build_llms(posts, guides_mod, features_mod, tools_mod, foods_mod):
 
 
 # Stránky s odkazom z App Store / App Store Connect – bez odkazu na podporu kávou (pravidlá Apple 3.1.1/3.1.3)
-APPSTORE_PAGES = ("support.html", "accessibility.html", "privacy.html")
+APPSTORE_PAGES = ("support.html", "accessibility.html", "privacy.html", "index.html")  # index = Marketing URL v App Store Connect (16. 12. 2026)
 STATIC_PAGES = ("index.html", "support.html", "privacy.html", "accessibility.html", "about.html", "shoppie-1-2.html", "podporte.html")
 
 

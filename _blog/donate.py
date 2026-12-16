@@ -80,7 +80,7 @@ TX = {
         why="Na čo pôjde vaša podpora",
         why_li=["ročný poplatok 99 $ pre Apple, bez ktorého by Shoppie nemohla byť v App Store,",
                 "web shoppieapp.eu a domény,", "čas na nové funkcie a rýchle opravy chýb."],
-        why_p="Podpora je dobrovoľná a nič neodomyká. Všetky funkcie Shoppie majú všetci. Ďakujeme! 💚",
+        why_p="Podpora je dobrovoľná a nič neodomyká. Všetky funkcie Shoppie majú všetci. Je to dar Christiánovi Marušákovi ako fyzickej osobe, nie platba za tovar ani službu – preto nevystavujeme faktúru ani potvrdenie na dane. Z prevodu uvidíme len to, čo pošle banka (meno, číslo účtu, správu), a použijeme to len na prehľad darov. Ak ste poslali peniaze omylom, napíšte nám do 30 dní a vrátime ich. Ďakujeme! 💚",
         more="Kto Shoppie robí a prečo", skip="Preskočiť na obsah"),
     "cs": dict(
         title="Podpořte Shoppie – Shoppie",
@@ -103,7 +103,7 @@ TX = {
         why="Na co půjde vaše podpora",
         why_li=["roční poplatek 99 $ pro Apple, bez kterého by Shoppie nemohla být v App Storu,",
                 "web shoppieapp.eu a domény,", "čas na nové funkce a rychlé opravy chyb."],
-        why_p="Podpora je dobrovolná a nic neodemyká. Všechny funkce Shoppie mají všichni. Děkujeme! 💚",
+        why_p="Podpora je dobrovolná a nic neodemyká. Všechny funkce Shoppie mají všichni. Je to dar Christiánu Marušákovi jako fyzické osobě, ne platba za zboží ani službu – proto nevystavujeme fakturu ani potvrzení pro daně. Z převodu uvidíme jen to, co pošle banka (jméno, číslo účtu, zprávu), a použijeme to jen pro přehled darů. Pokud jste poslali peníze omylem, napište nám do 30 dnů a vrátíme je. Děkujeme! 💚",
         more="Kdo Shoppie dělá a proč", skip="Přeskočit na obsah"),
     "en": dict(
         title="Support Shoppie – Shoppie",
@@ -126,7 +126,7 @@ TX = {
         why="What your support pays for",
         why_li=["Apple’s $99 yearly fee, without which Shoppie couldn’t be on the App Store,",
                 "the shoppieapp.eu website and domains,", "time for new features and quick bug fixes."],
-        why_p="Support is voluntary and unlocks nothing. Everyone gets every Shoppie feature. Thank you! 💚",
+        why_p="Support is voluntary and unlocks nothing. Everyone gets every Shoppie feature. It is a gift to Christián Marušák as a private person, not a payment for goods or services – so we can’t issue an invoice or a tax receipt. From the transfer we only see what your bank sends (name, account number, message) and use it only to keep track of gifts. If you sent money by mistake, email us within 30 days and we’ll return it. Thank you! 💚",
         more="Who makes Shoppie and why", skip="Skip to content"),
     "de": dict(
         title="Shoppie unterstützen – Shoppie",
@@ -149,7 +149,7 @@ TX = {
         why="Wofür Ihre Unterstützung verwendet wird",
         why_li=["die Apple-Gebühr von 99 $ pro Jahr, ohne die Shoppie nicht im App Store sein könnte,",
                 "die Website shoppieapp.eu und die Domains,", "Zeit für neue Funktionen und schnelle Fehlerbehebungen."],
-        why_p="Die Unterstützung ist freiwillig und schaltet nichts frei. Alle bekommen alle Funktionen von Shoppie. Vielen Dank! 💚",
+        why_p="Die Unterstützung ist freiwillig und schaltet nichts frei. Alle bekommen alle Funktionen von Shoppie. Es ist ein Geschenk an Christián Marušák als Privatperson, keine Zahlung für Waren oder Leistungen – daher stellen wir keine Rechnung und keine Spendenquittung aus. Von der Überweisung sehen wir nur, was Ihre Bank übermittelt (Name, Kontonummer, Verwendungszweck), und nutzen es nur für die Übersicht der Geschenke. Wenn Sie versehentlich Geld überwiesen haben, schreiben Sie uns innerhalb von 30 Tagen, und wir zahlen es zurück. Vielen Dank! 💚",
         more="Wer Shoppie macht und warum", skip="Zum Inhalt springen"),
 }
 
