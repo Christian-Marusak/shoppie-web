@@ -75,7 +75,7 @@
   var GA_ID = 'G-L5L1CW94VC';
   // Microsoft Clarity (mapy kliknutí a záznamy návštev, napísaný text skrýva) – načíta sa LEN po „Prijať“.
   // ID projektu (krátky kód, napr. 'abcd1234ef') z clarity.microsoft.com → Settings → Overview.
-  var CLARITY_ID = '';          // napr. 'G-ABC123XYZ' z Google Analytics → Správca → Dátové toky
+  var CLARITY_ID = 'ztw441e9m2';          // Microsoft Clarity, projekt „Shoppie web“ (16. 12. 2026)
   var KEY = 'shoppie-consent';
   if (!GA_ID) return;
 
