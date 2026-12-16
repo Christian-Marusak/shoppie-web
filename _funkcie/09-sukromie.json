@@ -41,7 +41,7 @@
         },
         {
           "q": "Zbiera o mne aplikácia nejaké údaje?",
-          "a": "Nie. Shoppie nezbiera žiadne údaje a nemá server. Všetko je len vo vašom iPhone a vo vašom súkromnom iCloude. Web shoppieapp.eu meria návštevnosť, ale len s vaším súhlasom – podrobnosti nájdete na stránke Súkromie."
+          "a": "Nie. Shoppie nezbiera žiadne údaje a nemá server. Všetko je len vo vašom iPhone a vo vašom súkromnom iCloude. Web shoppieapp.eu meria návštevnosť, cookies však ukladá len s vaším súhlasom – podrobnosti nájdete na stránke Súkromie."
         },
         {
           "q": "Sú v Shoppie reklamy?",
@@ -78,7 +78,7 @@
         },
         {
           "q": "Sbírá o mně aplikace nějaká data?",
-          "a": "Ne. Shoppie nesbírá žádná data a nemá server. Vše je jen ve vašem iPhonu a ve vašem soukromém iCloudu. Web shoppieapp.eu měří návštěvnost, ale jen s vaším souhlasem – podrobnosti najdete na stránce Soukromí."
+          "a": "Ne. Shoppie nesbírá žádná data a nemá server. Vše je jen ve vašem iPhonu a ve vašem soukromém iCloudu. Web shoppieapp.eu měří návštěvnost, cookies ale ukládá jen s vaším souhlasem – podrobnosti najdete na stránce Soukromí."
         },
         {
           "q": "Jsou v Shoppie reklamy?",
@@ -115,7 +115,7 @@
         },
         {
           "q": "Does the app collect any data about me?",
-          "a": "No. Shoppie collects no data and has no server. Everything stays on your iPhone and in your private iCloud. The shoppieapp.eu website measures visits, but only with your consent – see the Privacy page for details."
+          "a": "No. Shoppie collects no data and has no server. Everything stays on your iPhone and in your private iCloud. The shoppieapp.eu website measures visits, but stores cookies only with your consent – see the Privacy page for details."
         },
         {
           "q": "Are there ads in Shoppie?",
@@ -152,7 +152,7 @@
         },
         {
           "q": "Erfasst die App Daten über mich?",
-          "a": "Nein. Shoppie erfasst keine Daten und hat keinen Server. Alles bleibt auf Ihrem iPhone und in Ihrer privaten iCloud. Die Website shoppieapp.eu misst Besuche, aber nur mit Ihrer Einwilligung – Details finden Sie auf der Seite Datenschutz."
+          "a": "Nein. Shoppie erfasst keine Daten und hat keinen Server. Alles bleibt auf Ihrem iPhone und in Ihrer privaten iCloud. Die Website shoppieapp.eu misst Besuche, speichert Cookies aber nur mit Ihrer Einwilligung – Details finden Sie auf der Seite Datenschutz."
         },
         {
           "q": "Gibt es Werbung in Shoppie?",

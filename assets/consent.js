@@ -1,5 +1,6 @@
-/* Cookie lišta, Google Analytics 4 a Microsoft Clarity. Od 16. 12. 2026 (po právnej kontrole, pokyn používateľa)
-   sa meranie NAČÍTA AŽ PO „Prijať“ – bez súhlasu neodchádza Googlu ani Microsoftu nič. Voľba sa ukladá
+/* Cookie lišta, Google Analytics 4 a Microsoft Clarity. Od 16. 12. 2026 (pokyn používateľa) POKROČILÝ režim súhlasu:
+   GA sa načíta vždy, bez súhlasu posiela len signály bez cookies (analytics_storage denied), po „Prijať“ s cookies.
+   Microsoft Clarity sa načíta LEN po „Prijať“. Voľba sa ukladá
    v localStorage na 12 mesiacov a zmeníte ju odkazom „Cookies“ v pätičke. Meriace ID sú nižšie (GA_ID, CLARITY_ID). */
 /* Výber jazyka: z tlačidiel SK/CS/EN/DE urobí rozbaľovacie menu (6. 12. 2026, aby sa hlavička zmestila na mobil). */
 (function langMenu() {
@@ -82,27 +83,27 @@
   var T = {
     sk: { q: 'Smieme merať, ako sa web používa?', why: 'Pomôže nám to zistiť, ktoré články a návody sú užitočné.',
           ga: 'Používame na to Google Analytics.', gaC: 'Používame na to Google Analytics a Microsoft Clarity, ktorý ukazuje, kam sa na stránkach kliká (napísaný text skrýva).',
-          rest: 'Ak kliknete na „Prijať“, uložia sa cookies a údaje spracuje {who} – môžu sa preniesť aj do USA. Ak kliknete na „Odmietnuť“, nemeriame nič. Údaje nepredávame ani nepoužívame na reklamu. Voľbu môžete kedykoľvek zmeniť odkazom „Cookies“ v pätičke.',
+          rest: 'Ak kliknete na „Prijať“, uložia sa cookies a údaje spracuje {who} – môžu sa preniesť aj do USA. Ak kliknete na „Odmietnuť“, neukladáme žiadne cookies a Google dostane len základné signály bez cookies (napríklad, že niekto otvoril stránku), podľa ktorých nevie, kto ste. Údaje nepredávame ani nepoužívame na reklamu. Voľbu môžete kedykoľvek zmeniť odkazom „Cookies“ v pätičke.',
           who: 'Google', whoC: 'Google a Microsoft',
-          short: 'Smieme merať návštevnosť cez cookies ({tools}, aj prenos do USA)? Bez súhlasu nemeriame nič.',
+          short: 'Smieme merať návštevnosť cez cookies ({tools}, aj prenos do USA)? Bez súhlasu len základné signály bez cookies.',
           yes: 'Prijať', no: 'Odmietnuť', more: 'Viac o cookies', link: 'Cookies' },
     cs: { q: 'Smíme měřit, jak se web používá?', why: 'Pomůže nám to zjistit, které články a návody jsou užitečné.',
           ga: 'Používáme k tomu Google Analytics.', gaC: 'Používáme k tomu Google Analytics a Microsoft Clarity, který ukazuje, kam se na stránkách kliká (napsaný text skrývá).',
-          rest: 'Když kliknete na „Přijmout“, uloží se cookies a údaje zpracuje {who} – mohou se přenést i do USA. Když kliknete na „Odmítnout“, neměříme nic. Údaje neprodáváme ani nepoužíváme k reklamě. Volbu můžete kdykoli změnit odkazem „Cookies“ v patičce.',
+          rest: 'Když kliknete na „Přijmout“, uloží se cookies a údaje zpracuje {who} – mohou se přenést i do USA. Když kliknete na „Odmítnout“, neukládáme žádné cookies a Google dostane jen základní signály bez cookies (například že někdo otevřel stránku), podle kterých neví, kdo jste. Údaje neprodáváme ani nepoužíváme k reklamě. Volbu můžete kdykoli změnit odkazem „Cookies“ v patičce.',
           who: 'Google', whoC: 'Google a Microsoft',
-          short: 'Smíme měřit návštěvnost pomocí cookies ({tools}, i přenos do USA)? Bez souhlasu neměříme nic.',
+          short: 'Smíme měřit návštěvnost pomocí cookies ({tools}, i přenos do USA)? Bez souhlasu jen základní signály bez cookies.',
           yes: 'Přijmout', no: 'Odmítnout', more: 'Více o cookies', link: 'Cookies' },
     en: { q: 'May we measure how the website is used?', why: 'It helps us see which articles and guides are useful.',
           ga: 'We use Google Analytics for this.', gaC: 'We use Google Analytics and Microsoft Clarity for this, which shows where people click on our pages (it hides anything typed).',
-          rest: 'If you click “Accept”, cookies are stored and the data is processed by {who} – it may also be transferred to the USA. If you click “Reject”, we measure nothing. We never sell data or use it for ads. You can change your choice any time with the “Cookies” link in the footer.',
+          rest: 'If you click “Accept”, cookies are stored and the data is processed by {who} – it may also be transferred to the USA. If you click “Reject”, no cookies are stored and Google only receives basic signals without cookies (for example that someone opened a page), which don’t tell it who you are. We never sell data or use it for ads. You can change your choice any time with the “Cookies” link in the footer.',
           who: 'Google', whoC: 'Google and Microsoft',
-          short: 'May we measure visits with cookies ({tools}, incl. transfer to the USA)? Without consent we measure nothing.',
+          short: 'May we measure visits with cookies ({tools}, incl. transfer to the USA)? Without consent, only basic signals without cookies.',
           yes: 'Accept', no: 'Reject', more: 'More about cookies', link: 'Cookies' },
     de: { q: 'Dürfen wir messen, wie die Website genutzt wird?', why: 'So sehen wir, welche Artikel und Anleitungen nützlich sind.',
           ga: 'Dafür nutzen wir Google Analytics.', gaC: 'Dafür nutzen wir Google Analytics und Microsoft Clarity, das zeigt, wohin auf unseren Seiten geklickt wird (Eingaben werden ausgeblendet).',
-          rest: 'Wenn Sie auf „Akzeptieren“ klicken, werden Cookies gespeichert und die Daten von {who} verarbeitet – auch in den USA. Wenn Sie auf „Ablehnen“ klicken, messen wir nichts. Wir verkaufen keine Daten und nutzen sie nicht für Werbung. Ihre Wahl können Sie jederzeit über den Link „Cookies“ in der Fußzeile ändern.',
+          rest: 'Wenn Sie auf „Akzeptieren“ klicken, werden Cookies gespeichert und die Daten von {who} verarbeitet – auch in den USA. Wenn Sie auf „Ablehnen“ klicken, speichern wir keine Cookies, und Google erhält nur einfache Signale ohne Cookies (zum Beispiel, dass jemand eine Seite geöffnet hat), aus denen nicht hervorgeht, wer Sie sind. Wir verkaufen keine Daten und nutzen sie nicht für Werbung. Ihre Wahl können Sie jederzeit über den Link „Cookies“ in der Fußzeile ändern.',
           who: 'Google', whoC: 'Google und Microsoft',
-          short: 'Dürfen wir Besuche mit Cookies messen ({tools}, auch Übermittlung in die USA)? Ohne Einwilligung messen wir nichts.',
+          short: 'Dürfen wir Besuche mit Cookies messen ({tools}, auch Übermittlung in die USA)? Ohne Einwilligung nur einfache Signale ohne Cookies.',
           yes: 'Akzeptieren', no: 'Ablehnen', more: 'Mehr zu Cookies', link: 'Cookies' }
   }[lang] || null;
   if (!T) return;
@@ -120,8 +121,8 @@
   }
   function set(v) { try { localStorage.setItem(KEY, JSON.stringify({ choice: v, at: Date.now() })); } catch (e) {} }
 
-  // Základný režim súhlasu (od 16. 12. 2026): GA sa načíta LEN po „Prijať“ (alebo pri skoršom „Prijať“).
-  // Pred tým sa nič neposiela. Reklamné údaje sú vypnuté vždy (ad_storage, ad_user_data, ad_personalization = denied).
+  // Pokročilý režim súhlasu (16. 12. 2026, pokyn používateľa): GA sa načíta vždy; bez „Prijať“ posiela
+  // len signály bez cookies a bez identifikátora (Google z nich dopočítava štatistiky). Reklamné údaje sú vypnuté vždy (ad_storage, ad_user_data, ad_personalization = denied).
   var loaded = false;
   function loadGA() {
     if (loaded) return;
@@ -129,7 +130,7 @@
     window.dataLayer = window.dataLayer || [];
     window.gtag = function () { dataLayer.push(arguments); };
     gtag('consent', 'default', {
-      analytics_storage: 'granted',
+      analytics_storage: get() === 'granted' ? 'granted' : 'denied',
       ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
       functionality_storage: 'denied', personalization_storage: 'denied', security_storage: 'granted'
     });
@@ -154,7 +155,6 @@
     if (document.readyState === 'complete') idle(); else window.addEventListener('load', idle);
   }
   function consent(v) {
-    window['ga-disable-' + GA_ID] = v !== 'granted';   // po odvolaní GA v tejto stránke úplne stíchne
     if (v === 'granted') { if (loaded) gtag('consent', 'update', { analytics_storage: 'granted' }); else loadGA(); if (window.clarity) clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'granted' }); else loadClarity(); }
     else if (loaded) gtag('consent', 'update', { analytics_storage: 'denied' });
     if (v === 'granted') return;
@@ -209,12 +209,12 @@
     else document.body.insertBefore(bar, document.body.firstChild);
   }
 
-  if (get() === 'granted') loadGA();
+  loadGA();
 
-  // Udalosti pre Google Analytics – odchádzajú len po súhlase („Prijať“).
+  // Udalosti pre Google Analytics – bez súhlasu ako signály bez cookies, po „Prijať“ s cookies.
   // Hlavné udalosti v GA: app_store_click, tool_use, social_click (označiť v GA → Správca → Udalosti).
   window.shoppieTrack = function (name, params) {
-    if (!loaded || get() !== 'granted') return;
+    if (!loaded) return;
     var p = { page_language: lang };
     for (var k in params || {}) p[k] = params[k];
     gtag('event', name, p);
@@ -358,7 +358,7 @@
   // Na iPhone sa App Store otvorí hneď a stránka zanikne skôr, než sa udalosť odošle – preto navigáciu
   // pozdržíme, kým GA potvrdí odoslanie (najviac 400 ms).
   document.addEventListener('click', function (e) {
-    if (!loaded || get() !== 'granted' || !e.target.closest) return;
+    if (!loaded || !e.target.closest) return;
     var a = e.target.closest('a[href]');
     if (!a) return;
     var href = a.href;
