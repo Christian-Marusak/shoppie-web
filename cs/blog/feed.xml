@@ -7,6 +7,13 @@
     <language>cs</language>
     <atom:link href="https://shoppieapp.eu/cs/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Konzervy po datu minimální trvanlivosti: kdy ano a kdy ne</title>
+      <link>https://shoppieapp.eu/cs/blog/konzervy-po-datu-minimalni-trvanlivosti.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/konzervy-po-datu-minimalni-trvanlivosti.html</guid>
+      <pubDate>Thu, 17 Dec 2026 08:09:00 +0100</pubDate>
+      <description>Dají se jíst konzervy po datu minimální trvanlivosti? Kontrolní seznam: nafouklá, rezavá, promáčklá plechovka, druhy konzerv a otevřená konzerva.</description>
+    </item>
+    <item>
       <title>Jak dlouho vydrží brynza: otevřená, mimo lednici i zamražená</title>
       <link>https://shoppieapp.eu/cs/blog/jak-dlouho-vydrzi-brynza.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/jak-dlouho-vydrzi-brynza.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/nouzove-zasoby-potravin.html</guid>
       <pubDate>Mon, 07 Dec 2026 15:14:00 +0100</pubDate>
       <description>Nouzové zásoby potravin na 72 hodin: kolik vody na osobu, nákupní seznam s množstvím bez vaření a jak zásoby obměňovat, abyste nic nevyhodili.</description>
-    </item>
-    <item>
-      <title>Kachna na Vánoce: kolik kg na osobu, cena a bezpečné pečení</title>
-      <link>https://shoppieapp.eu/cs/blog/kachna-na-vanoce.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/kachna-na-vanoce.html</guid>
-      <pubDate>Mon, 07 Dec 2026 08:14:00 +0100</pubDate>
-      <description>Kachna na Vánoce bez hádání: 0,6 kg na osobu, tabulka pro 2–10 lidí, letošní ceny kachny a husy, kdy ji rozmrazit a na kolik °C péct.</description>
     </item>
   </channel>
 </rss>

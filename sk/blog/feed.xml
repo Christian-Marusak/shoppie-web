@@ -7,6 +7,13 @@
     <language>sk</language>
     <atom:link href="https://shoppieapp.eu/sk/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Konzervy po dátume minimálnej trvanlivosti: kedy áno a kedy nie</title>
+      <link>https://shoppieapp.eu/sk/blog/konzervy-po-datume-minimalnej-trvanlivosti.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/konzervy-po-datume-minimalnej-trvanlivosti.html</guid>
+      <pubDate>Thu, 17 Dec 2026 08:09:00 +0100</pubDate>
+      <description>Dajú sa jesť konzervy po dátume minimálnej trvanlivosti? Kontrolný zoznam: vydutá, hrdzavá, preliačená plechovka, druhy konzerv a otvorená konzerva.</description>
+    </item>
+    <item>
       <title>Ako dlho vydrží bryndza: otvorená, mimo chladničky aj zamrazená</title>
       <link>https://shoppieapp.eu/sk/blog/ako-dlho-vydrzi-bryndza.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/ako-dlho-vydrzi-bryndza.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/nudzove-zasoby-potravin.html</guid>
       <pubDate>Mon, 07 Dec 2026 15:14:00 +0100</pubDate>
       <description>Núdzové zásoby potravín na 72 hodín: koľko vody na osobu, nákupný zoznam s množstvami bez varenia a ako zásoby obmieňať, aby ste nič nevyhodili.</description>
-    </item>
-    <item>
-      <title>Kačica na Vianoce: koľko kg na osobu a ako ju bezpečne upiecť</title>
-      <link>https://shoppieapp.eu/sk/blog/kacica-na-vianoce.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/kacica-na-vianoce.html</guid>
-      <pubDate>Mon, 07 Dec 2026 08:14:00 +0100</pubDate>
-      <description>Kačica na Vianoce bez hádania: 0,6 kg na osobu, tabuľka pre 2–10 ľudí, kedy ju kúpiť a rozmraziť a na koľko °C ju prepiecť.</description>
     </item>
   </channel>
 </rss>

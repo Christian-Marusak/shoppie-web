@@ -71,6 +71,7 @@
 - [Blog (Čeština)](https://shoppieapp.eu/cs/blog/)
 - [Blog (English)](https://shoppieapp.eu/en/blog/)
 - [Blog (Deutsch)](https://shoppieapp.eu/de/blog/)
+- [Canned food after the best before date: when to keep or bin it](https://shoppieapp.eu/en/blog/canned-food-after-best-before-date.html)
 - [How long does bryndza last? Opened, unrefrigerated and frozen](https://shoppieapp.eu/en/blog/how-long-does-bryndza-last.html)
 - [How to Store Garlic and Onions So They Don't Sprout](https://shoppieapp.eu/en/blog/how-to-store-garlic-and-onions.html)
 - [How Much Meat per Person: Table for Roasts, Schnitzel and Sides](https://shoppieapp.eu/en/blog/how-much-meat-per-person.html)
@@ -100,7 +101,6 @@
 - [Shrinkflation: how to spot it using the unit price](https://shoppieapp.eu/en/blog/shrinkflation-how-to-spot.html)
 - [Christmas Leftovers 2026: How Long They Keep and What to Freeze](https://shoppieapp.eu/en/blog/how-long-do-leftovers-last-in-the-fridge.html)
 - [72-Hour Emergency Food Supply List: What to Buy and How Much](https://shoppieapp.eu/en/blog/72-hour-emergency-food-supply-list.html)
-- [How Much Duck per Person? Christmas Duck and Goose Guide](https://shoppieapp.eu/en/blog/how-much-duck-per-person.html)
 
 ## Food shelf life
 

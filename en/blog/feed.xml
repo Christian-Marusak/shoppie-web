@@ -7,6 +7,13 @@
     <language>en</language>
     <atom:link href="https://shoppieapp.eu/en/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Canned food after the best before date: when to keep or bin it</title>
+      <link>https://shoppieapp.eu/en/blog/canned-food-after-best-before-date.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/en/blog/canned-food-after-best-before-date.html</guid>
+      <pubDate>Thu, 17 Dec 2026 08:09:00 +0100</pubDate>
+      <description>Is canned food safe after the best before date? A checklist for bulging, rusty and dented cans, what changes by type, and how long an opened can lasts.</description>
+    </item>
+    <item>
       <title>How long does bryndza last? Opened, unrefrigerated and frozen</title>
       <link>https://shoppieapp.eu/en/blog/how-long-does-bryndza-last.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/en/blog/how-long-does-bryndza-last.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/en/blog/72-hour-emergency-food-supply-list.html</guid>
       <pubDate>Mon, 07 Dec 2026 15:14:00 +0100</pubDate>
       <description>A 72-hour emergency food supply list with quantities: how much water per person, no-cook food for a power cut and how to rotate it without waste.</description>
-    </item>
-    <item>
-      <title>How Much Duck per Person? Christmas Duck and Goose Guide</title>
-      <link>https://shoppieapp.eu/en/blog/how-much-duck-per-person.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/en/blog/how-much-duck-per-person.html</guid>
-      <pubDate>Mon, 07 Dec 2026 08:14:00 +0100</pubDate>
-      <description>How much duck per person: 0.6 kg with sides, a size table for 2–10 guests, when to thaw for Christmas 2026 and the safe core temperature.</description>
     </item>
   </channel>
 </rss>
