@@ -391,7 +391,7 @@ def footer(lang, up):
   <div class="wrap">
     <div class="footer-grid">
       <div class="footer-about">
-        <a class="brand" href="{home}"><img src="{a}assets/{LOGO}" data-xmas="{a}assets/{LOGO_XMAS}" alt="" width="40" height="40" loading="lazy">Shoppie</a>
+        <a class="brand" href="{home}"><img src="{a}assets/{LOGO}" data-xmas="{a}assets/{LOGO_XMAS}" alt="Shoppie" width="40" height="40" loading="lazy">Shoppie</a>
         <p>{t['cta_p']}</p>
         {badge(lang, a, f"web-footer-{lang}")}
         <p class="footer-social"><span>{t['follow']}:</span> {social}</p>
@@ -683,14 +683,23 @@ PROMO = {
 }
 
 
+# Popis obrázka Spotreby v páse aplikácie (Bing Site Scan 17. 12. 2026 hlási prázdne alt ako chýbajúce).
+PANTRY_ALT = {
+    "sk": "Spotreba v aplikácii Shoppie",
+    "cs": "Spotřeba v aplikaci Shoppie",
+    "en": "Pantry in the Shoppie app",
+    "de": "Vorrat in der Shoppie-App",
+}
+
+
 def app_promo(lang, a, campaign, kind="general", food=None):
     """Malý pás s logom, jednou vetou a tlačidlom App Store (a = cesta ku koreňu webu, napr. "../../").
     kind="food" + food=názov potraviny: veta s potravinou a malý obrázok Spotreby namiesto loga."""
     text = PROMO[kind][lang].replace("{food}", e(food or ""))
     if kind == "food":
-        img = f'<img class="promo-shot" src="{a}assets/img/{lang}/pantry-thumb.webp" alt="" width="90" height="114" loading="lazy">'
+        img = f'<img class="promo-shot" src="{a}assets/img/{lang}/pantry-thumb.webp" alt="{PANTRY_ALT[lang]}" width="90" height="114" loading="lazy">'
     else:
-        img = f'<img src="{a}assets/{LOGO}" alt="" width="44" height="44" loading="lazy">'
+        img = f'<img src="{a}assets/{LOGO}" alt="Shoppie" width="44" height="44" loading="lazy">'
     return f'\n<aside class="app-promo app-promo-{kind}">{img}<p>{text}</p>{badge(lang, a, campaign)}</aside>\n'
 
 
@@ -826,7 +835,7 @@ def build_article(p, lang):
     rel_html = ""
     if rel:
         cards = "".join(
-            f"""\n        <li class="card post-card">{thumb(o, lang, decorative=True)}
+            f"""\n        <li class="card post-card">{thumb(o, lang)}
           <h3><a href="{o['langs'][lang]['slug']}.html">{e(o['langs'][lang]['title'])}</a></h3>
           <p class="meta">{e(CATS[post_cats(o)[0]][lang])}</p>
         </li>""" for o in rel)
