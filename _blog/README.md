@@ -52,6 +52,13 @@ https://shoppieapp.eu/sk/blog/. Pravidlá tu sú záväzné.
   `"app"` = Aplikácia Shoppie, `"storage"` = Skladovanie a trvanlivosť, `"holidays"` = Sviatky, `"saving"` = Šetrenie a nákupy.
   Ak pole chýba, `build.py` ho odvodí (porovnanie aplikácií alebo „shoppie“ v id → app, `"food": true` → storage, inak saving;
   Vianoce/Silvester/Veľká noc v id → aj holidays). Odporúčame ho vyplniť.
+- **Časovo citlivé údaje → pole `"time_sensitive"` (pokyn používateľa 18. 12. 2026).** Ak článok obsahuje údaj, ktorý sa
+  môže zmeniť bez toho, aby sme o tom vedeli – otváracie hodiny obchodov, ceny (elektrina, aplikácie, potraviny), sadzby,
+  návrhy zákonov, štatistiky za mesiac, údaje „k dátumu“, akcie –, pridaj na najvyššiu úroveň:
+  `"time_sensitive": {"what": "čo presne sa môže zmeniť (1–2 vety, s číslami z článku)", "sources": ["https://… kde sa to overí"], "until": "RRRR-MM-DD"}`.
+  `until` = dokedy má téma zmysel (napr. sviatočné hodiny do 7. 1.), `null` = kontrolovať stále. `check.py` hlási
+  chybu, ak článok také údaje má a pole chýba. Zoznam: `python3 _blog/casovo_citlive.py`. Večerná Kontrola ich
+  každý deň overí u zdroja a hlási, čo treba aktualizovať; opravy robí používateľ s Claudom na Macu.
 - Voliteľne `"related": ["id-clanku", …]` – články do bloku „Mohlo by vás zaujímať“ pod článkom (max. 3). Ak chýba,
   vyberú sa samy podľa spoločnej kategórie.
 - **Odkazy na stránky trvanlivosti:** keď článok spomína potravinu, ktorá má stránku v `_trvanlivost/`

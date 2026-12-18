@@ -2,6 +2,14 @@
   "id": "shrinkflacia",
   "category": "saving",
   "date": "2026-12-08",
+  "time_sensitive": {
+    "what": "Návrh zákona SNS o označovaní zmenšených výrobkov (2. čítanie od 14. 10. 2026, účinnosť by bola od 1. 1. 2027) – či prešiel, bol zamietnutý alebo sa zmenil dátum.",
+    "sources": [
+      "https://www.teraz.sk/ekonomika/nrsrzmensenie-balenia-spojene-so-zvy/999794-clanok.html",
+      "https://www.nrsr.sk/web/?sid=zakony/sslp"
+    ],
+    "until": "2027-03-31"
+  },
   "time": "15:15",
   "langs": {
     "sk": {

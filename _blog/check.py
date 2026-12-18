@@ -187,6 +187,39 @@ def check(path):
     errors += check_pages(p)
     errors += check_social(p)
     errors += check_food(p)
+    errors += check_time_sensitive(p)
+    return errors
+
+
+# Časovo citlivé údaje (pokyn používateľa 18. 12. 2026): otváracie hodiny, ceny, sadzby, návrhy zákonov, údaje „k dátumu“
+# – článok musí mať pole "time_sensitive" ({"what": "...", "sources": ["https://..."], "until": "RRRR-MM-DD" alebo null}).
+# Večerná Kontrola ich podľa zoznamu z _blog/casovo_citlive.py overuje u zdroja a hlási, čo treba aktualizovať.
+TIME_WORDS = (r"(zatiaľ neozn[aá]m|zatím neozn[aá]m|not yet announced|noch nicht bekannt|"
+              r"\b[Kk] \d{1,2}\. ?\d{1,2}\. ?20\d\d|\bas of \d{1,2} \w+ 20\d\d|"
+              r"otváracie hodiny reťaz|otevírací doba řetěz|chain hours|"
+              r"návrh (?:zákona|poslancov)|druhého čítania|€ za kWh|Kč za kWh)")
+
+
+def check_time_sensitive(p):
+    errors = []
+    ts = p.get("time_sensitive")
+    if ts is not None:
+        if not isinstance(ts, dict) or not str(ts.get("what", "")).strip():
+            errors.append('time_sensitive: musí byť {"what": "čo sa môže zmeniť", "sources": [...], "until": ...}')
+        else:
+            src = ts.get("sources")
+            if not isinstance(src, list) or not src or any(not str(u).startswith("http") for u in src):
+                errors.append("time_sensitive.sources: aspoň jeden odkaz (https://…), kde sa údaj overí")
+            until = ts.get("until")
+            if until is not None and not re.fullmatch(r"20\d\d-\d\d-\d\d", str(until)):
+                errors.append("time_sensitive.until: dátum RRRR-MM-DD alebo null (kontrolovať stále)")
+        return errors
+    for l in langs_of(p):
+        L = p["langs"].get(l) or {}
+        m = re.search(TIME_WORDS, re.sub(r"<[^>]+>", " ", L.get("body", "")))
+        if m:
+            errors.append(f"[{l}] článok má časovo citlivý údaj („{m.group(0)}“) – doplňte pole \"time_sensitive\" (README)")
+            break
     return errors
 
 

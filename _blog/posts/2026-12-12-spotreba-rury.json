@@ -1,6 +1,14 @@
 {
   "id": "spotreba-rury",
   "date": "2026-12-12",
+  "time_sensitive": {
+    "what": "Priemerná cena elektriny pre domácnosti (SK podľa ÚRSO 2026: 195,95 €/MWh s DPH, CZ podľa TZB-info 5,6–6,6 Kč/kWh) – od 1. 1. 2027 platia nové ceny, prepočty v článku a na karuseli treba upraviť.",
+    "sources": [
+      "https://www.urso.gov.sk/ceny-energii-na-rok-2026/",
+      "https://www.tzb-info.cz/prehled-cen-elektricke-energie"
+    ],
+    "until": null
+  },
   "time": "08:13",
   "category": [
     "saving",

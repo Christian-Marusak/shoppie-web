@@ -42,6 +42,9 @@ Napíš a priprav jeden nový článok na blog v slovenčine, češtine a angli�
    - **Bezpečnosť potravín (pokyn používateľa 6. 12. 2026):** ak článok hovorí o skladovaní, trvanlivosti, mrazení,
      rozmrazovaní, teplotách alebo surových potravinách, dodrž sekciu „Bezpečnosť potravín“ v README – len zdroje EÚ,
      pole `"food": true`, pri rozdielnych zdrojoch opatrnejšia hodnota.
+   - **Časovo citlivé údaje (pokyn používateľa 18. 12. 2026):** ak článok obsahuje otváracie hodiny, ceny, sadzby,
+     návrhy zákonov, mesačné štatistiky alebo údaje „k dátumu“, pridaj pole `"time_sensitive"` podľa README
+     (čo sa môže zmeniť, odkazy na overenie, dokedy). Večerná Kontrola ho potom sleduje.
 4. Vytvor `_blog/posts/<dnešný dátum>-<id>.json` s `date` = dnešný dátum a `time` = aktuálny čas
    (`TZ=Europe/Bratislava date +%H:%M`). Podľa času sa radia články z toho istého dňa, najnovší hore.
 5. Vytvor fotku k článku podľa kroku 5 v README (`_blog/image.py`). Ak sa nedá, článok vyjde bez nej.
