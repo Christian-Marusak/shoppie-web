@@ -7,6 +7,13 @@
     <language>cs</language>
     <atom:link href="https://shoppieapp.eu/cs/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Jak dlouho vydrží otevřená majonéza, smetana a tatarka</title>
+      <link>https://shoppieapp.eu/cs/blog/jak-dlouho-vydrzi-otevrena-majoneza-smetana.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/jak-dlouho-vydrzi-otevrena-majoneza-smetana.html</guid>
+      <pubDate>Fri, 18 Dec 2026 08:16:00 +0100</pubDate>
+      <description>Jak dlouho vydrží otevřená majonéza, smetana a tatarka v lednici? Tabulka podle výrobku, domácí majonéza do 24 hodin a rady na Štědrý večer.</description>
+    </item>
+    <item>
       <title>Konzervy po datu minimální trvanlivosti: kdy ano a kdy ne</title>
       <link>https://shoppieapp.eu/cs/blog/konzervy-po-datu-minimalni-trvanlivosti.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/konzervy-po-datu-minimalni-trvanlivosti.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/jak-dlouho-vydrzi-jidlo-v-lednici.html</guid>
       <pubDate>Tue, 08 Dec 2026 08:13:00 +0100</pubDate>
       <description>Zbytky po Vánocích 2026: do kdy sníst kapra, bramborový salát a polévku, co zamrazit, jak zbytky rychle zchladit a kolikrát je ohřát.</description>
-    </item>
-    <item>
-      <title>Nouzové zásoby potravin: nákupní seznam na 72 hodin</title>
-      <link>https://shoppieapp.eu/cs/blog/nouzove-zasoby-potravin.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/nouzove-zasoby-potravin.html</guid>
-      <pubDate>Mon, 07 Dec 2026 15:14:00 +0100</pubDate>
-      <description>Nouzové zásoby potravin na 72 hodin: kolik vody na osobu, nákupní seznam s množstvím bez vaření a jak zásoby obměňovat, abyste nic nevyhodili.</description>
     </item>
   </channel>
 </rss>
