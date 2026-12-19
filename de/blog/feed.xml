@@ -7,6 +7,13 @@
     <language>de</language>
     <atom:link href="https://shoppieapp.eu/de/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Linsen einweichen: ja oder nein? Kochzeiten nach Sorte</title>
+      <link>https://shoppieapp.eu/de/blog/linsen-einweichen.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/de/blog/linsen-einweichen.html</guid>
+      <pubDate>Sat, 19 Dec 2026 08:16:00 +0100</pubDate>
+      <description>Linsen einweichen – ja oder nein? Einweich- und Kochzeiten für rote, Beluga- und Tellerlinsen, Empfehlungen von EFSA und BfR, Menge pro Person.</description>
+    </item>
+    <item>
       <title>Wie lange ist Mayonnaise geöffnet haltbar? Auch Sahne, Remoulade</title>
       <link>https://shoppieapp.eu/de/blog/mayonnaise-geoeffnet-haltbar.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/de/blog/mayonnaise-geoeffnet-haltbar.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/de/blog/essensreste-wie-lange-haltbar.html</guid>
       <pubDate>Tue, 08 Dec 2026 08:13:00 +0100</pubDate>
       <description>Reste vom Weihnachtsessen 2026: bis wann Sie Braten, Kartoffelsalat, Rotkohl und Fisch essen, was Sie einfrieren, wie Sie Reste schnell abkühlen und aufwärmen.</description>
-    </item>
-    <item>
-      <title>Notvorrat-Liste: Was Sie für 3 und 10 Tage brauchen</title>
-      <link>https://shoppieapp.eu/de/blog/notvorrat-liste.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/de/blog/notvorrat-liste.html</guid>
-      <pubDate>Mon, 07 Dec 2026 15:14:00 +0100</pubDate>
-      <description>Notvorrat-Liste mit Mengen: wie viel Wasser pro Person, Lebensmittel ohne Kochen für den Stromausfall und wie Sie den Vorrat ohne Verschwendung umwälzen.</description>
     </item>
   </channel>
 </rss>

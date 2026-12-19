@@ -7,6 +7,13 @@
     <language>cs</language>
     <atom:link href="https://shoppieapp.eu/cs/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Čočka na Nový rok: kolik na osobu a jestli ji namáčet</title>
+      <link>https://shoppieapp.eu/cs/blog/cocka-na-novy-rok.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/cocka-na-novy-rok.html</guid>
+      <pubDate>Sat, 19 Dec 2026 08:16:00 +0100</pubDate>
+      <description>Čočka na Nový rok: kolik koupit na osobu, který druh namáčet, jak dlouho vařit podle druhu a proč čočka na kyselo nezměkne. Tabulky a nákupní seznam.</description>
+    </item>
+    <item>
       <title>Jak dlouho vydrží otevřená majonéza, smetana a tatarka</title>
       <link>https://shoppieapp.eu/cs/blog/jak-dlouho-vydrzi-otevrena-majoneza-smetana.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/jak-dlouho-vydrzi-otevrena-majoneza-smetana.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/smrskflace-merna-cena.html</guid>
       <pubDate>Tue, 08 Dec 2026 15:15:00 +0100</pubDate>
       <description>Smrskflace je menší balení za stejnou cenu. Ukážeme, jak ji odhalit podle měrné ceny, spočítat skutečné zdražení a jak ji řeší jiné země.</description>
-    </item>
-    <item>
-      <title>Zbytky po Vánocích: do kdy sníst kapra, salát a polévku</title>
-      <link>https://shoppieapp.eu/cs/blog/jak-dlouho-vydrzi-jidlo-v-lednici.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/jak-dlouho-vydrzi-jidlo-v-lednici.html</guid>
-      <pubDate>Tue, 08 Dec 2026 08:13:00 +0100</pubDate>
-      <description>Zbytky po Vánocích 2026: do kdy sníst kapra, bramborový salát a polévku, co zamrazit, jak zbytky rychle zchladit a kolikrát je ohřát.</description>
     </item>
   </channel>
 </rss>
