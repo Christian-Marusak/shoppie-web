@@ -95,6 +95,19 @@ https://shoppieapp.eu/sk/blog/. Pravidlá tu sú záväzné.
    5. **Ako dlho vydrží otvorená smotana, majonéza a tatárska omáčka.**
    6. **Až po 26. 12.: Varenie pre jedného alebo dvoch bez zvyškov** – suroviny do 2–3 jedál, čo kupovať po kusoch, čo zamraziť po porciách;
       ceny len overené.
+   **Ďalšie schválené témy (20. 12. 2026, z diskusií `vlakna/inspiracie-2026-12-20.md`), v tomto poradí:**
+   7. **Ako dlho vydrží údené mäso** – v chladničke, v mrazničke, uvarené (údené do kapustnice, údené koleno, vákuovo balené,
+      zo zabíjačky); rozdiel tepelne opracované vs. len údené (treba variť), mrazenie po porciách. Článok o šunke rieši len nárezovú
+      šunku a článok o párkoch klobásy – odkáž na ne.
+   8. **Ako dlho vydrží med a prečo kryštalizuje** – kryštalizácia nie je pokazenie, kedy med kvasí, ako ho jemne roztopiť,
+      prečo nie do chladničky, dátum na obale vs. med od včelára. Vhodné aj pre DE.
+   9. **Zavárané jedlo otočením pohára: prečo kapustnica či guláš v pohári nie sú konzerva** – bezpečnosť potravín; žiadne recepty
+      na zaváranie mäsa. Bezpečné možnosti: chladnička, zamrazenie po porciách (odkáž na trvanlivosť polievky a gulášu). Zdroje
+      len overené (USDA/CDC k zaváraniu; odkaz bfr.bund.de/cd/128993 NEpoužívať – vracia 404). Odborné slová vysvetli bežne
+      („jed, ktorý vzniká v uzavretom pohári a nie je ho cítiť“).
+   10. **Až po 26. 12.: Dá sa to zamraziť? Potraviny v jednej tabuľke** – áno/nie, čo sa zmení po rozmrazení (mascarpone, smotana,
+      syry, šunka, zemiakový šalát, kapustnica), na čo použiť; odkazy na naše stránky trvanlivosti. Iný uhol ako článok
+      „čo zamraziť vopred“ (ten rieši prípravu pred Vianocami).
    **Nepísať:** vývar a huspenina (vývar už má stránka trvanlivosti o polievke a guláši).
 2. **Prieskum (webové vyhľadávanie):**
    - aktuálna sezóna a udalosti na Slovensku a v Česku (sviatky, ceny potravín, zľavové akcie, počasie),
