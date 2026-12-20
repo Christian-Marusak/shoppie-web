@@ -7,6 +7,13 @@
     <language>de</language>
     <atom:link href="https://shoppieapp.eu/de/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Wie lange ist geöffnete Milch haltbar? Frisch-, H- und Rohmilch</title>
+      <link>https://shoppieapp.eu/de/blog/geoeffnete-milch-haltbar.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/de/blog/geoeffnete-milch-haltbar.html</guid>
+      <pubDate>Sun, 20 Dec 2026 08:17:00 +0100</pubDate>
+      <description>Wie lange ist geöffnete Milch im Kühlschrank haltbar? Tabelle für Frischmilch, ESL- und H-Milch, verdorbene Milch erkennen und Vorrat für die Feiertage.</description>
+    </item>
+    <item>
       <title>Linsen einweichen: ja oder nein? Kochzeiten nach Sorte</title>
       <link>https://shoppieapp.eu/de/blog/linsen-einweichen.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/de/blog/linsen-einweichen.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/de/blog/shrinkflation-erkennen.html</guid>
       <pubDate>Tue, 08 Dec 2026 15:15:00 +0100</pubDate>
       <description>Shrinkflation heißt: weniger Inhalt zum gleichen Preis. So erkennen Sie sie am Grundpreis, rechnen den Aufschlag aus und was in DE und AT gilt.</description>
-    </item>
-    <item>
-      <title>Reste vom Weihnachtsessen 2026: bis wann essen, was einfrieren?</title>
-      <link>https://shoppieapp.eu/de/blog/essensreste-wie-lange-haltbar.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/de/blog/essensreste-wie-lange-haltbar.html</guid>
-      <pubDate>Tue, 08 Dec 2026 08:13:00 +0100</pubDate>
-      <description>Reste vom Weihnachtsessen 2026: bis wann Sie Braten, Kartoffelsalat, Rotkohl und Fisch essen, was Sie einfrieren, wie Sie Reste schnell abkühlen und aufwärmen.</description>
     </item>
   </channel>
 </rss>

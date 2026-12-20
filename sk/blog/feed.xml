@@ -7,6 +7,13 @@
     <language>sk</language>
     <atom:link href="https://shoppieapp.eu/sk/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Ako dlho vydrží otvorené mlieko: čerstvé, trvanlivé aj z automatu</title>
+      <link>https://shoppieapp.eu/sk/blog/ako-dlho-vydrzi-otvorene-mlieko.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/ako-dlho-vydrzi-otvorene-mlieko.html</guid>
+      <pubDate>Sun, 20 Dec 2026 08:17:00 +0100</pubDate>
+      <description>Ako dlho vydrží otvorené mlieko v chladničke? Tabuľka pre čerstvé, ESL a trvanlivé mlieko, ako spoznať pokazené a koľko mlieka kúpiť pred sviatkami.</description>
+    </item>
+    <item>
       <title>Šošovica na Nový rok: koľko na osobu a či ju namáčať</title>
       <link>https://shoppieapp.eu/sk/blog/sosovica-na-novy-rok.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/sosovica-na-novy-rok.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/ako-skladovat-zemiaky.html</guid>
       <pubDate>Wed, 09 Dec 2026 08:15:00 +0100</pubDate>
       <description>Ako skladovať zemiaky bez pivnice: tabuľka miest v byte, balkón v zime, prečo nie chladnička a čo so zelenými a naklíčenými zemiakmi podľa EÚ.</description>
-    </item>
-    <item>
-      <title>Shrinkflácia: ako ju odhaliť podľa jednotkovej ceny</title>
-      <link>https://shoppieapp.eu/sk/blog/shrinkflacia-jednotkova-cena.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/shrinkflacia-jednotkova-cena.html</guid>
-      <pubDate>Tue, 08 Dec 2026 15:15:00 +0100</pubDate>
-      <description>Shrinkflácia je menšie balenie za rovnakú cenu. Ukážeme, ako ju odhaliť na cenovke, spočítať skutočné zdraženie a čo navrhuje nový zákon.</description>
     </item>
   </channel>
 </rss>

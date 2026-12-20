@@ -7,6 +7,13 @@
     <language>en</language>
     <atom:link href="https://shoppieapp.eu/en/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>How long does milk last after opening? Fresh, UHT and raw</title>
+      <link>https://shoppieapp.eu/en/blog/how-long-does-milk-last-after-opening.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/en/blog/how-long-does-milk-last-after-opening.html</guid>
+      <pubDate>Sun, 20 Dec 2026 08:17:00 +0100</pubDate>
+      <description>How long does milk last after opening? A table for fresh, ESL and UHT milk, how to tell if it has gone off, and how much to buy before the holidays.</description>
+    </item>
+    <item>
       <title>Do You Need to Soak Lentils? Cooking Times by Type</title>
       <link>https://shoppieapp.eu/en/blog/do-you-need-to-soak-lentils.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/en/blog/do-you-need-to-soak-lentils.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/en/blog/how-to-store-potatoes.html</guid>
       <pubDate>Wed, 09 Dec 2026 08:15:00 +0100</pubDate>
       <description>How to store potatoes without a cellar: where to keep them at home, balconies in winter, why not the fridge and what to do with green or sprouted potatoes.</description>
-    </item>
-    <item>
-      <title>Shrinkflation: how to spot it using the unit price</title>
-      <link>https://shoppieapp.eu/en/blog/shrinkflation-how-to-spot.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/en/blog/shrinkflation-how-to-spot.html</guid>
-      <pubDate>Tue, 08 Dec 2026 15:15:00 +0100</pubDate>
-      <description>Shrinkflation means a smaller pack for the same price. Learn to spot it on the price tag, calculate the real price rise and see which countries ban it.</description>
     </item>
   </channel>
 </rss>
