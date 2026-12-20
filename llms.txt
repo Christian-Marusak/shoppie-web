@@ -71,6 +71,7 @@
 - [Blog (Čeština)](https://shoppieapp.eu/cs/blog/)
 - [Blog (English)](https://shoppieapp.eu/en/blog/)
 - [Blog (Deutsch)](https://shoppieapp.eu/de/blog/)
+- [How long does milk last after opening? Fresh, UHT and raw](https://shoppieapp.eu/en/blog/how-long-does-milk-last-after-opening.html)
 - [Do You Need to Soak Lentils? Cooking Times by Type](https://shoppieapp.eu/en/blog/do-you-need-to-soak-lentils.html)
 - [How long does mayo last after opening? Cream and tartar sauce too](https://shoppieapp.eu/en/blog/how-long-does-mayo-last-after-opening.html)
 - [Canned food after the best before date: when to keep or bin it](https://shoppieapp.eu/en/blog/canned-food-after-best-before-date.html)
@@ -100,7 +101,6 @@
 - [How to Store Bread: Freezer Yes, Fridge No (Table by Type)](https://shoppieapp.eu/en/blog/how-to-store-bread.html)
 - [Cabin Trip Grocery List: 6 People, 3 Days, With Quantities](https://shoppieapp.eu/en/blog/cabin-trip-grocery-list.html)
 - [How to Store Potatoes in Winter Without a Cellar](https://shoppieapp.eu/en/blog/how-to-store-potatoes.html)
-- [Shrinkflation: how to spot it using the unit price](https://shoppieapp.eu/en/blog/shrinkflation-how-to-spot.html)
 
 ## Food shelf life
 
