@@ -1,0 +1,124 @@
+{
+  "id": "maso-na-osobu",
+  "order": 4,
+  "script": "meat-portions",
+  "updated": "2026-12-21",
+  "langs": {
+    "sk": {
+      "slug": "kalkulacka-masa-na-osobu",
+      "name": "Koľko mäsa na osobu",
+      "title": "Kalkulačka: koľko mäsa na osobu a pre koľko ľudí stačí",
+      "description": "Koľko mäsa kúpiť na osobu a pre koľko ľudí stačí kačica, morka či krkovička. Zadajte dospelých a deti – kalkulačka ráta aj prílohy.",
+      "h1": "Koľko mäsa na osobu: kalkulačka",
+      "lead": "Vyberte mäso a zadajte, koľko dospelých a detí bude jesť. Hneď uvidíte, koľko kilogramov kúpiť, alebo naopak pre koľko ľudí stačí kačica či kus mäsa, ktorý už máte.",
+      "how": "<p>Kalkulačka ráta s váhou mäsa, ktorú kupujete, nie s hotovým mäsom na tanieri. Na dospelého počíta nemecká spotrebiteľská poradňa Verbraucherzentrale 125–150 g mäsa bez kosti (rezne, pečienka, guláš), 150–250 g mäsa s kosťou, 100–150 g mletého mäsa a pri celom kurati alebo morke 250–300 g. Ak je pred hlavným jedlom polievka alebo predjedlo, stačí asi 100 g mäsa bez kosti. Pri kačici a husi tvorí väčšinu váhy kosť, koža a tuk, preto rátame 0,6 kg na dospelého pri bohatých prílohách a 0,9 kg, ak je príloh málo.</p><p>Deti do 10 rokov rátame ako polovicu porcie dospelého – upravte to podľa svojich detí. Prílohy počítame podľa prehľadu porcií ministerstva Bádenska-Württemberska: 175–200 g zemiakov, 60–80 g ryže alebo cestovín (suchých), 200–250 g zeleniny a 250 ml polievky na osobu. Výsledok zaokrúhľujeme nahor na 50 g.</p><p>Podrobný postup aj zdroje nájdete v článkoch <a href=\"../blog/kolko-masa-na-osobu.html\">Koľko mäsa na osobu</a> a <a href=\"../blog/kacica-na-vianoce.html\">Kačica na Vianoce</a>.</p>",
+      "faq": [
+        {
+          "q": "Koľko mäsa na osobu počítať?",
+          "a": "Na dospelého počítajte 125–150 g mäsa bez kosti, 150–250 g mäsa s kosťou, 100–150 g mletého mäsa a 250–300 g pri celom kurati alebo morke. Ak je pred hlavným jedlom polievka, stačí asi 100 g mäsa bez kosti."
+        },
+        {
+          "q": "Pre koľko ľudí stačí kačica?",
+          "a": "Rátajte 0,6 kg kačice na dospelého s bohatými prílohami, 0,9 kg pri malých prílohách. Kačica s hmotnosťou 2 kg teda stačí pre 2–3 dospelých, 2,5 kg kačica pre 4 dospelých s lokšami a kapustou."
+        },
+        {
+          "q": "Koľko mäsa na rezne pre 4 ľudí?",
+          "a": "Pre 4 dospelých kúpte 0,5–0,6 kg mäsa bez kosti (125–150 g na osobu). Ak sú k rezňom aj deti, rátajte každé ako polovicu porcie."
+        },
+        {
+          "q": "Koľko mäsa na osobu pre dieťa?",
+          "a": "Deti do 10 rokov rátame ako polovicu porcie dospelého, teda asi 60–75 g mäsa bez kosti. Väčšie deti a tínedžeri jedia ako dospelí."
+        }
+      ],
+      "cta_h": "Množstvá rovno do nákupného zoznamu",
+      "cta_p": "V Shoppie si k mäsu zapíšete aj vypočítané množstvo a poznámku. Spoločný zoznam vidí celá domácnosť, takže mäso nekúpia dvaja. Zadarmo, bez reklám a bez registrácie."
+    },
+    "cs": {
+      "slug": "kalkulacka-masa-na-osobu",
+      "name": "Kolik masa na osobu",
+      "title": "Kalkulačka: kolik masa na osobu a pro kolik lidí stačí",
+      "description": "Kolik masa koupit na osobu a pro kolik lidí stačí kachna, krůta nebo krkovice. Zadejte dospělé a děti – kalkulačka spočítá i přílohy.",
+      "h1": "Kolik masa na osobu: kalkulačka",
+      "lead": "Vyberte maso a zadejte, kolik dospělých a dětí bude jíst. Hned uvidíte, kolik kilogramů koupit, nebo naopak pro kolik lidí stačí kachna či kus masa, který už máte.",
+      "how": "<p>Kalkulačka počítá s váhou masa, kterou kupujete, ne s hotovým masem na talíři. Na dospělého počítá německá spotřebitelská poradna Verbraucherzentrale 125–150 g masa bez kosti (řízky, pečeně, guláš), 150–250 g masa s kostí, 100–150 g mletého masa a u celého kuřete nebo krůty 250–300 g. Pokud je před hlavním jídlem polévka nebo předkrm, stačí asi 100 g masa bez kosti. U kachny a husy tvoří většinu váhy kost, kůže a tuk, proto počítáme 0,6 kg na dospělého při bohatých přílohách a 0,9 kg, pokud je příloh málo.</p><p>Děti do 10 let počítáme jako polovinu porce dospělého – upravte to podle svých dětí. Přílohy počítáme podle přehledu porcí ministerstva Bádenska-Württemberska: 175–200 g brambor, 60–80 g rýže nebo těstovin (suchých), 200–250 g zeleniny a 250 ml polévky na osobu. Výsledek zaokrouhlujeme nahoru na 50 g.</p><p>Podrobný postup i zdroje najdete v článcích <a href=\"../blog/kolik-masa-na-osobu.html\">Kolik masa na osobu</a> a <a href=\"../blog/kachna-na-vanoce.html\">Kachna na Vánoce</a>.</p>",
+      "faq": [
+        {
+          "q": "Kolik masa na osobu počítat?",
+          "a": "Na dospělého počítejte 125–150 g masa bez kosti, 150–250 g masa s kostí, 100–150 g mletého masa a 250–300 g u celého kuřete nebo krůty. Pokud je před hlavním jídlem polévka, stačí asi 100 g masa bez kosti."
+        },
+        {
+          "q": "Pro kolik lidí stačí kachna?",
+          "a": "Počítejte 0,6 kg kachny na dospělého s bohatými přílohami, 0,9 kg při malých přílohách. Kachna o hmotnosti 2 kg tedy stačí pro 2–3 dospělé, 2,5 kg kachna pro 4 dospělé se zelím a knedlíkem."
+        },
+        {
+          "q": "Kolik masa na řízky pro 4 lidi?",
+          "a": "Pro 4 dospělé kupte 0,5–0,6 kg masa bez kosti (125–150 g na osobu). Pokud jsou u řízků i děti, počítejte každé jako polovinu porce."
+        },
+        {
+          "q": "Kolik masa na osobu pro dítě?",
+          "a": "Děti do 10 let počítáme jako polovinu porce dospělého, tedy asi 60–75 g masa bez kosti. Větší děti a teenageři jedí jako dospělí."
+        }
+      ],
+      "cta_h": "Množství rovnou do nákupního seznamu",
+      "cta_p": "V Shoppie si k masu zapíšete i spočítané množství a poznámku. Společný seznam vidí celá domácnost, takže maso nekoupí dva. Zdarma, bez reklam a bez registrace."
+    },
+    "en": {
+      "slug": "meat-per-person-calculator",
+      "name": "Meat per person calculator",
+      "title": "Meat per person calculator: how many will it feed?",
+      "description": "How much meat to buy per person and how many people a duck, turkey or roast feeds. Enter adults and children – sides included.",
+      "h1": "How much meat per person: calculator",
+      "lead": "Pick the meat and enter how many adults and children are eating. You will see at once how many kilograms to buy – or how many people the duck or joint you already have will feed.",
+      "how": "<p>The calculator works with the weight of meat you buy, not cooked meat on the plate. Per adult, the German consumer advice centre Verbraucherzentrale counts 125–150 g of boneless meat (schnitzel, roasts, goulash), 150–250 g of meat on the bone, 100–150 g of minced meat and 250–300 g for a whole chicken or turkey. If there is soup or a starter before the main course, about 100 g of boneless meat is enough. With duck and goose, most of the weight is bone, skin and fat, so we count 0.6 kg per adult with generous sides and 0.9 kg with few sides.</p><p>Children under 10 count as half an adult portion – adjust this for your own children. Sides follow the portion guide of the Baden-Württemberg ministry: 175–200 g of potatoes, 60–80 g of rice or pasta (dry), 200–250 g of vegetables and 250 ml of soup per person. Results are rounded up to 50 g.</p><p>The full method and sources are in our articles <a href=\"../blog/how-much-meat-per-person.html\">How much meat per person</a> and <a href=\"../blog/how-much-duck-per-person.html\">How much duck per person</a>.</p>",
+      "faq": [
+        {
+          "q": "How much meat per person?",
+          "a": "Allow 125–150 g of boneless meat, 150–250 g of meat on the bone, 100–150 g of minced meat and 250–300 g for a whole chicken or turkey per adult. With soup or a starter first, about 100 g of boneless meat is enough."
+        },
+        {
+          "q": "How many people does a duck feed?",
+          "a": "Allow 0.6 kg of duck per adult with generous sides, 0.9 kg with few sides. A 2 kg duck feeds 2–3 adults and a 2.5 kg duck feeds 4 adults with sides."
+        },
+        {
+          "q": "How many people will a 2 kg duck feed?",
+          "a": "2–3 adults: 3 with generous sides (0.6 kg each), 2 if the duck is most of the meal (0.9 kg each). Children under 10 count as half a portion."
+        },
+        {
+          "q": "How much meat per child?",
+          "a": "We count children under 10 as half an adult portion, about 60–75 g of boneless meat. Older children and teenagers eat like adults."
+        }
+      ],
+      "cta_h": "Put the amounts straight on your list",
+      "cta_p": "In Shoppie you can note the amount you worked out with each item. The shared list shows the whole household what is already bought. Free, no ads, no sign-up."
+    },
+    "de": {
+      "slug": "fleisch-pro-person-rechner",
+      "name": "Fleisch pro Person",
+      "title": "Fleisch pro Person Rechner: für wie viele Personen?",
+      "description": "Wie viel Fleisch pro Person kaufen und für wie viele Personen eine Ente, Gans oder ein Braten reicht. Erwachsene und Kinder, mit Beilagen.",
+      "h1": "Wie viel Fleisch pro Person: Rechner",
+      "lead": "Wählen Sie das Fleisch und geben Sie ein, wie viele Erwachsene und Kinder mitessen. Sie sehen sofort, wie viel Kilogramm Sie kaufen sollten – oder für wie viele Personen Ihre Ente oder Ihr Braten reicht.",
+      "how": "<p>Der Rechner arbeitet mit dem Einkaufsgewicht, nicht mit dem fertigen Fleisch auf dem Teller. Die Verbraucherzentrale rechnet pro Erwachsenem 125–150 g Fleisch ohne Knochen (Schnitzel, Braten, Gulasch), 150–250 g Fleisch mit Knochen, 100–150 g Hackfleisch und 250–300 g bei einem ganzen Hähnchen oder einer Pute. Gibt es vorher Suppe oder eine Vorspeise, reichen etwa 100 g Fleisch ohne Knochen. Bei Ente und Gans machen Knochen, Haut und Fett den Großteil des Gewichts aus, deshalb rechnen wir mit 0,6 kg pro Erwachsenem bei reichlich Beilagen und 0,9 kg bei wenig Beilagen.</p><p>Kinder unter 10 Jahren zählen als halbe Portion – passen Sie das an Ihre Kinder an. Beilagen nach der Portionsübersicht des Ministeriums in Baden-Württemberg: 175–200 g Kartoffeln, 60–80 g Reis oder Nudeln (roh), 200–250 g Gemüse und 250 ml Suppe pro Person. Wir runden auf 50 g auf.</p><p>Die genaue Berechnung und alle Quellen finden Sie in unseren Artikeln <a href=\"../blog/wie-viel-fleisch-pro-person.html\">Wie viel Fleisch pro Person</a> und <a href=\"../blog/gans-wie-viel-pro-person.html\">Gans und Ente: wie viel pro Person</a>.</p>",
+      "faq": [
+        {
+          "q": "Wie viel Fleisch pro Person?",
+          "a": "Rechnen Sie pro Erwachsenem 125–150 g Fleisch ohne Knochen, 150–250 g mit Knochen, 100–150 g Hackfleisch und 250–300 g bei einem ganzen Hähnchen oder einer Pute. Mit Suppe oder Vorspeise reichen etwa 100 g ohne Knochen."
+        },
+        {
+          "q": "Für wie viele Personen reicht eine Ente?",
+          "a": "Rechnen Sie 0,6 kg Ente pro Erwachsenem bei reichlich Beilagen, 0,9 kg bei wenig Beilagen. Eine 2-kg-Ente reicht also für 2–3 Erwachsene, eine 2,5-kg-Ente für 4 Erwachsene mit Beilagen."
+        },
+        {
+          "q": "Für wie viele Personen reicht eine Gans?",
+          "a": "Bei 0,6–0,9 kg pro Erwachsenem reicht eine 4-kg-Gans für 4–6 Erwachsene, eine 5-kg-Gans für 5–8 Erwachsene."
+        },
+        {
+          "q": "Wie viel Fleisch pro Kind?",
+          "a": "Kinder unter 10 Jahren zählen wir als halbe Portion, also etwa 60–75 g Fleisch ohne Knochen. Ältere Kinder und Jugendliche essen wie Erwachsene."
+        }
+      ],
+      "cta_h": "Mengen direkt auf die Einkaufsliste",
+      "cta_p": "In Shoppie notieren Sie zu jedem Artikel die berechnete Menge. Die gemeinsame Liste zeigt dem ganzen Haushalt, was schon gekauft ist. Kostenlos, ohne Werbung und ohne Anmeldung."
+    }
+  }
+}
