@@ -1,7 +1,7 @@
 {
   "id": "polievka-gulas",
   "order": 4,
-  "updated": "2026-12-12",
+  "updated": "2026-12-21",
   "sources": [
     {
       "name": "EFSA: Food date labelling (Safe2Eat)",
@@ -38,6 +38,10 @@
           "a": "Rátajte 2 dni od uvarenia, nie od prvého jedenia. Kapustnicu uvarenú 23. decembra zjedzte do 25. decembra a zvyšok zamrazte, v mrazničke vydrží 2–3 mesiace. Ohrievajte vždy len porciu, ktorú zjete."
         },
         {
+          "q": "Dá sa kapustnica zamraziť?",
+          "a": "Áno. Uvarenú kapustnicu nechajte vychladnúť, rozdeľte ju do menších nádob po porciách a zamrazte, v mrazničke vydrží 2–3 mesiace. Smotanu pridajte radšej až pri ohreve, zemiaky môžu po rozmrazení zmäknúť. Rozmrazujte v chladničke a pred jedením kapustnicu prevarte."
+        },
+        {
           "q": "Ako dlho vydrží vývar v chladničke?",
           "a": "Domáci vývar spotrebujte do 2 dní, v mrazničke vydrží 2–3 mesiace. Zamraziť ho môžete aj v kockách na ľad."
         },
@@ -62,6 +66,10 @@
         {
           "q": "Jak dlouho vydrží zelňačka v lednici?",
           "a": "Počítejte 2 dny od uvaření, ne od prvního jídla. Zelňačku uvařenou 23. prosince snězte do 25. prosince a zbytek zamrazte, v mrazáku vydrží 2–3 měsíce. Ohřívejte vždy jen porci, kterou sníte."
+        },
+        {
+          "q": "Dá se zelňačka zamrazit?",
+          "a": "Ano. Uvařenou zelňačku nechte vychladnout, rozdělte ji do menších nádob po porcích a zamrazte, v mrazáku vydrží 2–3 měsíce. Smetanu přidejte raději až při ohřevu, brambory mohou po rozmražení změknout. Rozmrazujte v lednici a před jídlem zelňačku provařte."
         },
         {
           "q": "Jak dlouho vydrží vývar v lednici?",
