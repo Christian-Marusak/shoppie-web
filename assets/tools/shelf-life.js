@@ -12,7 +12,7 @@
       cats: { dairy: 'Mliečne a vajcia', meat: 'Mäso a ryby', cooked: 'Uvarené jedlo', bakery: 'Pečivo', produce: 'Ovocie a zelenina', pantry: 'Otvorené balenia' },
       fridge: 'Chladnička', freezer: 'Mraznička', pantry: 'Pri izbovej teplote', food: 'Potravina',
       label_txt: 'podľa údajov na obale', months: 'niekoľko mesiacov', no: 'neodporúča sa', ripe: 'kým nedozrejú', ripe7: 'po dozretí asi 7 dní', none: '—',
-      none_found: 'Takú potravinu v tabuľke zatiaľ nemáme.', count: 'Počet potravín:',
+      none_found: 'Takú potravinu v tabuľke zatiaľ nemáme.', more: 'Podrobne', count: 'Počet potravín:',
       u: { d: ['deň', 'dni', 'dní'], w: ['týždeň', 'týždne', 'týždňov'], m: ['mesiac', 'mesiace', 'mesiacov'], y: ['rok', 'roky', 'rokov'] }
     },
     cs: {
@@ -20,7 +20,7 @@
       cats: { dairy: 'Mléčné a vejce', meat: 'Maso a ryby', cooked: 'Uvařené jídlo', bakery: 'Pečivo', produce: 'Ovoce a zelenina', pantry: 'Otevřená balení' },
       fridge: 'Lednice', freezer: 'Mrazák', pantry: 'Při pokojové teplotě', food: 'Potravina',
       label_txt: 'podle údajů na obalu', months: 'několik měsíců', no: 'nedoporučuje se', ripe: 'dokud nedozrají', ripe7: 'po dozrání asi 7 dní', none: '—',
-      none_found: 'Takovou potravinu v tabulce zatím nemáme.', count: 'Počet potravin:',
+      none_found: 'Takovou potravinu v tabulce zatím nemáme.', more: 'Podrobně', count: 'Počet potravin:',
       u: { d: ['den', 'dny', 'dní'], w: ['týden', 'týdny', 'týdnů'], m: ['měsíc', 'měsíce', 'měsíců'], y: ['rok', 'roky', 'let'] }
     },
     en: {
@@ -28,7 +28,7 @@
       cats: { dairy: 'Dairy & eggs', meat: 'Meat & fish', cooked: 'Cooked food', bakery: 'Bakery', produce: 'Fruit & veg', pantry: 'Opened packs' },
       fridge: 'Fridge', freezer: 'Freezer', pantry: 'Room temperature', food: 'Food',
       label_txt: 'as stated on the pack', months: 'several months', no: 'not recommended', ripe: 'until ripe', ripe7: 'about 7 days once ripe', none: '—',
-      none_found: 'We don’t have that food in the table yet.', count: 'Foods:',
+      none_found: 'We don’t have that food in the table yet.', more: 'More', count: 'Foods:',
       u: { d: ['day', 'days', 'days'], w: ['week', 'weeks', 'weeks'], m: ['month', 'months', 'months'], y: ['year', 'years', 'years'] }
     },
     de: {
@@ -36,7 +36,7 @@
       cats: { dairy: 'Milchprodukte & Eier', meat: 'Fleisch & Fisch', cooked: 'Gekochtes', bakery: 'Brot & Backwaren', produce: 'Obst & Gemüse', pantry: 'Geöffnete Packungen' },
       fridge: 'Kühlschrank', freezer: 'Gefrierschrank', pantry: 'Raumtemperatur', food: 'Lebensmittel',
       label_txt: 'laut Angabe auf der Packung', months: 'mehrere Monate', no: 'nicht empfohlen', ripe: 'bis sie reif sind', ripe7: 'reif etwa 7 Tage', none: '—',
-      none_found: 'Dieses Lebensmittel haben wir noch nicht in der Tabelle.', count: 'Lebensmittel:',
+      none_found: 'Dieses Lebensmittel haben wir noch nicht in der Tabelle.', more: 'Mehr dazu', count: 'Lebensmittel:',
       u: { d: ['Tag', 'Tage', 'Tage'], w: ['Woche', 'Wochen', 'Wochen'], m: ['Monat', 'Monate', 'Monate'], y: ['Jahr', 'Jahre', 'Jahre'] }
     }
   }[lang];
@@ -96,7 +96,11 @@
     if (!rows.length) { out.innerHTML = ''; return; }
     out.innerHTML = '<table><tr><th>' + T.food + '</th><th>' + T.fridge + '</th><th>' + T.freezer + '</th><th>' + T.pantry + '</th></tr>' +
       rows.map(function (r) {
-        return '<tr><td><strong>' + esc(name(r)) + '</strong></td><td data-l="' + T.fridge + '">' + dur(r[4]) + '</td><td data-l="' + T.freezer + '">' + dur(r[5]) + '</td><td data-l="' + T.pantry + '">' + dur(r[6]) + '</td></tr>';
+        // r[8] = rada, ako skladovať [sk, cs, en, de]; r[9] = odkaz na podrobný článok podľa jazyka
+        var TI = { sk: 0, cs: 1, en: 2, de: 3 }[lang] || 0;
+        var tip = r[8] && r[8][TI] ? '<br><span class="meta">' + esc(r[8][TI]) + '</span>' : '';
+        var link = r[9] && r[9][lang] ? ' <a href="' + r[9][lang] + '">' + T.more + ' →</a>' : '';
+        return '<tr><td><strong>' + esc(name(r)) + '</strong>' + tip + link + '</td><td data-l="' + T.fridge + '">' + dur(r[4]) + '</td><td data-l="' + T.freezer + '">' + dur(r[5]) + '</td><td data-l="' + T.pantry + '">' + dur(r[6]) + '</td></tr>';
       }).join('') + '</table>';
   }
 

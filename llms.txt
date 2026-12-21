@@ -121,7 +121,7 @@
 
 - [All free tools](https://shoppieapp.eu/en/nastroje/)
 - [How much food do you waste](https://shoppieapp.eu/en/nastroje/food-waste-calculator.html): Find out in a minute how much money your household throws away in food each year and where you can save the most. Free, based on Eurostat data.
-- [How long does food last](https://shoppieapp.eu/en/nastroje/how-long-does-food-last.html): Type a food and see at once how long it keeps once opened, in the fridge and in the freezer. Ham, yogurt, rice, ketchup and many more.
+- [How long does food last](https://shoppieapp.eu/en/nastroje/how-long-does-food-last.html): How long do opened milk, ham, mayo or cheese last? Find a food and see how to store it and when to eat it by. 54 foods.
 - [Shopping list from recipes](https://shoppieapp.eu/en/nastroje/shopping-list-from-recipes.html): Paste ingredients from one or more recipes and get a shopping list with quantities added up and sorted by supermarket aisle.
 - [Meat per person calculator](https://shoppieapp.eu/en/nastroje/meat-per-person-calculator.html): How much meat to buy per person and how many people a duck, turkey or roast feeds. Enter adults and children – sides included.
 
