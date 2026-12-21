@@ -7,6 +7,13 @@
     <language>cs</language>
     <atom:link href="https://shoppieapp.eu/cs/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Jak dlouho vydrží uzené maso: syrové, vařené a na svátky</title>
+      <link>https://shoppieapp.eu/cs/blog/jak-dlouho-vydrzi-uzene-maso.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/jak-dlouho-vydrzi-uzene-maso.html</guid>
+      <pubDate>Mon, 21 Dec 2026 08:15:00 +0100</pubDate>
+      <description>Jak dlouho vydrží uzené maso v lednici a mrazáku? Tabulka pro syrové, tepelně opracované i uvařené uzené, uzené na svátky a maso ze zabijačky.</description>
+    </item>
+    <item>
       <title>Jak dlouho vydrží otevřené mléko: čerstvé, trvanlivé i z automatu</title>
       <link>https://shoppieapp.eu/cs/blog/jak-dlouho-vydrzi-otevrene-mleko.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/jak-dlouho-vydrzi-otevrene-mleko.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/jidlo-na-chatu-nakupni-seznam.html</guid>
       <pubDate>Wed, 09 Dec 2026 15:13:00 +0100</pubDate>
       <description>Jídlo na chatu bez zbytků: kolik čeho na osobu a den, nákupní seznam pro 6 lidí na 3 dny, co na chatě chybí a jak nákup rozpočítat.</description>
-    </item>
-    <item>
-      <title>Jak skladovat brambory v zimě: sklep, balkon, nebo byt?</title>
-      <link>https://shoppieapp.eu/cs/blog/jak-skladovat-brambory.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/jak-skladovat-brambory.html</guid>
-      <pubDate>Wed, 09 Dec 2026 08:15:00 +0100</pubDate>
-      <description>Jak skladovat brambory bez sklepa: tabulka míst v bytě, balkon v zimě, proč ne lednice a co se zelenými a naklíčenými bramborami podle EU.</description>
     </item>
   </channel>
 </rss>

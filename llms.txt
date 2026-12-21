@@ -71,6 +71,7 @@
 - [Blog (Čeština)](https://shoppieapp.eu/cs/blog/)
 - [Blog (English)](https://shoppieapp.eu/en/blog/)
 - [Blog (Deutsch)](https://shoppieapp.eu/de/blog/)
+- [How long does smoked meat last? Raw, cooked and leftovers](https://shoppieapp.eu/en/blog/how-long-does-smoked-meat-last.html)
 - [How long does milk last after opening? Fresh, UHT and raw](https://shoppieapp.eu/en/blog/how-long-does-milk-last-after-opening.html)
 - [Do You Need to Soak Lentils? Cooking Times by Type](https://shoppieapp.eu/en/blog/do-you-need-to-soak-lentils.html)
 - [How long does mayo last after opening? Cream and tartar sauce too](https://shoppieapp.eu/en/blog/how-long-does-mayo-last-after-opening.html)
@@ -100,7 +101,6 @@
 - [Shoppie 1.2: what’s new in the iPhone shopping list app](https://shoppieapp.eu/en/blog/whats-new-in-shoppie-1-2.html)
 - [How to Store Bread: Freezer Yes, Fridge No (Table by Type)](https://shoppieapp.eu/en/blog/how-to-store-bread.html)
 - [Cabin Trip Grocery List: 6 People, 3 Days, With Quantities](https://shoppieapp.eu/en/blog/cabin-trip-grocery-list.html)
-- [How to Store Potatoes in Winter Without a Cellar](https://shoppieapp.eu/en/blog/how-to-store-potatoes.html)
 
 ## Food shelf life
 
