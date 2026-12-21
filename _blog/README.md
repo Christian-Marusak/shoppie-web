@@ -108,6 +108,21 @@ https://shoppieapp.eu/sk/blog/. Pravidlá tu sú záväzné.
    10. **Až po 26. 12.: Dá sa to zamraziť? Potraviny v jednej tabuľke** – áno/nie, čo sa zmení po rozmrazení (mascarpone, smotana,
       syry, šunka, zemiakový šalát, kapustnica), na čo použiť; odkazy na naše stránky trvanlivosti. Iný uhol ako článok
       „čo zamraziť vopred“ (ten rieši prípravu pred Vianocami).
+   **Témy z diskusií 21. 12. 2026 (`vlakna/inspiracie-2026-12-21.md`) – majú termín, preto ich pri danom dátume ber PRED
+   bodmi 8–10 (body bez termínu sa posunú o deň):**
+   11. **22. 12. (najneskôr 23. 12.): Ako dlho vydrží vyprážaný rezeň** – v chladničke, mimo chladničky (môže stáť cez noc
+      na stole? – pravidlo 2 hodín pri izbovej teplote, zdroj EÚ), mrazenie hotových aj obalených surových, ohrev v rúre či
+      na panvici, aby bol chrumkavý. Lehoty len z overeného zdroja EÚ. Hlavne CS (dopyt), SK áno. Odkáž na mäso a kuracie mäso.
+   12. **26.–27. 12.: Zvyšky z pečenej kačice, husi a krkovičky** – ako dlho vydržia, ako rýchlo schladiť, mrazenie,
+      kačací/husací tuk, 4–5 jedál zo zvyškov. Hlavne CS. Odkáž na článok o kačici na Vianoce a trvanlivosť mäsa.
+   13. **28.–30. 12.: Ako dlho vydrží otvorené víno a šampanské** – tabuľka podľa druhu (šumivé, biele/ružové, červené,
+      dezertné, varené), čo naozaj pomáha (zátka, menšia fľaša) a čo je mýtus (lyžička v hrdle), zvyšky na varenie
+      (zamraziť v kockách). Ide o kvalitu, nie bezpečnosť – čísla opatrne a so zdrojmi. Nijako nepropaguj pitie alkoholu.
+   14. **Január (2.–9. 1.): Raňajky do téglika na celý pracovný týždeň + hotový nákupný zoznam** – 8–10 kombinácií, koľko
+      dní vydrží hotový téglik, čo pripraviť v nedeľu, zoznam na 5 dní pre 1 a 2 osoby; ceny len overené (`time_sensitive`).
+      Iný uhol ako jedálniček na týždeň (ten rieši obedy a večere).
+   15. **Január: Ako dlho vydrží otvorený jogurt a tvaroh (aj veľké balenie)** – „spotrebujte do“ vs. minimálna
+      trvanlivosť, porciovanie čistou lyžicou, srvátka nie je pokazenie, pleseň = vyhodiť, mrazenie tvarohu. Odkáž na DMT.
    **Nepísať:** vývar a huspenina (vývar už má stránka trvanlivosti o polievke a guláši).
 2. **Prieskum (webové vyhľadávanie):**
    - aktuálna sezóna a udalosti na Slovensku a v Česku (sviatky, ceny potravín, zľavové akcie, počasie),
