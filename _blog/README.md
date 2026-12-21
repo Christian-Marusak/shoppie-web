@@ -123,6 +123,13 @@ https://shoppieapp.eu/sk/blog/. Pravidlá tu sú záväzné.
       Iný uhol ako jedálniček na týždeň (ten rieši obedy a večere).
    15. **Január: Ako dlho vydrží otvorený jogurt a tvaroh (aj veľké balenie)** – „spotrebujte do“ vs. minimálna
       trvanlivosť, porciovanie čistou lyžicou, srvátka nie je pokazenie, pleseň = vyhodiť, mrazenie tvarohu. Odkáž na DMT.
+   16. **29. 12.–2. 1.: Január bez zbytočného míňania – pravidlá, ktoré vydržia, a jedálniček zo zásob** (+ hotový zoznam;
+      toto je aj téma „Jeme zo zásob“ zo 6. 12.) – potraviny sa nezakazujú, len plánujú; týždeň 1 jesť zo zásob a mrazničky,
+      potom nákup raz týždenne podľa zoznamu; tabuľka výdavkov. Odkáž na koľko minie rodina, metódu obálok, sledovanie
+      výdavkov, jedálniček na týždeň. Zdroj diskusie: eMimino „Rok bez utrácení 2027“.
+   17. **Január: Zľavnené potraviny pred koncom dátumu – čo sa oplatí kúpiť a čo hneď zamraziť** – čo sa smie predávať po
+      DMT a čo nie po „spotrebujte do“ (SK aj CZ pravidlá len z úradných zdrojov), čo zamraziť hneď (pečivo, mäso),
+      ako nákup naplánovať, aby sa doma nevyhodil. Čísla o plytvaní len zo zdrojov úradov/EÚ. Odkáž na DMT a trvanlivosť.
    **Nepísať:** vývar a huspenina (vývar už má stránka trvanlivosti o polievke a guláši).
 2. **Prieskum (webové vyhľadávanie):**
    - aktuálna sezóna a udalosti na Slovensku a v Česku (sviatky, ceny potravín, zľavové akcie, počasie),
