@@ -7,6 +7,13 @@
     <language>de</language>
     <atom:link href="https://shoppieapp.eu/de/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Schnitzel aufwärmen: wie lange es hält und wie es knusprig bleibt</title>
+      <link>https://shoppieapp.eu/de/blog/schnitzel-aufwaermen-haltbarkeit.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/de/blog/schnitzel-aufwaermen-haltbarkeit.html</guid>
+      <pubDate>Tue, 22 Dec 2026 08:14:00 +0100</pubDate>
+      <description>Schnitzel aufwärmen, ohne dass die Panade weich wird: wie lange es im Kühlschrank hält, ob es über Nacht stehen darf und wie Sie es einfrieren.</description>
+    </item>
+    <item>
       <title>Kassler Haltbarkeit: Geräuchertes im Kühlschrank und eingefroren</title>
       <link>https://shoppieapp.eu/de/blog/kassler-haltbarkeit.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/de/blog/kassler-haltbarkeit.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/de/blog/einkaufsliste-skiurlaub.html</guid>
       <pubDate>Wed, 09 Dec 2026 15:13:00 +0100</pubDate>
       <description>Einkaufsliste Skiurlaub für Selbstversorger: Mengen pro Person und Tag, was in Hütten fehlt, Lebensmittel sicher transportieren und Kosten fair teilen.</description>
-    </item>
-    <item>
-      <title>Kartoffeln richtig lagern: Keller, Balkon oder Wohnung?</title>
-      <link>https://shoppieapp.eu/de/blog/kartoffeln-richtig-lagern.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/de/blog/kartoffeln-richtig-lagern.html</guid>
-      <pubDate>Wed, 09 Dec 2026 08:15:00 +0100</pubDate>
-      <description>Kartoffeln richtig lagern ohne Keller: Lagerorte in der Wohnung, Balkon im Winter, warum nicht im Kühlschrank und was bei grünen oder keimenden Knollen gilt.</description>
     </item>
   </channel>
 </rss>

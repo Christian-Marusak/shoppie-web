@@ -7,6 +7,13 @@
     <language>en</language>
     <atom:link href="https://shoppieapp.eu/en/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>How to reheat schnitzel so it stays crispy, and how long it keeps</title>
+      <link>https://shoppieapp.eu/en/blog/how-long-does-schnitzel-last.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/en/blog/how-long-does-schnitzel-last.html</guid>
+      <pubDate>Tue, 22 Dec 2026 08:14:00 +0100</pubDate>
+      <description>How to reheat schnitzel so it stays crispy, how long it lasts in the fridge and freezer and whether it can sit out overnight. Based on EU sources.</description>
+    </item>
+    <item>
       <title>How long does smoked meat last? Raw, cooked and leftovers</title>
       <link>https://shoppieapp.eu/en/blog/how-long-does-smoked-meat-last.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/en/blog/how-long-does-smoked-meat-last.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/en/blog/how-to-store-bread.html</guid>
       <pubDate>Thu, 10 Dec 2026 08:15:00 +0100</pubDate>
       <description>How to store bread so it does not go stale or mouldy: shelf life by bread type, freezing in slices, mouldy bread rules and how much to buy for Christmas.</description>
-    </item>
-    <item>
-      <title>Cabin Trip Grocery List: 6 People, 3 Days, With Quantities</title>
-      <link>https://shoppieapp.eu/en/blog/cabin-trip-grocery-list.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/en/blog/cabin-trip-grocery-list.html</guid>
-      <pubDate>Wed, 09 Dec 2026 15:13:00 +0100</pubDate>
-      <description>A cabin trip grocery list for 6 people and 3 days: how much food per person, what cabins lack, how to transport food and how to split the bill.</description>
     </item>
   </channel>
 </rss>
