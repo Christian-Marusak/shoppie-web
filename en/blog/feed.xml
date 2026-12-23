@@ -7,6 +7,13 @@
     <language>en</language>
     <atom:link href="https://shoppieapp.eu/en/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Does Honey Go Bad? Shelf Life and Crystallization</title>
+      <link>https://shoppieapp.eu/en/blog/does-honey-go-bad.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/en/blog/does-honey-go-bad.html</guid>
+      <pubDate>Wed, 23 Dec 2026 08:15:00 +0100</pubDate>
+      <description>Does honey go bad, why does it crystallize and when does it ferment? How to spot spoiled honey, soften it below 40 °C and store it. Based on EU sources.</description>
+    </item>
+    <item>
       <title>How to reheat schnitzel so it stays crispy, and how long it keeps</title>
       <link>https://shoppieapp.eu/en/blog/how-long-does-schnitzel-last.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/en/blog/how-long-does-schnitzel-last.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/en/blog/whats-new-in-shoppie-1-2.html</guid>
       <pubDate>Thu, 10 Dec 2026 14:47:00 +0100</pubDate>
       <description>Shoppie 1.2 adds tags, Store mode, loyalty cards, recipe to list and spending statistics. An overview of what’s new and where to find it in the app.</description>
-    </item>
-    <item>
-      <title>How to Store Bread: Freezer Yes, Fridge No (Table by Type)</title>
-      <link>https://shoppieapp.eu/en/blog/how-to-store-bread.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/en/blog/how-to-store-bread.html</guid>
-      <pubDate>Thu, 10 Dec 2026 08:15:00 +0100</pubDate>
-      <description>How to store bread so it does not go stale or mouldy: shelf life by bread type, freezing in slices, mouldy bread rules and how much to buy for Christmas.</description>
     </item>
   </channel>
 </rss>

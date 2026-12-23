@@ -71,6 +71,7 @@
 - [Blog (Čeština)](https://shoppieapp.eu/cs/blog/)
 - [Blog (English)](https://shoppieapp.eu/en/blog/)
 - [Blog (Deutsch)](https://shoppieapp.eu/de/blog/)
+- [Does Honey Go Bad? Shelf Life and Crystallization](https://shoppieapp.eu/en/blog/does-honey-go-bad.html)
 - [How to reheat schnitzel so it stays crispy, and how long it keeps](https://shoppieapp.eu/en/blog/how-long-does-schnitzel-last.html)
 - [How long does smoked meat last? Raw, cooked and leftovers](https://shoppieapp.eu/en/blog/how-long-does-smoked-meat-last.html)
 - [How long does milk last after opening? Fresh, UHT and raw](https://shoppieapp.eu/en/blog/how-long-does-milk-last-after-opening.html)
@@ -100,7 +101,6 @@
 - [How to add loyalty cards to iPhone: 4 options compared](https://shoppieapp.eu/en/blog/add-loyalty-cards-to-iphone.html)
 - [How much raclette cheese per person? Table and shopping list](https://shoppieapp.eu/en/blog/how-much-raclette-cheese-per-person.html)
 - [Shoppie 1.2: what’s new in the iPhone shopping list app](https://shoppieapp.eu/en/blog/whats-new-in-shoppie-1-2.html)
-- [How to Store Bread: Freezer Yes, Fridge No (Table by Type)](https://shoppieapp.eu/en/blog/how-to-store-bread.html)
 
 ## Food shelf life
 

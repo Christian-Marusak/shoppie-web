@@ -7,6 +7,13 @@
     <language>de</language>
     <atom:link href="https://shoppieapp.eu/de/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Wie lange ist Honig haltbar? Kristallisiert, gärt, lagern</title>
+      <link>https://shoppieapp.eu/de/blog/wie-lange-ist-honig-haltbar.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/de/blog/wie-lange-ist-honig-haltbar.html</guid>
+      <pubDate>Wed, 23 Dec 2026 08:15:00 +0100</pubDate>
+      <description>Wie lange ist Honig haltbar, warum kristallisiert er und wann gärt er? Verdorbenen Honig erkennen, unter 40 °C verflüssigen und richtig lagern.</description>
+    </item>
+    <item>
       <title>Schnitzel aufwärmen: wie lange es hält und wie es knusprig bleibt</title>
       <link>https://shoppieapp.eu/de/blog/schnitzel-aufwaermen-haltbarkeit.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/de/blog/schnitzel-aufwaermen-haltbarkeit.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/de/blog/brot-richtig-lagern.html</guid>
       <pubDate>Thu, 10 Dec 2026 08:15:00 +0100</pubDate>
       <description>Brot richtig lagern, damit es nicht hart wird oder schimmelt: Haltbarkeit je Brotsorte, Einfrieren in Scheiben und wie viel Brot für Weihnachten.</description>
-    </item>
-    <item>
-      <title>Einkaufsliste Skiurlaub: 6 Personen, 3 Tage, mit Mengen</title>
-      <link>https://shoppieapp.eu/de/blog/einkaufsliste-skiurlaub.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/de/blog/einkaufsliste-skiurlaub.html</guid>
-      <pubDate>Wed, 09 Dec 2026 15:13:00 +0100</pubDate>
-      <description>Einkaufsliste Skiurlaub für Selbstversorger: Mengen pro Person und Tag, was in Hütten fehlt, Lebensmittel sicher transportieren und Kosten fair teilen.</description>
     </item>
   </channel>
 </rss>

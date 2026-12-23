@@ -7,6 +7,13 @@
     <language>sk</language>
     <atom:link href="https://shoppieapp.eu/sk/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Ako dlho vydrží med a prečo kryštalizuje</title>
+      <link>https://shoppieapp.eu/sk/blog/ako-dlho-vydrzi-med.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/ako-dlho-vydrzi-med.html</guid>
+      <pubDate>Wed, 23 Dec 2026 08:15:00 +0100</pubDate>
+      <description>Ako dlho vydrží med, prečo stuhne a kedy kvasí. Ako spoznať pokazený med, ako ho roztopiť do 40 °C a kde ho skladovať. Podľa zdrojov EÚ.</description>
+    </item>
+    <item>
       <title>Ako dlho vydrží vyprážaný rezeň: chladnička, mrazenie, ohriatie</title>
       <link>https://shoppieapp.eu/sk/blog/ako-dlho-vydrzi-vyprazany-rezen.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/ako-dlho-vydrzi-vyprazany-rezen.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/shoppie-1-2-co-je-nove.html</guid>
       <pubDate>Thu, 10 Dec 2026 14:47:00 +0100</pubDate>
       <description>Shoppie 1.2 prináša štítky, režim v obchode, vernostné karty, recept do zoznamu a štatistiky výdavkov. Prehľad noviniek a kde ich v aplikácii nájdete.</description>
-    </item>
-    <item>
-      <title>Ako skladovať chlieb: mraznička áno, chladnička nie (tabuľka)</title>
-      <link>https://shoppieapp.eu/sk/blog/ako-skladovat-chlieb.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/ako-skladovat-chlieb.html</guid>
-      <pubDate>Thu, 10 Dec 2026 08:15:00 +0100</pubDate>
-      <description>Ako skladovať chlieb, aby netvrdol ani neplesnivel: tabuľka trvanlivosti podľa druhu, mrazenie v plátkoch a koľko chleba kúpiť na Vianoce.</description>
     </item>
   </channel>
 </rss>
