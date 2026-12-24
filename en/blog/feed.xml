@@ -7,6 +7,13 @@
     <language>en</language>
     <atom:link href="https://shoppieapp.eu/en/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Inversion canning: why soup in a flipped jar isn&#x27;t preserved</title>
+      <link>https://shoppieapp.eu/en/blog/inversion-canning-soup-stew.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/en/blog/inversion-canning-soup-stew.html</guid>
+      <pubDate>Thu, 24 Dec 2026 08:15:00 +0100</pubDate>
+      <description>Inversion canning is not enough for soup, stew or goulash with meat. Why, what to do with jars you already have, and how to store leftovers safely.</description>
+    </item>
+    <item>
       <title>Does Honey Go Bad? Shelf Life and Crystallization</title>
       <link>https://shoppieapp.eu/en/blog/does-honey-go-bad.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/en/blog/does-honey-go-bad.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/en/blog/how-much-raclette-cheese-per-person.html</guid>
       <pubDate>Thu, 10 Dec 2026 15:16:00 +0100</pubDate>
       <description>How much raclette cheese per person, plus potatoes and meat: a table for 4, 6 and 8 people, a shopping list and how to cook raw meat safely.</description>
-    </item>
-    <item>
-      <title>Shoppie 1.2: what’s new in the iPhone shopping list app</title>
-      <link>https://shoppieapp.eu/en/blog/whats-new-in-shoppie-1-2.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/en/blog/whats-new-in-shoppie-1-2.html</guid>
-      <pubDate>Thu, 10 Dec 2026 14:47:00 +0100</pubDate>
-      <description>Shoppie 1.2 adds tags, Store mode, loyalty cards, recipe to list and spending statistics. An overview of what’s new and where to find it in the app.</description>
     </item>
   </channel>
 </rss>

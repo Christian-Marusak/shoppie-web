@@ -7,6 +7,13 @@
     <language>sk</language>
     <atom:link href="https://shoppieapp.eu/sk/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Zaváranie otočením pohára: prečo guláš v pohári nie je konzerva</title>
+      <link>https://shoppieapp.eu/sk/blog/zavaranie-otocenim-pohara.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/zavaranie-otocenim-pohara.html</guid>
+      <pubDate>Thu, 24 Dec 2026 08:15:00 +0100</pubDate>
+      <description>Zaváranie otočením pohára nestačí pri kapustnici, guláši ani polievke s mäsom. Prečo, čo s pohármi, ktoré už máte, a ako zvyšky uchovať.</description>
+    </item>
+    <item>
       <title>Ako dlho vydrží med a prečo kryštalizuje</title>
       <link>https://shoppieapp.eu/sk/blog/ako-dlho-vydrzi-med.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/ako-dlho-vydrzi-med.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/raclette-kolko-syra-na-osobu.html</guid>
       <pubDate>Thu, 10 Dec 2026 15:16:00 +0100</pubDate>
       <description>Raclette na Silvestra: koľko syra, zemiakov a mäsa kúpiť na osobu, tabuľka pre 4, 6 a 8 ľudí, nákupný zoznam a ako bezpečne piecť surové mäso.</description>
-    </item>
-    <item>
-      <title>Shoppie 1.2: čo je nové v nákupnom zozname pre iPhone</title>
-      <link>https://shoppieapp.eu/sk/blog/shoppie-1-2-co-je-nove.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/shoppie-1-2-co-je-nove.html</guid>
-      <pubDate>Thu, 10 Dec 2026 14:47:00 +0100</pubDate>
-      <description>Shoppie 1.2 prináša štítky, režim v obchode, vernostné karty, recept do zoznamu a štatistiky výdavkov. Prehľad noviniek a kde ich v aplikácii nájdete.</description>
     </item>
   </channel>
 </rss>

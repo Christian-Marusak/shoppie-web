@@ -7,6 +7,13 @@
     <language>de</language>
     <atom:link href="https://shoppieapp.eu/de/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Gläser auf den Kopf stellen: Warum Gulasch so nicht haltbar wird</title>
+      <link>https://shoppieapp.eu/de/blog/glaeser-auf-den-kopf-stellen-einkochen.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/de/blog/glaeser-auf-den-kopf-stellen-einkochen.html</guid>
+      <pubDate>Thu, 24 Dec 2026 08:15:00 +0100</pubDate>
+      <description>Gläser auf den Kopf stellen reicht bei Suppe, Gulasch und Eintopf mit Fleisch nicht. Warum, was mit vorhandenen Gläsern tun und wie Reste lagern.</description>
+    </item>
+    <item>
       <title>Wie lange ist Honig haltbar? Kristallisiert, gärt, lagern</title>
       <link>https://shoppieapp.eu/de/blog/wie-lange-ist-honig-haltbar.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/de/blog/wie-lange-ist-honig-haltbar.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/de/blog/shoppie-1-2-was-ist-neu.html</guid>
       <pubDate>Thu, 10 Dec 2026 14:47:00 +0100</pubDate>
       <description>Shoppie 1.2 bringt Tags, Einkaufsmodus, Kundenkarten, Rezepte auf die Liste und eine Ausgaben-Statistik – jetzt auch auf Deutsch. Alle Neuerungen im Überblick.</description>
-    </item>
-    <item>
-      <title>Brot richtig lagern: Gefrierfach ja, Kühlschrank nein (Tabelle)</title>
-      <link>https://shoppieapp.eu/de/blog/brot-richtig-lagern.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/de/blog/brot-richtig-lagern.html</guid>
-      <pubDate>Thu, 10 Dec 2026 08:15:00 +0100</pubDate>
-      <description>Brot richtig lagern, damit es nicht hart wird oder schimmelt: Haltbarkeit je Brotsorte, Einfrieren in Scheiben und wie viel Brot für Weihnachten.</description>
     </item>
   </channel>
 </rss>
