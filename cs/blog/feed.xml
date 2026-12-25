@@ -7,6 +7,13 @@
     <language>cs</language>
     <atom:link href="https://shoppieapp.eu/cs/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Zbytky z kachny, husy a krkovice: do kdy sníst a co z nich</title>
+      <link>https://shoppieapp.eu/cs/blog/zbytky-z-kachny-husy-a-krkovice.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/zbytky-z-kachny-husy-a-krkovice.html</guid>
+      <pubDate>Fri, 25 Dec 2026 08:15:00 +0100</pubDate>
+      <description>Zbytky z kachny, husy a krkovice: jak dlouho vydrží v lednici podle úřadů EU, jak je rychle zchladit, zamrazit, co se sádlem a 5 jídel po Vánocích.</description>
+    </item>
+    <item>
       <title>Zavařování otočením sklenice: proč to u guláše nestačí</title>
       <link>https://shoppieapp.eu/cs/blog/zavarovani-otocenim-sklenice.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/zavarovani-otocenim-sklenice.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/aplikace-na-vernostni-karty-iphone.html</guid>
       <pubDate>Thu, 10 Dec 2026 15:34:00 +0100</pubDate>
       <description>Aplikace na věrnostní karty pro iPhone: srovnání Apple Peněženky, aplikací obchodů, Klarna a Shoppie. Jak přenést všechny karty do mobilu za 5 minut.</description>
-    </item>
-    <item>
-      <title>Raclette: kolik sýra a masa na osobu (tabulka a seznam)</title>
-      <link>https://shoppieapp.eu/cs/blog/raclette-kolik-syra-na-osobu.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/raclette-kolik-syra-na-osobu.html</guid>
-      <pubDate>Thu, 10 Dec 2026 15:16:00 +0100</pubDate>
-      <description>Raclette na Silvestra: kolik sýra, brambor a masa koupit na osobu, tabulka pro 4, 6 a 8 lidí, nákupní seznam a jak bezpečně péct syrové maso.</description>
     </item>
   </channel>
 </rss>
