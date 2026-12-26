@@ -7,6 +7,13 @@
     <language>sk</language>
     <atom:link href="https://shoppieapp.eu/sk/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Varenie pre jedného: 5 večerí z jedného nákupu bez zvyškov</title>
+      <link>https://shoppieapp.eu/sk/blog/varenie-pre-jedneho.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/varenie-pre-jedneho.html</guid>
+      <pubDate>Sat, 26 Dec 2026 08:17:00 +0100</pubDate>
+      <description>Varenie pre jedného bez vyhadzovania: plán na 5 večerí z jedného nákupu, čo kupovať po kusoch, čo zamraziť po porciách a úprava pre dvoch.</description>
+    </item>
+    <item>
       <title>Zvyšky z kačice, husi a krkovičky: dokedy zjesť a čo z nich</title>
       <link>https://shoppieapp.eu/sk/blog/zvysky-z-kacice-husi-a-krkovicky.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/zvysky-z-kacice-husi-a-krkovicky.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/nakupny-zoznam-v-pripomienkach-iphone.html</guid>
       <pubDate>Thu, 10 Dec 2026 17:23:00 +0100</pubDate>
       <description>Nákupný zoznam v Pripomienkach na iPhone: ako ho vytvoriť, zdieľať s rodinou, prečo netriedi po slovensky a čo robiť, keď nefunguje.</description>
-    </item>
-    <item>
-      <title>Aplikácia na vernostné karty v iPhone: 4 možnosti porovnané</title>
-      <link>https://shoppieapp.eu/sk/blog/aplikacia-na-vernostne-karty-iphone.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/aplikacia-na-vernostne-karty-iphone.html</guid>
-      <pubDate>Thu, 10 Dec 2026 15:34:00 +0100</pubDate>
-      <description>Aplikácia na vernostné karty v iPhone: porovnanie Apple Peňaženky, aplikácií obchodov, Klarna a Shoppie. Ako preniesť všetky karty do mobilu za 5 minút.</description>
     </item>
   </channel>
 </rss>

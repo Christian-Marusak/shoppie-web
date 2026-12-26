@@ -290,7 +290,7 @@
   </url>
   <url>
     <loc>https://shoppieapp.eu/sk/blog/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/blog/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/blog/"/>
@@ -299,7 +299,7 @@
   </url>
   <url>
     <loc>https://shoppieapp.eu/cs/blog/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/blog/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/blog/"/>
@@ -308,7 +308,7 @@
   </url>
   <url>
     <loc>https://shoppieapp.eu/en/blog/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/blog/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/blog/"/>
@@ -317,7 +317,7 @@
   </url>
   <url>
     <loc>https://shoppieapp.eu/de/blog/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/blog/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/blog/"/>
@@ -2627,6 +2627,42 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/navody/delete-several-items-at-once.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/navody/mehrere-artikel-loeschen.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/en/navody/delete-several-items-at-once.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/sk/blog/varenie-pre-jedneho.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/blog/varenie-pre-jedneho.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/blog/vareni-pro-jednoho.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/blog/cooking-for-one-meal-plan.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/blog/kochen-fuer-eine-person.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/en/blog/cooking-for-one-meal-plan.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/cs/blog/vareni-pro-jednoho.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/blog/varenie-pre-jedneho.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/blog/vareni-pro-jednoho.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/blog/cooking-for-one-meal-plan.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/blog/kochen-fuer-eine-person.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/en/blog/cooking-for-one-meal-plan.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/en/blog/cooking-for-one-meal-plan.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/blog/varenie-pre-jedneho.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/blog/vareni-pro-jednoho.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/blog/cooking-for-one-meal-plan.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/blog/kochen-fuer-eine-person.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/en/blog/cooking-for-one-meal-plan.html"/>
+  </url>
+  <url>
+    <loc>https://shoppieapp.eu/de/blog/kochen-fuer-eine-person.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://shoppieapp.eu/sk/blog/varenie-pre-jedneho.html"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://shoppieapp.eu/cs/blog/vareni-pro-jednoho.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shoppieapp.eu/en/blog/cooking-for-one-meal-plan.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://shoppieapp.eu/de/blog/kochen-fuer-eine-person.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shoppieapp.eu/en/blog/cooking-for-one-meal-plan.html"/>
   </url>
   <url>
     <loc>https://shoppieapp.eu/sk/blog/zvysky-z-kacice-husi-a-krkovicky.html</loc>

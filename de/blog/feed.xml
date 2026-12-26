@@ -7,6 +7,13 @@
     <language>de</language>
     <atom:link href="https://shoppieapp.eu/de/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Kochen für eine Person: 5 Abendessen aus einem Einkauf</title>
+      <link>https://shoppieapp.eu/de/blog/kochen-fuer-eine-person.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/de/blog/kochen-fuer-eine-person.html</guid>
+      <pubDate>Sat, 26 Dec 2026 08:17:00 +0100</pubDate>
+      <description>Kochen für eine Person ohne Reste: Wochenplan mit 5 Abendessen aus einem Einkauf, was lose kaufen, was portionsweise einfrieren, Tipps für zwei.</description>
+    </item>
+    <item>
       <title>Gänsebraten Reste: wie lange haltbar, einfrieren, 5 Gerichte</title>
       <link>https://shoppieapp.eu/de/blog/gaensebraten-reste-haltbarkeit-rezepte.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/de/blog/gaensebraten-reste-haltbarkeit-rezepte.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/de/blog/kundenkarten-auf-dem-iphone-speichern.html</guid>
       <pubDate>Thu, 10 Dec 2026 15:34:00 +0100</pubDate>
       <description>Kundenkarten auf dem iPhone speichern: Apple Wallet, Händler-Apps, Klarna und Shoppie im Vergleich – und alle Karten in 5 Minuten aufs Handy bringen.</description>
-    </item>
-    <item>
-      <title>Raclette: Wie viel pro Person? Mengen-Tabelle und Einkaufsliste</title>
-      <link>https://shoppieapp.eu/de/blog/raclette-wie-viel-pro-person.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/de/blog/raclette-wie-viel-pro-person.html</guid>
-      <pubDate>Thu, 10 Dec 2026 15:16:00 +0100</pubDate>
-      <description>Raclette wie viel pro Person an Käse, Kartoffeln und Fleisch? Tabelle für 4, 6 und 8 Personen, Einkaufsliste und Hygiene bei rohem Fleisch.</description>
     </item>
   </channel>
 </rss>
