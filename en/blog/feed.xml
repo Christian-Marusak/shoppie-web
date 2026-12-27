@@ -7,6 +7,13 @@
     <language>en</language>
     <atom:link href="https://shoppieapp.eu/en/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>What Foods Can You Freeze? Table: Yes, No and Cooking Only</title>
+      <link>https://shoppieapp.eu/en/blog/what-foods-can-you-freeze-table.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/en/blog/what-foods-can-you-freeze-table.html</guid>
+      <pubDate>Sun, 27 Dec 2026 08:17:00 +0100</pubDate>
+      <description>Can you freeze cream, ham, cheese or potato salad? A table of 20 foods: what changes after thawing, how to use them and how long they keep frozen.</description>
+    </item>
+    <item>
       <title>Cooking for one: 5 dinners from one shop with no waste</title>
       <link>https://shoppieapp.eu/en/blog/cooking-for-one-meal-plan.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/en/blog/cooking-for-one-meal-plan.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/en/blog/grocery-list-app-without-ads.html</guid>
       <pubDate>Thu, 10 Dec 2026 17:24:00 +0100</pubDate>
       <description>Find a grocery list app without ads or tracking: how to read App Store privacy labels, turn off app tracking on iPhone, and a checklist.</description>
-    </item>
-    <item>
-      <title>Grocery list in Reminders on iPhone: setup, sharing, fixes</title>
-      <link>https://shoppieapp.eu/en/blog/grocery-list-in-reminders-iphone.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/en/blog/grocery-list-in-reminders-iphone.html</guid>
-      <pubDate>Thu, 10 Dec 2026 17:23:00 +0100</pubDate>
-      <description>How to make a grocery list in Reminders on iPhone, share it with family, fix wrong categories, and when a dedicated grocery app is worth it.</description>
     </item>
   </channel>
 </rss>
