@@ -7,6 +7,13 @@
     <language>sk</language>
     <atom:link href="https://shoppieapp.eu/sk/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Ako dlho vydrží otvorené víno a šampanské? Tabuľka podľa druhu</title>
+      <link>https://shoppieapp.eu/sk/blog/ako-dlho-vydrzi-otvorene-vino.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/ako-dlho-vydrzi-otvorene-vino.html</guid>
+      <pubDate>Mon, 28 Dec 2026 08:17:00 +0100</pubDate>
+      <description>Ako dlho vydrží otvorené víno v chladničke: šumivé 1–3 dni, biele 2–3, červené 3–5, krabicové 3–4 týždne. Čo pomáha, prečo nie lyžička a čo so zvyškom.</description>
+    </item>
+    <item>
       <title>Dá sa to zamraziť? Tabuľka potravín: áno, nie, len na varenie</title>
       <link>https://shoppieapp.eu/sk/blog/da-sa-to-zamrazit-tabulka-potravin.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/da-sa-to-zamrazit-tabulka-potravin.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/nakupny-zoznam-podla-oddeleni-obchodu.html</guid>
       <pubDate>Thu, 10 Dec 2026 17:25:00 +0100</pubDate>
       <description>Nákupný zoznam podľa oddelení obchodu ušetrí čas aj nákupy navyše. Typické poradie oddelení v supermarkete, postup na papieri aj v iPhone.</description>
-    </item>
-    <item>
-      <title>Nákupný zoznam bez reklám: ako overiť aplikáciu v App Store</title>
-      <link>https://shoppieapp.eu/sk/blog/aplikacia-nakupny-zoznam-bez-reklam.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/aplikacia-nakupny-zoznam-bez-reklam.html</guid>
-      <pubDate>Thu, 10 Dec 2026 17:24:00 +0100</pubDate>
-      <description>Nákupný zoznam bez reklám a sledovania: ako čítať štítok súkromia v App Store, vypnúť sledovanie v iPhone a kontrolný zoznam pred stiahnutím.</description>
     </item>
   </channel>
 </rss>

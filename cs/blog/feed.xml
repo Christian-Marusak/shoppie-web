@@ -7,6 +7,13 @@
     <language>cs</language>
     <atom:link href="https://shoppieapp.eu/cs/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Jak dlouho vydrží otevřené víno a sekt? Tabulka podle druhu</title>
+      <link>https://shoppieapp.eu/cs/blog/jak-dlouho-vydrzi-otevrene-vino.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/jak-dlouho-vydrzi-otevrene-vino.html</guid>
+      <pubDate>Mon, 28 Dec 2026 08:17:00 +0100</pubDate>
+      <description>Jak dlouho vydrží otevřené víno v lednici: sekt 1–3 dny, bílé 2–3, červené 3–5, krabicové 3–4 týdny. Co pomáhá, proč ne lžička a co se zbytkem.</description>
+    </item>
+    <item>
       <title>Dá se to zamrazit? Tabulka potravin: ano, ne, jen na vaření</title>
       <link>https://shoppieapp.eu/cs/blog/da-se-to-zamrazit-tabulka-potravin.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/da-se-to-zamrazit-tabulka-potravin.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/nakupni-seznam-podle-oddeleni.html</guid>
       <pubDate>Thu, 10 Dec 2026 17:25:00 +0100</pubDate>
       <description>Nákupní seznam podle oddělení obchodu šetří čas i nákupy navíc. Typické pořadí oddělení v supermarketu, postup na papíře i v iPhonu.</description>
-    </item>
-    <item>
-      <title>Nákupní seznam bez reklam: jak prověřit aplikaci v App Storu</title>
-      <link>https://shoppieapp.eu/cs/blog/aplikace-nakupni-seznam-bez-reklam.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/aplikace-nakupni-seznam-bez-reklam.html</guid>
-      <pubDate>Thu, 10 Dec 2026 17:24:00 +0100</pubDate>
-      <description>Nákupní seznam bez reklam a sledování: jak číst štítek soukromí v App Storu, vypnout sledování v iPhonu a co zkontrolovat před stažením.</description>
     </item>
   </channel>
 </rss>

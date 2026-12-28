@@ -71,6 +71,7 @@
 - [Blog (Čeština)](https://shoppieapp.eu/cs/blog/)
 - [Blog (English)](https://shoppieapp.eu/en/blog/)
 - [Blog (Deutsch)](https://shoppieapp.eu/de/blog/)
+- [How Long Does Opened Wine Last? Table for Red, White, Bubbly](https://shoppieapp.eu/en/blog/how-long-does-opened-wine-last.html)
 - [What Foods Can You Freeze? Table: Yes, No and Cooking Only](https://shoppieapp.eu/en/blog/what-foods-can-you-freeze-table.html)
 - [Cooking for one: 5 dinners from one shop with no waste](https://shoppieapp.eu/en/blog/cooking-for-one-meal-plan.html)
 - [Leftover duck and goose: how long it keeps, freezing and recipes](https://shoppieapp.eu/en/blog/leftover-duck-goose-roast-pork.html)
@@ -100,7 +101,6 @@
 - [App to track food expiration dates – or a simple fridge list?](https://shoppieapp.eu/en/blog/track-food-expiration-dates-app.html)
 - [Recipe to grocery list: scale servings and plan the week](https://shoppieapp.eu/en/blog/recipe-to-grocery-list.html)
 - [Grocery list sorted by aisle: shop faster, buy less extra](https://shoppieapp.eu/en/blog/grocery-list-sorted-by-aisle.html)
-- [Grocery list app without ads: how to check the App Store](https://shoppieapp.eu/en/blog/grocery-list-app-without-ads.html)
 
 ## Food shelf life
 
