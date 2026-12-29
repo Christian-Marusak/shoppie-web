@@ -7,6 +7,13 @@
     <language>en</language>
     <atom:link href="https://shoppieapp.eu/en/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>No Spend January: food rules and a 7-day pantry meal plan</title>
+      <link>https://shoppieapp.eu/en/blog/no-spend-january-pantry-meal-plan.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/en/blog/no-spend-january-pantry-meal-plan.html</guid>
+      <pubDate>Tue, 29 Dec 2026 08:17:00 +0100</pubDate>
+      <description>No Spend January without going hungry: food rules that last, 7 dinners from your pantry, a 20-minute stock check and a table of what you really save.</description>
+    </item>
+    <item>
       <title>How Long Does Opened Wine Last? Table for Red, White, Bubbly</title>
       <link>https://shoppieapp.eu/en/blog/how-long-does-opened-wine-last.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/en/blog/how-long-does-opened-wine-last.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/en/blog/recipe-to-grocery-list.html</guid>
       <pubDate>Thu, 10 Dec 2026 17:26:00 +0100</pubDate>
       <description>Turn any recipe to grocery list in minutes: from a website, a cookbook or Grandma&#x27;s card. A table for scaling servings and how to combine recipes.</description>
-    </item>
-    <item>
-      <title>Grocery list sorted by aisle: shop faster, buy less extra</title>
-      <link>https://shoppieapp.eu/en/blog/grocery-list-sorted-by-aisle.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/en/blog/grocery-list-sorted-by-aisle.html</guid>
-      <pubDate>Thu, 10 Dec 2026 17:25:00 +0100</pubDate>
-      <description>A grocery list sorted by aisle saves time and cuts impulse buys. The typical supermarket aisle order, a paper template and how to do it on iPhone.</description>
     </item>
   </channel>
 </rss>
