@@ -153,9 +153,11 @@ def check(path):
             errors.append(f"[{l}] FAQ má {len(L['faq'])} otázok (3–5)")
         full = " ".join([L["summary"], L["body"]] + [q["q"] + " " + q["a"] for q in L["faq"]])
         words = len(text(full).split())
-        lo, hi = (800, 2200) if comparison else (550, 1000)
+        # "recipes": true = článok s celými receptami (suroviny a postup) smie mať do 1400 slov (používateľ 30. 12. 2026)
+        recipes = p.get("recipes") is True
+        lo, hi = (800, 2200) if comparison else (550, 1400) if recipes else (550, 1000)
         if not lo <= words <= hi:
-            errors.append(f"[{l}] dĺžka {words} slov (cieľ {'900–2000' if comparison else '600–900'})")
+            errors.append(f"[{l}] dĺžka {words} slov (cieľ {'900–2000' if comparison else '600–1400' if recipes else '600–900'})")
         tags = {t.lower() for t in re.findall(r"</?([a-zA-Z0-9]+)", L["body"])}
         bad = tags - ALLOWED_TAGS
         if bad:

@@ -276,6 +276,8 @@ Veľkej Británie u nás nemusia platiť (napr. vajcia sa v USA umývajú, v EÚ
 ## Štýl
 
 - Dĺžka **600–900 slov** na jazyk (vrátane zhrnutia a FAQ).
+  - Výnimka (používateľ 30. 12. 2026): článok, ktorý obsahuje celé recepty (suroviny a postup), má v JSON `"recipes": true`
+    a smie mať do 1 400 slov. Pole nepoužívaj na predĺženie iných článkov.
 - **Vykanie** v SK aj CS („skontrolujte“, „vaše zásoby“), o nás v množnom čísle („pripravili sme“).
   Nikdy tykanie. V angličtine prirodzené „you“.
 - Na začiatku `summary`: krátka, priama odpoveď (tú citujú AI prehľady). Potom úvodný odsek, 4–7 nadpisov `h2`,
