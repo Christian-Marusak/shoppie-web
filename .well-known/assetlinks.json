@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "eu.shoppieapp",
+      "sha256_cert_fingerprints": [
+        "BC:3D:2E:3A:36:46:92:2D:12:1D:55:08:95:22:B6:6B:FC:4E:04:07:26:EE:56:93:34:FD:90:26:66:51:A0:F1",
+        "3D:A6:50:7E:A3:6C:90:A4:B9:5C:15:48:31:43:98:C8:87:C4:46:5C:E1:33:42:0C:31:02:B5:0F:65:66:91:F7"
+      ]
+    }
+  }
+]

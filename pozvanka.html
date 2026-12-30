@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pozvánka do domácnosti – Shoppie</title>
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light dark">
+  <!--
+    Časť adresy za # je šifrovací kľúč domácnosti. Preto tu nesmie byť ŽIADNY JavaScript
+    (ani consent.js, Google Analytics či Clarity) a žiadne cudzie zdroje.
+    Stránka nepatrí do sitemap.xml, llms.txt, vyhľadávania na webe ani do navigácie.
+    Aplikácia pozná len presnú cestu /pozvanka: nepremenovať, nepresmerovať.
+  -->
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <style>
+    @font-face { font-family:"Plus Jakarta Sans"; src:url(/assets/fonts/plus-jakarta-sans-latin.woff2) format("woff2"); font-weight:400 800; font-display:swap; }
+    @font-face { font-family:"Plus Jakarta Sans"; src:url(/assets/fonts/plus-jakarta-sans-latin-ext.woff2) format("woff2"); font-weight:400 800; font-display:swap; unicode-range:U+0100-024F, U+1E00-1EFF; }
+    body { margin:0; padding:32px 20px; box-sizing:border-box; font-family:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif;
+      background:#F6F9F6; color:#12261A; line-height:1.55; }
+    main { max-width:520px; margin:0 auto; }
+    .logo { display:block; margin:0 auto 24px; border-radius:22px; }
+    section { background:#fff; border-radius:20px; padding:24px; margin:0 0 20px; box-shadow:0 8px 24px rgba(18,38,26,.06); }
+    h1, h2 { font-size:24px; line-height:1.25; margin:0 0 10px; }
+    p { color:#4B6354; margin:0 0 12px; }
+    ol { margin:0 0 18px; padding-left:24px; }
+    li { margin:6px 0; }
+    .btn { display:block; text-align:center; padding:14px 20px; border-radius:14px; background:#2E7540; color:#fff; font-weight:700; text-decoration:none; margin-bottom:18px; }
+    .btn:hover { text-decoration:underline; }
+    .note { font-size:15px; }
+    .note:last-child { margin-bottom:0; }
+    strong { color:#12261A; }
+    @media (prefers-color-scheme: dark) {
+      body { background:#0E1410; color:#F4F9F5; } section { background:#162019; box-shadow:none; }
+      p { color:#A9BFB0; } strong { color:#F4F9F5; } .btn { background:#9BE3A6; color:#0E1410; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <img class="logo" src="/assets/logo-128.webp" alt="Shoppie" width="88" height="88">
+    <section lang="sk">
+      <h1>Pozvánka do domácnosti v Shoppie</h1>
+      <p>Niekto vás pozval, aby ste mali spoločnú domácnosť v aplikácii Shoppie.</p>
+      <ol>
+        <li>Nainštalujte si Shoppie z Google Play.</li>
+        <li>Vráťte sa do správy s pozvánkou a ťuknite na odkaz ešte raz.</li>
+      </ol>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=eu.shoppieapp" rel="noreferrer">Otvoriť Google Play</a>
+      <p class="note"><strong>Už Shoppie máte?</strong> V Nastaveniach telefónu otvorte aplikáciu Shoppie a povoľte jej otváranie podporovaných odkazov. Potom ťuknite na odkaz v správe znova.</p>
+      <p class="note"><strong>Máte iPhone?</strong> Pozvánka zatiaľ funguje len medzi telefónmi s Androidom.</p>
+    </section>
+    <section lang="cs">
+      <h2>Pozvánka do domácnosti v Shoppie</h2>
+      <p>Někdo vás pozval, abyste měli společnou domácnost v aplikaci Shoppie.</p>
+      <ol>
+        <li>Nainstalujte si Shoppie z Google Play.</li>
+        <li>Vraťte se do zprávy s pozvánkou a klepněte na odkaz ještě jednou.</li>
+      </ol>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=eu.shoppieapp" rel="noreferrer">Otevřít Google Play</a>
+      <p class="note"><strong>Už Shoppie máte?</strong> V Nastavení telefonu otevřete aplikaci Shoppie a povolte jí otevírání podporovaných odkazů. Pak klepněte na odkaz ve zprávě znovu.</p>
+      <p class="note"><strong>Máte iPhone?</strong> Pozvánka zatím funguje jen mezi telefony s Androidem.</p>
+    </section>
+    <section lang="en">
+      <h2>Invitation to a household in Shoppie</h2>
+      <p>Someone has invited you to share a household in the Shoppie app.</p>
+      <ol>
+        <li>Install Shoppie from Google Play.</li>
+        <li>Go back to the message with the invitation and tap the link again.</li>
+      </ol>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=eu.shoppieapp" rel="noreferrer">Open Google Play</a>
+      <p class="note"><strong>Already have Shoppie?</strong> In your phone’s Settings, open the Shoppie app and allow it to open supported links. Then tap the link in the message again.</p>
+      <p class="note"><strong>Using an iPhone?</strong> For now, invitations only work between Android phones.</p>
+    </section>
+    <section lang="de">
+      <h2>Einladung in einen Haushalt in Shoppie</h2>
+      <p>Jemand hat Sie eingeladen, einen gemeinsamen Haushalt in der App Shoppie zu nutzen.</p>
+      <ol>
+        <li>Installieren Sie Shoppie aus Google Play.</li>
+        <li>Gehen Sie zurück zur Nachricht mit der Einladung und tippen Sie noch einmal auf den Link.</li>
+      </ol>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=eu.shoppieapp" rel="noreferrer">Google Play öffnen</a>
+      <p class="note"><strong>Haben Sie Shoppie schon?</strong> Öffnen Sie in den Einstellungen des Telefons die App Shoppie und erlauben Sie ihr, unterstützte Links zu öffnen. Tippen Sie dann erneut auf den Link in der Nachricht.</p>
+      <p class="note"><strong>Haben Sie ein iPhone?</strong> Die Einladung funktioniert derzeit nur zwischen Android-Handys.</p>
+    </section>
+  </main>
+</body>
+</html>
