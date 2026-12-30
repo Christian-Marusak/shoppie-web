@@ -1721,6 +1721,10 @@ main:has(.get-app) ~ .site-footer .store-pair { display: none; }
 .gf-buttons .btn { min-width: 96px; }
 .gf-note { font-size: 13px; color: var(--text-2); margin: 10px 0 0; }
 .gf-thanks { margin: 0; font-weight: 600; }
+/* Ankety pod článkami (30. 12. 2026) */
+.article-poll .ap-next { margin: 0 0 6px; }
+.article-poll .gf-q:focus, .article-poll .gf-thanks:focus { outline: none; }
+@media (max-width: 560px) { .article-poll .gf-buttons:not(:has(> :nth-child(3))) .btn { flex: 1; } .article-poll .gf-buttons:has(> :nth-child(3)) .btn { width: 100%; } }
 .rm-survey { max-width: 640px; margin: 36px auto 0; padding: 24px; }
 .rm-survey fieldset { border: 0; margin: 0; padding: 0; }
 .rm-survey legend { padding: 0; }

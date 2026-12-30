@@ -295,9 +295,9 @@
       box.addEventListener('click', function (e) {
         var b = e.target.closest && e.target.closest('button');
         if (!b) return;
-        if (b.dataset.v === 'yes') { track('guide_feedback', { helpful: 'yes', page_path: location.pathname }); LS(key, 'yes'); thanks(); return; }
+        if (b.dataset.v === 'yes') { track('guide_feedback', { helpful: 'yes', question: 'Pomohol návod?', answer: 'Áno', page_path: location.pathname }); LS(key, 'yes'); thanks(); return; }
         if (b.dataset.v === 'no') {
-          track('guide_feedback', { helpful: 'no', page_path: location.pathname }); LS(key, 'no');
+          track('guide_feedback', { helpful: 'no', question: 'Pomohol návod?', answer: 'Nie', page_path: location.pathname }); LS(key, 'no');
           box.innerHTML = '<p class="gf-q">' + G[3] + '</p><div class="gf-buttons gf-reasons">' + G[4].map(function (t, i) {
             return '<button type="button" class="btn btn-secondary" data-r="' + ['no_answer', 'app_differs', 'too_complicated', 'not_working'][i] + '">' + t + '</button>';
           }).join('') + '</div>';
@@ -323,6 +323,7 @@
     }[lang];
     if (!S) return;
     var keys = ['android', 'apple_watch', 'budget', 'meal_plan', 'price_compare', 'recipes'];
+    var S_SK = { android: 'Verzia pre Android', apple_watch: 'Apple Watch', budget: 'Mesačný rozpočet', meal_plan: 'Plán jedál', price_compare: 'Porovnanie cien', recipes: 'Viac receptov' };
     slot.className = 'rm-survey card';
     function thanks() { slot.innerHTML = '<h3>' + S[0] + '</h3><p class="gf-thanks" role="status" tabindex="-1">' + S[4] + '</p>'; }
     if (LS('shoppie-survey')) { thanks(); return; }
@@ -334,11 +335,67 @@
       e.preventDefault();
       var picked = [].slice.call(slot.querySelectorAll('input:checked')).map(function (i) { return i.value; });
       if (!picked.length) { slot.querySelector('.survey-err').textContent = S[5]; return; }
-      picked.forEach(function (k) { track('survey_vote', { choice: k }); });
+      picked.forEach(function (k) { track('survey_vote', { choice: k, question: 'Čo chcú v Shoppie (úvodná stránka)', answer: S_SK[k] || k }); });
       LS('shoppie-survey', picked.join(','));
       thanks();
       slot.querySelector('.gf-thanks').focus();
     });
+  })();
+
+  // Ankety pod článkami blogu (30. 12. 2026, pokyn používateľa): vždy jedna otázka, odpoveď sa odošle ťuknutím a ukáže sa ďalšia.
+  // Udalosť article_poll; question a answer sú vždy po slovensky (vo všetkých jazykoch webu), aby boli v GA čitateľné a spočítali sa spolu.
+  (function articlePolls() {
+    var art = document.querySelector('main.post article');
+    if (!art) return;
+    var P = {
+      sk: { label: 'Krátka otázka', note: 'Nepýtame sa na meno ani e-mail.', next: 'Ďakujeme! Ešte jedna otázka:', done: 'Ďakujeme, vaše odpovede nám pomôžu.',
+        wish: ['Čo by vám pri nákupoch najviac pomohlo?', 'Porovnanie cien medzi obchodmi', 'Plán jedál na týždeň', 'Mesačný rozpočet', 'Verzia pre Android'],
+        list: ['Ako si doma píšete nákupný zoznam?', 'Na papier', 'Do mobilu', 'Držím ho v hlave', 'Nepíšem si ho'],
+        found: ['Našli ste v článku, čo ste hľadali?', 'Áno', 'Nie'] },
+      cs: { label: 'Krátká otázka', note: 'Neptáme se na jméno ani e-mail.', next: 'Děkujeme! Ještě jedna otázka:', done: 'Děkujeme, vaše odpovědi nám pomohou.',
+        wish: ['Co by vám při nákupech nejvíc pomohlo?', 'Porovnání cen mezi obchody', 'Plán jídel na týden', 'Měsíční rozpočet', 'Verze pro Android'],
+        list: ['Jak si doma píšete nákupní seznam?', 'Na papír', 'Do mobilu', 'Držím ho v hlavě', 'Nepíšu si ho'],
+        found: ['Našli jste v článku, co jste hledali?', 'Ano', 'Ne'] },
+      en: { label: 'Quick question', note: 'We don’t ask for your name or email.', next: 'Thank you! One more question:', done: 'Thank you, your answers help us.',
+        wish: ['What would help you most with grocery shopping?', 'Comparing prices between shops', 'A weekly meal plan', 'A monthly budget', 'An Android version'],
+        list: ['How do you write your shopping list?', 'On paper', 'On my phone', 'I keep it in my head', 'I don’t make one'],
+        found: ['Did you find what you were looking for?', 'Yes', 'No'] },
+      de: { label: 'Kurze Frage', note: 'Wir fragen nicht nach Namen oder E-Mail.', next: 'Danke! Noch eine Frage:', done: 'Danke, Ihre Antworten helfen uns.',
+        wish: ['Was würde Ihnen beim Einkaufen am meisten helfen?', 'Preisvergleich zwischen Geschäften', 'Essensplan für die Woche', 'Ein Monatsbudget', 'Eine Android-Version'],
+        list: ['Wie schreiben Sie Ihre Einkaufsliste?', 'Auf Papier', 'Auf dem Handy', 'Ich habe sie im Kopf', 'Ich schreibe keine'],
+        found: ['Haben Sie im Artikel gefunden, was Sie gesucht haben?', 'Ja', 'Nein'] }
+    }[lang];
+    if (!P) return;
+    var GA = {
+      wish: ['Čo by pomohlo pri nákupoch', 'Porovnanie cien', 'Plán jedál', 'Mesačný rozpočet', 'Verzia pre Android'],
+      list: ['Ako si píšu nákupný zoznam', 'Na papier', 'Do mobilu', 'V hlave', 'Nepíšu si ho'],
+      found: ['Našli v článku, čo hľadali', 'Áno', 'Nie']
+    };
+    // Prvé dve otázky dostane každý raz pre celý web, tretiu raz pri každom článku.
+    function key(q) { return 'shoppie-poll-' + q + (q === 'found' ? ':' + location.pathname : ''); }
+    var queue = ['wish', 'list', 'found'].filter(function (q) { return !LS(key(q)); });
+    if (!queue.length) return;
+    var box = document.createElement('section');
+    box.className = 'guide-feedback article-poll card';
+    box.setAttribute('aria-label', P.label);
+    function ask(first) {
+      var q = queue[0];
+      box.innerHTML = (first ? '' : '<p class="gf-note ap-next">' + P.next + '</p>') + '<p class="gf-q" tabindex="-1">' + P[q][0] + '</p><div class="gf-buttons">' +
+        P[q].slice(1).map(function (t, i) { return '<button type="button" class="btn btn-secondary" data-i="' + (i + 1) + '">' + t + '</button>'; }).join('') +
+        '</div><p class="gf-note">' + P.note + '</p>';
+    }
+    box.addEventListener('click', function (e) {
+      var b = e.target.closest && e.target.closest('button');
+      if (!b || !queue.length) return;
+      var q = queue.shift(), i = +b.dataset.i;
+      track('article_poll', { question: GA[q][0], answer: GA[q][i], page_path: location.pathname });
+      LS(key(q), '1');
+      if (queue.length) { ask(false); box.querySelector('.gf-q').focus({ preventScroll: true }); }
+      else { box.innerHTML = '<p class="gf-thanks" role="status" tabindex="-1">' + P.done + '</p>'; box.querySelector('.gf-thanks').focus({ preventScroll: true }); }
+    });
+    ask(true);
+    var before = art.querySelector('.food-note') || art.querySelector('.post-cta');
+    if (before) before.parentNode.insertBefore(box, before); else art.appendChild(box);
   })();
 
   // Kliknutie na App Store (len aplikácia Shoppie) → app_store_click; campaign = parameter ct (napr. web-home-hero-de).
