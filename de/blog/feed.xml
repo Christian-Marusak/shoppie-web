@@ -7,6 +7,13 @@
     <language>de</language>
     <atom:link href="https://shoppieapp.eu/de/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Geöffneter Joghurt: Wie lange haltbar? Auch Quark und Topfen</title>
+      <link>https://shoppieapp.eu/de/blog/joghurt-geoeffnet-haltbar.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/de/blog/joghurt-geoeffnet-haltbar.html</guid>
+      <pubDate>Wed, 30 Dec 2026 08:16:00 +0100</pubDate>
+      <description>Wie lange ist geöffneter Joghurt haltbar? Fristen aus europäischen Quellen, Molke oder Schimmel, die richtige Bechergröße und Quark einfrieren.</description>
+    </item>
+    <item>
       <title>Vorräte aufbrauchen im Januar: Regeln und 7 Tage Essensplan</title>
       <link>https://shoppieapp.eu/de/blog/vorraete-aufbrauchen-januar-essensplan.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/de/blog/vorraete-aufbrauchen-januar-essensplan.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/de/blog/einkaufsliste-aus-rezept.html</guid>
       <pubDate>Thu, 10 Dec 2026 17:26:00 +0100</pubDate>
       <description>Einkaufsliste nach Rezept in wenigen Minuten: aus dem Netz, dem Kochbuch oder Omas Rezeptkarte. Mit Tabelle zum Umrechnen der Portionen.</description>
-    </item>
-    <item>
-      <title>Einkaufsliste nach Laden sortieren: schneller einkaufen</title>
-      <link>https://shoppieapp.eu/de/blog/einkaufsliste-nach-laden-sortieren.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/de/blog/einkaufsliste-nach-laden-sortieren.html</guid>
-      <pubDate>Thu, 10 Dec 2026 17:25:00 +0100</pubDate>
-      <description>Einkaufsliste nach Laden sortieren spart Zeit und Spontankäufe. Die typische Reihenfolge im Supermarkt, eine Vorlage auf Papier und das iPhone.</description>
     </item>
   </channel>
 </rss>

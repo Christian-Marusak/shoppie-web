@@ -7,6 +7,13 @@
     <language>en</language>
     <atom:link href="https://shoppieapp.eu/en/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Opened Yogurt and Quark: How Many Days in the Fridge?</title>
+      <link>https://shoppieapp.eu/en/blog/how-long-does-yogurt-last-after-opening.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/en/blog/how-long-does-yogurt-last-after-opening.html</guid>
+      <pubDate>Wed, 30 Dec 2026 08:16:00 +0100</pubDate>
+      <description>How long is opened yogurt good for? Times from European sources, whey vs. mould, how big a tub to open, and how to freeze quark.</description>
+    </item>
+    <item>
       <title>No Spend January: food rules and a 7-day pantry meal plan</title>
       <link>https://shoppieapp.eu/en/blog/no-spend-january-pantry-meal-plan.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/en/blog/no-spend-january-pantry-meal-plan.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/en/blog/track-food-expiration-dates-app.html</guid>
       <pubDate>Thu, 10 Dec 2026 17:27:00 +0100</pubDate>
       <description>An app to track food expiration dates, a fridge list or a marker pen? Four ways to know what you have at home, plus the first in, first out rule.</description>
-    </item>
-    <item>
-      <title>Recipe to grocery list: scale servings and plan the week</title>
-      <link>https://shoppieapp.eu/en/blog/recipe-to-grocery-list.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/en/blog/recipe-to-grocery-list.html</guid>
-      <pubDate>Thu, 10 Dec 2026 17:26:00 +0100</pubDate>
-      <description>Turn any recipe to grocery list in minutes: from a website, a cookbook or Grandma&#x27;s card. A table for scaling servings and how to combine recipes.</description>
     </item>
   </channel>
 </rss>

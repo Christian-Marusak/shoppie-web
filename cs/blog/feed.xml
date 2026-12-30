@@ -7,6 +7,13 @@
     <language>cs</language>
     <atom:link href="https://shoppieapp.eu/cs/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Jak dlouho vydrží otevřený jogurt a tvaroh v lednici</title>
+      <link>https://shoppieapp.eu/cs/blog/jak-dlouho-vydrzi-otevreny-jogurt-a-tvaroh.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/jak-dlouho-vydrzi-otevreny-jogurt-a-tvaroh.html</guid>
+      <pubDate>Wed, 30 Dec 2026 08:16:00 +0100</pubDate>
+      <description>Jak dlouho vydrží otevřený jogurt a tvaroh: lhůty podle evropských zdrojů, syrovátka vs. plíseň, výpočet velkého balení a mrazení tvarohu.</description>
+    </item>
+    <item>
       <title>No spend challenge v lednu: pravidla a 7 dní jídla ze zásob</title>
       <link>https://shoppieapp.eu/cs/blog/no-spend-challenge-leden-jidlo-ze-zasob.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/no-spend-challenge-leden-jidlo-ze-zasob.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/prehled-potravin-doma.html</guid>
       <pubDate>Thu, 10 Dec 2026 17:27:00 +0100</pubDate>
       <description>Přehled potravin doma bez chaosu: seznam zásob, fixa na obalech, pravidlo „první dovnitř, první ven“ a Spotřeba v Shoppie. Méně vyhozeného jídla.</description>
-    </item>
-    <item>
-      <title>Nákupní seznam z receptu: postup, přepočet porcí a týden</title>
-      <link>https://shoppieapp.eu/cs/blog/nakupni-seznam-z-receptu.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/nakupni-seznam-z-receptu.html</guid>
-      <pubDate>Thu, 10 Dec 2026 17:26:00 +0100</pubDate>
-      <description>Nákupní seznam z receptu za pár minut: z webu, kuchařky i receptu od babičky. Tabulka pro přepočet porcí a jak spojit víc receptů najednou.</description>
     </item>
   </channel>
 </rss>
