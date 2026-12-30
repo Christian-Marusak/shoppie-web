@@ -34,6 +34,7 @@
   <link rel="preload" href="../assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <script src="../assets/xmas.js" defer></script>
   <script src="../assets/consent.js" defer></script>
+  <script src="../assets/search.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Zum Inhalt springen</a>
@@ -43,6 +44,7 @@
     <nav class="main-nav" aria-label="Hauptmenü"><a href="./">Startseite</a><a href="funkcie/">Funktionen</a><a href="navody/">Anleitungen</a><a href="blog/">Blog</a><a href="nastroje/">Tools</a><a href="trvanlivost/">Haltbarkeit</a><a href="support.html">Hilfe</a></nav>
     <div class="header-end">
       <a class="nav-get" href="https://apps.apple.com/de/app/id6832107172?l=de&amp;pt=129726386&amp;ct=web-head-de&amp;mt=8">Laden<span class="sr-only"> – Laden im App Store</span></a>
+      <button type="button" class="search-btn" aria-label="Website durchsuchen"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></button>
       <nav class="lang-dd" aria-label="Sprache">
         <button type="button" class="lang-btn" aria-controls="lang-list" aria-expanded="false" aria-label="Sprache: Deutsch">DE</button>
         <ul class="lang" id="lang-list">
@@ -121,7 +123,7 @@
       <ul><li>Wir messen, wie die Website genutzt wird, um sie zu verbessern. Cookies werden nur gespeichert, wenn Sie im Banner auf „Akzeptieren“ klicken.</li><li>Wenn Sie auf „Ablehnen“ klicken oder das Banner offen lassen, speichern wir keine Cookies. Google erhält nur einfache Signale ohne Cookies – zum Beispiel, dass jemand eine Seite geöffnet oder auf App Store getippt hat. Daraus erfährt Google nicht, wer Sie sind, und kann Ihre Besuche nicht verknüpfen. Microsoft Clarity startet dann gar nicht.</li><li>Wir fragen nicht nach Namen oder E-Mail. Wir verkaufen keine Daten und nutzen sie nicht für Werbung.</li></ul>
       <h3>Was wir messen</h3>
       <p>Nach „Akzeptieren“ mit Cookies, ohne Einwilligung nur als Signale ohne Cookies:</p>
-      <ul><li>welche Seiten Sie ansehen, woher Sie kommen, Ihren ungefähren Standort (Stadt, Land) und die Art von Gerät und Browser,</li><li>was Sie anklicken: Links im Menü, in der Fußzeile und empfohlene Artikel, die Sprachauswahl, die Schaltflächen App Store und Google Play, E-Mail und soziale Netzwerke,</li><li>wie weit Sie eine Seite lesen und ob Sie ein Video starten,</li><li>Antworten auf „Hat Ihnen diese Anleitung geholfen?“ und Stimmen in Umfragen (auf der Startseite und unter Artikeln),</li><li>in den Tools: bei der Haltbarkeit, welches Lebensmittel aus der Liste Sie gefunden haben (nicht, was Sie eintippen); im Rechner für Lebensmittelabfälle die Personenzahl im Haushalt, die ungefähren Ausgaben und das Ergebnis; bei Rezept → Liste die Anzahl der Zutaten,</li><li>die Adresse einer Seite, die es nicht gibt (Fehler 404), und die Seite, von der Sie kamen – damit wir fehlerhafte Links reparieren können.</li></ul>
+      <ul><li>welche Seiten Sie ansehen, woher Sie kommen, Ihren ungefähren Standort (Stadt, Land) und die Art von Gerät und Browser,</li><li>was Sie anklicken: Links im Menü, in der Fußzeile und empfohlene Artikel, die Sprachauswahl, die Schaltflächen App Store und Google Play, E-Mail und soziale Netzwerke,</li><li>wie weit Sie eine Seite lesen und ob Sie ein Video starten,</li><li>Antworten auf „Hat Ihnen diese Anleitung geholfen?“ und Stimmen in Umfragen (auf der Startseite und unter Artikeln),</li><li>wonach Sie auf der Website suchen und wie viele Treffer es gab – nur nach „Akzeptieren“; E-Mail-Adressen, Webadressen und lange Zahlen senden wir nicht,</li><li>in den Tools: bei der Haltbarkeit, welches Lebensmittel aus der Liste Sie gefunden haben (nicht, was Sie eintippen); im Rechner für Lebensmittelabfälle die Personenzahl im Haushalt, die ungefähren Ausgaben und das Ergebnis; bei Rezept → Liste die Anzahl der Zutaten,</li><li>die Adresse einer Seite, die es nicht gibt (Fehler 404), und die Seite, von der Sie kamen – damit wir fehlerhafte Links reparieren können.</li></ul>
       <h3>Welche Dienste wir nutzen</h3>
       <div class="table-wrap"><table><tr><th>Dienst</th><th>Wofür</th><th>Wann</th><th>Wie lange</th></tr>
       <tr><td>GitHub Pages (GitHub, Inc., USA)</td><td>Damit die Website angezeigt wird und vor Angriffen geschützt ist. GitHub sieht dabei technische Daten wie die IP-Adresse.</td><td>immer</td><td>von GitHub nicht angegeben</td></tr>

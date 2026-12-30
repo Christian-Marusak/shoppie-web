@@ -347,3 +347,8 @@ Odhad nákupu je vždy len orientačný.
 ## Odkaz na App Store
 
 Šablóna pridá na koniec článku kartu „Vyskúšajte Shoppie“ s odznakom App Store sama. Do textu ho nepridávaj.
+
+## Vyhľadávanie na webe (30. 12. 2026)
+
+Lupa v hlavičke a pole na blogu (`assets/search.js`). Zoznam stránok `<jazyk>/blog/search.json` vytvára `build.py`
+automaticky na konci (`_blog/search_index.py`), nič sa nepridáva ručne – pri commite článku ho len pribaľte.

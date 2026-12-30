@@ -35,6 +35,7 @@
   <link rel="preload" href="../assets/fonts/plus-jakarta-sans-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
   <script src="../assets/xmas.js" defer></script>
   <script src="../assets/consent.js" defer></script>
+  <script src="../assets/search.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Přeskočit na obsah</a>
@@ -44,6 +45,7 @@
     <nav class="main-nav" aria-label="Hlavní menu"><a href="./">Úvod</a><a href="funkcie/">Funkce</a><a href="navody/">Návody</a><a href="blog/">Blog</a><a href="nastroje/">Nástroje</a><a href="trvanlivost/">Trvanlivost</a><a href="support.html">Podpora</a></nav>
     <div class="header-end">
       <a class="nav-get" href="https://apps.apple.com/cz/app/id6832107172?l=cs&amp;pt=129726386&amp;ct=web-head-cs&amp;mt=8">Stáhnout<span class="sr-only"> – Stáhnout v App Store</span></a>
+      <button type="button" class="search-btn" aria-label="Hledat na webu"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></button>
       <nav class="lang-dd" aria-label="Jazyk">
         <button type="button" class="lang-btn" aria-controls="lang-list" aria-expanded="false" aria-label="Jazyk: Čeština">CS</button>
         <ul class="lang" id="lang-list">
@@ -122,7 +124,7 @@
       <ul><li>Měříme, jak se web používá, abychom ho mohli zlepšovat. Cookies se uloží jen když v liště kliknete na „Přijmout“.</li><li>Když kliknete na „Odmítnout“ nebo lištu nezavřete, neukládáme žádné cookies. Google dostane jen základní signály bez cookies – například že někdo otevřel stránku nebo klikl na tlačítko App Store. Podle nich neví, kdo jste, ani nespojí vaše návštěvy. Microsoft Clarity se tehdy vůbec nespustí.</li><li>Neptáme se na jméno ani e-mail. Údaje neprodáváme a nepoužíváme k reklamě.</li></ul>
       <h3>Co měříme</h3>
       <p>Po „Přijmout“ s cookies, bez souhlasu jen jako signály bez cookies:</p>
-      <ul><li>které stránky si prohlédnete, odkud jste přišli, přibližnou polohu (město, zemi) a typ zařízení a prohlížeče,</li><li>na co kliknete: odkazy v menu, v patičce a doporučené články, výběr jazyka, tlačítka App Store a Google Play, e-mail a sociální sítě,</li><li>jak daleko stránku přečtete a zda spustíte video,</li><li>odpovědi na otázku „Pomohl vám tento návod?“ a hlasy v anketách (na úvodní stránce a pod články),</li><li>v nástrojích: v Trvanlivosti, kterou potravinu ze seznamu jste našli (ne to, co napíšete), v kalkulačce plýtvání počet lidí v domácnosti, přibližnou útratu a výsledek, v nástroji Recept → seznam počet položek,</li><li>adresu stránky, která neexistuje (chyba 404), a stránku, ze které jste na ni přišli – abychom opravili špatné odkazy.</li></ul>
+      <ul><li>které stránky si prohlédnete, odkud jste přišli, přibližnou polohu (město, zemi) a typ zařízení a prohlížeče,</li><li>na co kliknete: odkazy v menu, v patičce a doporučené články, výběr jazyka, tlačítka App Store a Google Play, e-mail a sociální sítě,</li><li>jak daleko stránku přečtete a zda spustíte video,</li><li>odpovědi na otázku „Pomohl vám tento návod?“ a hlasy v anketách (na úvodní stránce a pod články),</li><li>co hledáte ve vyhledávání na webu a kolik výsledků jste našli – jen po „Přijmout“; e-maily, webové adresy a dlouhá čísla neposíláme,</li><li>v nástrojích: v Trvanlivosti, kterou potravinu ze seznamu jste našli (ne to, co napíšete), v kalkulačce plýtvání počet lidí v domácnosti, přibližnou útratu a výsledek, v nástroji Recept → seznam počet položek,</li><li>adresu stránky, která neexistuje (chyba 404), a stránku, ze které jste na ni přišli – abychom opravili špatné odkazy.</li></ul>
       <h3>Jaké služby používáme</h3>
       <div class="table-wrap"><table><tr><th>Služba</th><th>K čemu</th><th>Kdy</th><th>Jak dlouho</th></tr>
       <tr><td>GitHub Pages (GitHub, Inc., USA)</td><td>Aby se web zobrazil a byl chráněn před útoky. GitHub přitom vidí technické údaje, například IP adresu.</td><td>vždy</td><td>GitHub to neuvádí</td></tr>

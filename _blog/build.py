@@ -299,6 +299,11 @@ def add_heading_ids(body):
 SHELF_NAV = {"sk": "Trvanlivosť", "cs": "Trvanlivost", "en": "Shelf life", "de": "Haltbarkeit"}
 
 
+# Vyhľadávanie (30. 12. 2026): lupa v hlavičke a pole na blogu; logika v assets/search.js, zoznam stránok v search_index.py
+SEARCH = {"sk": "Hľadať na webe", "cs": "Hledat na webu", "en": "Search the website", "de": "Website durchsuchen"}
+SEARCH_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>'
+
+
 def header(lang, current, alt_links, up):
     t = T[lang]
     # Vlna 2 (10. 12. 2026): tlačidlo „Stiahnuť“ v mobilnom menu (ct=web-nav-<jazyk>) a na širokej obrazovke (ct=web-head-<jazyk>)
@@ -330,6 +335,7 @@ def header(lang, current, alt_links, up):
     <nav class="main-nav" aria-label="{t['menu']}">{nav}</nav>
     <div class="header-end">
       <a class="nav-get" href="{e(store_link(lang, f'web-head-{lang}'))}">{get}<span class="sr-only"> – {t['badge_alt']}</span></a>
+      <button type="button" class="search-btn" aria-label="{SEARCH[lang]}">{SEARCH_SVG}</button>
       <nav class="lang-dd" aria-label="{t['lang_label']}">
         <button type="button" class="lang-btn" aria-controls="lang-list" aria-expanded="false" aria-label="{t['lang_label']}: {t['names'][lang]}">{lang.upper()}</button>
         <ul class="lang" id="lang-list">
@@ -533,6 +539,7 @@ def head(lang, title, desc, canonical, alternates, og_type, extra="", up="../", 
 {xdef}{rss}  <link rel="stylesheet" href="{a}assets/style.css">
 {preload}  <script src="{a}assets/xmas.js" defer></script>
   <script src="{a}assets/consent.js" defer></script>
+  <script src="{a}assets/search.js" defer></script>
 {extra}</head>
 <body>
 """
@@ -922,7 +929,12 @@ def build_index(posts, lang):
   <div class="wrap">
     <p class="eyebrow">{t['blog_eyebrow']}</p>
     <h1>{t['blog']}</h1>
-    <p class="lead">{t['blog_lead']}</p>{cats_html}
+    <p class="lead">{t['blog_lead']}</p>
+    <div class="blog-search">
+      <form class="search-form" role="search">{SEARCH_SVG}<input type="search" aria-label="{SEARCH[lang]}" enterkeyhint="search" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="80"></form>
+      <p class="sr-status" role="status"></p>
+      <div class="sr-box"></div>
+    </div>{cats_html}
     <ul class="post-list">{cards}</ul>
     <p class="post-empty">{t['empty']}</p>
   </div>
@@ -1120,6 +1132,9 @@ def sync_static_header_footer():
             alt = {l: f"../{l}/{page}" for l in LANGS}
             new = re.sub(r'<a class="skip" href="#main">.*?</header>', lambda m: header(lang, cur.get(name, ""), alt, ""), s, count=1, flags=re.S)
             new = re.sub(r'<footer class="site-footer">.*?</footer>', lambda m: footer(lang, ""), new, count=1, flags=re.S)
+            if "assets/search.js" not in new:
+                new = new.replace('  <script src="../assets/consent.js" defer></script>\n',
+                                  '  <script src="../assets/consent.js" defer></script>\n  <script src="../assets/search.js" defer></script>\n', 1)
             if name in APPSTORE_PAGES:
                 # Stránky, na ktoré odkazuje App Store (podpora, prístupnosť, súkromie) – žiadny odkaz na príspevky
                 # (pravidlá Apple 3.1.1/3.1.3: recenzent by to mohol brať ako odkaz na platbu mimo App Store)
@@ -1167,6 +1182,8 @@ def main():
     g_lastmod = {**g_lastmod, **f_lastmod, **t_lastmod, **fd_lastmod, **k_lastmod}
     (ROOT / "sitemap.xml").write_text(build_sitemap(pub, g_groups, g_lastmod), encoding="utf-8")
     (ROOT / "llms.txt").write_text(build_llms(pub, guides, features, tools, foods), encoding="utf-8")
+    import search_index
+    search_index.build_all()  # musí byť posledné – číta hotové stránky
     drafts = [p["id"] for p in posts if p.get("draft")]
     print(f"Hotovo: {len(pub)} zverejnených článkov" + (f", koncepty: {', '.join(drafts)}" if drafts else ""))
 
