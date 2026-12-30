@@ -569,7 +569,7 @@ html.xmas body::after {
 .post-toc li { margin: 3px 0; }
 .post-body { font-size: 18px; line-height: 1.65; }
 .post-body h2 { font-size: clamp(23px, 3.6vw, 28px); margin: 36px 0 12px; scroll-margin-top: 72px; }
-.post-body h3 { font-size: 20px; margin: 26px 0 8px; }
+.post-body h3 { font-size: 20px; margin: 26px 0 8px; scroll-margin-top: 72px; }
 .post-body p, .post-body ul, .post-body ol { margin: 0 0 16px; }
 .post-body li { margin: 6px 0; }
 .post-body blockquote { margin: 0 0 16px; padding: 12px 18px; border-left: 4px solid var(--line); color: var(--text-2); }
