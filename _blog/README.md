@@ -289,6 +289,11 @@ Veľkej Británie u nás nemusia platiť (napr. vajcia sa v USA umývajú, v EÚ
     (Štatistický úrad SR, ČSÚ, Eurostat, ministerstvá, spotrebiteľské organizácie),
   - porovnania a postupy daj do tabuľky alebo číslovaného zoznamu,
   - dátum článku nikdy umelo neposúvaj.
+- **Článok musí splniť, čo sľubuje (pokyn používateľa 30. 12. 2026).** Čo sľubuje nadpis, popis, medzinadpis alebo tabuľka,
+  to musí v článku naozaj byť, alebo tam musí viesť odkaz. Pred zverejnením to skontroluj v každom jazyku.
+  - „Recept“ znamená suroviny s množstvami aj postup. Samotný názov jedla nestačí. Ak recepty nepíšeš, píš „nápady na jedlá“.
+  - Názvy jedál v tabuľke odkazujú na recept nižšie (`<h3 id="recept-…">` a `<a href="#recept-…">`).
+  - Vzor: `_blog/posts/2026-12-25-zvysky-z-kacice-husi-krkovicky.json`.
 - Hlavné kľúčové slovo v nadpise, v popise, v zhrnutí a v prvom odseku. Prirodzene, žiadne „vypchávanie“.
 - Konkrétne a užitočné rady. Žiadne vymyslené štatistiky. Ak uvádzaš číslo alebo fakt, musí byť z dôveryhodného
   zdroja a pridaj naň odkaz.
