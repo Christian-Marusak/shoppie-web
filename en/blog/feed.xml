@@ -7,6 +7,13 @@
     <language>en</language>
     <atom:link href="https://shoppieapp.eu/en/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Reduced to clear food: what to buy and what to freeze that day</title>
+      <link>https://shoppieapp.eu/en/blog/reduced-to-clear-food-what-to-buy-and-freeze.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/en/blog/reduced-to-clear-food-what-to-buy-and-freeze.html</guid>
+      <pubDate>Thu, 31 Dec 2026 08:20:00 +0100</pubDate>
+      <description>Reduced to clear food near its date: what is worth buying, what to freeze the same day, EU rules on use by dates and when a discount really saves money.</description>
+    </item>
+    <item>
       <title>Opened Yogurt and Quark: How Many Days in the Fridge?</title>
       <link>https://shoppieapp.eu/en/blog/how-long-does-yogurt-last-after-opening.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/en/blog/how-long-does-yogurt-last-after-opening.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/en/blog/household-essentials-list.html</guid>
       <pubDate>Thu, 10 Dec 2026 17:28:00 +0100</pubDate>
       <description>A household essentials list by category, a table of how often to restock, and how to work out how long a pack of detergent lasts. Plus regular restocking.</description>
-    </item>
-    <item>
-      <title>App to track food expiration dates – or a simple fridge list?</title>
-      <link>https://shoppieapp.eu/en/blog/track-food-expiration-dates-app.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/en/blog/track-food-expiration-dates-app.html</guid>
-      <pubDate>Thu, 10 Dec 2026 17:27:00 +0100</pubDate>
-      <description>An app to track food expiration dates, a fridge list or a marker pen? Four ways to know what you have at home, plus the first in, first out rule.</description>
     </item>
   </channel>
 </rss>

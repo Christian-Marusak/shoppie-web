@@ -7,6 +7,13 @@
     <language>de</language>
     <atom:link href="https://shoppieapp.eu/de/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Lebensmittel kurz vor MHD kaufen: was lohnt sich, was einfrieren</title>
+      <link>https://shoppieapp.eu/de/blog/lebensmittel-kurz-vor-mhd-kaufen.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/de/blog/lebensmittel-kurz-vor-mhd-kaufen.html</guid>
+      <pubDate>Thu, 31 Dec 2026 08:20:00 +0100</pubDate>
+      <description>Lebensmittel kurz vor MHD kaufen: Tabelle, was sich lohnt und was Sie sofort einfrieren, was nach dem Verbrauchsdatum gilt und wann ein Rabatt wirklich spart.</description>
+    </item>
+    <item>
       <title>Geöffneter Joghurt: Wie lange haltbar? Auch Quark und Topfen</title>
       <link>https://shoppieapp.eu/de/blog/joghurt-geoeffnet-haltbar.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/de/blog/joghurt-geoeffnet-haltbar.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/de/blog/vorratsliste-lebensmittel-app.html</guid>
       <pubDate>Thu, 10 Dec 2026 17:27:00 +0100</pubDate>
       <description>Vorratsliste Lebensmittel App oder Papier? So behalten Sie den Überblick über Kühlschrank und Vorrat – mit „First in, first out“ und weniger Abfall.</description>
-    </item>
-    <item>
-      <title>Einkaufsliste nach Rezept: so geht&#x27;s, auch für mehr Portionen</title>
-      <link>https://shoppieapp.eu/de/blog/einkaufsliste-aus-rezept.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/de/blog/einkaufsliste-aus-rezept.html</guid>
-      <pubDate>Thu, 10 Dec 2026 17:26:00 +0100</pubDate>
-      <description>Einkaufsliste nach Rezept in wenigen Minuten: aus dem Netz, dem Kochbuch oder Omas Rezeptkarte. Mit Tabelle zum Umrechnen der Portionen.</description>
     </item>
   </channel>
 </rss>

@@ -7,6 +7,13 @@
     <language>cs</language>
     <atom:link href="https://shoppieapp.eu/cs/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Zlevněné potraviny před koncem data: co koupit a co zamrazit</title>
+      <link>https://shoppieapp.eu/cs/blog/zlevnene-potraviny-pred-koncem-data.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/zlevnene-potraviny-pred-koncem-data.html</guid>
+      <pubDate>Thu, 31 Dec 2026 08:20:00 +0100</pubDate>
+      <description>Zlevněné potraviny před koncem data: tabulka, co koupit a co hned zamrazit, pravidla prodeje v ČR a SR a výpočet, kdy sleva opravdu ušetří.</description>
+    </item>
+    <item>
       <title>Jak dlouho vydrží otevřený jogurt a tvaroh v lednici</title>
       <link>https://shoppieapp.eu/cs/blog/jak-dlouho-vydrzi-otevreny-jogurt-a-tvaroh.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/jak-dlouho-vydrzi-otevreny-jogurt-a-tvaroh.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/nakupni-seznam-drogerie.html</guid>
       <pubDate>Thu, 10 Dec 2026 17:28:00 +0100</pubDate>
       <description>Nákupní seznam drogerie podle kategorií, tabulka, jak často co kupovat, a výpočet, na jak dlouho vydrží prací prostředek. Plus pravidelný nákup.</description>
-    </item>
-    <item>
-      <title>Přehled potravin doma: co mám v lednici a co brzy sníst</title>
-      <link>https://shoppieapp.eu/cs/blog/prehled-potravin-doma.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/prehled-potravin-doma.html</guid>
-      <pubDate>Thu, 10 Dec 2026 17:27:00 +0100</pubDate>
-      <description>Přehled potravin doma bez chaosu: seznam zásob, fixa na obalech, pravidlo „první dovnitř, první ven“ a Spotřeba v Shoppie. Méně vyhozeného jídla.</description>
     </item>
   </channel>
 </rss>
