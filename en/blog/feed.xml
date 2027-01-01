@@ -7,6 +7,13 @@
     <language>en</language>
     <atom:link href="https://shoppieapp.eu/en/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Breakfast Meal Prep for the Week: 8 Ideas and a Shopping List</title>
+      <link>https://shoppieapp.eu/en/blog/breakfast-meal-prep-for-the-week.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/en/blog/breakfast-meal-prep-for-the-week.html</guid>
+      <pubDate>Fri, 01 Jan 2027 08:12:00 +0100</pubDate>
+      <description>Breakfast meal prep for the work week: what to bake on Sunday, what to mix the night before, how long it lasts per EU agencies, plus a shopping list.</description>
+    </item>
+    <item>
       <title>Reduced to clear food: what to buy and what to freeze that day</title>
       <link>https://shoppieapp.eu/en/blog/reduced-to-clear-food-what-to-buy-and-freeze.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/en/blog/reduced-to-clear-food-what-to-buy-and-freeze.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/en/blog/faded-receipt-what-to-do.html</guid>
       <pubDate>Thu, 10 Dec 2026 17:28:00 +0100</pubDate>
       <description>A faded receipt doesn&#x27;t have to end your claim. Why receipt paper fades, how to store receipts, and what else can prove your purchase.</description>
-    </item>
-    <item>
-      <title>Household essentials list: what to buy and how often (table)</title>
-      <link>https://shoppieapp.eu/en/blog/household-essentials-list.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/en/blog/household-essentials-list.html</guid>
-      <pubDate>Thu, 10 Dec 2026 17:28:00 +0100</pubDate>
-      <description>A household essentials list by category, a table of how often to restock, and how to work out how long a pack of detergent lasts. Plus regular restocking.</description>
     </item>
   </channel>
 </rss>

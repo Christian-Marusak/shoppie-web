@@ -7,6 +7,13 @@
     <language>sk</language>
     <atom:link href="https://shoppieapp.eu/sk/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Raňajky do práce na celý týždeň: 8 nápadov a nákupný zoznam</title>
+      <link>https://shoppieapp.eu/sk/blog/ranajky-do-prace-na-cely-tyzden.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/ranajky-do-prace-na-cely-tyzden.html</guid>
+      <pubDate>Fri, 01 Jan 2027 08:12:00 +0100</pubDate>
+      <description>Raňajky do práce na celý týždeň: čo upiecť v nedeľu, čo zaliať večer, ako dlho vydržia v chladničke podľa úradov EÚ a nákupný zoznam pre 1 a 2 osoby.</description>
+    </item>
+    <item>
       <title>Zľavnené potraviny pred koncom dátumu: čo kúpiť a čo zamraziť</title>
       <link>https://shoppieapp.eu/sk/blog/zlavnene-potraviny-pred-koncom-datumu.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/zlavnene-potraviny-pred-koncom-datumu.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/vyblednuty-blocek-reklamacia.html</guid>
       <pubDate>Thu, 10 Dec 2026 17:28:00 +0100</pubDate>
       <description>Vyblednutý bloček nemusí znamenať koniec reklamácie. Prečo termopapier bledne, ako bločky uchovať a čím inak preukázať nákup.</description>
-    </item>
-    <item>
-      <title>Nákupný zoznam drogéria: čo kupovať a ako často (tabuľka)</title>
-      <link>https://shoppieapp.eu/sk/blog/nakupny-zoznam-drogeria.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/nakupny-zoznam-drogeria.html</guid>
-      <pubDate>Thu, 10 Dec 2026 17:28:00 +0100</pubDate>
-      <description>Nákupný zoznam drogéria podľa kategórií, tabuľka, ako často čo kupovať, a výpočet, na ako dlho vydrží prací prostriedok. Plus pravidelný nákup.</description>
     </item>
   </channel>
 </rss>

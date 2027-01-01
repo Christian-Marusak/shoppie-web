@@ -7,6 +7,13 @@
     <language>de</language>
     <atom:link href="https://shoppieapp.eu/de/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Meal Prep Frühstück für die Woche: 8 Ideen und Einkaufsliste</title>
+      <link>https://shoppieapp.eu/de/blog/meal-prep-fruehstueck-fuer-die-woche.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/de/blog/meal-prep-fruehstueck-fuer-die-woche.html</guid>
+      <pubDate>Fri, 01 Jan 2027 08:12:00 +0100</pubDate>
+      <description>Meal Prep Frühstück für die Arbeitswoche: was Sie sonntags backen, was am Vorabend anrühren, wie lange es laut BfR hält, dazu eine Einkaufsliste.</description>
+    </item>
+    <item>
       <title>Lebensmittel kurz vor MHD kaufen: was lohnt sich, was einfrieren</title>
       <link>https://shoppieapp.eu/de/blog/lebensmittel-kurz-vor-mhd-kaufen.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/de/blog/lebensmittel-kurz-vor-mhd-kaufen.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/de/blog/drogerie-einkaufsliste.html</guid>
       <pubDate>Thu, 10 Dec 2026 17:28:00 +0100</pubDate>
       <description>Drogerie Einkaufsliste nach Kategorien, Tabelle, wie oft Sie was nachkaufen, und wie lange eine Packung Waschmittel reicht. Plus regelmäßige Einkäufe.</description>
-    </item>
-    <item>
-      <title>Vorratsliste Lebensmittel App: Überblick über Kühlschrank &amp; Speis</title>
-      <link>https://shoppieapp.eu/de/blog/vorratsliste-lebensmittel-app.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/de/blog/vorratsliste-lebensmittel-app.html</guid>
-      <pubDate>Thu, 10 Dec 2026 17:27:00 +0100</pubDate>
-      <description>Vorratsliste Lebensmittel App oder Papier? So behalten Sie den Überblick über Kühlschrank und Vorrat – mit „First in, first out“ und weniger Abfall.</description>
     </item>
   </channel>
 </rss>

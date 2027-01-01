@@ -7,6 +7,13 @@
     <language>cs</language>
     <atom:link href="https://shoppieapp.eu/cs/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Snídaně do práce na celý týden: 8 nápadů a nákupní seznam</title>
+      <link>https://shoppieapp.eu/cs/blog/snidane-do-prace-na-cely-tyden.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/snidane-do-prace-na-cely-tyden.html</guid>
+      <pubDate>Fri, 01 Jan 2027 08:12:00 +0100</pubDate>
+      <description>Snídaně do práce na celý týden: co upéct v neděli, co zalít večer, jak dlouho vydrží v lednici podle úřadů EU a nákupní seznam pro 1 a 2 osoby.</description>
+    </item>
+    <item>
       <title>Zlevněné potraviny před koncem data: co koupit a co zamrazit</title>
       <link>https://shoppieapp.eu/cs/blog/zlevnene-potraviny-pred-koncem-data.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/zlevnene-potraviny-pred-koncem-data.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/vybledla-uctenka-reklamace.html</guid>
       <pubDate>Thu, 10 Dec 2026 17:28:00 +0100</pubDate>
       <description>Vybledlá účtenka neznamená konec reklamace. Proč termopapír bledne, jak účtenky uchovat a čím jinak prokázat nákup podle ČOI.</description>
-    </item>
-    <item>
-      <title>Nákupní seznam drogerie: co kupovat a jak často (tabulka)</title>
-      <link>https://shoppieapp.eu/cs/blog/nakupni-seznam-drogerie.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/nakupni-seznam-drogerie.html</guid>
-      <pubDate>Thu, 10 Dec 2026 17:28:00 +0100</pubDate>
-      <description>Nákupní seznam drogerie podle kategorií, tabulka, jak často co kupovat, a výpočet, na jak dlouho vydrží prací prostředek. Plus pravidelný nákup.</description>
     </item>
   </channel>
 </rss>
