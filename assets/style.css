@@ -1805,7 +1805,10 @@ main:has(.get-app) ~ .site-footer .store-pair { display: none; }
 .share-status { font-size: 15px; color: var(--text-2); overflow-wrap: anywhere; }
 @media (scripting: none) { .share-row { display: none; } }
 @media print { .share-row, .food-read { display: none; } }
-.latest.post-related { margin: 0; padding-top: 0; }
-.latest h2 { margin: 6px 0 18px; }
-.latest .post-list { padding-left: 0; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); }
-@media (max-width: 600px) { .latest .post-card:nth-child(n+4) { display: none; } }
+.latest { padding: 0 0 36px; font-size: 15px; }
+.latest .wrap { border-top: 1px solid var(--line); padding-top: 24px; }
+.latest h2 { font-size: 16px; text-align: left; margin: 0 0 8px; color: var(--text-2); }
+.latest ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0 28px; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); }
+.latest li a, .latest p a { display: inline-block; padding: 7px 0; color: var(--text-2); }
+.latest p { margin: 0; text-align: left; }
+.latest p a { font-weight: 600; color: var(--link); }

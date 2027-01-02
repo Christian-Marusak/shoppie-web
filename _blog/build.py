@@ -781,20 +781,17 @@ def latest_html(lang, n=6):
     posts = [p for p in PUB if lang in p["langs"]][:n]
     if not posts:
         return ""
-    eyebrow, h, more = LATEST[lang]
-    cards = "".join(f"""
-        <li class="card post-card">{thumb(p, lang, decorative=True).replace('src="../../', 'src="../')}
-          <h3><a href="blog/{p['langs'][lang]['slug']}.html">{e(p['langs'][lang]['title'])}</a></h3>
-          <p class="meta">{e(CATS[post_cats(p)[0]][lang])}</p>
-        </li>""" for p in posts)
+    _, h, more = LATEST[lang]
+    # Úplne dole a len ako textové odkazy (pokyn používateľa 2. 1. 2027): úvod je o aplikácii, toto je hlavne pre Google.
+    links = "".join(f"""
+        <li><a href="blog/{p['langs'][lang]['slug']}.html">{e(p['langs'][lang]['title'])}</a></li>""" for p in posts)
     return f"""
-  <section class="latest post-related" aria-labelledby="latest-h">
+  <section class="latest" aria-labelledby="latest-h">
     <div class="wrap">
-      <p class="eyebrow">{eyebrow}</p>
       <h2 id="latest-h">{h}</h2>
-      <ul class="post-list">{cards}
+      <ul>{links}
       </ul>
-      <p class="features-more"><a href="blog/">{more} →</a></p>
+      <p><a href="blog/">{more} →</a></p>
     </div>
   </section>
   """
