@@ -71,6 +71,33 @@
   }
 })();
 
+/* Najnovšie články na spodku úvodu (2. 1. 2027): pri priblížení sa k nim sa načítajú z blog/feed.xml, ktorý vzniká s každým
+   článkom. Úloha blogu tak nemusí meniť úvodnú stránku. Ak to zlyhá, zostane zoznam uložený v HTML (build.py, latest_html). */
+(function latestPosts() {
+  if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', latestPosts); return; }
+  var ul = document.querySelector('.latest ul');
+  if (!ul || !window.fetch || !window.DOMParser || !('IntersectionObserver' in window)) return;
+  var n = ul.children.length;
+  var io = new IntersectionObserver(function (entries) {
+    if (!entries.some(function (e) { return e.isIntersecting; })) return;
+    io.disconnect();
+    fetch('blog/feed.xml').then(function (r) { if (!r.ok) throw 0; return r.text(); }).then(function (xml) {
+      var items = [].slice.call(new DOMParser().parseFromString(xml, 'application/xml').querySelectorAll('item'), 0, n);
+      var frag = document.createDocumentFragment();
+      items.forEach(function (it) {
+        var title = it.querySelector('title').textContent.trim();
+        var file = it.querySelector('link').textContent.trim().split('/').pop();
+        if (!title || !/^[a-z0-9-]+\.html$/.test(file)) throw 0;
+        var li = document.createElement('li'), a = document.createElement('a');
+        a.href = 'blog/' + file; a.textContent = title;
+        li.appendChild(a); frag.appendChild(li);
+      });
+      if (items.length === n) { ul.textContent = ''; ul.appendChild(frag); }
+    }).catch(function () {});
+  }, { rootMargin: '600px 0px' });
+  io.observe(ul);
+})();
+
 /* „Poslať rodine“ (2. 1. 2027): na mobile otvorí zdieľanie (WhatsApp, Messenger, Správy…), inde skopíruje odkaz.
    Meria sa len udalosť share_click (bez údajov o príjemcovi) a návštevy z odkazu cez utm_source=share. */
 document.addEventListener('click', function (e) {
