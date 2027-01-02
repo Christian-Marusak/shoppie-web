@@ -759,6 +759,47 @@ def related_posts(p, lang, n=3):
     return sorted(pool, key=score)[:n]
 
 
+# Tlačidlo „Poslať rodine“ (2. 1. 2027) pod zhrnutím článkov a stránok trvanlivosti; klik rieši assets/consent.js.
+SHARE = {"sk": ("Poslať rodine", "Odkaz je skopírovaný"), "cs": ("Poslat rodině", "Odkaz je zkopírovaný"),
+         "en": ("Send to family", "Link copied"), "de": ("An die Familie senden", "Link kopiert")}
+
+
+def share_button(lang):
+    label, done = SHARE[lang]
+    return (f'\n      <p class="share-row"><button type="button" class="share-btn" data-done="{done}">'
+            '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" '
+            'stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3M7.5 7.5 12 3l4.5 4.5M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>'
+            f'<span>{label}</span></button><span class="share-status" role="status"></span></p>')
+
+
+# Najnovšie články na úvodnej stránke (2. 1. 2027) – Google aj ľudia sa tak k novému článku dostanú priamo z úvodu.
+LATEST = {"sk": ("Z blogu", "Najnovšie články", "Všetky články"), "cs": ("Z blogu", "Nejnovější články", "Všechny články"),
+          "en": ("From the blog", "Latest articles", "All articles"), "de": ("Aus dem Blog", "Neueste Artikel", "Alle Artikel")}
+
+
+def latest_html(lang, n=6):
+    posts = [p for p in PUB if lang in p["langs"]][:n]
+    if not posts:
+        return ""
+    eyebrow, h, more = LATEST[lang]
+    cards = "".join(f"""
+        <li class="card post-card">{thumb(p, lang, decorative=True).replace('src="../../', 'src="../')}
+          <h3><a href="blog/{p['langs'][lang]['slug']}.html">{e(p['langs'][lang]['title'])}</a></h3>
+          <p class="meta">{e(CATS[post_cats(p)[0]][lang])}</p>
+        </li>""" for p in posts)
+    return f"""
+  <section class="latest post-related" aria-labelledby="latest-h">
+    <div class="wrap">
+      <p class="eyebrow">{eyebrow}</p>
+      <h2 id="latest-h">{h}</h2>
+      <ul class="post-list">{cards}
+      </ul>
+      <p class="features-more"><a href="blog/">{more} →</a></p>
+    </div>
+  </section>
+  """
+
+
 def cat_links(p, lang, cls="post-cats"):
     return (f'<p class="{cls}">' + " ".join(f'<a href="./#cat-{c}">{e(CATS[c][lang])}</a>' for c in post_cats(p)) + "</p>")
 
@@ -857,7 +898,7 @@ def build_article(p, lang):
       {cat_links(p, lang)}
       <h1>{e(L['title'])}</h1>
       <p class="meta">{author_html(lang)} · {t['published']} <time datetime="{p['date']}">{fmt_date(p['date'], lang)}</time>{upd} · {minutes} {t['read']}</p>{hero or ""}
-      <aside class="post-summary" aria-label="{t['summary']}"><h2>{t['summary']}</h2><p>{L['summary']}</p></aside>{toc_html}
+      <aside class="post-summary" aria-label="{t['summary']}"><h2>{t['summary']}</h2><p>{L['summary']}</p></aside>{share_button(lang)}{toc_html}
       <div class="post-body">
 {body}
       </div>{faq_html}{food_note(lang, "../", updated or p["date"]) if p.get("food") else ""}
@@ -1115,6 +1156,8 @@ def sync_static_blog_links():
             s = f.read_text(encoding="utf-8")
             new = re.sub(r"<!--blog-->.*?<!--/blog-->", f"<!--blog-->{link if on else ''}<!--/blog-->", s, flags=re.S)
             new = re.sub(r"<!--blogf-->.*?<!--/blogf-->", f"<!--blogf-->{chr(10) + '      ' + link + ' ·' if on else ''}<!--/blogf-->", new, flags=re.S)
+            if name == "index.html":
+                new = re.sub(r"<!--latest-->.*?<!--/latest-->", lambda m: f"<!--latest-->{latest_html(lang)}<!--/latest-->", new, flags=re.S)
             if new != s:
                 f.write_text(new, encoding="utf-8")
 

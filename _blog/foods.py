@@ -94,6 +94,33 @@ CTA = {
 }
 
 
+# Súvisiace články z blogu (2. 1. 2027): id z _blog/posts, ukážu sa len zverejnené v danom jazyku.
+READ = {
+    "vajcia": ["ako-dlho-vydrzia-vajcia", "datum-minimalnej-trvanlivosti", "da-sa-to-zamrazit", "ako-dlho-vydrzi-otvorena-majoneza"],
+    "varena-ryza": ["ako-dlho-vydrzi-jedlo-v-chladnicke", "varenie-pre-jedneho", "da-sa-to-zamrazit", "jedalnicek-na-tyzden"],
+    "kuracie-maso": ["ako-rozmrazit-maso", "ako-dlho-vydrzi-vyprazany-rezen", "zvysky-z-kacice-husi-krkovicky", "zlavnene-potraviny-pred-koncom-datumu"],
+    "polievka-gulas": ["ako-dlho-vydrzi-jedlo-v-chladnicke", "zavaranie-otocenim-pohara", "ako-dlho-vydrzi-udene-maso", "sosovica-na-novy-rok"],
+    "maso": ["ako-rozmrazit-maso", "ako-dlho-vydrzi-udene-maso", "ako-dlho-vydrzi-vyprazany-rezen", "kolko-masa-na-osobu"],
+    "ryba-kapor": ["ako-rozmrazit-maso", "da-sa-to-zamrazit", "konzervy-po-datume-minimalnej-trvanlivosti", "ako-dlho-vydrzi-jedlo-v-chladnicke"],
+    "huby": ["da-sa-to-zamrazit", "ako-skladovat-zemiaky", "ako-skladovat-cesnak-a-cibulu", "zlavnene-potraviny-pred-koncom-datumu"],
+    "cestoviny": ["ako-dlho-vydrzi-jedlo-v-chladnicke", "varenie-pre-jedneho", "da-sa-to-zamrazit", "jedalnicek-na-tyzden"],
+    "maslo": ["ako-dlho-vydrzi-otvorene-mlieko", "ako-dlho-vydrzi-otvoreny-jogurt", "ako-skladovat-syr", "ako-dlho-vydrzi-otvorena-majoneza"],
+    "parky-klobasy": ["ako-dlho-vydrzi-sunka", "ako-dlho-vydrzi-udene-maso", "da-sa-to-zamrazit", "datum-minimalnej-trvanlivosti"],
+}
+# Rozcestník: otvorené a skladované potraviny, ktoré majú vlastný článok
+READ_HUB = ["ako-dlho-vydrzi-otvoreny-jogurt", "ako-dlho-vydrzi-otvorene-mlieko", "ako-dlho-vydrzi-sunka", "ako-dlho-vydrzi-udene-maso",
+            "ako-dlho-vydrzi-vyprazany-rezen", "ako-dlho-vydrzi-otvorena-majoneza", "ako-dlho-vydrzi-otvorene-vino", "ako-dlho-vydrzi-bryndza",
+            "ako-dlho-vydrzi-med", "ako-skladovat-syr", "ako-skladovat-jablka", "ako-skladovat-chlieb", "da-sa-to-zamrazit"]
+READ_H = {"sk": "Prečítajte si aj", "cs": "Přečtěte si také", "en": "Read next", "de": "Lesen Sie auch"}
+
+
+def articles(ids, lang):
+    by_id = {p["id"]: p for p in b.PUB if lang in p["langs"]}
+    lis = "".join(f'<li><a href="../blog/{by_id[i]["langs"][lang]["slug"]}.html">{e(by_id[i]["langs"][lang]["title"])}</a></li>'
+                  for i in ids if i in by_id)
+    return f'\n    <section class="tool-others food-read"><h2>{READ_H[lang]}</h2><ul>{lis}</ul></section>' if lis else ""
+
+
 def group(p):
     g = p.get("group") or GROUP_OF.get(p["id"], "cooked")
     return g if g in GROUPS else "cooked"
@@ -193,7 +220,7 @@ def build_page(p, lang, items):
     <article>
       <h1>{e(L['title'])}</h1>
       {meta}
-      <aside class="post-summary" aria-label="{t['summary']}"><h2>{t['summary']}</h2><p>{L['summary']}</p></aside>
+      <aside class="post-summary" aria-label="{t['summary']}"><h2>{t['summary']}</h2><p>{L['summary']}</p></aside>{b.share_button(lang)}
       <div class="post-body">
 {body}
       <p class="meta">{t['note']}</p>
@@ -205,7 +232,7 @@ def build_page(p, lang, items):
       </section>
       <section class="post-body"><h2>{t['sources']}</h2><ul>{src}</ul></section>{b.food_note(lang, "../", upd)}
       {cta(lang, 'trvanlivost-' + p['id'] + '-' + lang)}
-    </article>
+    </article>{articles(READ.get(p["id"], []), lang)}
     <section class="tool-others"><h2>{t['more']}</h2><ul>{others}</ul>
       <p><a href="./">→ {HUB[lang]['h1']}</a><br><a href="../nastroje/{TOOL[lang]}">→ {t['all']}</a></p></section>
   </div>
@@ -252,7 +279,7 @@ def build_hub(items, lang):
     <p class="lead">{h['lead']}</p>
     <p class="food-hub-tool card">🔎 {h['tool'].format(tool=TOOL[lang])}</p>{b.app_promo(lang, '../../', 'trvanlivost-hub-promo-' + lang, 'shelf')}{sections}
     <p class="meta">{S[lang]['note']}</p>{b.food_note(lang, "../", upd or None)}
-    {cta(lang, 'trvanlivost-rozcestnik-' + lang)}
+    {cta(lang, 'trvanlivost-rozcestnik-' + lang)}{articles(READ_HUB, lang)}
   </div>
 </main>
 """ + b.footer(lang, "../") + "\n</body>\n</html>\n"

@@ -1796,3 +1796,16 @@ main:has(.get-app) ~ .site-footer .store-pair { display: none; }
   .search-dlg { width: 100vw; max-height: 100dvh; height: 100dvh; margin: 0; border: 0; border-radius: 0; }
 }
 @media print { .search-btn, .blog-search { display: none; } }
+/* „Poslať rodine“ pod zhrnutím (články, trvanlivosť) a najnovšie články na úvode (2. 1. 2027) */
+.share-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: -8px 0 26px; }
+.share-btn { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 9px 18px; border-radius: 999px; cursor: pointer;
+  font: inherit; font-size: 16px; font-weight: 600; color: var(--link); background: transparent; border: 1px solid color-mix(in srgb, var(--link) 45%, transparent); }
+.share-btn:hover { background: color-mix(in srgb, var(--link) 10%, transparent); }
+.share-btn:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
+.share-status { font-size: 15px; color: var(--text-2); overflow-wrap: anywhere; }
+@media (scripting: none) { .share-row { display: none; } }
+@media print { .share-row, .food-read { display: none; } }
+.latest.post-related { margin: 0; padding-top: 0; }
+.latest h2 { margin: 6px 0 18px; }
+.latest .post-list { padding-left: 0; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); }
+@media (max-width: 600px) { .latest .post-card:nth-child(n+4) { display: none; } }

@@ -55,11 +55,11 @@
   var l = (document.documentElement.lang || 'sk').slice(0, 2);
   var FB = 'https://www.facebook.com/profile.php?id=61597168731425';
   var t = {
-    sk: ['Shoppie je zatiaľ len pre iPhone.', 'Sledujte nás na Facebooku'],
-    cs: ['Shoppie je zatím jen pro iPhone.', 'Sledujte nás na Facebooku'],
-    en: ['Shoppie is only for iPhone for now.', 'Follow us on Facebook'],
-    de: ['Shoppie gibt es derzeit nur fürs iPhone.', 'Folgen Sie uns auf Facebook']
-  }[l] || ['Shoppie is only for iPhone for now.', 'Follow us on Facebook'];
+    sk: ['Shoppie je zatiaľ len pre iPhone, verziu pre Android pripravujeme.', 'Dáme vedieť na Facebooku'],
+    cs: ['Shoppie je zatím jen pro iPhone, verzi pro Android připravujeme.', 'Dáme vědět na Facebooku'],
+    en: ['Shoppie is only for iPhone for now. An Android version is on the way.', 'Get news on Facebook'],
+    de: ['Shoppie gibt es derzeit nur fürs iPhone. Die Android-Version ist in Arbeit.', 'Neuigkeiten auf Facebook']
+  }[l] || ['Shoppie is only for iPhone for now. An Android version is on the way.', 'Get news on Facebook'];
   document.documentElement.classList.add('is-android');
   // Len pri prvom tlačidle na stránke (audit 12. 12. 2026: trikrát tá istá veta pôsobila ako spam).
   var badges = [document.querySelector('main .store-badge') || document.querySelector('.site-footer .store-badge')].filter(Boolean);
@@ -70,6 +70,39 @@
     (badges[i].closest('.store-pair') || badges[i]).insertAdjacentElement('afterend', p);
   }
 })();
+
+/* „Poslať rodine“ (2. 1. 2027): na mobile otvorí zdieľanie (WhatsApp, Messenger, Správy…), inde skopíruje odkaz.
+   Meria sa len udalosť share_click (bez údajov o príjemcovi) a návštevy z odkazu cez utm_source=share. */
+document.addEventListener('click', function (e) {
+  var btn = e.target.closest && e.target.closest('.share-btn');
+  if (!btn) return;
+  var c = document.querySelector('link[rel="canonical"]');
+  var url = (c ? c.href : location.origin + location.pathname) + '?utm_source=share&utm_medium=referral&utm_campaign=poslat-rodine';
+  var h1 = document.querySelector('main h1');
+  var status = btn.parentNode.querySelector('.share-status');
+  function log(method) { if (window.shoppieTrack) window.shoppieTrack('share_click', { method: method, page_path: location.pathname }); }
+  function copied() {
+    log('copy');
+    status.textContent = btn.getAttribute('data-done');
+    setTimeout(function () { status.textContent = ''; }, 4000);
+  }
+  function copy() {
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(copied, old); else old();
+  }
+  function old() {
+    var i = document.createElement('input');
+    i.value = url; i.readOnly = true; i.style.cssText = 'position:fixed;top:0;opacity:0';
+    document.body.appendChild(i); i.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (err) {}
+    i.remove(); btn.focus();
+    if (ok) copied(); else status.textContent = url;
+  }
+  if (navigator.share && window.matchMedia('(pointer: coarse)').matches) {
+    navigator.share({ title: h1 ? h1.textContent.trim() : document.title, url: url })
+      .then(function () { log('share'); }, function (err) { if (err && err.name !== 'AbortError') copy(); });
+  } else copy();
+});
 
 (function () {
   var GA_ID = 'G-L5L1CW94VC';
