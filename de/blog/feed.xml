@@ -7,6 +7,13 @@
     <language>de</language>
     <atom:link href="https://shoppieapp.eu/de/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Äpfel lagern: in der Wohnung, im Keller und im Kühlschrank</title>
+      <link>https://shoppieapp.eu/de/blog/aepfel-lagern.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/de/blog/aepfel-lagern.html</guid>
+      <pubDate>Sat, 02 Jan 2027 08:16:00 +0100</pubDate>
+      <description>Äpfel richtig lagern, damit sie bis zum Frühjahr halten: die besten Plätze ohne Keller, der Beutel im Kühlschrank, Lagersorten und faule Äpfel.</description>
+    </item>
+    <item>
       <title>Meal Prep Frühstück für die Woche: 8 Ideen und Einkaufsliste</title>
       <link>https://shoppieapp.eu/de/blog/meal-prep-fruehstueck-fuer-die-woche.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/de/blog/meal-prep-fruehstueck-fuer-die-woche.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/de/blog/kassenbon-verblasst-was-tun.html</guid>
       <pubDate>Thu, 10 Dec 2026 17:28:00 +0100</pubDate>
       <description>Kassenbon verblasst, was tun? Warum Thermopapier ausbleicht, wie Sie Bons richtig aufbewahren und womit Sie den Kauf sonst nachweisen.</description>
-    </item>
-    <item>
-      <title>Drogerie Einkaufsliste: was Sie brauchen und wie oft (Tabelle)</title>
-      <link>https://shoppieapp.eu/de/blog/drogerie-einkaufsliste.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/de/blog/drogerie-einkaufsliste.html</guid>
-      <pubDate>Thu, 10 Dec 2026 17:28:00 +0100</pubDate>
-      <description>Drogerie Einkaufsliste nach Kategorien, Tabelle, wie oft Sie was nachkaufen, und wie lange eine Packung Waschmittel reicht. Plus regelmäßige Einkäufe.</description>
     </item>
   </channel>
 </rss>

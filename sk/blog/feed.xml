@@ -7,6 +7,13 @@
     <language>sk</language>
     <atom:link href="https://shoppieapp.eu/sk/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Ako skladovať jablká v zime: v byte, v pivnici aj v chladničke</title>
+      <link>https://shoppieapp.eu/sk/blog/ako-skladovat-jablka.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/ako-skladovat-jablka.html</guid>
+      <pubDate>Sat, 02 Jan 2027 08:16:00 +0100</pubDate>
+      <description>Ako skladovať jablká, aby vydržali do jari: miesta v byte bez pivnice, chladnička vo vrecku s dierkami, odrody a čo s nahnitým jablkom.</description>
+    </item>
+    <item>
       <title>Raňajky do práce na celý týždeň: 8 nápadov a nákupný zoznam</title>
       <link>https://shoppieapp.eu/sk/blog/ranajky-do-prace-na-cely-tyzden.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/ranajky-do-prace-na-cely-tyzden.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/ako-sledovat-vydavky-na-potraviny.html</guid>
       <pubDate>Thu, 10 Dec 2026 17:29:00 +0100</pubDate>
       <description>Ako sledovať výdavky na potraviny: zošit, tabuľka, internetové bankovníctvo alebo sken bločkov. Výhody, slabiny a s čím sa porovnať.</description>
-    </item>
-    <item>
-      <title>Vyblednutý bloček: ako ho zachrániť a reklamovať aj bez neho</title>
-      <link>https://shoppieapp.eu/sk/blog/vyblednuty-blocek-reklamacia.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/sk/blog/vyblednuty-blocek-reklamacia.html</guid>
-      <pubDate>Thu, 10 Dec 2026 17:28:00 +0100</pubDate>
-      <description>Vyblednutý bloček nemusí znamenať koniec reklamácie. Prečo termopapier bledne, ako bločky uchovať a čím inak preukázať nákup.</description>
     </item>
   </channel>
 </rss>

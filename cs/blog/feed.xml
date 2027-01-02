@@ -7,6 +7,13 @@
     <language>cs</language>
     <atom:link href="https://shoppieapp.eu/cs/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Jak skladovat jablka přes zimu: v bytě, ve sklepě i v lednici</title>
+      <link>https://shoppieapp.eu/cs/blog/jak-skladovat-jablka.html</link>
+      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/jak-skladovat-jablka.html</guid>
+      <pubDate>Sat, 02 Jan 2027 08:16:00 +0100</pubDate>
+      <description>Jak skladovat jablka, aby vydržela do jara: místa v bytě bez sklepa, lednice v sáčku s dírkami, odrůdy a co s nahnilým jablkem.</description>
+    </item>
+    <item>
       <title>Snídaně do práce na celý týden: 8 nápadů a nákupní seznam</title>
       <link>https://shoppieapp.eu/cs/blog/snidane-do-prace-na-cely-tyden.html</link>
       <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/snidane-do-prace-na-cely-tyden.html</guid>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/jak-sledovat-vydaje-za-potraviny.html</guid>
       <pubDate>Thu, 10 Dec 2026 17:29:00 +0100</pubDate>
       <description>Jak sledovat výdaje za potraviny: sešit, tabulka, internetové bankovnictví, nebo sken účtenek. Výhody, slabiny a s čím se porovnat.</description>
-    </item>
-    <item>
-      <title>Vybledlá účtenka: jak ji zachránit a reklamovat i bez ní</title>
-      <link>https://shoppieapp.eu/cs/blog/vybledla-uctenka-reklamace.html</link>
-      <guid isPermaLink="true">https://shoppieapp.eu/cs/blog/vybledla-uctenka-reklamace.html</guid>
-      <pubDate>Thu, 10 Dec 2026 17:28:00 +0100</pubDate>
-      <description>Vybledlá účtenka neznamená konec reklamace. Proč termopapír bledne, jak účtenky uchovat a čím jinak prokázat nákup podle ČOI.</description>
     </item>
   </channel>
 </rss>
